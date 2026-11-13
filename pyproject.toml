@@ -1,0 +1,32 @@
+[project]
+name = "identifying_taxonomy"
+version = "0.1.0"
+description = "Identifying Taxonomy and Assessing Biodiversity in Oceans from eDNA"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "biopython",
+    "umap-learn",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "streamlit",
+    "plotly",
+    "requests",
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "external_tools: tests requiring external CLI tools"
+]
