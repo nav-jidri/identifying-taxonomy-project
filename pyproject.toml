@@ -18,6 +18,8 @@ dependencies = [
     "plotly",
     "requests",
     "pytest",
+    "matplotlib>=3.11.2",
+    "cutadapt>=5.2",
 ]
 
 [build-system]
@@ -29,4 +31,12 @@ testpaths = ["tests"]
 pythonpath = ["."]
 markers = [
     "external_tools: tests requiring external CLI tools"
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
 ]
