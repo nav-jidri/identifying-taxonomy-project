@@ -1,0 +1,4 @@
+sample_id	method	mode	richness	shannon	simpson
+mock_S01	truth	hard	8	1.2789958534	0.651053235
+mock_S02	truth	hard	12	1.9927524729	0.84747138
+mock_S03	truth	hard	12	1.8236800496	0.78519451

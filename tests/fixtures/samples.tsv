@@ -1,0 +1,4 @@
+sample_id	latitude	longitude	date	depth_m	dataset
+mock_S01	16.617	-83.981	2023-10-18	6.5	mock
+mock_S02	17.253	-82.324	2023-04-28	17.4	mock
+mock_S03	20.544	-79.832	2023-11-27	29.0	mock
