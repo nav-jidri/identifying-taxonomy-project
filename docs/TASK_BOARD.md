@@ -1,9 +1,44 @@
-# docs/TASK_BOARD.md
+# TASK_BOARD.md
 
-- [ ] T10: Data ingestion pipeline – **Role A** – *status: pending*
-- [ ] T11a: Reference data handling – **Role A** – *status: pending*
-- [ ] T11: Model training framework – **Role A** – *status: pending*
-- [ ] T20: Make fixture script – **Role B** – *status: pending*
-- [ ] T21: Diversity metrics implementation – **Role B** – *status: pending*
-- [ ] T22: API service (FastAPI) – **Role B** – *status: pending*
-- [ ] T23: Baseline classifiers (mmseqs, blast) – **Role B** – *status: pending*
+Backend freeze: **Sunday night**. Frontend Mon–Tue · report + demo Wed · submit Thu.
+Each dev edits only their own section. Status: `todo` · `doing` · `review` · `done` · `blocked`.
+
+## Dev A — data and ML (MacBook Pro M3 Pro)
+
+| ID | Task | When | Depends on | Status | Branch / PR | Notes |
+|---|---|---|---|---|---|---|
+| T00 | Repo setup | Fri night | — | todo | | |
+| T10 | Reference DB + split | Fri night → Sat AM | T00 | todo | | start the NCBI download first |
+| T11a | Pick real dataset | Fri night | — | todo | | verify accessions by hand |
+| T11 | Real eDNA → ASVs | Sat (background) | T11a | todo | | 3 samples first; skip if processed ASV table exists |
+| T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | todo | | review in coordinator chat |
+| T13 | Calibration + τ | Sat PM | T12 | todo | | review in coordinator chat |
+| T30 | Novelty clustering | Sun AM | T13 | todo | | review in coordinator chat |
+| T40-run | Run completeness experiment | Sun PM | T13, T23, T40 | todo | | ~10 trainings, M3 Pro |
+
+## Dev B — baselines and analysis (MacBook Air M2)
+
+| ID | Task | When | Depends on | Status | Branch / PR | Notes |
+|---|---|---|---|---|---|---|
+| T20 | Synthetic reference + mock communities | Fri night | T00 | todo | | FIRST: unblocks Dev A |
+| T21 | Diversity metrics | Fri night → Sat AM | — | todo | | |
+| T23 | MMseqs2 + BLAST baselines | Sat | T20 | todo | | rerun on shared_data/reference after T10 |
+| T24 | Evaluation metrics | Sat PM | T20 | todo | | review in coordinator chat |
+| T40 | Completeness harness | Sat night | T21, T23, T24 | todo | | Dev A runs it |
+| T41 | run_pipeline + figures | Sun | all above | todo | | integration test on fixtures |
+
+## Sunday-night freeze checklist
+
+- [ ] `uv run pytest` passes on both Macs
+- [ ] `run_pipeline` on mocks (real reference) → predictions, diversity, metrics, novelty
+- [ ] `run_pipeline` on the real dataset → predictions, diversity (no truth)
+- [ ] completeness `results.tsv` with 0/20/40/60% × 3 reps
+- [ ] all figures generated from scripts
+- [ ] `develop` merged to `main`, tag `backend-v1`
+
+## Fallbacks if time runs out (in this order)
+
+1. Real dataset not processed by Sun noon → demo it later, results stand on mocks + held-out data.
+2. BLAST dropped, keep MMseqs2 as the baseline.
+3. Completeness reps 3 → 2.
+4. Never drop: CNN + calibration, MMseqs2 baseline, diversity hard/soft, completeness experiment.
