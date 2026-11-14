@@ -3,14 +3,17 @@
 import argparse
 import logging
 import re
+import socket
 import subprocess
 import tempfile
 import time
 from collections import defaultdict
+from http.client import IncompleteRead
 from pathlib import Path
 
 import pandas as pd
 from Bio import Entrez, SeqIO
+from Bio.Seq import UndefinedSequenceError
 
 log = logging.getLogger(__name__)
 
@@ -33,6 +36,7 @@ def is_binomial(name: str) -> bool:
 def download_genbank(cache_dir: Path, email: str, api_key: str | None, max_records: int | None) -> list[Path]:
     """esearch + efetch in batches of 200; raw batches cached so re-runs skip the network."""
     Entrez.email, Entrez.api_key = email, api_key
+    socket.setdefaulttimeout(60)  # Entrez has no timeout; a stalled connection would hang forever
     pause = 0.1 if api_key else 0.34
     cache_dir.mkdir(parents=True, exist_ok=True)
     search = Entrez.read(Entrez.esearch(db="nucleotide", term=QUERY, usehistory="y", retmax=0))
@@ -40,16 +44,32 @@ def download_genbank(cache_dir: Path, email: str, api_key: str | None, max_recor
     if max_records:
         total = min(total, max_records)
     log.info("NCBI matches: %d (fetching %d)", int(search["Count"]), total)
+    def fetch(start: int, n: int, tries: int) -> str:
+        for attempt in range(tries):  # NCBI drops or stalls connections now and then
+            try:
+                data = Entrez.efetch(
+                    db="nucleotide", rettype="gb", retmode="text", retstart=start, retmax=n,
+                    webenv=search["WebEnv"], query_key=search["QueryKey"]).read()
+                data = data.decode() if isinstance(data, bytes) else data
+                if not data.startswith("LOCUS"):  # NCBI error pages must not be cached as batches
+                    raise OSError(f"not GenBank: {data[:80]!r}")
+                time.sleep(pause)
+                return data
+            except (IncompleteRead, OSError) as e:
+                log.warning("fetch %d+%d failed (%s), retry %d/%d", start, n, e, attempt + 1, tries)
+                time.sleep(5 * (attempt + 1))
+        raise OSError(f"fetch {start}+{n} failed {tries} times")
+
     files = []
     for start in range(0, total, 200):
         path = cache_dir / f"batch_{start:07d}.gb"
         if not path.exists():
-            handle = Entrez.efetch(
-                db="nucleotide", rettype="gb", retmode="text", retstart=start,
-                retmax=min(200, total - start), webenv=search["WebEnv"], query_key=search["QueryKey"],
-            )
-            path.write_text(handle.read())
-            time.sleep(pause)
+            n = min(200, total - start)
+            try:
+                data = fetch(start, n, 3)
+            except OSError:  # big responses get truncated: fall back to pieces of 25
+                data = "".join(fetch(start + i, min(25, n - i), 5) for i in range(0, n, 25))
+            path.write_text(data)
         files.append(path)
     return files
 
@@ -62,8 +82,12 @@ def parse_genbank(paths: list[Path]) -> list[dict]:
             if src is None:
                 continue
             taxid = next((x.split(":")[1] for x in src.qualifiers.get("db_xref", []) if x.startswith("taxon:")), "")
+            try:
+                seq = str(r.seq).upper()
+            except UndefinedSequenceError:  # CON/contig records carry no sequence
+                continue
             recs.append({"accession": r.id, "organism": r.annotations.get("organism", ""),
-                         "taxid": taxid, "seq": str(r.seq).upper()})
+                         "taxid": taxid, "seq": seq})
     return recs
 
 
