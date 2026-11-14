@@ -1,0 +1,526 @@
+"""tests/test_diversity.py
+
+Unit and integration tests for src.diversity.metrics.
+Runs on CPU, finishes < 60 s, never touches the network or data/.
+"""
+
+from __future__ import annotations
+
+import math
+import subprocess
+import sys
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+from src.diversity.metrics import (
+    compute_diversity,
+    richness,
+    shannon,
+    simpson,
+)
+
+FIXTURE_DIR = Path("tests/fixtures")
+
+
+# ===========================================================================
+# 1. [10, 10]: shannon == ln 2, simpson == 0.5, richness == 2
+# ===========================================================================
+def test_pure_metrics_equal_pair() -> None:
+    counts = [10, 10]
+    assert richness(counts) == 2
+    assert shannon(counts) == pytest.approx(math.log(2), abs=1e-12)
+    assert simpson(counts) == pytest.approx(0.5, abs=1e-12)
+
+
+# ===========================================================================
+# 2. [1, 1, 1, 1]: shannon == ln 4, simpson == 0.75
+# ===========================================================================
+def test_pure_metrics_four_equal() -> None:
+    counts = [1, 1, 1, 1]
+    assert richness(counts) == 4
+    assert shannon(counts) == pytest.approx(math.log(4), abs=1e-12)
+    assert simpson(counts) == pytest.approx(0.75, abs=1e-12)
+
+
+# ===========================================================================
+# 3. Single species [5]: richness 1, shannon 0.0, simpson 0.0 (no -0.0)
+# ===========================================================================
+def test_pure_metrics_single_species() -> None:
+    counts = [5]
+    assert richness(counts) == 1
+    sh = shannon(counts)
+    si = simpson(counts)
+    assert sh == 0.0
+    assert si == 0.0
+    # Strict IEEE-754 check: sign bit must be positive (not -0.0)
+    assert math.copysign(1.0, sh) == 1.0
+    assert math.copysign(1.0, si) == 1.0
+
+
+# ===========================================================================
+# 4. Empty and all-zero input: 0 / 0.0 / 0.0, no NaN
+# ===========================================================================
+@pytest.mark.parametrize("counts", [[], [0], [0, 0, 0]])
+def test_pure_metrics_empty_and_zeros(counts: list[float]) -> None:
+    r = richness(counts)
+    sh = shannon(counts)
+    si = simpson(counts)
+    assert r == 0
+    assert sh == 0.0
+    assert si == 0.0
+    assert not math.isnan(sh)
+    assert not math.isnan(si)
+    assert math.copysign(1.0, sh) == 1.0
+    assert math.copysign(1.0, si) == 1.0
+
+
+# ===========================================================================
+# 5. Hard mode ignores low_confidence, unresolved and non-species ranks
+# ===========================================================================
+def test_hard_mode_ignores_low_confidence_and_unresolved(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n"
+        "asv_2\tS01\t200\n"
+        "asv_3\tS01\t300\n"
+        "asv_4\tS01\t400\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.95\tassigned\t\n"
+        "asv_2\tcnn\tGenus two\tgenus\t0.75\tlow_confidence\t\n"
+        "asv_3\tcnn\t\tunresolved\t0.20\tunresolved\t\n"
+        "asv_4\tcnn\tFamily four\tfamily\t0.80\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path)
+
+    df = pd.read_csv(out_path, sep="\t")
+    assert len(df) == 1
+    row = df.iloc[0]
+    assert row["sample_id"] == "S01"
+    assert row["method"] == "cnn"
+    assert row["mode"] == "hard"
+    # Only asv_1 should be counted: single species -> richness 1, shannon 0.0, simpson 0.0
+    assert int(row["richness"]) == 1
+    assert row["shannon"] == 0.0
+    assert row["simpson"] == 0.0
+
+
+# ===========================================================================
+# 6. Hard mode aggregates two ASVs mapping to the same species
+# ===========================================================================
+def test_hard_mode_aggregates_same_species(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n"
+        "asv_2\tS01\t200\n",
+        encoding="utf-8",
+    )
+
+    # Both ASVs map to the same species
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.99\tassigned\t\n"
+        "asv_2\tcnn\tSpecies one\tspecies\t0.98\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path)
+
+    df = pd.read_csv(out_path, sep="\t")
+    assert len(df) == 1
+    row = df.iloc[0]
+    # Aggregated to 1 distinct species with total read_count=300
+    assert int(row["richness"]) == 1
+    assert row["shannon"] == 0.0
+    assert row["simpson"] == 0.0
+
+
+# ===========================================================================
+# 7. Soft hand example:
+#    ASV1 100 reads P(A)=0.8, P(B)=0.2; ASV2 50 reads P(B)=0.6, P(C)=0.4
+#    E[A]=80, E[B]=50, E[C]=20; check E, p, Shannon, Simpson to 1e-9.
+# ===========================================================================
+def test_soft_hand_example(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n"
+        "asv_2\tS01\t50\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tTaxon A\tspecies\t0.8\tassigned\t\n"
+        "asv_2\tcnn\tTaxon B\tspecies\t0.6\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    prob_df = pd.DataFrame(
+        [
+            {"asv_id": "asv_1", "taxon": "Taxon A", "prob": 0.8},
+            {"asv_id": "asv_1", "taxon": "Taxon B", "prob": 0.2},
+            {"asv_id": "asv_2", "taxon": "Taxon B", "prob": 0.6},
+            {"asv_id": "asv_2", "taxon": "Taxon C", "prob": 0.4},
+        ]
+    )
+    prob_path = tmp_path / "probabilities.parquet"
+    prob_df.to_parquet(prob_path)
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path, probabilities=prob_path)
+
+    df = pd.read_csv(out_path, sep="\t")
+    soft_row = df[(df["mode"] == "soft") & (df["method"] == "cnn")].iloc[0]
+
+    # Expected values
+    e_A = 80.0
+    e_B = 50.0
+    e_C = 20.0
+    total_e = 150.0
+    p_A = e_A / total_e
+    p_B = e_B / total_e
+    p_C = e_C / total_e
+
+    expected_shannon = -(p_A * math.log(p_A) + p_B * math.log(p_B) + p_C * math.log(p_C))
+    expected_simpson = 1.0 - (p_A**2 + p_B**2 + p_C**2)
+
+    assert int(soft_row["richness"]) == 3
+    assert soft_row["shannon"] == pytest.approx(expected_shannon, abs=1e-9)
+    assert soft_row["simpson"] == pytest.approx(expected_simpson, abs=1e-9)
+
+
+# ===========================================================================
+# 8. Soft richness threshold: E = 0.99 excluded, E = 1.0 included
+# ===========================================================================
+def test_soft_richness_threshold(tmp_path: Path) -> None:
+    # Test pure function directly
+    assert richness([0.99], min_count=1.0) == 0
+    assert richness([1.0], min_count=1.0) == 1
+    assert richness([0.99, 1.0], min_count=1.0) == 1
+
+    # Test via compute_diversity
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tTaxon A\tspecies\t0.9\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    # Taxon A has E = 100 * 0.01 = 1.0 -> included
+    # Taxon B has E = 100 * 0.0099 = 0.99 -> excluded
+    prob_df = pd.DataFrame(
+        [
+            {"asv_id": "asv_1", "taxon": "Taxon A", "prob": 0.01},
+            {"asv_id": "asv_1", "taxon": "Taxon B", "prob": 0.0099},
+        ]
+    )
+    prob_path = tmp_path / "probabilities.parquet"
+    prob_df.to_parquet(prob_path)
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path, probabilities=prob_path)
+
+    df = pd.read_csv(out_path, sep="\t")
+    soft_row = df[df["mode"] == "soft"].iloc[0]
+    assert int(soft_row["richness"]) == 1
+
+
+# ===========================================================================
+# 9. Output has exactly expected columns; allowed method/mode; integer richness
+# ===========================================================================
+def test_output_schema_and_types(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t50\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.99\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path)
+
+    raw_text = out_path.read_text(encoding="utf-8")
+    assert "\r" not in raw_text  # only \n endings
+
+    df = pd.read_csv(out_path, sep="\t", keep_default_na=False)
+    expected_cols = ["sample_id", "method", "mode", "richness", "shannon", "simpson"]
+    assert list(df.columns) == expected_cols
+
+    assert set(df["method"].unique()).issubset({"cnn", "mmseqs2", "blast", "truth"})
+    assert set(df["mode"].unique()).issubset({"hard", "soft"})
+
+    # Validate richness values are non-negative integers
+    assert pd.api.types.is_integer_dtype(df["richness"])
+    for r in df["richness"]:
+        assert r >= 0
+
+
+# ===========================================================================
+# 10. Multiple samples and methods in one file:
+#     row count, sort order, soft rows only for cnn, none when probabilities is None
+# ===========================================================================
+def test_multiple_samples_and_methods(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n"
+        "asv_2\tS02\t200\n",
+        encoding="utf-8",
+    )
+
+    # 2 methods: cnn and mmseqs2
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.9\tassigned\t\n"
+        "asv_2\tcnn\tSpecies two\tspecies\t0.9\tassigned\t\n"
+        "asv_1\tmmseqs2\tSpecies one\tspecies\t0.9\tassigned\t\n"
+        "asv_2\tmmseqs2\tSpecies two\tspecies\t0.9\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    # Without probabilities: 2 samples * 2 methods = 4 hard rows
+    out_no_prob = tmp_path / "div_no_prob.tsv"
+    compute_diversity(asv_table, predictions, out_no_prob, probabilities=None)
+    df_no_prob = pd.read_csv(out_no_prob, sep="\t")
+    assert len(df_no_prob) == 4
+    assert set(df_no_prob["mode"].unique()) == {"hard"}
+
+    # With probabilities: + 2 soft rows (only for cnn) = 6 rows total
+    prob_df = pd.DataFrame(
+        [
+            {"asv_id": "asv_1", "taxon": "Species one", "prob": 1.0},
+            {"asv_id": "asv_2", "taxon": "Species two", "prob": 1.0},
+        ]
+    )
+    prob_path = tmp_path / "probabilities.parquet"
+    prob_df.to_parquet(prob_path)
+
+    out_with_prob = tmp_path / "div_with_prob.tsv"
+    compute_diversity(asv_table, predictions, out_with_prob, probabilities=prob_path)
+    df_with_prob = pd.read_csv(out_with_prob, sep="\t")
+    assert len(df_with_prob) == 6
+
+    # Verify soft rows are only for method "cnn"
+    soft_df = df_with_prob[df_with_prob["mode"] == "soft"]
+    assert len(soft_df) == 2
+    assert set(soft_df["method"].unique()) == {"cnn"}
+
+    # Verify sort order: sample_id asc, method asc, mode (hard before soft)
+    expected_order = [
+        ("S01", "cnn", "hard"),
+        ("S01", "cnn", "soft"),
+        ("S01", "mmseqs2", "hard"),
+        ("S02", "cnn", "hard"),
+        ("S02", "cnn", "soft"),
+        ("S02", "mmseqs2", "hard"),
+    ]
+    actual_order = list(zip(df_with_prob["sample_id"], df_with_prob["method"], df_with_prob["mode"]))
+    assert actual_order == expected_order
+
+
+# ===========================================================================
+# 11. A sample with no assigned reads still gets a 0 / 0.0 / 0.0 row
+# ===========================================================================
+def test_sample_with_no_assigned_reads(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\n"
+        "asv_1\tS01\t100\n"
+        "asv_2\tS02\t200\n",
+        encoding="utf-8",
+    )
+
+    # S02 only has unresolved reads
+    predictions = tmp_path / "predictions.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.99\tassigned\t\n"
+        "asv_2\tcnn\t\tunresolved\t0.10\tunresolved\t\n",
+        encoding="utf-8",
+    )
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out_path)
+
+    df = pd.read_csv(out_path, sep="\t")
+    s02_row = df[df["sample_id"] == "S02"].iloc[0]
+    assert int(s02_row["richness"]) == 0
+    assert s02_row["shannon"] == 0.0
+    assert s02_row["simpson"] == 0.0
+
+
+# ===========================================================================
+# 12. Fixture integration (read-only):
+#     Build predictions from tests/fixtures/mock/truth.tsv (method "truth",
+#     rank "species", status "assigned", confidence 1.0, cluster_id empty),
+#     run compute_diversity on tests/fixtures/mock/asv_table.tsv,
+#     compare hard rows to tests/fixtures/mock/diversity_truth.tsv with
+#     pytest.approx (abs 1e-9).
+# ===========================================================================
+def test_fixture_integration(tmp_path: Path) -> None:
+    mock_dir = FIXTURE_DIR / "mock"
+    truth_tsv = mock_dir / "truth.tsv"
+    asv_table = mock_dir / "asv_table.tsv"
+    diversity_truth = mock_dir / "diversity_truth.tsv"
+
+    assert truth_tsv.is_file(), f"Missing {truth_tsv}"
+    assert asv_table.is_file(), f"Missing {asv_table}"
+    assert diversity_truth.is_file(), f"Missing {diversity_truth}"
+
+    truth_df = pd.read_csv(truth_tsv, sep="\t", dtype=str)
+    predictions = pd.DataFrame(
+        {
+            "asv_id": truth_df["asv_id"],
+            "method": "truth",
+            "predicted_taxon": truth_df["species"],
+            "rank": "species",
+            "confidence": "1.0",
+            "status": "assigned",
+            "cluster_id": "",
+        }
+    )
+    pred_path = tmp_path / "predictions.tsv"
+    predictions.to_csv(pred_path, sep="\t", index=False, lineterminator="\n")
+
+    out_path = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, pred_path, out_path)
+
+    res_df = pd.read_csv(out_path, sep="\t")
+    expected_df = pd.read_csv(diversity_truth, sep="\t")
+
+    assert len(res_df) == len(expected_df)
+    for (_, res_row), (_, exp_row) in zip(res_df.iterrows(), expected_df.iterrows()):
+        assert res_row["sample_id"] == exp_row["sample_id"]
+        assert res_row["method"] == exp_row["method"]
+        assert res_row["mode"] == exp_row["mode"]
+        assert int(res_row["richness"]) == int(exp_row["richness"])
+        assert float(res_row["shannon"]) == pytest.approx(float(exp_row["shannon"]), abs=1e-9)
+        assert float(res_row["simpson"]) == pytest.approx(float(exp_row["simpson"]), abs=1e-9)
+
+
+# ===========================================================================
+# 13. Invalid input raises clear errors
+# ===========================================================================
+def test_invalid_input_missing_asv_column(tmp_path: Path) -> None:
+    # Missing read_count
+    asv_table = tmp_path / "asv_bad.tsv"
+    asv_table.write_text("asv_id\tsample_id\nasv_1\tS01\n", encoding="utf-8")
+
+    predictions = tmp_path / "pred.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.9\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="missing required columns.*read_count"):
+        compute_diversity(asv_table, predictions, tmp_path / "out.tsv")
+
+
+def test_invalid_input_negative_read_count(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_neg.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\nasv_1\tS01\t-5\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "pred.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.9\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="negative values"):
+        compute_diversity(asv_table, predictions, tmp_path / "out.tsv")
+
+
+def test_invalid_input_probabilities_without_cnn(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\nasv_1\tS01\t10\n",
+        encoding="utf-8",
+    )
+
+    # Predictions only has mmseqs2
+    predictions = tmp_path / "pred.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tmmseqs2\tSpecies one\tspecies\t0.9\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    prob_df = pd.DataFrame([{"asv_id": "asv_1", "taxon": "Species one", "prob": 1.0}])
+    prob_path = tmp_path / "prob.parquet"
+    prob_df.to_parquet(prob_path)
+
+    with pytest.raises(ValueError, match="cnn.*absent"):
+        compute_diversity(asv_table, predictions, tmp_path / "out.tsv", probabilities=prob_path)
+
+
+# ===========================================================================
+# 14. CLI entrypoint invocation test
+# ===========================================================================
+def test_cli_execution(tmp_path: Path) -> None:
+    asv_table = tmp_path / "asv_table.tsv"
+    asv_table.write_text(
+        "asv_id\tsample_id\tread_count\nasv_1\tS01\t100\n",
+        encoding="utf-8",
+    )
+
+    predictions = tmp_path / "pred.tsv"
+    predictions.write_text(
+        "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+        "asv_1\tcnn\tSpecies one\tspecies\t0.99\tassigned\t\n",
+        encoding="utf-8",
+    )
+
+    out_path = tmp_path / "cli_diversity.tsv"
+
+    cmd = [
+        sys.executable,
+        "-m",
+        "src.diversity.metrics",
+        "--asv-table",
+        str(asv_table),
+        "--predictions",
+        str(predictions),
+        "--out",
+        str(out_path),
+    ]
+    res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    assert res.returncode == 0
+    assert out_path.is_file()
+    df = pd.read_csv(out_path, sep="\t")
+    assert len(df) == 1
+    assert df.iloc[0]["richness"] == 1

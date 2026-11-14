@@ -21,7 +21,7 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
 | T20 | Synthetic reference + mock communities | Fri night | T00 | review | feat/T20-simulator | FIRST: unblocks Dev A |
-| T21 | Diversity metrics | Fri night → Sat AM | — | todo | | |
+| T21 | Diversity metrics | Fri night → Sat AM | — | review | feat/T21-diversity | |
 | T23 | MMseqs2 + BLAST baselines | Sat | T20 | todo | | rerun on shared_data/reference after T10 |
 | T24 | Evaluation metrics | Sat PM | T20 | todo | | review in coordinator chat |
 | T40 | Completeness harness | Sat night | T21, T23, T24 | todo | | Dev A runs it |
