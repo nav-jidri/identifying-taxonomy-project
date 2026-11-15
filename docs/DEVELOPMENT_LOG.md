@@ -62,7 +62,7 @@
   The specified objective (known-assigned accuracy - held-out wrongly assigned) increases at every step,
   so it picks the sweep edge tau = 0.95: known coverage only 26.6% (accuracy 98.2%), held-out wrongly
   assigned 2.8%. At tau 0.70: coverage 63.4%, accuracy 94.0%, held-out wrongly assigned 22.4%.
-- Real ASVs (104) with the calibrated model: tau 0.70 -> 73 species / 9 genus / 7 family / 15 unresolved
-  (statuses: 73 assigned, 16 low_confidence, 15 unresolved... counted by rank); tau 0.95 -> 38 species.
+- Real ASVs (104) with the calibrated model: tau 0.70 -> 73 assigned (species), 16 low_confidence
+  (9 genus, 7 family), 15 unresolved; tau 0.95 -> 38 assigned, 31 low_confidence, 35 unresolved.
 - Open issues: objective ignores coverage (decision needed: keep 0.95, add a coverage floor, or use 0.7);
   full sweep table is in config.json.
