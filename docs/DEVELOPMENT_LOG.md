@@ -141,3 +141,31 @@
   diversity_truth.tsv stays per species.
 - data/mock regenerated with `--asvs-per-species 1 3 --seed 0` on data/reference: 10 samples, 617 ASVs,
   307 (sample, species) pairs with 1/2/3 ASVs = 101/102/104; 90 ASVs from 47 held-out (novel) species.
+
+## 2026-11-15 — Soft Shannon/Simpson as Monte Carlo expected diversity (cross-dev, agreed with Dev B)
+- Branch: fix/soft-mc. Files: src/diversity/metrics.py, tests/test_diversity.py, AI_CONTEXT.md (section 2).
+- Why: Shannon of the expected counts E[n_j] is not the expected Shannon; spreading each ASV's reads over its
+  probability tail rewards uncertainty (bias +1.37 nats on the old mock).
+- Change: soft Shannon and Simpson = mean over 200 seeded draws (`seed`, `n_draws` arguments / `--seed`,
+  `--n-draws`; defaults 0 and 200) in which every ASV is assigned wholly to one species sampled from its
+  renormalised P(j|x_i); read counts, numpy-vectorised. Soft richness stays the analytic expected richness
+  (uses the stored, un-renormalised probabilities; probabilities < 1e-4 are not stored, so values are very slightly
+  low). `expected_count_diversity()` keeps the old E[n_j] Shannon/Simpson for comparison only.
+- Tests: 107 pass. Hand case (2 ASVs) checked against exact enumeration of the 4 joint assignments
+  (Shannon 0.5601, Simpson 0.3911; MC with 50k draws within 0.01; E[n_j] Shannon would be 0.970); confident
+  model -> soft == hard for all three; seeded = reproducible, different seed differs, richness is seed-free.
+- Validation on the regenerated multi-ASV mock (data/mock, `--asvs-per-species 1 3`: 617 ASVs, 10 samples, 61.7
+  ASVs and 30.7 true species per sample), CNN at tau 0.75, error = CNN - truth:
+  | | richness MAE / bias | Shannon MAE / bias | Simpson MAE / bias |
+  | CNN hard | 15.30 / -15.30 | 0.682 / -0.682 | 0.076 / -0.076 |
+  | CNN soft MC (new) | 14.08 / +14.08 | 0.247 / +0.247 | 0.013 / +0.013 |
+  | CNN soft E[n_j] (old) | – | 1.564 / +1.564 | 0.038 / +0.038 |
+  MC seeds 0-4 (200 draws): Shannon MAE 0.247-0.250, Simpson MAE 0.013. MC Shannon MAE beats both alternatives.
+  Per-sample means: truth richness 30.7, Shannon 2.85, Simpson 0.924; hard 15.4 / 2.17 / 0.849; soft MC 44.8 / 3.10 / 0.937.
+- Real sample set (21 samples, medians): hard richness 24.0, Shannon 1.387, Simpson 0.544; soft MC 33.5, 1.587,
+  0.593; old E[n_j] Shannon 1.876, Simpson 0.613 (ASVs per sample median 38).
+- Open issue (soft richness): on the multi-ASV mock the analytic expected richness overestimates truth by +14.1
+  (44.8 vs 30.7; hard -15.3). 25.1 of the 44.8 come from taxa that are the top-1 call of some ASV, 19.7 from
+  tail-only taxa (34% of ASVs have max probability < 0.5). The old 1-ASV-per-species mock hid this (MAE 0.27).
+  Independence between ASVs (variants of one species counted as separate draws) and the model's uncertainty
+  on mutated variants / novel species both inflate it; it is the same quantity the MC would average.
