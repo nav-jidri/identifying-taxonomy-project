@@ -179,6 +179,28 @@
 - Contract: `compute_diversity` gains optional `seed: int = 0` and `n_draws: int = 200` (AI_CONTEXT.md section 6),
   backward compatible.
 
+## 2026-11-15 — T24 evaluation metrics (Dev A, taken over from Dev B, agreed)
+- Branch: feat/T24-evaluation (off develop). Task board: T24 moved to Dev A.
+- Files: src/evaluation/metrics.py, tests/test_evaluation.py.
+- Tests: 6 new, all pass. Hand-made 6-ASV example (known accuracy 0.25 / 0.75 / 0.75 at species / genus / family;
+  novel 0 / 0.5 / 0.5; all 1/6, 4/6, 4/6; a genus call counts at genus and family, not at species; macro
+  precision 0.125, recall 0.25, F1 1/6 for known species), ECE of calibrated toy data = 0, missing prediction =
+  no call, several methods, ECE only for cnn / species / known.
+- Interface: `evaluate(predictions, truth, reference_taxonomy, out_path, probabilities=None)`; the optional
+  `probabilities.parquet` switches the ECE row from "species-rank calls only" (confidence = species probability)
+  to "all known ASVs, top species probability vs top species correct" (model calibration independent of tau).
+  CLI: --predictions --truth --reference-taxonomy --out [--probabilities].
+- Real run on the multi-ASV mock (data/mock: 617 ASVs = 527 known + 90 novel), calibrated CNN at tau 0.75:
+  | rank | known acc / P / R / F1 | novel acc / P / R / F1 | all acc |
+  | species | 0.433 / 0.521 / 0.454 / 0.475 | 0.000 (any species call is wrong) | 0.370 |
+  | genus | 0.594 / 0.733 / 0.632 / 0.663 | 0.400 / 0.468 / 0.397 / 0.421 | 0.566 |
+  | family | 0.797 / 0.885 / 0.775 / 0.810 | 0.611 / 0.657 / 0.570 / 0.597 | 0.770 |
+  Unassigned ASVs count as no call (wrong), so species accuracy ~ coverage x accuracy of assigned calls.
+  ECE (cnn, species, known): 0.0271 over species-rank calls only; 0.0817 over all known ASVs (top species
+  probability). 23.3% of the 90 novel ASVs are wrongly assigned at species level (reference benchmark: 17.6%).
+- Open issues: mock ASVs carry 0-3 substitutions so the all-ASV ECE (0.082) is above the validation-set value
+  (0.035); evaluation imports `ece` from src.models.calibrate (pulls in torch).
+
 ## 2026-11-15 — T30 re-run on the multi-ASV mock + real-data pipeline run (Dev A)
 - Branch: chore/results-dev-a. No code changes. Runs in data/runs/mock_final (not committed) and data/runs/real_final.
 - Mock (data/mock, `--asvs-per-species 1 3`, 617 ASVs): classify at config tau 0.75, cluster_unresolved (default

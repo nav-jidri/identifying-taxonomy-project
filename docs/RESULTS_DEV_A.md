@@ -21,6 +21,17 @@ Numbers come from `docs/DEVELOPMENT_LOG.md` and the runs of 2026-11-15 (`data/ru
 - Clusters (896 uncertain ASVs, 67.5% novel): min_cluster_size 5 → 62 clusters, 24.9% noise, ARI 0.189 species / 0.271 genus; **min_cluster_size 3 → 122 clusters, 16.3% noise, median purity 0.67, 90 clusters > 50% novel, ARI 0.292 species / 0.402 genus**. Clusters follow genus structure but novel share is near the base rate: a cluster is evidence of a shared lineage, not proof of novelty.
 - **Multi-ASV mock** (61 novel ASVs from 29 species vs 527 known, held-out tuning half excluded): recall 0.836, AUROC 0.693, known flagged 0.533; 54 clusters, ARI 0.726 (species = genus here), but novel ASVs are not enriched in clusters (14.4% vs 15.4% base rate); clusters mainly group variants of one species. AUROC is lower than in the benchmark because the mock's known ASVs carry mutations, so more of them are flagged (53% vs 40%).
 
+## T24 Evaluation on the multi-ASV mock (617 ASVs: 527 known, 90 novel; calibrated CNN at tau 0.75)
+| rank | known acc / P / R / F1 | novel acc / P / R / F1 | all acc |
+|---|---|---|---|
+| species | 0.433 / 0.521 / 0.454 / 0.475 | 0.000 (any species call is wrong) | 0.370 |
+| genus | 0.594 / 0.733 / 0.632 / 0.663 | 0.400 / 0.468 / 0.397 / 0.421 | 0.566 |
+| family | 0.797 / 0.885 / 0.775 / 0.810 | 0.611 / 0.657 / 0.570 / 0.597 | 0.770 |
+
+- Unassigned ASVs count as no call (wrong), so species accuracy is roughly coverage times the accuracy of assigned calls. P/R/F1 are macro averages over the true taxa at that rank.
+- ECE (15 bins, CNN, species, known): **0.027** over species-rank calls only (confident calls, the easy region); **0.082** over all known ASVs with the top species probability (stricter overall check).
+- 23.3% of the 90 novel ASVs are wrongly assigned at species level (reference benchmark: 17.6% of sequences).
+
 ## Diversity (hard = confident species calls; soft = expected diversity under the CNN posterior)
 - Soft richness = expected richness Σ_j [1 − Π_i (1 − P(j|x_i))]; soft Shannon and Simpson = mean of 200 seeded Monte Carlo draws assigning each ASV to one species.
 - **Validation on the multi-ASV mock** (10 samples, 617 ASVs, 30.7 true species per sample; error = CNN − truth):
@@ -42,6 +53,7 @@ Numbers come from `docs/DEVELOPMENT_LOG.md` and the runs of 2026-11-15 (`data/ru
 - One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
 - Thresholding alone lets 17.7% of sequences from novel species through as known species (82.3% refused).
 - Soft richness overestimates and hard richness underestimates; report both as empirical bounds (observed on simulated data).
+- Calibration was fitted on clean reference sequences; under simulated sequencing variation (mock) ECE rises from 0.035 to 0.082.
 - Soft richness assumes ASVs are independent, which inflates it when a species has several variant ASVs.
 - Species accuracy (0.754) is measured on held-out sequences of species seen in training, i.e. accuracy on known species.
 - Mock communities are simulated (0–3 substitutions per variant); real samples have no truth.
