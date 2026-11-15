@@ -147,7 +147,8 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
 
 # src/diversity/metrics.py
 def compute_diversity(asv_table: Path, predictions: Path, out_path: Path,
-                      probabilities: Path | None = None) -> Path
+                      probabilities: Path | None = None, seed: int = 0, n_draws: int = 200) -> Path
+    # seed / n_draws: Monte Carlo for soft-mode Shannon and Simpson only (optional, backward compatible)
 
 # src/evaluation/metrics.py
 def evaluate(predictions: Path, truth: Path, reference_taxonomy: Path, out_path: Path) -> Path

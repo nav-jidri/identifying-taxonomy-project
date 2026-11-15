@@ -169,3 +169,12 @@
   tail-only taxa (34% of ASVs have max probability < 0.5). The old 1-ASV-per-species mock hid this (MAE 0.27).
   Independence between ASVs (variants of one species counted as separate draws) and the model's uncertainty
   on mutated variants / novel species both inflate it; it is the same quantity the MC would average.
+- Decision (diversity frozen after this entry): hard and soft are reported as a lower and an upper bound, not as two
+  competing estimates. Bracket check on data/mock (10 samples, CNN at tau 0.75, soft MC seed 0, 200 draws):
+  hard <= truth <= soft holds in 10/10 samples for richness, Shannon and Simpson (also 10/10 each side separately).
+  Richness: truth mean 30.7, hard 15.4, soft 44.8; truth sits at 0.51 of the way from hard to soft (bracket
+  width 29.4). Shannon: truth 2.85, hard 2.17, soft 3.10. Simpson: truth 0.924, hard 0.849, soft 0.937.
+- Diagnostic only (not a mode, no contract change): "assign every ASV to its top-1 species" richness per sample
+  has MAE 4.20 and bias +4.20 (mean 34.9 vs truth 30.7), closer to truth than soft (+14.1) or hard (-15.3).
+- Contract: `compute_diversity` gains optional `seed: int = 0` and `n_draws: int = 200` (AI_CONTEXT.md section 6),
+  backward compatible.
