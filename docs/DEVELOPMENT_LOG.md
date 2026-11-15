@@ -72,11 +72,11 @@
   sweep table is in config.json.
 
 ## 2026-11-15 — T30 novelty clustering (Dev A)
-- Branch: feat/T30-novelty (off develop with T13 merged). Not pushed, awaiting review.
-- Files: src/uncertainty/novelty.py, tests/test_novelty.py.
-- Tests: `uv run pytest tests/test_novelty.py` — 3 pass (~30 s, mostly UMAP/numba compile).
+- Branch: feat/T30-novelty (off develop with T13 merged). Code approved; benchmark added before merge.
+- Files: src/uncertainty/novelty.py, src/uncertainty/benchmark.py, tests/test_novelty.py, tests/test_benchmark.py.
+- Tests: 5 new (novelty 3, benchmark 2), 83 pass in total (novelty tests ~30 s, mostly UMAP/numba compile).
 - Method: CNN embeddings (256-d) of ASVs with status low_confidence/unresolved -> UMAP(10-d, n_neighbors 15,
-  min_dist 0, seed 0) -> sklearn HDBSCAN(min_cluster_size 5); 2-d UMAP in novelty_umap.tsv. < 10 uncertain
+  min_dist 0, seed 0) -> sklearn HDBSCAN(min_cluster_size, default 5, CLI --min-cluster-size); 2-d UMAP in novelty_umap.tsv. < 10 uncertain
   ASVs: no clustering. Added optional args beyond the interface: `evaluate_novelty(..., probabilities,
   exclude_species, out_path)`; CLI flags --truth, --probabilities, --exclude-tau-heldout.
 - Mock run (data/mock, real reference, tau 0.75): 235 ASVs, 117 uncertain -> 9 clusters, 27 noise.
@@ -86,6 +86,22 @@
   known ASVs flagged not-species-assigned 0.438, ARI 0.0 on 13 clustered novel ASVs.
 - Cluster composition (evaluation set, 108 uncertain ASVs, 20 novel = 18.5%): no cluster is mostly novel
   (best: 5/18 novel); 7 novel ASVs are noise, 13 sit in clusters mixed with known low-confidence ASVs.
-- Open issues: ARI is meaningless here (every novel species has one ASV, so true labels are all distinct);
-  clusters mostly group known-but-uncertain ASVs, so on this mock set they do not isolate novel taxa;
-  known mock ASVs are often below tau (56% assigned), which swamps the novelty signal.
+- Mock result is NOT a fair clustering test (one ASV per novel species + min_cluster_size 5): kept for the record.
+  ARI 0.0 was guaranteed; clusters mostly group known-but-uncertain ASVs.
+- Novelty benchmark on the reference itself (`python -m src.uncertainty.benchmark --reference-dir data/reference
+  --out-dir data/runs/novelty_benchmark`, seed 0, tau 0.75): novel = 734 held-out sequences of the 560 untouched
+  held-out species (never used for tau); known = 734 random split==test sequences.
+  - novelty recall 0.824; known flagged not-species-assigned 0.396; AUROC (1 - max species prob) 0.791.
+  - novel sequences called at: species 17.6% (129), genus 18.8% (138), family 24.1% (177), unresolved 39.5%.
+    Placement: genus calls in the correct genus 93.5% (n=138); family calls in the correct family 98.3%
+    (n=177); even the confidently misnamed species calls land in the correct genus 93.8% (n=129).
+  - clustering of the 896 uncertain ASVs (605 novel = 67.5% base rate):
+    min_cluster_size 5: 62 clusters, noise 24.9%, median purity 0.70, 47 clusters >50% novel,
+    ARI vs species 0.189, vs genus 0.271 (458 clustered novel).
+    min_cluster_size 3: 122 clusters, noise 16.3%, median purity 0.67, 90 clusters >50% novel,
+    ARI vs species 0.292, vs genus 0.402 (521 clustered novel).
+  - Reading: the uncertainty signal and genus/family placement work; clusters follow genus structure
+    (ARI genus > ARI species) but their novel-share is about the base rate, so a cluster is evidence of a
+    shared lineage, not proof of novelty. Species-level ARI has a low ceiling (about 1.3 sequences per species).
+- Open issues: mock communities need several ASVs per novel species to test clustering; known sequences are
+  often below tau (about 40% flagged), which dilutes the novelty signal.

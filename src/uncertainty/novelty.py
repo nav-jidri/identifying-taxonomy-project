@@ -22,15 +22,15 @@ MIN_ASVS = 10
 UNCERTAIN = {"low_confidence", "unresolved"}
 
 
-def cluster_embeddings(emb: np.ndarray, seed: int = 0) -> tuple[np.ndarray, np.ndarray]:
-    """UMAP (10-d) then HDBSCAN(min_cluster_size=5); also a 2-d UMAP. Returns (labels with -1 = noise, xy)."""
+def cluster_embeddings(emb: np.ndarray, seed: int = 0, min_cluster_size: int = 5) -> tuple[np.ndarray, np.ndarray]:
+    """UMAP (10-d) then HDBSCAN(min_cluster_size, default 5); also a 2-d UMAP. Returns (labels with -1 = noise, xy)."""
     import umap  # slow import, only needed here
 
     n = len(emb)
     kw = dict(n_neighbors=min(15, n - 1), min_dist=0.0, random_state=seed, init="random" if n < 30 else "spectral")
     z = umap.UMAP(n_components=10, **kw).fit_transform(emb)
     xy = umap.UMAP(n_components=2, **kw).fit_transform(emb)
-    return HDBSCAN(min_cluster_size=5).fit_predict(z), xy
+    return HDBSCAN(min_cluster_size=min_cluster_size).fit_predict(z), xy
 
 
 def _embed(reference_dir: Path, seqs: list[str]) -> np.ndarray:
@@ -47,7 +47,8 @@ def _embed(reference_dir: Path, seqs: list[str]) -> np.ndarray:
                           for i in range(0, len(idx), 512)]).numpy()
 
 
-def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path, out_dir: Path) -> Path:
+def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path, out_dir: Path,
+                       min_cluster_size: int = 5) -> Path:
     """Writes out_dir/predictions.tsv with cluster_id filled for CNN rows with status low_confidence or
     unresolved (-1 = HDBSCAN noise; empty = not clustered) and out_dir/novelty_umap.tsv. Fewer than 10 such
     ASVs: no clustering, predictions are copied unchanged. Returns the written predictions path."""
@@ -63,7 +64,7 @@ def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path, 
 
     seqs = {r.id: str(r.seq) for r in SeqIO.parse(asv_fasta, "fasta")}
     ids = pred.loc[sel, "asv_id"].tolist()
-    labels, xy = cluster_embeddings(_embed(Path(reference_dir), [seqs[i] for i in ids]))
+    labels, xy = cluster_embeddings(_embed(Path(reference_dir), [seqs[i] for i in ids]), min_cluster_size=min_cluster_size)
     pred.loc[sel, "cluster_id"] = labels.astype(str)
     pred.to_csv(out, sep="\t", index=False)
     pd.DataFrame({"asv_id": ids, "x": xy[:, 0], "y": xy[:, 1], "cluster_id": labels}).to_csv(
@@ -116,13 +117,14 @@ def main() -> None:
     p.add_argument("--predictions", type=Path, required=True)
     p.add_argument("--reference-dir", type=Path, required=True)
     p.add_argument("--out-dir", type=Path, required=True)
+    p.add_argument("--min-cluster-size", type=int, default=5)
     p.add_argument("--truth", type=Path, help="truth.tsv: also write novelty_metrics.json")
     p.add_argument("--probabilities", type=Path, help="probabilities.parquet for the AUROC score")
     p.add_argument("--exclude-tau-heldout", action="store_true",
                    help="drop truth species used for tau tuning (config.json tau_heldout_species)")
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    out = cluster_unresolved(a.asv_fasta, a.predictions, a.reference_dir, a.out_dir)
+    out = cluster_unresolved(a.asv_fasta, a.predictions, a.reference_dir, a.out_dir, a.min_cluster_size)
     if a.truth:
         excl = set(json.loads((a.reference_dir / "model" / "config.json").read_text())["tau_heldout_species"]) \
             if a.exclude_tau_heldout else None
