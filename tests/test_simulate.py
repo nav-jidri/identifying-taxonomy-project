@@ -562,3 +562,47 @@ class TestCommittedFixtures:
             committed = (committed_mock / fname).read_text(encoding="utf-8")
             generated = (fresh_mock / fname).read_text(encoding="utf-8")
             assert committed == generated, f"mock/{fname} differs from fresh generation"
+
+
+# ===========================================================================
+# TEST 11: --asvs-per-species (several ASVs per species)
+# ===========================================================================
+
+class TestAsvsPerSpecies:
+
+    def _make(self, tmp_path: Path, ref_dir: Path, name: str, **kw) -> Path:
+        out = tmp_path / name
+        make_mock_community(reference_dir=ref_dir, out_dir=out, n_samples=4, species_per_sample=(10, 14),
+                            include_heldout=True, seed=0, **kw)
+        return out
+
+    def test_default_is_one_asv_per_species(self, tmp_path: Path, ref_dir: Path) -> None:
+        out = self._make(tmp_path, ref_dir, "one")
+        per = pd.read_csv(out / "asv_table.tsv", sep="\t").merge(pd.read_csv(out / "truth.tsv", sep="\t"), on="asv_id")
+        assert (per.groupby(["sample_id", "species"])["asv_id"].nunique() == 1).all()  # one ASV per species per sample
+        out2 = self._make(tmp_path, ref_dir, "one_explicit", asvs_per_species=(1, 1))
+        assert (out / "asv_table.tsv").read_text() == (out2 / "asv_table.tsv").read_text()
+
+    def test_several_asvs_per_species(self, tmp_path: Path, ref_dir: Path) -> None:
+        out = self._make(tmp_path, ref_dir, "multi", asvs_per_species=(1, 3))
+        truth = pd.read_csv(out / "truth.tsv", sep="\t")
+        tbl = pd.read_csv(out / "asv_table.tsv", sep="\t")
+        seqs = _read_fasta(out / "asv.fasta")
+        per_sp = tbl.merge(truth, on="asv_id").groupby(["sample_id", "species"])["asv_id"].nunique()
+        assert per_sp.max() > 1 and per_sp.max() <= 3 and per_sp.min() >= 1  # 1-3 ASVs per species per sample
+        assert len(set(seqs.values())) == len(seqs)  # all ASV sequences distinct
+        assert (tbl["read_count"] >= 1).all()
+        assert truth["asv_id"].is_unique and set(truth["asv_id"]) == set(seqs)
+        # truth diversity is computed per species, not per ASV
+        div = pd.read_csv(out / "diversity_truth.tsv", sep="\t").set_index("sample_id")
+        sp_counts = tbl.merge(truth, on="asv_id").groupby(["sample_id", "species"])["read_count"].sum()
+        for sid, g in sp_counts.groupby(level=0):
+            assert div.loc[sid, "richness"] == len(g)
+            assert div.loc[sid, "shannon"] == pytest.approx(_shannon(g.tolist()), abs=1e-8)
+
+    def test_seeded_and_validated(self, tmp_path: Path, ref_dir: Path) -> None:
+        a = self._make(tmp_path, ref_dir, "a", asvs_per_species=(1, 3))
+        b = self._make(tmp_path, ref_dir, "b", asvs_per_species=(1, 3))
+        assert (a / "asv.fasta").read_text() == (b / "asv.fasta").read_text()
+        with pytest.raises(ValueError):
+            self._make(tmp_path, ref_dir, "bad", asvs_per_species=(3, 1))

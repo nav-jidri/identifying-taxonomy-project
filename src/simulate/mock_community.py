@@ -103,8 +103,15 @@ def make_mock_community(
     include_heldout: bool = True,
     seed: int = 0,
     total_reads: int = 20_000,
+    asvs_per_species: tuple[int, int] = (1, 1),
 ) -> Path:
-    """Generate mock community files in out_dir.  Returns out_dir."""
+    """Generate mock community files in out_dir.  Returns out_dir.
+
+    asvs_per_species=(MIN, MAX): each species gets k ~ U[MIN, MAX] ASVs. With k > 1 every ASV is a distinct
+    variant (1-3 substitutions) of one of the species' test/heldout sequences and the species' reads are
+    split between them (1 + multinomial with Dirichlet proportions). (1, 1) keeps the original behaviour
+    (one ASV per species, 0-2 substitutions, identical random stream).
+    """
     logging.basicConfig(level=logging.INFO)
     logger.info(
         "make_mock_community seed=%d n_samples=%d sps=%s include_heldout=%s",
@@ -162,6 +169,9 @@ def make_mock_community(
     # Generate samples
     # ------------------------------------------------------------------
     sps_lo, sps_hi = species_per_sample
+    asv_lo, asv_hi = asvs_per_species
+    if not 1 <= asv_lo <= asv_hi:
+        raise ValueError(f"asvs_per_species must satisfy 1 <= MIN <= MAX, got {asvs_per_species}")
 
     asv_table_rows: list[dict] = []
     sample_rows: list[dict] = []
@@ -229,25 +239,38 @@ def make_mock_community(
             in_ref_str = "false" if is_heldout else "true"
             gen, fam = sp_meta[sp]
 
-            if is_heldout:
-                src_pool = sp_to_heldout_accs[sp]
-            else:
-                src_pool = sp_to_test_accs[sp]
-            src_acc = rng.choice(src_pool)
-            src_seq = ref_seqs[src_acc]
+            src_pool = sp_to_heldout_accs[sp] if is_heldout else sp_to_test_accs[sp]
+            k = int(rng.integers(asv_lo, asv_hi + 1)) if asv_hi > asv_lo else asv_lo
 
-            for _attempt in range(20):
-                n_subs = int(rng.integers(0, 3))  # 0, 1, or 2
-                mutated = _mutate(rng, src_seq, n_subs)
-                if mutated in asv_seq_to_id:
-                    existing_id = asv_seq_to_id[mutated]
-                    existing_sp = asv_meta[existing_id][0]
-                    if existing_sp != sp:
+            if k == 1:
+                src_seq = ref_seqs[rng.choice(src_pool)]
+                for _attempt in range(20):
+                    n_subs = int(rng.integers(0, 3))  # 0, 1, or 2
+                    mutated = _mutate(rng, src_seq, n_subs)
+                    if mutated in asv_seq_to_id:
+                        existing_id = asv_seq_to_id[mutated]
+                        existing_sp = asv_meta[existing_id][0]
+                        if existing_sp != sp:
+                            continue
+                    break
+                asv_id = _get_or_create_asv(mutated, sp, gen, fam, in_ref_str)
+                sample_asv_rows.append((asv_id, count))
+                continue
+
+            variants: list[str] = []
+            for _ in range(min(k, count)):
+                for _attempt in range(20):
+                    mutated = _mutate(rng, ref_seqs[rng.choice(src_pool)], int(rng.integers(1, 4)))
+                    owner = asv_seq_to_id.get(mutated)
+                    if mutated in variants or (owner is not None and asv_meta[owner][0] != sp):
                         continue
-                break
-
-            asv_id = _get_or_create_asv(mutated, sp, gen, fam, in_ref_str)
-            sample_asv_rows.append((asv_id, count))
+                    variants.append(mutated)
+                    break
+            if not variants:  # every attempt collided: fall back to the unmutated sequence
+                variants = [ref_seqs[rng.choice(src_pool)]]
+            shares = 1 + rng.multinomial(count - len(variants), rng.dirichlet(np.ones(len(variants))))
+            for seq, c in zip(variants, shares):
+                sample_asv_rows.append((_get_or_create_asv(seq, sp, gen, fam, in_ref_str), int(c)))
 
         for asv_id, count in sample_asv_rows:
             asv_table_rows.append({
@@ -362,6 +385,7 @@ def _cli() -> None:
     parser.add_argument("--include-heldout", type=lambda x: x.lower() == "true", default=True)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--total-reads", type=int, default=20_000)
+    parser.add_argument("--asvs-per-species", type=int, nargs=2, default=[1, 1], metavar=("MIN", "MAX"))
     args = parser.parse_args()
     make_mock_community(
         reference_dir=args.reference_dir,
@@ -371,6 +395,7 @@ def _cli() -> None:
         include_heldout=args.include_heldout,
         seed=args.seed,
         total_reads=args.total_reads,
+        asvs_per_species=tuple(args.asvs_per_species),
     )
 
 

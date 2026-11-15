@@ -131,3 +131,13 @@
   species, so soft richness ~ number of ASVs is partly a property of the mock; real data (several ASVs per
   species) was not validated against truth. (3) probabilities.parquet drops prob < 1e-4, so soft richness is a
   slight underestimate.
+
+## 2026-11-15 — Mock realism: several ASVs per species (cross-dev, agreed with Dev B)
+- Branch: feat/mock-multi-asv. Files: src/simulate/mock_community.py (`--asvs-per-species MIN MAX`,
+  `asvs_per_species=(MIN, MAX)`), tests/test_simulate.py (3 new tests).
+- With k > 1 every ASV is a distinct variant (1–3 substitutions) of one of the species' test/heldout sequences;
+  the species' reads are split 1 + multinomial(Dirichlet). Default (1, 1) is byte-identical to the previous
+  output for the same arguments (checked against the original code); truth.tsv keeps one row per ASV and
+  diversity_truth.tsv stays per species.
+- data/mock regenerated with `--asvs-per-species 1 3 --seed 0` on data/reference: 10 samples, 617 ASVs,
+  307 (sample, species) pairs with 1/2/3 ASVs = 101/102/104; 90 ASVs from 47 held-out (novel) species.
