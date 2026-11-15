@@ -17,3 +17,12 @@ def test_to_contract(tmp_path):
     assert list(s.columns) == ["sample_id", "latitude", "longitude", "date", "depth_m", "dataset"]
     assert s.loc[s.sample_id == "S2", "latitude"].item() == ""  # missing metadata -> empty
     assert s.loc[s.sample_id == "S1", "date"].item() == "2018-06-12"
+
+
+def test_min_reads_drops_sample(tmp_path):
+    (tmp_path / "table.tsv").write_text("#OTU ID\tS1\tS2\nasv_000001\t500\t3\nasv_000002\t0\t4\n")
+    (tmp_path / "asv.fasta").write_text(">asv_000001\nACGT\n>asv_000002\nGGCC\n")
+    to_contract(tmp_path / "table.tsv", tmp_path / "asv.fasta", None, "test", tmp_path / "out", min_reads=200)
+    assert pd.read_csv(tmp_path / "out" / "samples.tsv", sep="\t")["sample_id"].tolist() == ["S1"]
+    assert pd.read_csv(tmp_path / "out" / "asv_table.tsv", sep="\t")["sample_id"].unique().tolist() == ["S1"]
+    assert ">asv_000002" not in (tmp_path / "out" / "asv.fasta").read_text()  # ASV only present in dropped sample

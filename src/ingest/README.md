@@ -26,5 +26,14 @@ Tools: fastp 1.4.0, cutadapt 5.2, vsearch 2.32.0, sratoolkit 3.4.1 (macOS arm64)
 - vsearch reads the sample name from `;sample=` in the header (`--sample`), not from the label prefix.
 - Result after the fixes: 100% primer detection in all 3 runs, 51 ASVs, 168–180 bp, no primer left in any ASV.
 
-Sample-to-site mapping (library name → site, coordinates, date) comes from the paper's S1 Table.
-Only "June 2018" is stated in the paper text; day-level dates, if wanted, must come from GEOME/BioSample.
+## Metadata (from NCBI BioSample, no S1 Table needed)
+
+`shared_data/real/` holds the final contract files: 21 samples, 104 ASVs. Coordinates, date and depth come
+from the BioSample records (`decimalLatitude/Longitude`, `collection_date` = 2018-06-18, depth 0 m).
+sample_id = SRR run id; `sample_map.tsv` maps it to the library name and site.
+
+- The 24 MiFish libraries are 24 separate BioSamples (SAMN21902131-154), not PCR replicates of 12 samples,
+  so no libraries were merged. They fall on 7 distinct coordinate sets (6 with 3-4 libraries, 1 singleton),
+  while the paper describes 6 sites x 2 replicates; the extra libraries could not be explained from BioSample.
+- Dropped for < 200 total reads (`--min-reads 200`): MiF8 (25 reads), MiF63 (127), MiF56 (26).
+- All samples share one date, so the date carries no information beyond "June 2018".

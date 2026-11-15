@@ -11,9 +11,14 @@ log = logging.getLogger(__name__)
 SAMPLE_COLS = ["sample_id", "latitude", "longitude", "date", "depth_m"]
 
 
-def to_contract(table: Path, asv_fasta: Path, metadata: Path | None, dataset: str, out_dir: Path) -> None:
+def to_contract(table: Path, asv_fasta: Path, metadata: Path | None, dataset: str, out_dir: Path,
+                min_reads: int = 0) -> None:
     wide = pd.read_csv(table, sep="\t", index_col=0)
     wide.index.name = "asv_id"
+    depth = wide.sum()
+    for sid in depth[depth < min_reads].index:
+        log.warning("dropping sample %s: %d reads < %d", sid, depth[sid], min_reads)
+    wide = wide.loc[:, depth >= min_reads]
     long = wide.reset_index().melt(id_vars="asv_id", var_name="sample_id", value_name="read_count")
     long = long[long["read_count"] > 0].sort_values(["asv_id", "sample_id"])
 
@@ -46,9 +51,10 @@ def main() -> None:
     p.add_argument("--metadata", type=Path, help="CSV: sample_id,latitude,longitude,date,depth_m")
     p.add_argument("--dataset", required=True)
     p.add_argument("--out-dir", type=Path, required=True)
+    p.add_argument("--min-reads", type=int, default=0, help="drop samples with fewer total reads")
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-    to_contract(a.table, a.asv_fasta, a.metadata, a.dataset, a.out_dir)
+    to_contract(a.table, a.asv_fasta, a.metadata, a.dataset, a.out_dir, a.min_reads)
 
 
 if __name__ == "__main__":
