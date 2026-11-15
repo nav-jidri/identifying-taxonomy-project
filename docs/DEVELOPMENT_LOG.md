@@ -48,3 +48,25 @@
 - Open issues: model is overconfident on training-like data (train loss 0.09 vs val loss 1.37), so T13
   calibration matters; val/test come from the same species as train (only 1–2 sequences per species),
   so 75% is accuracy on known species, not novelty detection.
+
+## 2026-11-15 — T13 calibration + tau (Dev A)
+- Branch: feat/T13-calibration (off develop). Reviewed and approved with the tau objective change.
+- Files: src/models/calibrate.py (new), src/models/retune_tau.py (new), src/models/train.py (calibration at the end of train()),
+  tests/test_calibrate.py (new), tests/test_models.py (temperature.json/config.json assertions).
+- Tests: `uv run pytest` — 78 pass.
+- Real run (same seed as T12, retrained; accuracy reproduces exactly: 0.7537, 14 epochs, 160 s on MPS):
+  T = 1.242. Val (fit set) ECE 0.0596 -> 0.0433, NLL 1.2396 -> 1.1810. Test (held out from fitting)
+  ECE 0.0627 -> 0.0347, NLL 1.2980 -> 1.2273.
+- tau: swept 0.30..0.95 (step 0.05) on val (418) + a seeded half of the held-out species (560 of 1,120,
+  759 sequences; names in config.json `tau_heldout_species`, the other half is untouched for evaluation).
+  The first objective (accuracy on assigned - held-out wrongly assigned) only rewarded strictness and chose
+  the sweep edge 0.95 (known coverage 26.6%), so it was replaced after review by a balanced score:
+  0.5 * (known_correct + heldout_rejected), known_correct = share of val correctly called at species,
+  heldout_rejected = share of held-out NOT called at species. Recomputed from the saved model with
+  `python -m src.models.retune_tau` (no retraining): **tau = 0.75** (score 0.692; 0.70 -> 0.686,
+  0.80 -> 0.688, 0.95 -> 0.617). At 0.75: known correct 56.0% (coverage 59.1%, accuracy of assigned 94.7%),
+  held-out refused 82.3%, i.e. 17.7% of truly novel species are still confidently named as a known species
+  (limit of thresholding alone; motivation for T30 clustering).
+- Real ASVs (104) at tau 0.75: 68 assigned (species), 19 low_confidence (11 genus, 8 family), 17 unresolved.
+- Open issues: 17.7% of held-out (novel) species are still named as a known species at tau 0.75; the full
+  sweep table is in config.json.

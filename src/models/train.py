@@ -15,6 +15,7 @@ from torch.nn import functional as F
 from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 
 from src.models.augment import augment
+from src.models.calibrate import calibrate
 from src.models.cnn import CNN
 from src.models.encoding import PAD, to_index
 from src.utils.device import get_device, set_seed
@@ -52,6 +53,12 @@ def evaluate(model: CNN, idx: torch.Tensor, y: torch.Tensor, device: str) -> tup
         loss += F.cross_entropy(logits, yb, reduction="sum").item()
         correct += (logits.argmax(1) == yb).sum().item()
     return loss / len(y), correct / len(y)
+
+
+@torch.no_grad()
+def get_logits(model: CNN, idx: torch.Tensor, device: str) -> torch.Tensor:
+    model.eval()
+    return torch.cat([model(to_onehot(idx[i:i + 512].to(device))).cpu() for i in range(0, len(idx), 512)])
 
 
 def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
@@ -116,15 +123,34 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
     log.info("species-level test accuracy %.4f (n=%d) | %d epochs | train time %.0fs on %s",
              test_acc, len(te), epochs_run, train_time, device)
 
+    # T13: temperature on val; tau on val + a seeded half of the held-out species (the other half stays
+    # untouched for evaluation of the novelty experiments)
+    temperature, tau, tau_species, cal = {"T": 1.0}, 0.7, [], {}
+    if len(va):
+        held = df[df["split"] == "heldout"]
+        held_species = sorted(held["species"].unique())
+        tau_species = sorted(np.random.default_rng(seed + 1).choice(
+            held_species, size=len(held_species) // 2, replace=False).tolist()) if held_species else []
+        held_idx = _encode(held.loc[held["species"].isin(tau_species), "seq"].tolist()) if tau_species else None
+        cal = calibrate(get_logits(model, val_idx, device), val_y,
+                        get_logits(model, held_idx, device) if held_idx is not None else None,
+                        get_logits(model, test_idx, device) if len(te) else None, test_y if len(te) else None)
+        tau = cal["tau"]
+        temperature = {k: v for k, v in cal.items() if k not in ("tau", "tau_sweep")}
+        log.info("calibration: T=%.3f | val ECE %.4f -> %.4f | NLL %.4f -> %.4f | test ECE %.4f -> %.4f | tau %.2f",
+                 cal["T"], cal["ece_before"], cal["ece_after"], cal["nll_before"], cal["nll_after"],
+                 cal.get("test_ece_before", float("nan")), cal.get("test_ece_after", float("nan")), tau)
+
     out = reference_dir / "model"
     out.mkdir(exist_ok=True)
     torch.save({k: v.cpu() for k, v in model.state_dict().items()}, out / "model.pt")
     (out / "labels.json").write_text(json.dumps(dict(enumerate(species))))
-    (out / "temperature.json").write_text(json.dumps({"T": 1.0}))  # T13 fits the real value
+    (out / "temperature.json").write_text(json.dumps(temperature, indent=1))
     (out / "config.json").write_text(json.dumps({
         "length": LENGTH, "arch": "cnn-64-128-256", "seed": seed, "epochs": epochs, "epochs_run": epochs_run,
         "n_classes": len(species), "train_time_s": round(train_time, 1), "device": device,
-        "test_species_accuracy": test_acc, "best_val_loss": None if best is np.inf else best}, indent=1))
+        "test_species_accuracy": test_acc, "best_val_loss": None if best is np.inf else best,
+        "tau": tau, "tau_sweep": cal.get("tau_sweep", []), "tau_heldout_species": tau_species}, indent=1))
     return out
 
 
