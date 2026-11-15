@@ -46,16 +46,19 @@ def _conf_correct(logits: torch.Tensor, labels: torch.Tensor, temperature: float
 
 def choose_tau(val_conf: np.ndarray, val_correct: np.ndarray, held_conf: np.ndarray,
                taus: np.ndarray = TAUS) -> tuple[float, list[dict]]:
-    """Pick tau maximising (accuracy of known sequences assigned at species) - (fraction of held-out
-    sequences assigned at species). Held-out species are never classes, so any species call on them is wrong.
-    Ties go to the lowest tau (more coverage). Returns (tau, sweep table)."""
+    """Pick tau maximising the balanced score 0.5 * (known_correct + heldout_rejected), where
+    known_correct = share of known (val) sequences correctly called at species level and
+    heldout_rejected = share of held-out sequences NOT called at species level (held-out species are never
+    classes, so any species call on them is wrong). Ties go to the lowest tau. Returns (tau, sweep table)."""
     sweep = []
     for tau in taus:
         assigned = val_conf >= tau
-        acc = float(val_correct[assigned].mean()) if assigned.any() else 0.0
+        known_correct = float((assigned & val_correct).mean())
         wrong = float((held_conf >= tau).mean()) if len(held_conf) else 0.0
-        sweep.append({"tau": float(tau), "known_assigned_accuracy": acc, "known_coverage": float(assigned.mean()),
-                      "heldout_wrongly_assigned": wrong, "score": acc - wrong})
+        sweep.append({"tau": float(tau), "known_coverage": float(assigned.mean()),
+                      "known_assigned_accuracy": float(val_correct[assigned].mean()) if assigned.any() else 0.0,
+                      "known_correct": known_correct, "heldout_wrongly_assigned": wrong,
+                      "heldout_rejected": 1.0 - wrong, "score": 0.5 * (known_correct + 1.0 - wrong)})
     best = max(sweep, key=lambda r: (round(r["score"], 12), -r["tau"]))
     return best["tau"], sweep
 

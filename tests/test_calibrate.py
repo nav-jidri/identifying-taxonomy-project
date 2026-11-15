@@ -38,11 +38,14 @@ def test_calibrate_reduces_ece_and_nll():
     assert 0.3 <= out["tau"] <= 0.95 and abs(out["T"] - 2.5) < 0.25
 
 
-def test_choose_tau_trades_accuracy_against_heldout_assignments():
+def test_choose_tau_balanced_score():
     val_conf = np.array([0.95, 0.9, 0.8, 0.6, 0.5, 0.4])
     val_ok = np.array([1, 1, 1, 0, 0, 0], bool)  # right above 0.7, wrong below
     held_conf = np.array([0.55, 0.5, 0.45, 0.96])  # held-out species: any species call is wrong
     tau, sweep = choose_tau(val_conf, val_ok, held_conf)
-    assert tau == 0.65  # score 0.75 from tau 0.65 up (3 correct val calls vs 1 held-out call); ties go to the lowest tau
-    assert max(r["score"] for r in sweep) == [r for r in sweep if r["tau"] == tau][0]["score"]
-    assert choose_tau(val_conf, val_ok, np.array([]))[0] <= 0.65  # no held-out data: ties favour low tau
+    by_tau = {r["tau"]: r for r in sweep}
+    assert tau == 0.6  # score 0.625 from tau 0.6 up to 0.8 (3/6 known correct, 3/4 held-out refused)
+    assert by_tau[0.6]["known_correct"] == 0.5 and by_tau[0.6]["heldout_rejected"] == 0.75
+    assert by_tau[0.95]["score"] < by_tau[0.6]["score"]  # stricter is NOT automatically better
+    assert by_tau[0.3]["score"] == 0.25  # everything called: all held-out wrongly named
+    assert choose_tau(val_conf, val_ok, np.array([]))[0] == 0.3  # no held-out data: nothing to refuse
