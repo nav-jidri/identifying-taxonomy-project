@@ -179,8 +179,8 @@
 - Contract: `compute_diversity` gains optional `seed: int = 0` and `n_draws: int = 200` (AI_CONTEXT.md section 6),
   backward compatible.
 
-## 2026-11-15 — T24 evaluation metrics (written by Dev A at the coordinator's request; not handed over, board unchanged)
-- Branch: feat/T24-evaluation (off develop). Not pushed, awaiting review. Task board unchanged.
+## 2026-11-15 — T24 evaluation metrics (Dev A, taken over from Dev B, agreed)
+- Branch: feat/T24-evaluation (off develop). Task board: T24 moved to Dev A.
 - Files: src/evaluation/metrics.py, tests/test_evaluation.py.
 - Tests: 6 new, all pass. Hand-made 6-ASV example (known accuracy 0.25 / 0.75 / 0.75 at species / genus / family;
   novel 0 / 0.5 / 0.5; all 1/6, 4/6, 4/6; a genus call counts at genus and family, not at species; macro
@@ -200,3 +200,21 @@
   probability). 23.3% of the 90 novel ASVs are wrongly assigned at species level (reference benchmark: 17.6%).
 - Open issues: mock ASVs carry 0-3 substitutions so the all-ASV ECE (0.082) is above the validation-set value
   (0.035); evaluation imports `ece` from src.models.calibrate (pulls in torch).
+
+## 2026-11-15 — T30 re-run on the multi-ASV mock + real-data pipeline run (Dev A)
+- Branch: chore/results-dev-a. No code changes. Runs in data/runs/mock_final (not committed) and data/runs/real_final.
+- Mock (data/mock, `--asvs-per-species 1 3`, 617 ASVs): classify at config tau 0.75, cluster_unresolved (default
+  min_cluster_size 3) on all 350 uncertain ASVs -> 54 clusters, 43 noise. Metrics exclude the 29 ASVs of the
+  held-out species used for tau tuning: 61 novel ASVs (29 species) + 527 known; 332 uncertain ASVs, 51 novel (15.4%).
+  novelty recall 0.836, AUROC 0.693, known ASVs flagged not-species-assigned 0.533, noise share 0.124,
+  purity median 0.0 (5 of 54 clusters > 50% novel; 17 clusters contain a novel ASV, mean purity 0.44),
+  ARI 0.726 vs species (= vs genus: the 21 clustered novel species sit in 21 different genera; 42 clustered novel ASVs).
+  Reference benchmark (mcs 3): recall 0.824, AUROC 0.791, purity median 0.67, 90 of 122 clusters > 50% novel,
+  ARI 0.292 species / 0.402 genus, base rate of novel among uncertain 67.5% (mock: 15.4%, so purity is not comparable).
+  Reading: mock clusters group variants of one species (median share of the commonest species per cluster 0.67),
+  hence the high ARI, but novel ASVs are not enriched in clusters (14.4% of clustered ASVs vs 15.4% base rate).
+- Real sample set (shared_data/real, 21 samples, 104 ASVs), tau 0.75: 68 assigned (species), 19 low_confidence
+  (11 genus, 8 family), 17 unresolved; 36 uncertain ASVs -> 4 clusters (30 ASVs) + 6 noise. Per-sample ASVs by
+  status (min / median / max): assigned 13 / 25 / 38, low_confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share
+  of reads in assigned ASVs 0.93. Diversity medians over samples: hard richness 24.0, Shannon 1.387, Simpson 0.544;
+  soft richness 33.5, Shannon 1.587, Simpson 0.593.

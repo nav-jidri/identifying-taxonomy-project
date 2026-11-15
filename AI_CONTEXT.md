@@ -151,7 +151,10 @@ def compute_diversity(asv_table: Path, predictions: Path, out_path: Path,
     # seed / n_draws: Monte Carlo for soft-mode Shannon and Simpson only (optional, backward compatible)
 
 # src/evaluation/metrics.py
-def evaluate(predictions: Path, truth: Path, reference_taxonomy: Path, out_path: Path) -> Path
+def evaluate(predictions: Path, truth: Path, reference_taxonomy: Path, out_path: Path,
+             probabilities: Path | None = None) -> Path
+    # probabilities (optional, backward compatible): ECE row over all known ASVs with the top species
+    # probability; default = species-rank calls only
 
 # src/uncertainty/novelty.py
 def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path,

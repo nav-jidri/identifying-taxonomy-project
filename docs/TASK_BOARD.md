@@ -14,7 +14,8 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | done | PR #7 | species test accuracy 0.754 |
 | T13 | Calibration + τ | Sat PM | T12 | done | PR #9 | T = 1.242, tau 0.75 |
 | T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
-| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | blocked | | waits on T23, T24, T40 (Dev B); ~10 trainings, M3 Pro |
+| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | blocked | | waits on T23 and T40 only; ~10 trainings, M3 Pro |
+| T24 | Evaluation metrics | Sat PM | T20 | review | feat/T24-evaluation | taken over from Dev B, agreed |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
 
@@ -23,7 +24,6 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | T20 | Synthetic reference + mock communities | Fri night | T00 | review | feat/T20-simulator | FIRST: unblocks Dev A |
 | T21 | Diversity metrics | Fri night → Sat AM | — | review | feat/T21-diversity | |
 | T23 | MMseqs2 + BLAST baselines | Sat | T20 | todo | | rerun on shared_data/reference after T10 |
-| T24 | Evaluation metrics | Sat PM | T20 | todo | | review in coordinator chat |
 | T40 | Completeness harness | Sat night | T21, T23, T24 | todo | | Dev A runs it |
 | T41 | run_pipeline + figures | Sun | all above | todo | | integration test on fixtures |
 
