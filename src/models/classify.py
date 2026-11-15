@@ -1,0 +1,92 @@
+"""Classify ASVs with the trained CNN: species probabilities, rank fallback, predictions.tsv."""
+
+import argparse
+import json
+import logging
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import torch
+from Bio import SeqIO
+
+from src.models.cnn import CNN
+from src.models.encoding import to_index
+from src.models.train import to_onehot
+from src.utils.device import get_device
+
+log = logging.getLogger(__name__)
+MIN_PROB = 1e-4
+
+
+def assign_rank(p: np.ndarray, species: list[str], genus_of: np.ndarray, genera: list[str],
+                family_of: np.ndarray, families: list[str], tau: float) -> tuple[str, str, float, str]:
+    """(predicted_taxon, rank, confidence, status). Species if p>=tau, else sum to genus, then family.
+
+    For `unresolved` the confidence is the best family probability (the last rank tried).
+    """
+    i = int(p.argmax())
+    if p[i] >= tau:
+        return species[i], "species", float(p[i]), "assigned"
+    g = np.bincount(genus_of, weights=p, minlength=len(genera))
+    if g.max() >= tau:
+        return genera[int(g.argmax())], "genus", float(min(g.max(), 1.0)), "low_confidence"
+    f = np.bincount(family_of, weights=p, minlength=len(families))
+    if f.max() >= tau:
+        return families[int(f.argmax())], "family", float(min(f.max(), 1.0)), "low_confidence"
+    return "", "unresolved", float(f.max()), "unresolved"
+
+
+def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0.7) -> Path:
+    """Writes out_dir/predictions.tsv and out_dir/probabilities.parquet. Returns the predictions path."""
+    reference_dir, out_dir = Path(reference_dir), Path(out_dir)
+    model_dir = reference_dir / "model"
+    labels = json.loads((model_dir / "labels.json").read_text())
+    species = [labels[str(i)] for i in range(len(labels))]
+    cfg = json.loads((model_dir / "config.json").read_text())
+    temp = json.loads((model_dir / "temperature.json").read_text())["T"]
+
+    tax = pd.read_csv(reference_dir / "reference_taxonomy.tsv", sep="\t", dtype=str).drop_duplicates("species")
+    tax = tax.set_index("species").loc[species]
+    genera, genus_of = np.unique(tax["genus"].to_numpy(), return_inverse=True)
+    families, family_of = np.unique(tax["family"].to_numpy(), return_inverse=True)
+
+    device = get_device()
+    model = CNN(len(species)).to(device)
+    model.load_state_dict(torch.load(model_dir / "model.pt", map_location=device))
+    model.eval()
+
+    records = list(SeqIO.parse(asv_fasta, "fasta"))
+    idx = torch.from_numpy(np.stack([to_index(str(r.seq), cfg["length"]) for r in records])) if records else None
+    rows, prob_rows = [], []
+    with torch.no_grad():
+        for start in range(0, len(records), 512):
+            probs = torch.softmax(model(to_onehot(idx[start:start + 512].to(device))) / temp, dim=1).cpu().numpy()
+            for rec, p in zip(records[start:start + 512], probs):
+                taxon, rank, conf, status = assign_rank(p, species, genus_of, list(genera), family_of, list(families), tau)
+                rows.append((rec.id, "cnn", taxon, rank, conf, status, ""))
+                for j in np.nonzero(p >= MIN_PROB)[0]:
+                    prob_rows.append((rec.id, species[j], float(p[j])))
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pred = out_dir / "predictions.tsv"
+    pd.DataFrame(rows, columns=["asv_id", "method", "predicted_taxon", "rank", "confidence", "status",
+                                "cluster_id"]).to_csv(pred, sep="\t", index=False)
+    pd.DataFrame(prob_rows, columns=["asv_id", "taxon", "prob"]).to_parquet(out_dir / "probabilities.parquet", index=False)
+    log.info("classified %d ASVs", len(records))
+    return pred
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--asv-fasta", type=Path, required=True)
+    p.add_argument("--reference-dir", type=Path, required=True)
+    p.add_argument("--out-dir", type=Path, required=True)
+    p.add_argument("--tau", type=float, default=0.7)
+    a = p.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    classify(a.asv_fasta, a.reference_dir, a.out_dir, a.tau)
+
+
+if __name__ == "__main__":
+    main()

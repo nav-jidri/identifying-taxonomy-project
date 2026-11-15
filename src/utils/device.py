@@ -34,4 +34,4 @@ def set_seed(seed: int = 42) -> None:
     torch.manual_seed(seed)
     # Ensure deterministic behavior on MPS as well
     if getattr(torch.backends, "mps", None) and torch.backends.mps.is_available():
-        torch.backends.mps.manual_seed(seed)
+        torch.mps.manual_seed(seed)
