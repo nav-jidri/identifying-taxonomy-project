@@ -76,7 +76,7 @@
 - Files: src/uncertainty/novelty.py, src/uncertainty/benchmark.py, tests/test_novelty.py, tests/test_benchmark.py.
 - Tests: 5 new (novelty 3, benchmark 2), 83 pass in total (novelty tests ~30 s, mostly UMAP/numba compile).
 - Method: CNN embeddings (256-d) of ASVs with status low_confidence/unresolved -> UMAP(10-d, n_neighbors 15,
-  min_dist 0, seed 0) -> sklearn HDBSCAN(min_cluster_size, default 5, CLI --min-cluster-size); 2-d UMAP in novelty_umap.tsv. < 10 uncertain
+  min_dist 0, seed 0) -> sklearn HDBSCAN(min_cluster_size, default 3, CLI --min-cluster-size); 2-d UMAP in novelty_umap.tsv. < 10 uncertain
   ASVs: no clustering. Added optional args beyond the interface: `evaluate_novelty(..., probabilities,
   exclude_species, out_path)`; CLI flags --truth, --probabilities, --exclude-tau-heldout.
 - Mock run (data/mock, real reference, tau 0.75): 235 ASVs, 117 uncertain -> 9 clusters, 27 noise.
@@ -86,6 +86,8 @@
   known ASVs flagged not-species-assigned 0.438, ARI 0.0 on 13 clustered novel ASVs.
 - Cluster composition (evaluation set, 108 uncertain ASVs, 20 novel = 18.5%): no cluster is mostly novel
   (best: 5/18 novel); 7 novel ASVs are noise, 13 sit in clusters mixed with known low-confidence ASVs.
+- Default min_cluster_size changed from 5 to 3 after the benchmark (chore/board-and-defaults): less noise
+  (16.3% vs 24.9%) and higher ARI vs genus (0.402 vs 0.271) and vs species (0.292 vs 0.189).
 - Mock result is NOT a fair clustering test (one ASV per novel species + min_cluster_size 5): kept for the record.
   ARI 0.0 was guaranteed; clusters mostly group known-but-uncertain ASVs.
 - Novelty benchmark on the reference itself (`python -m src.uncertainty.benchmark --reference-dir data/reference

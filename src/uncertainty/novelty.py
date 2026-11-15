@@ -22,8 +22,8 @@ MIN_ASVS = 10
 UNCERTAIN = {"low_confidence", "unresolved"}
 
 
-def cluster_embeddings(emb: np.ndarray, seed: int = 0, min_cluster_size: int = 5) -> tuple[np.ndarray, np.ndarray]:
-    """UMAP (10-d) then HDBSCAN(min_cluster_size, default 5); also a 2-d UMAP. Returns (labels with -1 = noise, xy)."""
+def cluster_embeddings(emb: np.ndarray, seed: int = 0, min_cluster_size: int = 3) -> tuple[np.ndarray, np.ndarray]:
+    """UMAP (10-d) then HDBSCAN(min_cluster_size, default 3); also a 2-d UMAP. Returns (labels with -1 = noise, xy)."""
     import umap  # slow import, only needed here
 
     n = len(emb)
@@ -48,7 +48,7 @@ def _embed(reference_dir: Path, seqs: list[str]) -> np.ndarray:
 
 
 def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path, out_dir: Path,
-                       min_cluster_size: int = 5) -> Path:
+                       min_cluster_size: int = 3) -> Path:
     """Writes out_dir/predictions.tsv with cluster_id filled for CNN rows with status low_confidence or
     unresolved (-1 = HDBSCAN noise; empty = not clustered) and out_dir/novelty_umap.tsv. Fewer than 10 such
     ASVs: no clustering, predictions are copied unchanged. Returns the written predictions path."""
@@ -117,7 +117,7 @@ def main() -> None:
     p.add_argument("--predictions", type=Path, required=True)
     p.add_argument("--reference-dir", type=Path, required=True)
     p.add_argument("--out-dir", type=Path, required=True)
-    p.add_argument("--min-cluster-size", type=int, default=5)
+    p.add_argument("--min-cluster-size", type=int, default=3)
     p.add_argument("--truth", type=Path, help="truth.tsv: also write novelty_metrics.json")
     p.add_argument("--probabilities", type=Path, help="probabilities.parquet for the AUROC score")
     p.add_argument("--exclude-tau-heldout", action="store_true",

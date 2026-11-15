@@ -7,14 +7,14 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
-| T00 | Repo setup | Fri night | — | done | | |
-| T10 | Reference DB + split | Fri night → Sat AM | T00 | review | feat/T10-reference | 10,160 seqs, 7,466 species; in shared_data/reference |
-| T11a | Pick real dataset | Fri night | — | done | | Kumar et al. 2022, PRJNA767409, MiF* libraries |
-| T11 | Real eDNA → ASVs | Sat (background) | T11a | todo | | 3 samples first; skip if processed ASV table exists |
-| T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | todo | | review in coordinator chat |
-| T13 | Calibration + τ | Sat PM | T12 | todo | | review in coordinator chat |
-| T30 | Novelty clustering | Sun AM | T13 | todo | | review in coordinator chat |
-| T40-run | Run completeness experiment | Sun PM | T13, T23, T40 | todo | | ~10 trainings, M3 Pro |
+| T00 | Repo setup | Fri night | — | done | PR #1 | |
+| T10 | Reference DB + split | Fri night → Sat AM | T00 | done | PR #5 | 10,160 seqs, 7,466 species; in shared_data/reference |
+| T11a | Pick real dataset | Fri night | — | done | no PR (decision) | Kumar et al. 2022, PRJNA767409, MiF* libraries |
+| T11 | Real eDNA → ASVs | Sat (background) | T11a | done | PR #8 | 21 samples, 104 ASVs in shared_data/real |
+| T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | done | PR #7 | species test accuracy 0.754 |
+| T13 | Calibration + τ | Sat PM | T12 | done | PR #9 | T = 1.242, tau 0.75 |
+| T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
+| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | blocked | | waits on T23, T24, T40 (Dev B); ~10 trainings, M3 Pro |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
 
