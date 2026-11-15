@@ -6,6 +6,7 @@ Runs on CPU, finishes < 60 s, never touches the network or data/.
 
 from __future__ import annotations
 
+import itertools
 import math
 import subprocess
 import sys
@@ -16,6 +17,7 @@ import pytest
 
 from src.diversity.metrics import (
     compute_diversity,
+    expected_count_diversity,
     richness,
     shannon,
     simpson,
@@ -182,27 +184,28 @@ def test_soft_hand_example(tmp_path: Path) -> None:
     prob_df.to_parquet(prob_path)
 
     out_path = tmp_path / "diversity.tsv"
-    compute_diversity(asv_table, predictions, out_path, probabilities=prob_path)
+    compute_diversity(asv_table, predictions, out_path, probabilities=prob_path, seed=0, n_draws=50_000)
 
     df = pd.read_csv(out_path, sep="\t")
     soft_row = df[(df["mode"] == "soft") & (df["method"] == "cnn")].iloc[0]
 
-    # Expected values
-    e_A = 80.0
-    e_B = 50.0
-    e_C = 20.0
-    total_e = 150.0
-    p_A = e_A / total_e
-    p_B = e_B / total_e
-    p_C = e_C / total_e
+    # exact expectation by enumerating the 4 joint assignments of (ASV1, ASV2)
+    exp_h = exp_d = 0.0
+    for (t1, p1), (t2, p2) in itertools.product([("A", 0.8), ("B", 0.2)], [("B", 0.6), ("C", 0.4)]):
+        counts: dict[str, float] = {}
+        counts[t1] = counts.get(t1, 0) + 100
+        counts[t2] = counts.get(t2, 0) + 50
+        exp_h += p1 * p2 * shannon(list(counts.values()))
+        exp_d += p1 * p2 * simpson(list(counts.values()))
 
-    expected_shannon = -(p_A * math.log(p_A) + p_B * math.log(p_B) + p_C * math.log(p_C))
-    expected_simpson = 1.0 - (p_A**2 + p_B**2 + p_C**2)
-
-    # expected richness: P(A) = 0.8, P(B) = 1 - 0.8 * 0.4 = 0.68, P(C) = 0.4  ->  1.88
+    # expected richness: P(A) = 0.8, P(B) = 1 - 0.8 * 0.4 = 0.68, P(C) = 0.4  ->  1.88 (analytic)
     assert soft_row["richness"] == pytest.approx(1.88, abs=1e-9)
-    assert soft_row["shannon"] == pytest.approx(expected_shannon, abs=1e-9)
-    assert soft_row["simpson"] == pytest.approx(expected_simpson, abs=1e-9)
+    assert exp_h == pytest.approx(0.560132, abs=1e-5)
+    assert soft_row["shannon"] == pytest.approx(exp_h, abs=0.01)  # Monte Carlo, 50k draws
+    assert soft_row["simpson"] == pytest.approx(exp_d, abs=0.01)
+    # Shannon of the expected counts E[n_j] = (80, 50, 20) is higher (0.970) than the expected Shannon (0.560)
+    old = expected_count_diversity(asv_table, prob_path).iloc[0]
+    assert old["shannon"] == pytest.approx(shannon([80, 50, 20]), abs=1e-9) and old["shannon"] > exp_h
 
 
 # ===========================================================================
@@ -242,12 +245,32 @@ def test_soft_richness_independent_of_read_depth(tmp_path: Path) -> None:
     assert r[0] <= 2  # never above the number of ASVs
 
 
-def test_soft_richness_equals_hard_for_confident_model(tmp_path: Path) -> None:
+def test_soft_equals_hard_for_confident_model(tmp_path: Path) -> None:
     df = _soft_setup(tmp_path, [30, 20, 10], [{"A": 1.0}, {"B": 1.0}, {"A": 1.0}], ["A", "B", "A"])
-    hard = df[df["mode"] == "hard"].iloc[0]["richness"]
-    soft = df[df["mode"] == "soft"].iloc[0]["richness"]
-    assert hard == 2 and soft == pytest.approx(2.0, abs=1e-12)
+    hard = df[df["mode"] == "hard"].iloc[0]
+    soft = df[df["mode"] == "soft"].iloc[0]
+    assert hard["richness"] == 2 and soft["richness"] == pytest.approx(2.0, abs=1e-12)
+    assert soft["shannon"] == pytest.approx(hard["shannon"], abs=1e-12)
+    assert soft["simpson"] == pytest.approx(hard["simpson"], abs=1e-12)
     assert "2.0" not in (tmp_path / "diversity.tsv").read_text().split("\n")[1]  # hard row stays an integer
+
+
+def test_soft_is_seeded_and_reproducible(tmp_path: Path) -> None:
+    probs = [{"A": 0.6, "B": 0.4}, {"B": 0.5, "C": 0.5}, {"A": 0.3, "C": 0.7}]
+    asv, pred, prob = tmp_path / "a.tsv", tmp_path / "p.tsv", tmp_path / "pr.parquet"
+    asv.write_text("asv_id\tsample_id\tread_count\n" + "".join(f"asv_{i}\tS01\t{c}\n" for i, c in enumerate([40, 25, 10])))
+    pred.write_text("asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
+                    + "".join(f"asv_{i}\tcnn\t{t}\tspecies\t0.6\tassigned\t\n" for i, t in enumerate("ABC")))
+    pd.DataFrame([{"asv_id": f"asv_{i}", "taxon": k, "prob": v} for i, p in enumerate(probs) for k, v in p.items()]).to_parquet(prob)
+
+    def soft(seed: int) -> list:
+        out = tmp_path / f"d{seed}.tsv"
+        compute_diversity(asv, pred, out, probabilities=prob, seed=seed, n_draws=50)
+        return pd.read_csv(out, sep="\t").query("mode == 'soft'")[["richness", "shannon", "simpson"]].iloc[0].tolist()
+
+    assert soft(0) == soft(0)
+    assert soft(0) != soft(1)  # a different seed changes the Monte Carlo draws
+    assert soft(0)[0] == soft(1)[0]  # richness is analytic, independent of the seed
 
 
 # ===========================================================================
