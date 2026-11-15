@@ -125,7 +125,8 @@ Allowed values:
   `low_confidence` = assigned only at genus or family; `unresolved` = nothing ≥ τ (predicted_taxon empty,
   rank `unresolved`).
 - `confidence` ∈ [0, 1] = probability of the reported taxon at the reported rank (baselines: percent
-  identity / 100).
+  identity / 100). Confidence for unresolved rows = best family-level probability (CNN) or best
+  identity/100 (baselines); evaluation ignores it.
 - `cluster_id`: integer from novelty clustering, empty if not clustered, `-1` = HDBSCAN noise.
 - `mode` ∈ `hard, soft` (`soft` only for `cnn`; `truth` uses `hard`).
 - `subset` ∈ `known, novel, all` (`known` = species in reference, `novel` = not in reference).

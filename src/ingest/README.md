@@ -35,5 +35,9 @@ sample_id = SRR run id; `sample_map.tsv` maps it to the library name and site.
 - The 24 MiFish libraries are 24 separate BioSamples (SAMN21902131-154), not PCR replicates of 12 samples,
   so no libraries were merged. They fall on 7 distinct coordinate sets (6 with 3-4 libraries, 1 singleton),
   while the paper describes 6 sites x 2 replicates; the extra libraries could not be explained from BioSample.
+- Site assignment: libraries come in blocks of 4 per site, so `sample_map.tsv` puts MiF7 in the same site
+  as MiF6/MiF8/MiF9 (site5, 6 sites in total, matching the paper). MiF7's BioSample coordinates
+  (28.9039, -80.824) are about 5 km from that site and look mistyped, but `samples.tsv` keeps the coordinates
+  as recorded in BioSample.
 - Dropped for < 200 total reads (`--min-reads 200`): MiF8 (25 reads), MiF63 (127), MiF56 (26).
 - All samples share one date, so the date carries no information beyond "June 2018".

@@ -7,9 +7,9 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
-| T00 | Repo setup | Fri night | — | todo | | |
-| T10 | Reference DB + split | Fri night → Sat AM | T00 | todo | | start the NCBI download first |
-| T11a | Pick real dataset | Fri night | — | todo | | verify accessions by hand |
+| T00 | Repo setup | Fri night | — | done | | |
+| T10 | Reference DB + split | Fri night → Sat AM | T00 | review | feat/T10-reference | 10,160 seqs, 7,466 species; in shared_data/reference |
+| T11a | Pick real dataset | Fri night | — | done | | Kumar et al. 2022, PRJNA767409, MiF* libraries |
 | T11 | Real eDNA → ASVs | Sat (background) | T11a | todo | | 3 samples first; skip if processed ASV table exists |
 | T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | todo | | review in coordinator chat |
 | T13 | Calibration + τ | Sat PM | T12 | todo | | review in coordinator chat |
@@ -20,7 +20,7 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
-| T20 | Synthetic reference + mock communities | Fri night | T00 | todo | | FIRST: unblocks Dev A |
+| T20 | Synthetic reference + mock communities | Fri night | T00 | review | feat/T20-simulator | FIRST: unblocks Dev A |
 | T21 | Diversity metrics | Fri night → Sat AM | — | todo | | |
 | T23 | MMseqs2 + BLAST baselines | Sat | T20 | todo | | rerun on shared_data/reference after T10 |
 | T24 | Evaluation metrics | Sat PM | T20 | todo | | review in coordinator chat |

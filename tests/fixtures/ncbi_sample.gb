@@ -1,0 +1,78 @@
+LOCUS       AB000001                 328 bp    DNA              UNK 01-JAN-1980
+DEFINITION  Thunnus albacares mitochondrion, partial genome.
+ACCESSION   AB000001
+VERSION     AB000001.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  Thunnus albacares
+            .
+FEATURES             Location/Qualifiers
+     source          1..328
+                     /organism="Thunnus albacares"
+                     /db_xref="taxon:8236"
+ORIGIN
+        1 tcgatctgca aggtgctgtc tagatagata ccatggcccg gaagtacggg gtcggtaaaa
+       61 ctcgtgccag ccagattttc atattatgca gaaaatctac ttcgcctgat acgagtcggt
+      121 tatcttcgga tactgtatag tcccacctgg tgatcctatg cttgtgagta cccagaaaat
+      181 agcgacggac cgcggtgtta agtgtcgagc tacatcactt ctcatgtagc cagaaggctg
+      241 ccaaactggg attagatacc ccactatgct tctggcgcat gtcgcactcg tccctggtca
+      301 cgaactgtac aaacattgga cactcttt
+//
+LOCUS       AB000002                 308 bp    DNA              UNK 01-JAN-1980
+DEFINITION  Katsuwonus pelamis mitochondrion, partial genome.
+ACCESSION   AB000002
+VERSION     AB000002.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  Katsuwonus pelamis
+            .
+FEATURES             Location/Qualifiers
+     source          1..308
+                     /organism="Katsuwonus pelamis"
+                     /db_xref="taxon:8226"
+ORIGIN
+        1 tttagtgtgc tctagactac gtggcccaag cgatgtatct catagtgggg tatctaatcc
+       61 cagtttgcgg ctgggctccg gggtctgaac cttttctagt ggttcgccgc tcagctatct
+      121 cggcggccag ctacttacaa cctttcgtca ccaatgggat gaggttattt cttcatccct
+      181 gtatcggata tctgagctcc ccccggggtt tgacatcgac gcggtcacta catagagtcg
+      241 atgagttgct ggcacgagtt ttaccgacgt ttcatgcatg attggagcac attttgtacc
+      301 agaacggg
+//
+LOCUS       AB000003                 273 bp    DNA              UNK 01-JAN-1980
+DEFINITION  Thunnus sp. mitochondrion, partial genome.
+ACCESSION   AB000003
+VERSION     AB000003.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  Thunnus sp.
+            .
+FEATURES             Location/Qualifiers
+     source          1..273
+                     /organism="Thunnus sp."
+                     /db_xref="taxon:99999"
+ORIGIN
+        1 tgagacatct tagaggagat aggcgtagat gtcggtaaaa ctcgtgccag ctcacgattg
+       61 ttatgcgtat aagcccggtt cactacgtcc gttctggcaa gccggggcta atccgtcatt
+      121 gtcaagagac atctttcgtc tcattaggct actaacgccg ccgggtcgtt actcgaaaag
+      181 caggtggaat tggtgtattc agcttgctcg atttgacaaa ctgggattag ataccccact
+      241 atgccggtta ctagccgtga tgcaaggtgg ggg
+//
+LOCUS       AB000004                 300 bp    DNA              UNK 01-JAN-1980
+DEFINITION  Danio rerio mitochondrion, partial genome.
+ACCESSION   AB000004
+VERSION     AB000004.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  Danio rerio
+            .
+FEATURES             Location/Qualifiers
+     source          1..300
+                     /organism="Danio rerio"
+                     /db_xref="taxon:7955"
+ORIGIN
+        1 aacgggatgt tgtaacatgc gggtgtgcac gccactaaga cgaaacctag tgcctcttgc
+       61 tagtcattat tagtacgaag ggttgtgctc cgatagttga aaatgtggtg ttatgctcac
+      121 ggcgtggtgt gtctttaacc ccaagctatc aatactgaat aggctacata tgttatactc
+      181 cgtgtcgtaa ggatgacggc tccgctactg gtggtctgtc gcctcagccg ttgaccgcaa
+      241 caccgtgaag cacgggtaag gcagcagaaa ggcgagaact gcaggagagc gtatttgcgc
+//
