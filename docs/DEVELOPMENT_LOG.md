@@ -179,8 +179,8 @@
 - Contract: `compute_diversity` gains optional `seed: int = 0` and `n_draws: int = 200` (AI_CONTEXT.md section 6),
   backward compatible.
 
-## 2026-11-15 — T24 evaluation metrics (Dev A, taken over from Dev B)
-- Branch: feat/T24-evaluation (off develop). Not pushed, awaiting review. Task board: T24 moved to Dev A.
+## 2026-11-15 — T24 evaluation metrics (written by Dev A at the coordinator's request; not handed over, board unchanged)
+- Branch: feat/T24-evaluation (off develop). Not pushed, awaiting review. Task board unchanged.
 - Files: src/evaluation/metrics.py, tests/test_evaluation.py.
 - Tests: 6 new, all pass. Hand-made 6-ASV example (known accuracy 0.25 / 0.75 / 0.75 at species / genus / family;
   novel 0 / 0.5 / 0.5; all 1/6, 4/6, 4/6; a genus call counts at genus and family, not at species; macro
