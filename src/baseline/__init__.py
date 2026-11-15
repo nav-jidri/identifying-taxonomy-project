@@ -1,1 +1,1 @@
-# src/baseline/__init__.py
+"""Baseline taxonomic classifiers: MMseqs2 and BLAST."""
