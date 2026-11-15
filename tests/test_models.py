@@ -66,7 +66,9 @@ def test_train_and_classify_on_fixture(tmp_path, monkeypatch):
         assert (model_dir / f).exists()
     split = pd.read_csv(ref / "split.tsv", sep="\t").merge(pd.read_csv(ref / "reference_taxonomy.tsv", sep="\t"))
     assert len(json.loads((model_dir / "labels.json").read_text())) == split.loc[split.split == "train", "species"].nunique()
-    assert json.loads((model_dir / "temperature.json").read_text()) == {"T": 1.0}
+    temp = json.loads((model_dir / "temperature.json").read_text())
+    assert temp["T"] > 0 and {"ece_before", "ece_after", "nll_before", "nll_after"} <= set(temp)
+    assert 0.3 <= json.loads((model_dir / "config.json").read_text())["tau"] <= 0.95
 
     pred = classify(FIX / "mock" / "asv.fasta", ref, tmp_path / "out", tau=0.7)
     p = pd.read_csv(pred, sep="\t", keep_default_na=False)

@@ -48,3 +48,21 @@
 - Open issues: model is overconfident on training-like data (train loss 0.09 vs val loss 1.37), so T13
   calibration matters; val/test come from the same species as train (only 1–2 sequences per species),
   so 75% is accuracy on known species, not novelty detection.
+
+## 2026-11-15 — T13 calibration + tau (Dev A)
+- Branch: feat/T13-calibration (off develop). Not pushed, awaiting review.
+- Files: src/models/calibrate.py (new), src/models/train.py (calibration at the end of train()),
+  tests/test_calibrate.py (new), tests/test_models.py (temperature.json/config.json assertions).
+- Tests: `uv run pytest` — 78 pass.
+- Real run (same seed as T12, retrained; accuracy reproduces exactly: 0.7537, 14 epochs, 160 s on MPS):
+  T = 1.242. Val (fit set) ECE 0.0596 -> 0.0433, NLL 1.2396 -> 1.1810. Test (held out from fitting)
+  ECE 0.0627 -> 0.0347, NLL 1.2980 -> 1.2273.
+- tau: swept 0.30..0.95 (step 0.05) on val + a seeded half of the held-out species (560 of 1,120;
+  names saved in config.json `tau_heldout_species`, the other half is untouched for evaluation).
+  The specified objective (known-assigned accuracy - held-out wrongly assigned) increases at every step,
+  so it picks the sweep edge tau = 0.95: known coverage only 26.6% (accuracy 98.2%), held-out wrongly
+  assigned 2.8%. At tau 0.70: coverage 63.4%, accuracy 94.0%, held-out wrongly assigned 22.4%.
+- Real ASVs (104) with the calibrated model: tau 0.70 -> 73 species / 9 genus / 7 family / 15 unresolved
+  (statuses: 73 assigned, 16 low_confidence, 15 unresolved... counted by rank); tau 0.95 -> 38 species.
+- Open issues: objective ignores coverage (decision needed: keep 0.95, add a coverage floor, or use 0.7);
+  full sweep table is in config.json.
