@@ -23,9 +23,11 @@ Operational notes
   is not None, and only for method ``"cnn"``. If ``probabilities`` is
   provided but ``"cnn"`` is absent from the predictions file, a
   ``ValueError`` is raised.
-* ``richness(counts, min_count=0.0)`` counts entries meeting the threshold.
-  Hard mode uses the default (count > 0.0); soft mode calls it with
-  min_count=1.0 (taxa with expected count E[n_j] >= 1.0 count toward richness).
+* ``richness(counts)`` counts entries with count > 0 (hard mode, integer).
+* Soft-mode richness is the *expected* number of species present,
+  sum_j [1 - prod_i (1 - P(j | x_i))] over the ASVs i of the sample (assuming
+  ASVs are independent). It is a float, does not depend on read depth, and cannot
+  exceed the number of ASVs. Soft Shannon and Simpson use E[n_j] = sum_i count_i * P(j | x_i).
 """
 
 from __future__ import annotations
@@ -36,6 +38,7 @@ import math
 from pathlib import Path
 from typing import Sequence
 
+import numpy as np
 import pandas as pd
 
 logger = logging.getLogger(__name__)
@@ -305,18 +308,23 @@ def _compute_soft(
     prob_subset = prob_df[["asv_id", "taxon", "prob"]].copy()
     prob_subset["prob"] = prob_subset["prob"].astype(float)
 
-    merged = asv_df[["asv_id", "sample_id", "read_count"]].merge(
+    merged = asv_df.loc[asv_df["read_count"] > 0, ["asv_id", "sample_id", "read_count"]].merge(
         prob_subset,
         on="asv_id",
         how="inner",
     )
     merged["expected"] = merged["read_count"] * merged["prob"]
+    # log P(taxon absent from ASV i) = log1p(-P); p = 1 gives -inf, i.e. present with certainty
+    with np.errstate(divide="ignore"):
+        merged["log_absent"] = np.log1p(-merged["prob"].clip(upper=1.0))
 
     expected_df = (
-        merged.groupby(["sample_id", "taxon"], sort=False)["expected"]
-        .sum()
+        merged.groupby(["sample_id", "taxon"], sort=False)
+        .agg(expected=("expected", "sum"), log_absent=("log_absent", "sum"))
         .reset_index()
     )
+    # probability that at least one ASV of the sample belongs to the taxon
+    expected_df["present"] = 1.0 - np.exp(expected_df["log_absent"])
 
     rows: list[dict] = []
     samples_with_data = set(expected_df["sample_id"].unique()) if not expected_df.empty else set()
@@ -334,13 +342,14 @@ def _compute_soft(
                 }
             )
         else:
-            exp_counts = expected_df[expected_df["sample_id"] == sample]["expected"].tolist()
+            sub = expected_df[expected_df["sample_id"] == sample]
+            exp_counts = sub["expected"].tolist()
             rows.append(
                 {
                     "sample_id": sample,
                     "method": "cnn",
                     "mode": "soft",
-                    "richness": richness(exp_counts, min_count=1.0),
+                    "richness": float(sub["present"].sum()),
                     "shannon": shannon(exp_counts),
                     "simpson": simpson(exp_counts),
                 }
@@ -405,7 +414,9 @@ def compute_diversity(
         out_df["mode"] = out_df["mode"].astype(mode_order)
         out_df = out_df.sort_values(["sample_id", "method", "mode"]).reset_index(drop=True)
         out_df["mode"] = out_df["mode"].astype(str)
-        out_df["richness"] = out_df["richness"].astype(int)
+        # hard richness stays an integer, soft richness is a float (object dtype keeps both as written)
+        out_df["richness"] = pd.Series([int(r) if m == "hard" else float(r) for r, m in zip(out_df["richness"], out_df["mode"])],
+                                       index=out_df.index, dtype=object)
         out_df["shannon"] = out_df["shannon"].astype(float)
         out_df["simpson"] = out_df["simpson"].astype(float)
 

@@ -107,3 +107,27 @@
     shared lineage, not proof of novelty. Species-level ARI has a low ceiling (about 1.3 sequences per species).
 - Open issues: mock communities need several ASVs per novel species to test clustering; known sequences are
   often below tau (about 40% flagged), which dilutes the novelty signal.
+
+## 2026-11-15 — Soft richness fix (spec change, agreed with Dev B)
+- Branch: fix/soft-richness (off develop with T21 / PR #4 merged).
+- Why: the rule "taxa with E[n_j] >= 1 count toward richness" depends on read depth (a species with probability
+  1/25,000 counts in a 25,000-read sample): soft richness was 84–356 (median 210) against 13–34 hard on the real
+  sample set, and 528 vs 23.5 truth on the mock.
+- Change: soft richness = expected richness = sum_j [1 - prod_i (1 - P(j|x_i))] over the ASVs of the sample
+  (log1p; assumes independent ASVs). Float for mode=soft, integer for hard. Shannon and Simpson in soft mode
+  still use E[n_j]. Files: src/diversity/metrics.py, tests/test_diversity.py (hand example 1.88; read-depth
+  independence; fully confident model -> soft == hard), AI_CONTEXT.md sections 2 and 5.
+- Tests: 103 pass.
+- Validation on data/mock (10 samples, CNN at tau 0.75; error = CNN - truth):
+  | | richness MAE / bias | Shannon MAE / bias | Simpson MAE / bias |
+  | CNN hard | 11.70 / -11.70 | 0.662 / -0.662 | 0.104 / -0.104 |
+  | CNN soft (new) | 0.27 / -0.27 | 1.372 / +1.372 | 0.052 / +0.052 |
+  | CNN soft (old E>=1) | 504.6 / +504.6 | – | – |
+  Mean per sample: truth richness 23.5, hard 11.8, soft 23.2; truth Shannon 2.47, hard 1.81, soft 3.84.
+- Real sample set (21 samples, tau 0.75): hard richness median 24 (13–34), soft median 33.5 (17.7–47.8),
+  ASVs per sample median 38; soft <= ASV count everywhere. Mean Shannon hard 1.46, soft 2.05.
+- Open issues: (1) soft Shannon overestimates truth by 1.37 nats on the mock (worse than hard, -0.66):
+  the tails of the probability distribution add many tiny taxa; Simpson is fine. (2) The mock has one ASV per
+  species, so soft richness ~ number of ASVs is partly a property of the mock; real data (several ASVs per
+  species) was not validated against truth. (3) probabilities.parquet drops prob < 1e-4, so soft richness is a
+  slight underestimate.

@@ -199,54 +199,58 @@ def test_soft_hand_example(tmp_path: Path) -> None:
     expected_shannon = -(p_A * math.log(p_A) + p_B * math.log(p_B) + p_C * math.log(p_C))
     expected_simpson = 1.0 - (p_A**2 + p_B**2 + p_C**2)
 
-    assert int(soft_row["richness"]) == 3
+    # expected richness: P(A) = 0.8, P(B) = 1 - 0.8 * 0.4 = 0.68, P(C) = 0.4  ->  1.88
+    assert soft_row["richness"] == pytest.approx(1.88, abs=1e-9)
     assert soft_row["shannon"] == pytest.approx(expected_shannon, abs=1e-9)
     assert soft_row["simpson"] == pytest.approx(expected_simpson, abs=1e-9)
 
 
 # ===========================================================================
-# 8. Soft richness threshold: E = 0.99 excluded, E = 1.0 included
+# 8. Soft richness = expected richness: independent of read depth, equal to hard
+#    richness for a fully confident model, never above the number of ASVs
 # ===========================================================================
-def test_soft_richness_threshold(tmp_path: Path) -> None:
-    # Test pure function directly
-    assert richness([0.99], min_count=1.0) == 0
-    assert richness([1.0], min_count=1.0) == 1
-    assert richness([0.99, 1.0], min_count=1.0) == 1
-
-    # Test via compute_diversity
+def _soft_setup(tmp_path: Path, counts: list[int], probs: list[dict], taxa: list[str]) -> pd.DataFrame:
     asv_table = tmp_path / "asv_table.tsv"
-    asv_table.write_text(
-        "asv_id\tsample_id\tread_count\n"
-        "asv_1\tS01\t100\n",
-        encoding="utf-8",
-    )
-
+    asv_table.write_text("asv_id\tsample_id\tread_count\n"
+                         + "".join(f"asv_{i}\tS01\t{c}\n" for i, c in enumerate(counts)), encoding="utf-8")
     predictions = tmp_path / "predictions.tsv"
     predictions.write_text(
         "asv_id\tmethod\tpredicted_taxon\trank\tconfidence\tstatus\tcluster_id\n"
-        "asv_1\tcnn\tTaxon A\tspecies\t0.9\tassigned\t\n",
-        encoding="utf-8",
-    )
-
-    # Taxon A has E = 100 * 0.01 = 1.0 -> included
-    # Taxon B has E = 100 * 0.0099 = 0.99 -> excluded
-    prob_df = pd.DataFrame(
-        [
-            {"asv_id": "asv_1", "taxon": "Taxon A", "prob": 0.01},
-            {"asv_id": "asv_1", "taxon": "Taxon B", "prob": 0.0099},
-        ]
-    )
+        + "".join(f"asv_{i}\tcnn\t{t}\tspecies\t0.9\tassigned\t\n" for i, t in enumerate(taxa)), encoding="utf-8")
+    rows = [{"asv_id": f"asv_{i}", "taxon": k, "prob": v} for i, p in enumerate(probs) for k, v in p.items()]
     prob_path = tmp_path / "probabilities.parquet"
-    prob_df.to_parquet(prob_path)
-
-    out_path = tmp_path / "diversity.tsv"
-    compute_diversity(asv_table, predictions, out_path, probabilities=prob_path)
-
-    df = pd.read_csv(out_path, sep="\t")
-    soft_row = df[df["mode"] == "soft"].iloc[0]
-    assert int(soft_row["richness"]) == 1
+    pd.DataFrame(rows).to_parquet(prob_path)
+    out = tmp_path / "diversity.tsv"
+    compute_diversity(asv_table, predictions, out, probabilities=prob_path)
+    return pd.read_csv(out, sep="\t")
 
 
+def test_richness_min_count_pure_function() -> None:
+    assert richness([0.99], min_count=1.0) == 0
+    assert richness([1.0], min_count=1.0) == 1
+
+
+def test_soft_richness_independent_of_read_depth(tmp_path: Path) -> None:
+    probs = [{"A": 0.9, "B": 0.1}, {"B": 0.5, "C": 0.5}]
+    r = []
+    for scale, sub in ((1, "a"), (1000, "b")):
+        (tmp_path / sub).mkdir()
+        df = _soft_setup(tmp_path / sub, [10 * scale, 5 * scale], probs, ["A", "B"])
+        r.append(df[df["mode"] == "soft"].iloc[0]["richness"])
+    assert r[0] == pytest.approx(r[1], abs=1e-12)
+    assert r[0] == pytest.approx(0.9 + (1 - 0.9 * 0.5) + 0.5, abs=1e-9)  # P(A) + P(B) + P(C) = 1.95
+    assert r[0] <= 2  # never above the number of ASVs
+
+
+def test_soft_richness_equals_hard_for_confident_model(tmp_path: Path) -> None:
+    df = _soft_setup(tmp_path, [30, 20, 10], [{"A": 1.0}, {"B": 1.0}, {"A": 1.0}], ["A", "B", "A"])
+    hard = df[df["mode"] == "hard"].iloc[0]["richness"]
+    soft = df[df["mode"] == "soft"].iloc[0]["richness"]
+    assert hard == 2 and soft == pytest.approx(2.0, abs=1e-12)
+    assert "2.0" not in (tmp_path / "diversity.tsv").read_text().split("\n")[1]  # hard row stays an integer
+
+
+# ===========================================================================
 # ===========================================================================
 # 9. Output has exactly expected columns; allowed method/mode; integer richness
 # ===========================================================================
