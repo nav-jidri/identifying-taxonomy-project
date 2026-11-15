@@ -178,3 +178,21 @@
   has MAE 4.20 and bias +4.20 (mean 34.9 vs truth 30.7), closer to truth than soft (+14.1) or hard (-15.3).
 - Contract: `compute_diversity` gains optional `seed: int = 0` and `n_draws: int = 200` (AI_CONTEXT.md section 6),
   backward compatible.
+
+## 2026-11-15 — T30 re-run on the multi-ASV mock + real-data pipeline run (Dev A)
+- Branch: chore/results-dev-a. No code changes. Runs in data/runs/mock_final (not committed) and data/runs/real_final.
+- Mock (data/mock, `--asvs-per-species 1 3`, 617 ASVs): classify at config tau 0.75, cluster_unresolved (default
+  min_cluster_size 3) on all 350 uncertain ASVs -> 54 clusters, 43 noise. Metrics exclude the 29 ASVs of the
+  held-out species used for tau tuning: 61 novel ASVs (29 species) + 527 known; 332 uncertain ASVs, 51 novel (15.4%).
+  novelty recall 0.836, AUROC 0.693, known ASVs flagged not-species-assigned 0.533, noise share 0.124,
+  purity median 0.0 (5 of 54 clusters > 50% novel; 17 clusters contain a novel ASV, mean purity 0.44),
+  ARI 0.726 vs species (= vs genus: the 21 clustered novel species sit in 21 different genera; 42 clustered novel ASVs).
+  Reference benchmark (mcs 3): recall 0.824, AUROC 0.791, purity median 0.67, 90 of 122 clusters > 50% novel,
+  ARI 0.292 species / 0.402 genus, base rate of novel among uncertain 67.5% (mock: 15.4%, so purity is not comparable).
+  Reading: mock clusters group variants of one species (median share of the commonest species per cluster 0.67),
+  hence the high ARI, but novel ASVs are not enriched in clusters (14.4% of clustered ASVs vs 15.4% base rate).
+- Real sample set (shared_data/real, 21 samples, 104 ASVs), tau 0.75: 68 assigned (species), 19 low_confidence
+  (11 genus, 8 family), 17 unresolved; 36 uncertain ASVs -> 4 clusters (30 ASVs) + 6 noise. Per-sample ASVs by
+  status (min / median / max): assigned 13 / 25 / 38, low_confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share
+  of reads in assigned ASVs 0.93. Diversity medians over samples: hard richness 24.0, Shannon 1.387, Simpson 0.544;
+  soft richness 33.5, Shannon 1.587, Simpson 0.593.

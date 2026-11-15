@@ -1,0 +1,45 @@
+# Dev A results (data, model, novelty, diversity)
+
+Numbers come from `docs/DEVELOPMENT_LOG.md` and the runs of 2026-11-15 (`data/runs/*`). Seed 0 throughout. Read counts are only a rough proxy for abundance (PCR bias).
+
+## T10 Reference database (12S MiFish-U, bony fish + sharks/rays)
+- NCBI matches 62,633, parsed 62,359, binomial names 58,301, MiFish-U inserts (140–220 bp) 30,797, genus + family lineage 30,768, after removing sequences shared across species (7,562) and duplicates: **10,160 sequences = 7,466 species, 2,868 genera, 512 families**.
+- Split: train 6,763 / val 418 / test 1,486 / heldout 1,493 (1,120 species, all of them never seen in training). 562 rows have no `order` (NCBI has none for those families).
+- **Limitation:** 2,249 species had a MiFish-U sequence identical to another species'; **1,505 (66.9%) have no sequence left** in the reference (625 genera). Most affected: Sebastes 58, Takifugu 19, Schizothorax 18, Triplophysa 18, Sinocyclocheilus 18, Chaetodon 17, Hypoplectrus 17, Cottus 14, Siganus 12, Salvelinus 12.
+
+## T12 CNN classifier (6,346 species classes)
+- Species-level test accuracy **0.7537** (n = 1,486); early stop at epoch 14 (best validation loss 1.240 at epoch 9); training time **159 s on MPS**. Train loss 0.09 vs validation loss 1.37 at the end (overfits; hence calibration).
+- Test sequences are from species that also have training sequences, so this is accuracy on known species, not novelty detection.
+
+## T13 Calibration and threshold
+- Temperature **T = 1.242**. Test ECE (15 bins) **0.0627 → 0.0347**, test NLL 1.298 → 1.227; validation ECE 0.0596 → 0.0433.
+- tau chosen on validation + a seeded half of the held-out species (560 species, 759 sequences; the other half is untouched for evaluation) with a balanced score, 0.5 × (known correct at species + held-out refused): **tau = 0.75** (score 0.692; 0.70 → 0.686, 0.80 → 0.688, 0.95 → 0.617).
+- At tau 0.75: known sequences correct at species 56.0% (coverage 59.1%, accuracy of assigned 94.7%); held-out species refused 82.3%, so **17.7% of novel species are still named as a known species**.
+
+## T30 Novelty (UMAP + HDBSCAN on CNN embeddings of low-confidence ASVs; default min_cluster_size 3)
+- **Reference benchmark** (734 novel sequences from the 560 untouched held-out species vs 734 known): novelty recall 0.824, AUROC 0.791, known flagged 0.396. Novel sequences were called at species 17.6%, genus 18.8%, family 24.1%, unresolved 39.5%; genus calls are in the correct genus 93.5% (n = 138), family calls in the correct family 98.3% (n = 177).
+- Clusters (896 uncertain ASVs, 67.5% novel): min_cluster_size 5 → 62 clusters, 24.9% noise, ARI 0.189 species / 0.271 genus; **min_cluster_size 3 → 122 clusters, 16.3% noise, median purity 0.67, 90 clusters > 50% novel, ARI 0.292 species / 0.402 genus**. Clusters follow genus structure but novel share is near the base rate: a cluster is evidence of a shared lineage, not proof of novelty.
+- **Multi-ASV mock** (61 novel ASVs from 29 species vs 527 known, held-out tuning half excluded): recall 0.836, AUROC 0.693, known flagged 0.533; 54 clusters, ARI 0.726 (species = genus here), but novel ASVs are not enriched in clusters (14.4% vs 15.4% base rate); clusters mainly group variants of one species.
+
+## Diversity (hard = confident species calls; soft = expected diversity under the CNN posterior)
+- Soft richness = expected richness Σ_j [1 − Π_i (1 − P(j|x_i))]; soft Shannon and Simpson = mean of 200 seeded Monte Carlo draws assigning each ASV to one species.
+- **Validation on the multi-ASV mock** (10 samples, 617 ASVs, 30.7 true species per sample; error = CNN − truth):
+
+  | | richness MAE / bias | Shannon MAE / bias | Simpson MAE / bias |
+  |---|---|---|---|
+  | hard | 15.30 / −15.30 | 0.682 / −0.682 | 0.076 / −0.076 |
+  | soft (Monte Carlo) | 14.08 / +14.08 | 0.247 / +0.247 | 0.013 / +0.013 |
+  | soft, Shannon of expected counts (rejected) | – | 1.564 / +1.564 | 0.038 / +0.038 |
+
+- **Bracket: hard ≤ truth ≤ soft in 10 of 10 samples** for richness, Shannon and Simpson. Richness: truth 30.7, hard 15.4, soft 44.8 (truth sits at 0.51 of the way from hard to soft). Shannon: truth 2.85, hard 2.17, soft 3.10. Simpson: 0.924, 0.849, 0.937. Hard is a lower bound and soft an upper bound; assigning every ASV to its top species gives 34.9 (diagnostic only).
+
+## Real data (Kumar et al. 2022, PRJNA767409, MiFish-U): 21 samples, 104 ASVs
+- 24 MiFish libraries, primer detection 87–100%; 3 libraries under 200 reads dropped. 87 of 104 ASVs match the reference at ≥ 97% identity (66 at ≥ 99%), 4 below 90%.
+- Classification at tau 0.75: **68 species, 11 genus, 8 family, 17 unresolved**; the 36 uncertain ASVs form 4 clusters (30 ASVs) + 6 noise. Per sample (min / median / max ASVs): assigned 13 / 25 / 38, low-confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share of reads in assigned ASVs 0.93.
+- Diversity medians over samples: **hard** richness 24.0, Shannon 1.387, Simpson 0.544; **soft** richness 33.5, Shannon 1.587, Simpson 0.593. No ground truth exists for real samples.
+
+## Limitations
+- One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
+- Thresholding alone lets 17.7% of novel species through as known species (82.3% refused).
+- Soft richness overestimates and hard richness underestimates; report both as bounds.
+- Mock communities are simulated (0–3 substitutions per variant); real samples have no truth.
