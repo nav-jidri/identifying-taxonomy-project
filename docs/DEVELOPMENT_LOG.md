@@ -70,3 +70,22 @@
 - Real ASVs (104) at tau 0.75: 68 assigned (species), 19 low_confidence (11 genus, 8 family), 17 unresolved.
 - Open issues: 17.7% of held-out (novel) species are still named as a known species at tau 0.75; the full
   sweep table is in config.json.
+
+## 2026-11-15 — T30 novelty clustering (Dev A)
+- Branch: feat/T30-novelty (off develop with T13 merged). Not pushed, awaiting review.
+- Files: src/uncertainty/novelty.py, tests/test_novelty.py.
+- Tests: `uv run pytest tests/test_novelty.py` — 3 pass (~30 s, mostly UMAP/numba compile).
+- Method: CNN embeddings (256-d) of ASVs with status low_confidence/unresolved -> UMAP(10-d, n_neighbors 15,
+  min_dist 0, seed 0) -> sklearn HDBSCAN(min_cluster_size 5); 2-d UMAP in novelty_umap.tsv. < 10 uncertain
+  ASVs: no clustering. Added optional args beyond the interface: `evaluate_novelty(..., probabilities,
+  exclude_species, out_path)`; CLI flags --truth, --probabilities, --exclude-tau-heldout.
+- Mock run (data/mock, real reference, tau 0.75): 235 ASVs, 117 uncertain -> 9 clusters, 27 noise.
+- Novelty metrics use only held-out species NOT in config.json tau_heldout_species (untouched half):
+  23 of the 34 held-out mock ASVs (23 species; 11 ASVs from the tuning half excluded), plus 201 known ASVs.
+  novelty recall 0.870 (20/23 not assigned at species), AUROC (1 - max species prob) 0.786,
+  known ASVs flagged not-species-assigned 0.438, ARI 0.0 on 13 clustered novel ASVs.
+- Cluster composition (evaluation set, 108 uncertain ASVs, 20 novel = 18.5%): no cluster is mostly novel
+  (best: 5/18 novel); 7 novel ASVs are noise, 13 sit in clusters mixed with known low-confidence ASVs.
+- Open issues: ARI is meaningless here (every novel species has one ASV, so true labels are all distinct);
+  clusters mostly group known-but-uncertain ASVs, so on this mock set they do not isolate novel taxa;
+  known mock ASVs are often below tau (56% assigned), which swamps the novelty signal.
