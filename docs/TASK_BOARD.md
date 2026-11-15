@@ -15,7 +15,7 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | T13 | Calibration + τ | Sat PM | T12 | done | PR #9 | T = 1.242, tau 0.75 |
 | T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
 | T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | blocked | | waits on T23 and T40 only; ~10 trainings, M3 Pro |
-| T24 | Evaluation metrics | Sat PM | T20 | review | feat/T24-evaluation | taken over from Dev B, agreed |
+| T24 | Evaluation metrics | Sat PM | T20 | done | PR #18 | taken over from Dev B, agreed |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
 
