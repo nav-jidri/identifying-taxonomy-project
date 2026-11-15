@@ -33,8 +33,9 @@ of the current work.
   Default τ = 0.7 (tuned on validation data).
 - **Diversity:** natural-log Shannon H' = −Σ p ln p; Simpson D = 1 − Σ p²; richness = number of taxa.
   Computed at **species** level. Hard mode: only ASVs with status `assigned` and rank `species`.
-  Soft mode: E[n_j] = Σ_i count_i · P(j | x_i) over all ASVs in a sample; taxa with E[n_j] ≥ 1 count
-  toward richness.
+  Soft mode: E[n_j] = Σ_i count_i · P(j | x_i) over all ASVs in a sample (used for Shannon and Simpson).
+  Soft richness = expected number of species present = Σ_j [1 − Π_i (1 − P(j | x_i))] over the ASVs i of the
+  sample (assumes ASVs are independent); it does not depend on read depth and is a non-integer.
 - **Calibration:** temperature scaling fitted on the validation split. Report ECE (15 bins).
 - eDNA read counts are only a rough proxy for abundance (PCR bias). Say so wherever abundance is used.
 
@@ -115,7 +116,7 @@ Outputs:
 |---|---|
 | `predictions.tsv` | `asv_id, method, predicted_taxon, rank, confidence, status, cluster_id` |
 | `probabilities.parquet` | `asv_id, taxon, prob` (CNN only, species level, rows with prob ≥ 1e-4) |
-| `diversity.tsv` | `sample_id, method, mode, richness, shannon, simpson` |
+| `diversity.tsv` | `sample_id, method, mode, richness, shannon, simpson` (richness is an integer for `hard`, may be non-integer for `soft`) |
 | `metrics.tsv` | `method, rank, subset, n, accuracy, precision, recall, f1, ece` |
 
 Allowed values:
