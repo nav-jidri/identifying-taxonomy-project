@@ -23,9 +23,9 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 |---|---|---|---|---|---|---|
 | T20 | Synthetic reference + mock communities | Fri night | T00 | done | feat/T20-simulator | FIRST: unblocks Dev A |
 | T21 | Diversity metrics | Fri night → Sat AM | — | done | feat/T21-diversity | |
-| T23 | MMseqs2 + BLAST baselines | Sat | T20 | review | feat/T23-baselines | rerun on shared_data/reference after T10 |
-| T40 | Completeness harness | Sat night | T21, T23, T24 | review | feat/T40-completeness | Dev A runs it |
-| T41 | run_pipeline + figures | Sun | all above | todo | | integration test on fixtures |
+| T23 | MMseqs2 + BLAST baselines | Sat | T20 | done | PR #19 | rerun on shared_data/reference after T10 |
+| T40 | Completeness harness | Sat night | T21, T23, T24 | done | PR #20 | Dev A runs it |
+| T41 | run_pipeline + figures | Sun | all above | review | feat/T41-pipeline | integration test on fixtures |
 
 ## Sunday-night freeze checklist
 
