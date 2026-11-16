@@ -32,6 +32,15 @@ Numbers come from `docs/DEVELOPMENT_LOG.md` and the runs of 2026-11-15 (`data/ru
 - ECE (15 bins, CNN, species, known): **0.027** over species-rank calls only (confident calls, the easy region); **0.082** over all known ASVs with the top species probability (stricter overall check).
 - 23.3% of the 90 novel ASVs are wrongly assigned at species level (reference benchmark: 17.6% of sequences).
 
+## CNN vs MMseqs2 vs BLAST on the multi-ASV mock (accuracy over known / all ASVs)
+| method | species | genus | family | novel ASVs wrongly named at species level |
+|---|---|---|---|---|
+| CNN (tau 0.75) | 0.433 / 0.370 | 0.594 / 0.566 | 0.797 / 0.770 | 23.3% (21 of 90) |
+| MMseqs2 | 0.387 / 0.331 | 0.827 / 0.789 | 0.962 / 0.961 | 7.8% (7 of 90) |
+| BLAST | 0.397 / 0.339 | 0.833 / 0.796 | 0.958 / 0.959 | 7.8% (7 of 90) |
+
+CNN is slightly better at species level; alignment is better at genus/family and safer on novel species; the CNN is less robust to sequence variation (test accuracy 0.754 on clean sequences vs 0.433 on mutated mock ASVs). The CNN's lower genus/family accuracy partly reflects its rank fallback: it reports genus or family only when species is below tau, and unresolved ASVs count as wrong.
+
 ## Diversity (hard = confident species calls; soft = expected diversity under the CNN posterior)
 - Soft richness = expected richness Σ_j [1 − Π_i (1 − P(j|x_i))]; soft Shannon and Simpson = mean of 200 seeded Monte Carlo draws assigning each ASV to one species.
 - **Validation on the multi-ASV mock** (10 samples, 617 ASVs, 30.7 true species per sample; error = CNN − truth):
@@ -48,6 +57,15 @@ Numbers come from `docs/DEVELOPMENT_LOG.md` and the runs of 2026-11-15 (`data/ru
 - 24 MiFish libraries, primer detection 87–100%; 3 libraries under 200 reads dropped. 87 of 104 ASVs match the reference at ≥ 97% identity (66 at ≥ 99%), 4 below 90%.
 - Classification at tau 0.75: **68 species, 11 genus, 8 family, 17 unresolved**; the 36 uncertain ASVs form 4 clusters (30 ASVs) + 6 noise. Per sample (min / median / max ASVs): assigned 13 / 25 / 38, low-confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share of reads in assigned ASVs 0.93.
 - Diversity medians over samples: **hard** richness 24.0, Shannon 1.387, Simpson 0.544; **soft** richness 33.5, Shannon 1.587, Simpson 0.593. No ground truth exists for real samples.
+- Agreement between methods on the 104 real ASVs (a genus call also counts for the species-level calls above it; "only first/second" = only that method assigns):
+
+| pair | species: both / same | only first / only second / neither | genus: both / same | only first / only second / neither |
+|---|---|---|---|---|
+| CNN vs MMseqs2 | 60 / 60 (100%) | 8 / 5 / 31 | 77 / 77 (100%) | 2 / 8 / 17 |
+| CNN vs BLAST | 61 / 61 (100%) | 7 / 5 / 31 | 78 / 78 (100%) | 1 / 10 / 15 |
+| MMseqs2 vs BLAST | 65 / 65 (100%) | 0 / 1 / 38 | 85 / 85 (100%) | 0 / 3 / 16 |
+
+  Whenever two methods both name a taxon they agree; they differ only in which ASVs each is willing to name. No ground truth exists, so agreement is not accuracy.
 
 ## Limitations
 - One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
