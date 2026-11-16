@@ -13,7 +13,7 @@ import pandas as pd
 from scripts.figures._common import METHOD_COLORS, METHOD_LABELS, read_tsv, save_figure
 
 log = logging.getLogger(__name__)
-RANKS = ["species", "genus", "family"]
+RANKS = ["family", "genus", "species"]
 
 
 def plot_accuracy_by_rank(run_dir: Path, out_path: Path) -> Path:
