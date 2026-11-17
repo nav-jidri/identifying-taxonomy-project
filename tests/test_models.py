@@ -108,12 +108,27 @@ def test_choose_rank_taus_toy():
     probs = np.array([[.45, .45, .05, .05],   # genus G0 0.9 (true G0, F0)
                       [.1, .1, .2, .6]])      # species 0.6 < 0.7, genus G2 0.6 (true G2, F1)
     tg, tf, sw = choose_rank_taus(probs, np.array([0, 2]), np.array([0, 1]), genus_of, family_of, tau=0.7)
-    acc = {r["tau"]: r["accuracy"] for r in sw["tau_genus_sweep"]}
-    assert acc[0.6] == 1.0 and acc[0.65] == 0.5 and acc[0.95] == 0.0
-    assert tg == 0.3 and tf == 0.3  # no cost to calling more at genus; ties go to the lowest threshold
+    row = {r["tau"]: r for r in sw["tau_genus_sweep"]}
+    assert (row[0.6]["correct"], row[0.6]["wrong"], row[0.6]["score"]) == (2, 0, 1.0)
+    assert (row[0.65]["correct"], row[0.65]["wrong"], row[0.65]["score"]) == (1, 0, 0.5)
+    assert (row[0.95]["correct"], row[0.95]["wrong"], row[0.95]["score"]) == (0, 0, 0.0)
+    assert tg == 0.3 and tf == 0.3  # every call is right: ties go to the lowest threshold
     # with a lower species tau the second sequence becomes a species call: its genus is right at any tau_genus
     _, _, sw2 = choose_rank_taus(probs, np.array([0, 2]), np.array([0, 1]), genus_of, family_of, tau=0.5)
-    assert {r["tau"]: r["accuracy"] for r in sw2["tau_genus_sweep"]}[0.95] == 0.5
+    assert {r["tau"]: r["correct"] for r in sw2["tau_genus_sweep"]}[0.95] == 1
+
+
+def test_choose_rank_taus_low_thresholds_with_mostly_wrong_calls_are_not_chosen():
+    from src.models.calibrate import choose_rank_taus
+    genus_of, family_of = np.array([0, 1, 2, 3]), np.array([0, 0, 0, 0])  # four genera, one family
+    # one sequence right at genus with p 0.9; three at p 0.34 whose top genus is wrong (true genus is another one)
+    probs = np.array([[.9, .05, .03, .02]] + [[.34, .33, .33, 0.0]] * 3)
+    true_g = np.array([0, 1, 1, 1])
+    tg, _, sw = choose_rank_taus(probs, true_g, np.zeros(4, int), genus_of, family_of, tau=0.99)
+    row = {r["tau"]: r for r in sw["tau_genus_sweep"]}
+    assert (row[0.3]["correct"], row[0.3]["wrong"], row[0.3]["score"]) == (1, 3, -0.5)
+    assert (row[0.35]["correct"], row[0.35]["wrong"], row[0.35]["score"]) == (1, 0, 0.25)
+    assert tg == 0.35  # not 0.30: the low thresholds add only wrong calls
 
 
 def test_train_saves_new_config_and_classify_reads_rank_taus(tmp_path, monkeypatch):
@@ -126,6 +141,7 @@ def test_train_saves_new_config_and_classify_reads_rank_taus(tmp_path, monkeypat
     assert cfg["max_sub_rate"] == 0.02 and cfg["aug_calibration"] is True
     assert 0.3 <= cfg["tau_genus"] <= 0.95 and 0.3 <= cfg["tau_family"] <= 0.95
     assert len(cfg["tau_genus_sweep"]) == len(cfg["tau_family_sweep"]) == len(cfg["tau_sweep"])
+    assert {"correct", "wrong", "score"} <= set(cfg["tau_genus_sweep"][0])
 
     def ranks(**over):
         cfg_path.write_text(json.dumps({**cfg, **over}))

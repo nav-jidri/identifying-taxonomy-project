@@ -71,6 +71,13 @@ def _agg(p: np.ndarray, index_of: np.ndarray, n: int) -> np.ndarray:
     return p.astype(np.float32) @ m
 
 
+def _sweep_row(tau: float, called: np.ndarray, truth: np.ndarray) -> dict:
+    ok = int(((called >= 0) & (called == truth)).sum())
+    wrong = int(((called >= 0) & (called != truth)).sum())
+    return {"tau": float(tau), "coverage": float((called >= 0).mean()), "correct": ok, "wrong": wrong,
+            "accuracy": float((called == truth).mean()), "score": (ok - wrong) / len(called)}
+
+
 def choose_rank_taus(probs: np.ndarray, true_genus: np.ndarray, true_family: np.ndarray, genus_of: np.ndarray,
                      family_of: np.ndarray, tau: float, taus: np.ndarray = TAUS) -> tuple[float, float, dict]:
     """Pick tau_genus then tau_family on pooled tuning sequences (val + held-out tuning half).
@@ -78,10 +85,9 @@ def choose_rank_taus(probs: np.ndarray, true_genus: np.ndarray, true_family: np.
     probs: (n, species) calibrated probabilities; true_genus / true_family: index into the genus / family
     numbering of genus_of / family_of (-1 = not in the reference). Fallback order as in classify: species if
     max p >= tau (its genus and family count), else genus if its probability >= tau_genus, else family if
-    >= tau_family. Objective = accuracy at that rank (right = correct; wrong or no call = wrong), ties to the
-    lowest threshold. tau_genus is chosen first (family accuracy then uses it). Returns both thresholds and a
-    sweep table. Genus accuracy never decreases when tau_genus falls (a wrong call costs nothing relative to no
-    call), so it usually picks the lowest value; family accuracy has a real trade-off.
+    >= tau_family. Objective at that rank = (correct calls - wrong calls) / n, no call scores 0; ties go to the
+    lowest threshold. tau_genus is chosen first (the family call then uses it). Returns both thresholds and a
+    sweep table per rank (tau, coverage, correct, wrong, accuracy, score).
     """
     n_g, n_f = int(genus_of.max()) + 1, int(family_of.max()) + 1
     sp_i, sp_p = probs.argmax(1), probs.max(1)
@@ -95,21 +101,13 @@ def choose_rank_taus(probs: np.ndarray, true_genus: np.ndarray, true_family: np.
     def genus_call(tg: float) -> np.ndarray:
         return np.where(sp_ok, genus_of[sp_i], np.where(g_p >= tg, g_i, -1))
 
-    gen_sweep = []
-    for tg in taus:
-        c = genus_call(tg)
-        gen_sweep.append({"tau": float(tg), "coverage": float((c >= 0).mean()),
-                          "accuracy": float((c == true_genus).mean())})
-    best_g = max(gen_sweep, key=lambda r: (round(r["accuracy"], 12), -r["tau"]))["tau"]
-
-    fam_sweep = []
+    best = lambda sweep: max(sweep, key=lambda r: (round(r["score"], 12), -r["tau"]))["tau"]  # noqa: E731
+    gen_sweep = [_sweep_row(tg, genus_call(tg), true_genus) for tg in taus]
+    best_g = best(gen_sweep)
     gc = genus_call(best_g)
-    for tf in taus:
-        c = np.where(gc >= 0, fam_of_genus[np.maximum(gc, 0)], np.where(f_p >= tf, f_i, -1))
-        fam_sweep.append({"tau": float(tf), "coverage": float((c >= 0).mean()),
-                          "accuracy": float((c == true_family).mean())})
-    best_f = max(fam_sweep, key=lambda r: (round(r["accuracy"], 12), -r["tau"]))["tau"]
-    return best_g, best_f, {"tau_genus_sweep": gen_sweep, "tau_family_sweep": fam_sweep}
+    fam_sweep = [_sweep_row(tf, np.where(gc >= 0, fam_of_genus[np.maximum(gc, 0)], np.where(f_p >= tf, f_i, -1)),
+                            true_family) for tf in taus]
+    return best_g, best(fam_sweep), {"tau_genus_sweep": gen_sweep, "tau_family_sweep": fam_sweep}
 
 
 def tune_rank_taus(val_logits: torch.Tensor, val_species: list[str], held_logits: torch.Tensor | None,
