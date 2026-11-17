@@ -8,7 +8,9 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from src.models.calibrate import choose_tau
+import pandas as pd
+
+from src.models.calibrate import choose_tau, tune_rank_taus
 from src.models.cnn import CNN
 from src.models.train import _encode, get_logits, load_reference
 from src.utils.device import get_device
@@ -17,7 +19,8 @@ log = logging.getLogger(__name__)
 
 
 def retune_tau(reference_dir: Path) -> float:
-    """Reload model + val + the tuning half of held-out species (config.json), choose tau, rewrite config."""
+    """Reload model + val + the tuning half of held-out species (config.json), choose tau, tau_genus and
+    tau_family, rewrite config. Returns the species tau."""
     model_dir = Path(reference_dir) / "model"
     cfg = json.loads((model_dir / "config.json").read_text())
     labels = json.loads((model_dir / "labels.json").read_text())
@@ -40,9 +43,12 @@ def retune_tau(reference_dir: Path) -> float:
     val_conf, val_pred = conf_pred(va["seq"].tolist())
     held_conf, _ = conf_pred(held["seq"].tolist())
     tau, sweep = choose_tau(val_conf, val_pred == va["species"].map(cls).to_numpy(), held_conf)
-    cfg.update(tau=tau, tau_sweep=sweep)
+    tg, tf, sweeps = tune_rank_taus(get_logits(model, _encode(va["seq"].tolist()), device), va["species"].tolist(),
+                                    get_logits(model, _encode(held["seq"].tolist()), device) if len(held) else None,
+                                    held["species"].tolist(), temp, species, df, tau)
+    cfg.update(tau=tau, tau_sweep=sweep, tau_genus=tg, tau_family=tf, **sweeps)
     (model_dir / "config.json").write_text(json.dumps(cfg, indent=1))
-    log.info("tau = %.2f (val %d, held-out tuning sequences %d)", tau, len(va), len(held))
+    log.info("tau = %.2f, tau_genus = %.2f, tau_family = %.2f (val %d, held-out tuning sequences %d)", tau, tg, tf, len(va), len(held))
     return tau
 
 

@@ -218,3 +218,15 @@
   status (min / median / max): assigned 13 / 25 / 38, low_confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share
   of reads in assigned ASVs 0.93. Diversity medians over samples: hard richness 24.0, Shannon 1.387, Simpson 0.544;
   soft richness 33.5, Shannon 1.587, Simpson 0.593.
+
+## 2026-11-17 — CNN robustness code (branch feat/cnn-robustness, not merged, no retraining yet)
+- Files: src/models/{augment,train,calibrate,classify,retune_tau}.py, tests/test_models.py. Dev B directories untouched.
+- Max substitution rate is now a parameter (default 0.03, was 0.01; `train(max_sub_rate=)`, saved in config.json). Indels unchanged.
+- tau_genus and tau_family: sweep 0.30..0.95 on val + the held-out tuning half, accuracy at that rank (wrong or no
+  call = wrong), tau_genus first, ties to the lowest value; saved with their sweeps in config.json. `classify` reads
+  them from config.json and falls back to tau (old models behave as before). `retune_tau` now tunes all three.
+- Genus accuracy cannot fall as tau_genus falls (a wrong call costs nothing relative to no call), so tau_genus will
+  usually be the lowest grid value; family accuracy is affected by the chosen tau_genus.
+- `train(aug_calibration=True)`: temperature fitted on 5 augmented copies of each val sequence (default off); tau,
+  tau_genus, tau_family still chosen on clean val + held-out tuning sequences.
+- Tests: full suite 146 passed (5 new). Validation mock for model decisions: data/mock_val (seed 1, 525 ASVs, 10 samples, not committed).

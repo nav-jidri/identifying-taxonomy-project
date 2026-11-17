@@ -20,31 +20,38 @@ MIN_PROB = 1e-4
 
 
 def assign_rank(p: np.ndarray, species: list[str], genus_of: np.ndarray, genera: list[str],
-                family_of: np.ndarray, families: list[str], tau: float) -> tuple[str, str, float, str]:
-    """(predicted_taxon, rank, confidence, status). Species if p>=tau, else sum to genus, then family.
+                family_of: np.ndarray, families: list[str], tau: float, tau_genus: float | None = None,
+                tau_family: float | None = None) -> tuple[str, str, float, str]:
+    """(predicted_taxon, rank, confidence, status). Species if p>=tau, else sum to genus (>= tau_genus), then
+    family (>= tau_family). tau_genus / tau_family default to tau.
 
     For `unresolved` the confidence is the best family probability (the last rank tried).
     """
+    tau_genus = tau if tau_genus is None else tau_genus
+    tau_family = tau if tau_family is None else tau_family
     i = int(p.argmax())
     if p[i] >= tau:
         return species[i], "species", float(p[i]), "assigned"
     g = np.bincount(genus_of, weights=p, minlength=len(genera))
-    if g.max() >= tau:
+    if g.max() >= tau_genus:
         return genera[int(g.argmax())], "genus", float(min(g.max(), 1.0)), "low_confidence"
     f = np.bincount(family_of, weights=p, minlength=len(families))
-    if f.max() >= tau:
+    if f.max() >= tau_family:
         return families[int(f.argmax())], "family", float(min(f.max(), 1.0)), "low_confidence"
     return "", "unresolved", float(f.max()), "unresolved"
 
 
 def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0.7) -> Path:
-    """Writes out_dir/predictions.tsv and out_dir/probabilities.parquet. Returns the predictions path."""
+    """Writes out_dir/predictions.tsv and out_dir/probabilities.parquet. Returns the predictions path.
+
+    tau is the species threshold; tau_genus / tau_family are read from model/config.json (default: tau)."""
     reference_dir, out_dir = Path(reference_dir), Path(out_dir)
     model_dir = reference_dir / "model"
     labels = json.loads((model_dir / "labels.json").read_text())
     species = [labels[str(i)] for i in range(len(labels))]
     cfg = json.loads((model_dir / "config.json").read_text())
     temp = json.loads((model_dir / "temperature.json").read_text())["T"]
+    tau_genus, tau_family = cfg.get("tau_genus", tau), cfg.get("tau_family", tau)  # old models: tau for all ranks
 
     tax = pd.read_csv(reference_dir / "reference_taxonomy.tsv", sep="\t", dtype=str).drop_duplicates("species")
     tax = tax.set_index("species").loc[species]
@@ -63,7 +70,8 @@ def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0
         for start in range(0, len(records), 512):
             probs = torch.softmax(model(to_onehot(idx[start:start + 512].to(device))) / temp, dim=1).cpu().numpy()
             for rec, p in zip(records[start:start + 512], probs):
-                taxon, rank, conf, status = assign_rank(p, species, genus_of, list(genera), family_of, list(families), tau)
+                taxon, rank, conf, status = assign_rank(p, species, genus_of, list(genera), family_of, list(families), tau,
+                                                           tau_genus, tau_family)
                 rows.append((rec.id, "cnn", taxon, rank, conf, status, ""))
                 for j in np.nonzero(p >= MIN_PROB)[0]:
                     prob_rows.append((rec.id, species[j], float(p[j])))

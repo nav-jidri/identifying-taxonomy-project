@@ -80,3 +80,72 @@ def test_train_and_classify_on_fixture(tmp_path, monkeypatch):
     assert p["confidence"].between(0, 1).all() and (p["cluster_id"] == "").all()
     probs = pd.read_parquet(tmp_path / "out" / "probabilities.parquet")
     assert list(probs.columns) == ["asv_id", "taxon", "prob"] and (probs["prob"] >= 1e-4).all()
+
+
+def test_augment_max_sub_rate_is_a_parameter():
+    from src.models.augment import MAX_SUB_RATE
+    assert MAX_SUB_RATE == 0.03
+    seq = "A" * 180  # any non-A is a substitution or an inserted base (an indel adds at most 2)
+    off = [sum(c != "A" for c in augment(seq, np.random.default_rng(s), max_sub_rate=0.0)) for s in range(200)]
+    on = [sum(c != "A" for c in augment(seq, np.random.default_rng(s))) for s in range(200)]
+    assert max(off) <= 2 and np.mean(on) > 2  # default 0.03: mean about 0.015 * 175 * 0.75 ~ 2 plus indels
+
+
+def test_assign_rank_rank_specific_thresholds():
+    sp, genus_of, family_of = ["a", "b", "c", "d"], np.array([0, 0, 1, 2]), np.array([0, 0, 0, 1])
+    g, f = ["G0", "G1", "G2"], ["F0", "F1"]
+    p = np.array([0.45, 0.45, 0.05, 0.05])  # genus G0 0.9, family F0 0.95
+    call = lambda **kw: assign_rank(p, sp, genus_of, g, family_of, f, 0.7, **kw)[:2]  # noqa: E731
+    assert call() == ("G0", "genus")  # defaults: tau for every rank
+    assert call(tau_genus=0.95) == ("F0", "family")
+    assert call(tau_genus=0.95, tau_family=0.99) == ("", "unresolved")
+    assert call(tau_genus=0.3) == ("G0", "genus")
+
+
+def test_choose_rank_taus_toy():
+    from src.models.calibrate import choose_rank_taus
+    genus_of, family_of = np.array([0, 0, 1, 2]), np.array([0, 0, 0, 1])
+    probs = np.array([[.45, .45, .05, .05],   # genus G0 0.9 (true G0, F0)
+                      [.1, .1, .2, .6]])      # species 0.6 < 0.7, genus G2 0.6 (true G2, F1)
+    tg, tf, sw = choose_rank_taus(probs, np.array([0, 2]), np.array([0, 1]), genus_of, family_of, tau=0.7)
+    acc = {r["tau"]: r["accuracy"] for r in sw["tau_genus_sweep"]}
+    assert acc[0.6] == 1.0 and acc[0.65] == 0.5 and acc[0.95] == 0.0
+    assert tg == 0.3 and tf == 0.3  # no cost to calling more at genus; ties go to the lowest threshold
+    # with a lower species tau the second sequence becomes a species call: its genus is right at any tau_genus
+    _, _, sw2 = choose_rank_taus(probs, np.array([0, 2]), np.array([0, 1]), genus_of, family_of, tau=0.5)
+    assert {r["tau"]: r["accuracy"] for r in sw2["tau_genus_sweep"]}[0.95] == 0.5
+
+
+def test_train_saves_new_config_and_classify_reads_rank_taus(tmp_path, monkeypatch):
+    monkeypatch.setattr(train_mod, "get_device", lambda: "cpu")
+    monkeypatch.setattr("src.models.classify.get_device", lambda: "cpu")
+    ref = tmp_path / "reference"
+    shutil.copytree(FIX / "reference", ref)
+    cfg_path = train_mod.train(ref, seed=0, epochs=1, max_sub_rate=0.02, aug_calibration=True) / "config.json"
+    cfg = json.loads(cfg_path.read_text())
+    assert cfg["max_sub_rate"] == 0.02 and cfg["aug_calibration"] is True
+    assert 0.3 <= cfg["tau_genus"] <= 0.95 and 0.3 <= cfg["tau_family"] <= 0.95
+    assert len(cfg["tau_genus_sweep"]) == len(cfg["tau_family_sweep"]) == len(cfg["tau_sweep"])
+
+    def ranks(**over):
+        cfg_path.write_text(json.dumps({**cfg, **over}))
+        out = classify(FIX / "mock" / "asv.fasta", ref, tmp_path / "o", tau=0.95)
+        return set(pd.read_csv(out, sep="\t", keep_default_na=False)["rank"])
+    assert not ({"genus", "family"} & ranks(tau_genus=0.999, tau_family=0.999))  # nothing reaches 0.999
+    old = {k: v for k, v in cfg.items() if k not in ("tau_genus", "tau_family")}
+    cfg_path.write_text(json.dumps(old))  # old model: tau for all ranks, must not crash
+    assert classify(FIX / "mock" / "asv.fasta", ref, tmp_path / "o2", tau=0.95).exists()
+
+
+def test_retune_tau_writes_all_three(tmp_path, monkeypatch):
+    from src.models import retune_tau as rt
+    monkeypatch.setattr(train_mod, "get_device", lambda: "cpu")
+    monkeypatch.setattr(rt, "get_device", lambda: "cpu")
+    ref = tmp_path / "reference"
+    shutil.copytree(FIX / "reference", ref)
+    cfg_path = train_mod.train(ref, seed=0, epochs=1) / "config.json"
+    cfg = json.loads(cfg_path.read_text())
+    cfg_path.write_text(json.dumps({k: v for k, v in cfg.items() if k not in ("tau_genus", "tau_family")}))
+    tau = rt.retune_tau(ref)
+    new = json.loads(cfg_path.read_text())
+    assert new["tau"] == tau == cfg["tau"] and new["tau_genus"] == cfg["tau_genus"] and new["tau_family"] == cfg["tau_family"]
