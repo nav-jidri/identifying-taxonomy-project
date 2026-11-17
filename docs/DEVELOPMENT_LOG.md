@@ -218,3 +218,10 @@
   status (min / median / max): assigned 13 / 25 / 38, low_confidence 2 / 5 / 9, unresolved 3 / 6 / 10; median share
   of reads in assigned ASVs 0.93. Diversity medians over samples: hard richness 24.0, Shannon 1.387, Simpson 0.544;
   soft richness 33.5, Shannon 1.587, Simpson 0.593.
+
+## 2026-11-17 — T40-run reference-completeness experiment (branch chore/t40-run)
+- Command: completeness --reference-dir data/reference --mock-dir data/mock --reps 3 --fractions 0 0.2 0.4 0.6 --epochs 30, 12 runs, about 2-3 min each on MPS; each run trains its own CNN (tau from its own config), rebuilds MMseqs2/BLAST databases. Output data/runs/completeness/results.tsv (372 rows). Backup of the full model: data/reference/model_backup_tau075.
+- Species / genus accuracy on all mock ASVs (mean over 3 reps; sd <= 0.04): CNN species 0.401 / 0.381 / 0.300 / 0.194 and genus 0.595 / 0.558 / 0.457 / 0.322 at 0 / 20 / 40 / 60% removed; MMseqs2 species 0.331 / 0.272 / 0.212 / 0.136, genus 0.789 / 0.682 / 0.557 / 0.432; BLAST 0.339 / 0.279 / 0.217 / 0.139, genus 0.796 / 0.687 / 0.561 / 0.430.
+- Richness / Shannon absolute error vs truth: hard CNN 14.7 / 0.68 -> 21.3 / 1.16; hard MMseqs2 16.4 / 0.81 -> 24.2 / 1.62; soft CNN richness 14.0 -> 16.0, soft Shannon 0.25 -> 0.26 (flat).
+- Figures: data/runs/figures/ (five PNGs; mock_run for accuracy, diversity, UMAP; data/reference model for reliability).
+- Note: CNN species accuracy at 0% is 0.401 (mean of 3 seeds) vs 0.370 for the single model used in mock_run.
