@@ -14,14 +14,15 @@ from Bio import SeqIO
 from torch.nn import functional as F
 from torch.utils.data import DataLoader, TensorDataset, WeightedRandomSampler
 
-from src.models.augment import augment
-from src.models.calibrate import calibrate
+from src.models.augment import MAX_SUB_RATE, augment
+from src.models.calibrate import calibrate, tune_rank_taus
 from src.models.cnn import CNN
 from src.models.encoding import PAD, to_index
 from src.utils.device import get_device, set_seed
 
 log = logging.getLogger(__name__)
 LENGTH, COPIES, BATCH, PATIENCE = 220, 20, 256, 5
+AUG_CALIBRATION_COPIES = 5
 
 
 def load_reference(reference_dir: Path) -> pd.DataFrame:
@@ -61,8 +62,13 @@ def get_logits(model: CNN, idx: torch.Tensor, device: str) -> torch.Tensor:
     return torch.cat([model(to_onehot(idx[i:i + 512].to(device))).cpu() for i in range(0, len(idx), 512)])
 
 
-def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
-    """Trains on split==train, calibrates on split==val (T13), writes reference_dir/model/. Returns that dir."""
+def train(reference_dir: Path, seed: int = 0, epochs: int = 30, max_sub_rate: float = MAX_SUB_RATE,
+          aug_calibration: bool = False) -> Path:
+    """Trains on split==train, calibrates on split==val (T13), writes reference_dir/model/. Returns that dir.
+
+    max_sub_rate: upper bound of the training substitution rate (saved in config.json). aug_calibration: fit the
+    temperature on AUG_CALIBRATION_COPIES augmented copies of each val sequence instead of the clean ones (tau,
+    tau_genus and tau_family are still chosen on clean val + held-out tuning sequences)."""
     reference_dir = Path(reference_dir)
     set_seed(seed)
     rng = np.random.default_rng(seed)
@@ -88,7 +94,7 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
     best, best_state, bad, epochs_run, t0 = np.inf, None, 0, 0, time.time()
     for epoch in range(epochs):
         # fresh augmentation every epoch: COPIES augmented reads per training sequence
-        reads = [augment(s, rng) for s in tr["seq"] for _ in range(COPIES)]
+        reads = [augment(s, rng, max_sub_rate) for s in tr["seq"] for _ in range(COPIES)]
         ds = TensorDataset(_encode(reads), torch.from_numpy(np.repeat(y_tr, COPIES)))
         w = torch.from_numpy(np.repeat(weight, COPIES))
         gen = torch.Generator().manual_seed(seed * 1000 + epoch)
@@ -125,17 +131,27 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
 
     # T13: temperature on val; tau on val + a seeded half of the held-out species (the other half stays
     # untouched for evaluation of the novelty experiments)
-    temperature, tau, tau_species, cal = {"T": 1.0}, 0.7, [], {}
+    temperature, tau, tau_species, cal, rank_taus = {"T": 1.0}, 0.7, [], {}, {}
     if len(va):
         held = df[df["split"] == "heldout"]
         held_species = sorted(held["species"].unique())
         tau_species = sorted(np.random.default_rng(seed + 1).choice(
             held_species, size=len(held_species) // 2, replace=False).tolist()) if held_species else []
         held_idx = _encode(held.loc[held["species"].isin(tau_species), "seq"].tolist()) if tau_species else None
-        cal = calibrate(get_logits(model, val_idx, device), val_y,
-                        get_logits(model, held_idx, device) if held_idx is not None else None,
-                        get_logits(model, test_idx, device) if len(te) else None, test_y if len(te) else None)
+        fit_logits = fit_y = None
+        if aug_calibration:
+            aug = [augment(s, rng, max_sub_rate) for s in va["seq"] for _ in range(AUG_CALIBRATION_COPIES)]
+            fit_logits, fit_y = get_logits(model, _encode(aug), device), val_y.repeat_interleave(AUG_CALIBRATION_COPIES)
+        val_logits = get_logits(model, val_idx, device)
+        held_logits = get_logits(model, held_idx, device) if held_idx is not None else None
+        cal = calibrate(val_logits, val_y, held_logits,
+                        get_logits(model, test_idx, device) if len(te) else None, test_y if len(te) else None,
+                        fit_logits, fit_y)
         tau = cal["tau"]
+        tg, tf, sweeps = tune_rank_taus(val_logits, va["species"].tolist(), held_logits,
+                                        held.loc[held["species"].isin(tau_species), "species"].tolist(),
+                                        cal["T"], species, df, tau)
+        rank_taus = {"tau_genus": tg, "tau_family": tf, **sweeps}
         temperature = {k: v for k, v in cal.items() if k not in ("tau", "tau_sweep")}
         log.info("calibration: T=%.3f | val ECE %.4f -> %.4f | NLL %.4f -> %.4f | test ECE %.4f -> %.4f | tau %.2f",
                  cal["T"], cal["ece_before"], cal["ece_after"], cal["nll_before"], cal["nll_after"],
@@ -150,7 +166,8 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
         "length": LENGTH, "arch": "cnn-64-128-256", "seed": seed, "epochs": epochs, "epochs_run": epochs_run,
         "n_classes": len(species), "train_time_s": round(train_time, 1), "device": device,
         "test_species_accuracy": test_acc, "best_val_loss": None if best is np.inf else best,
-        "tau": tau, "tau_sweep": cal.get("tau_sweep", []), "tau_heldout_species": tau_species}, indent=1))
+        "tau": tau, "tau_sweep": cal.get("tau_sweep", []), "tau_heldout_species": tau_species,
+        "max_sub_rate": max_sub_rate, "aug_calibration": aug_calibration, **rank_taus}, indent=1))
     return out
 
 
@@ -159,9 +176,11 @@ def main() -> None:
     p.add_argument("--reference-dir", type=Path, required=True)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--epochs", type=int, default=30)
+    p.add_argument("--max-sub-rate", type=float, default=MAX_SUB_RATE)
+    p.add_argument("--aug-calibration", action="store_true")
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
-    train(a.reference_dir, a.seed, a.epochs)
+    train(a.reference_dir, a.seed, a.epochs, a.max_sub_rate, a.aug_calibration)
 
 
 if __name__ == "__main__":
