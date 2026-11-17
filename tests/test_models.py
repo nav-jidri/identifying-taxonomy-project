@@ -112,7 +112,7 @@ def test_choose_rank_taus_toy():
     assert (row[0.6]["correct"], row[0.6]["wrong"], row[0.6]["score"]) == (2, 0, 1.0)
     assert (row[0.65]["correct"], row[0.65]["wrong"], row[0.65]["score"]) == (1, 0, 0.5)
     assert (row[0.95]["correct"], row[0.95]["wrong"], row[0.95]["score"]) == (0, 0, 0.0)
-    assert tg == 0.3 and tf == 0.3  # every call is right: ties go to the lowest threshold
+    assert tg == 0.1 and tf == 0.1  # every call is right: ties go to the lowest threshold
     # with a lower species tau the second sequence becomes a species call: its genus is right at any tau_genus
     _, _, sw2 = choose_rank_taus(probs, np.array([0, 2]), np.array([0, 1]), genus_of, family_of, tau=0.5)
     assert {r["tau"]: r["correct"] for r in sw2["tau_genus_sweep"]}[0.95] == 1
@@ -128,7 +128,7 @@ def test_choose_rank_taus_low_thresholds_with_mostly_wrong_calls_are_not_chosen(
     row = {r["tau"]: r for r in sw["tau_genus_sweep"]}
     assert (row[0.3]["correct"], row[0.3]["wrong"], row[0.3]["score"]) == (1, 3, -0.5)
     assert (row[0.35]["correct"], row[0.35]["wrong"], row[0.35]["score"]) == (1, 0, 0.25)
-    assert tg == 0.35  # not 0.30: the low thresholds add only wrong calls
+    assert tg == 0.35  # not 0.10: the low thresholds add only wrong calls
 
 
 def test_train_saves_new_config_and_classify_reads_rank_taus(tmp_path, monkeypatch):
@@ -139,8 +139,8 @@ def test_train_saves_new_config_and_classify_reads_rank_taus(tmp_path, monkeypat
     cfg_path = train_mod.train(ref, seed=0, epochs=1, max_sub_rate=0.02, aug_calibration=True) / "config.json"
     cfg = json.loads(cfg_path.read_text())
     assert cfg["max_sub_rate"] == 0.02 and cfg["aug_calibration"] is True
-    assert 0.3 <= cfg["tau_genus"] <= 0.95 and 0.3 <= cfg["tau_family"] <= 0.95
-    assert len(cfg["tau_genus_sweep"]) == len(cfg["tau_family_sweep"]) == len(cfg["tau_sweep"])
+    assert 0.1 <= cfg["tau_genus"] <= 0.95 and 0.1 <= cfg["tau_family"] <= 0.95
+    assert len(cfg["tau_genus_sweep"]) == len(cfg["tau_family_sweep"]) == 18 and cfg["tau_genus_sweep"][0]["tau"] == 0.1
     assert {"correct", "wrong", "score"} <= set(cfg["tau_genus_sweep"][0])
 
     def ranks(**over):

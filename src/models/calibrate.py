@@ -5,7 +5,8 @@ import pandas as pd
 import torch
 from torch.nn import functional as F
 
-TAUS = np.round(np.arange(0.30, 0.951, 0.05), 2)
+TAUS = np.round(np.arange(0.30, 0.951, 0.05), 2)  # species tau sweep
+RANK_TAUS = np.round(np.arange(0.10, 0.951, 0.05), 2)  # tau_genus / tau_family sweep
 
 
 def fit_temperature(logits: torch.Tensor, labels: torch.Tensor) -> float:
@@ -79,8 +80,8 @@ def _sweep_row(tau: float, called: np.ndarray, truth: np.ndarray) -> dict:
 
 
 def choose_rank_taus(probs: np.ndarray, true_genus: np.ndarray, true_family: np.ndarray, genus_of: np.ndarray,
-                     family_of: np.ndarray, tau: float, taus: np.ndarray = TAUS) -> tuple[float, float, dict]:
-    """Pick tau_genus then tau_family on pooled tuning sequences (val + held-out tuning half).
+                     family_of: np.ndarray, tau: float, taus: np.ndarray = RANK_TAUS) -> tuple[float, float, dict]:
+    """Pick tau_genus then tau_family (sweep 0.10..0.95) on pooled tuning sequences (val + held-out tuning half).
 
     probs: (n, species) calibrated probabilities; true_genus / true_family: index into the genus / family
     numbering of genus_of / family_of (-1 = not in the reference). Fallback order as in classify: species if

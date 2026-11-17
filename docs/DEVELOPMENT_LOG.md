@@ -225,6 +225,7 @@
 - tau_genus and tau_family: sweep 0.30..0.95 on val + the held-out tuning half, accuracy at that rank (wrong or no
   call = wrong), tau_genus first, ties to the lowest value; saved with their sweeps in config.json. `classify` reads
   them from config.json and falls back to tau (old models behave as before). `retune_tau` now tunes all three.
+- tau_genus / tau_family sweep spans 0.10..0.95 (the v2 variant landed on the old 0.30 floor); species tau sweep unchanged (0.30..0.95).
 - Sweep score at genus/family rank: (correct calls - wrong calls) / n, no call = 0, ties to the lowest tau (a first
   version scored plain accuracy, which always picked 0.30). Sweep tables carry tau, coverage, correct, wrong, accuracy, score.
 - `train(aug_calibration=True)`: temperature fitted on 5 augmented copies of each val sequence (default off); tau,
