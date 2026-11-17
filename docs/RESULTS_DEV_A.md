@@ -66,6 +66,10 @@ CNN is slightly better at species level; alignment is better at genus/family and
 | MMseqs2 vs BLAST | 65 / 65 (100%) | 0 / 1 / 38 | 85 / 85 (100%) | 0 / 3 / 16 |
 
   Whenever two methods both name a taxon they agree; they differ only in which ASVs each is willing to name. No ground truth exists, so agreement is not accuracy.
+- Disagreements (CNN vs MMseqs2 at species level, real data; confidence = probability for the CNN, identity/100 for the baselines; read counts summed over samples):
+  - **Only the CNN names a species (8 ASVs, 49 to 11,308 reads):** MMseqs2 stops at genus for 7 of them (identity 0.963 to 1.000) and at family for 1 (*Myrophis punctatus*, Ophichthidae at 0.947). BLAST stops at genus for 7 and names a species for 1. The CNN species and confidence: *Gobiosoma bosc* 0.858 (11,308 reads), *Opisthonema oglinum* 0.983, *Harengula jaguana* 0.848, *Myrophis punctatus* 0.848, *Bathygobius lacertus* 0.776, *Gobionellus oceanicus* 0.836, *Syngnathus fuscus* 0.889, *Anchoa mitchilli* 0.849. BLAST agrees with the CNN only on *Anchoa mitchilli* (identity 0.982).
+  - **Only MMseqs2 names a species (5 ASVs, 21 to 1,869 reads):** BLAST gives the same species in all 5 at the same identity (0.982 to 0.994). The CNN gives only family for 2 (*Ariopsis felis*, Ariidae at 0.958 and 0.959) and genus for 3 (*Gobiosoma robustum*, *Fundulus majalis*, *Mugil trichodon*; genus confidence 0.853 to 0.950).
+  - Per-ASV table: see `data/runs/real_run/predictions.tsv`. No ground truth exists for these ASVs, so none of the above says which method is right.
 
 ## Limitations
 - One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
