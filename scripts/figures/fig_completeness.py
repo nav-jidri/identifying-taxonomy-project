@@ -25,41 +25,34 @@ def plot_completeness(results_path: Path, out_path: Path) -> Path:
         if col in df.columns:
             df[col] = pd.to_numeric(df[col], errors="coerce")
 
-    # Panel 1: Accuracy (rank == 'species', subset == 'known')
-    acc_sub = df[(df["rank"] == "species") & (df["subset"] == "known")].copy()
+    # Panel 1: accuracy on the constant evaluation set (subset 'all'), species and genus
+    acc_sub = df[(df["rank"].isin(["species", "genus"])) & (df["subset"] == "all")].copy()
 
     # Panel 2: Shannon Error (diversity rows where mode in {'hard', 'soft'})
     div_sub = df[df["mode"].isin(["hard", "soft"])].copy()
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5))
 
-    # --- Plot Panel 1: Accuracy vs R ---
+    # --- Plot Panel 1: accuracy vs R (solid = species, dashed = genus) ---
     methods = sorted(acc_sub["method"].unique(), key=lambda m: (m != "cnn", m != "mmseqs2", m))
     for m in methods:
-        m_df = acc_sub[acc_sub["method"] == m]
-        # Group by R, compute mean and sd over reps
-        grouped = m_df.groupby("R")["accuracy"].agg(["mean", "std", "count"]).reset_index()
-        grouped["std"] = grouped["std"].fillna(0.0)
-
-        color = METHOD_COLORS.get(m, None)
-        label = METHOD_LABELS.get(m, m)
-        ax1.errorbar(
-            grouped["R"],
-            grouped["mean"],
-            yerr=grouped["std"],
-            label=label,
-            color=color,
-            marker="o",
-            capsize=4,
-            linewidth=1.8,
-            markersize=6,
-        )
+        for rank, ls, marker in (("species", "-", "o"), ("genus", "--", "s")):
+            m_df = acc_sub[(acc_sub["method"] == m) & (acc_sub["rank"] == rank)]
+            if m_df.empty:
+                continue
+            grouped = m_df.groupby("R")["accuracy"].agg(["mean", "std"]).reset_index()
+            grouped["std"] = grouped["std"].fillna(0.0)
+            ax1.errorbar(
+                grouped["R"], grouped["mean"], yerr=grouped["std"],
+                label=f"{METHOD_LABELS.get(m, m)} ({rank})", color=METHOD_COLORS.get(m, None),
+                marker=marker, linestyle=ls, capsize=4, linewidth=1.8, markersize=6,
+            )
 
     ax1.set_xlabel("Reference Completeness $R$")
-    ax1.set_ylabel("Species-Level Accuracy (Known Taxa)")
-    ax1.set_title("Accuracy vs. Reference Completeness")
+    ax1.set_ylabel("Accuracy (all mock ASVs)")
+    ax1.set_title("Accuracy (solid: species, dashed: genus)")
     ax1.set_ylim(-0.05, 1.05)
-    ax1.legend(loc="lower right", framealpha=0.9)
+    ax1.legend(loc="lower right", framealpha=0.9, fontsize=8)
 
     # --- Plot Panel 2: Shannon Error vs R ---
     # CNN hard, CNN soft, baselines hard
@@ -92,7 +85,7 @@ def plot_completeness(results_path: Path, out_path: Path) -> Path:
 
     ax2.set_xlabel("Reference Completeness $R$")
     ax2.set_ylabel("Shannon Index Absolute Error $|H'_{est} - H'_{true}|$")
-    ax2.set_title("Diversity Estimation Error vs. Reference Completeness")
+    ax2.set_title("Shannon Error vs. Completeness")
     ax2.legend(loc="upper right", framealpha=0.9)
 
     fig.suptitle("Reference-Completeness Experiments Degradation", fontsize=13, y=1.02)

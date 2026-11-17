@@ -9,6 +9,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.lines import Line2D
 
 from scripts.figures._common import read_tsv, save_figure
 
@@ -41,67 +42,26 @@ def plot_novelty_umap(run_dir: Path, out_path: Path) -> Path:
             df["is_novel"] = df["in_reference"].str.lower() == "false"
             has_truth = True
 
-    fig, ax = plt.subplots(figsize=(8, 6))
+    fig, ax = plt.subplots(figsize=(7, 6))
+    if not has_truth:
+        df["is_novel"] = False
+    noise = df["cluster_id"].astype(str) == "-1"
+    for novel, color in ((False, "#8c8c8c"), (True, "#d62728")):
+        cls = df["is_novel"] == novel
+        for is_noise in (False, True):
+            sub = df[cls & (noise == is_noise)]
+            if len(sub):
+                ax.scatter(sub["x"], sub["y"], s=45, marker="o", alpha=0.85, linewidths=1.2,
+                           facecolors="none" if is_noise else color, edgecolors=color)
 
-    clusters = sorted(df["cluster_id"].unique(), key=lambda c: (int(c) if c.lstrip("-").isdigit() else 9999))
-    cmap = plt.get_cmap("tab10")
-
-    color_idx = 0
-    for cid in clusters:
-        sub = df[df["cluster_id"] == cid]
-        if cid in ("-1", -1):
-            label = "Noise (cluster -1)"
-            color = "#aaaaaa"
-        else:
-            label = f"Cluster {cid}"
-            color = cmap(color_idx % 10)
-            color_idx += 1
-
-        if has_truth:
-            known = sub[~sub["is_novel"]]
-            novel = sub[sub["is_novel"]]
-            if len(known) > 0:
-                ax.scatter(
-                    known["x"],
-                    known["y"],
-                    c=[color],
-                    marker="o",
-                    s=45,
-                    alpha=0.7,
-                    edgecolors="none",
-                    label=label if len(novel) == 0 else f"{label} (known)",
-                )
-            if len(novel) > 0:
-                ax.scatter(
-                    novel["x"],
-                    novel["y"],
-                    c=[color],
-                    marker="*",
-                    s=120,
-                    alpha=0.9,
-                    edgecolors="black",
-                    linewidths=0.8,
-                    label=f"{label} (novel)" if len(known) > 0 else f"{label} (novel)",
-                )
-        else:
-            ax.scatter(
-                sub["x"],
-                sub["y"],
-                c=[color],
-                marker="o",
-                s=50,
-                alpha=0.8,
-                edgecolors="none",
-                label=label,
-            )
-
+    handles = [Line2D([], [], marker="o", linestyle="", color="#8c8c8c", label="Known")]
+    if has_truth:
+        handles.append(Line2D([], [], marker="o", linestyle="", color="#d62728", label="Novel"))
+    handles.append(Line2D([], [], marker="o", linestyle="", markerfacecolor="none", markeredgecolor="black", label="Noise (hollow)"))
     ax.set_xlabel("UMAP Dimension 1")
     ax.set_ylabel("UMAP Dimension 2")
-    title = "2-D UMAP of Uncertain ASV Embeddings"
-    if has_truth:
-        title += " (Stars = True Novel Taxa)"
-    ax.set_title(title)
-    ax.legend(bbox_to_anchor=(1.04, 1), loc="upper left", framealpha=0.9)
+    ax.set_title("2-D UMAP of Uncertain ASV Embeddings")
+    ax.legend(handles=handles, loc="best", framealpha=0.9)
 
     return save_figure(fig, out_path)
 
