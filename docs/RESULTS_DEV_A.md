@@ -72,6 +72,29 @@ CNN is slightly better at species level; alignment is better at genus/family and
   - Per-ASV table: see `data/runs/real_run/predictions.tsv`. No ground truth exists for these ASVs, so none of the above says which method is right.
 - Why they disagree: of the 8 ASVs only the CNN names at species level, 6 have best alignment identity below the 98% species cut-off (0.947–0.976), so alignment stops at genus or family; 1 (asv_000054) has 100% identity but ties between congeneric references, so alignment can only assign the genus while the CNN picks one species; and for 1 (asv_000087, *Anchoa mitchilli*) BLAST agrees with the CNN at 0.982 and only MMseqs2 stops at genus. The 5 ASVs only MMseqs2 names have identity 0.982–0.994, just above the cut-off, where the CNN is the more cautious method.
 
+## Completeness experiment (v1)
+12 runs: 0, 20, 40, 60% of reference species removed from train/val (3 reps each, seeds 0-2). Each run trains its own CNN, rebuilds the MMseqs2/BLAST databases and recomputes `in_reference`. Test set: the 617-ASV multi-ASV mock (`data/mock`). R = share of training species remaining.
+
+Species and genus accuracy on all mock ASVs (mean ± sd over 3 reps):
+
+| removed | R | CNN species | CNN genus | MMseqs2 species | MMseqs2 genus | BLAST species | BLAST genus |
+|---|---|---|---|---|---|---|---|
+| 0% | 1.000 | 0.401 ± 0.032 | 0.595 ± 0.043 | 0.331 ± 0.000 | 0.789 ± 0.000 | 0.339 ± 0.000 | 0.796 ± 0.000 |
+| 20% | 0.800 | 0.381 ± 0.040 | 0.558 ± 0.039 | 0.272 ± 0.021 | 0.682 ± 0.021 | 0.279 ± 0.021 | 0.687 ± 0.023 |
+| 40% | 0.600 | 0.300 ± 0.021 | 0.457 ± 0.030 | 0.212 ± 0.008 | 0.557 ± 0.028 | 0.217 ± 0.009 | 0.561 ± 0.025 |
+| 60% | 0.400 | 0.194 ± 0.011 | 0.322 ± 0.015 | 0.136 ± 0.009 | 0.432 ± 0.033 | 0.139 ± 0.008 | 0.430 ± 0.036 |
+
+Absolute error of diversity vs truth, mean over the 10 mock samples (mean ± sd over 3 reps):
+
+| removed | hard CNN richness | hard CNN Shannon | hard MMseqs2 richness | hard MMseqs2 Shannon | hard BLAST richness | hard BLAST Shannon | soft CNN richness | soft CNN Shannon |
+|---|---|---|---|---|---|---|---|---|
+| 0% | 14.73 ± 0.81 | 0.68 ± 0.05 | 16.40 ± 0.00 | 0.81 ± 0.00 | 16.20 ± 0.00 | 0.77 ± 0.00 | 13.98 ± 0.28 | 0.25 ± 0.01 |
+| 20% | 14.87 ± 1.10 | 0.69 ± 0.09 | 18.63 ± 0.93 | 0.96 ± 0.06 | 18.50 ± 0.87 | 0.92 ± 0.05 | 13.39 ± 0.60 | 0.24 ± 0.01 |
+| 40% | 18.73 ± 0.92 | 0.95 ± 0.10 | 21.27 ± 0.15 | 1.24 ± 0.03 | 21.30 ± 0.20 | 1.22 ± 0.03 | 15.34 ± 0.53 | 0.24 ± 0.01 |
+| 60% | 21.30 ± 0.20 | 1.16 ± 0.03 | 24.20 ± 0.40 | 1.62 ± 0.08 | 24.07 ± 0.45 | 1.58 ± 0.06 | 15.97 ± 0.77 | 0.26 ± 0.01 |
+
+- Soft Shannon error stays flat (~0.25) as species are removed, while hard-mode Shannon error grows for every method. Shannon depends on how reads are grouped, not on whether the groups are named correctly: soft mode assigns every sequence somewhere, even to a relative when its species is missing, so community structure is kept; hard mode drops more uncertain sequences as the reference shrinks. Soft richness overestimates by a roughly constant 13-16 species. The 0% CNN accuracy (0.401) is a mean over 3 training seeds; the single pipeline model scored 0.370.
+
 ## Limitations
 - One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
 - Thresholding alone lets 17.7% of sequences from novel species through as known species (82.3% refused).
