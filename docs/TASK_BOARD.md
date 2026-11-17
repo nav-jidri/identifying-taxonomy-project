@@ -14,7 +14,7 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | done | PR #7 | species test accuracy 0.754 |
 | T13 | Calibration + τ | Sat PM | T12 | done | PR #9 | T = 1.242, tau 0.75 |
 | T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
-| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | blocked | | waits on T23 and T40 only; ~10 trainings, M3 Pro |
+| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | done | no PR (run) | 12 runs (4 fractions x 3 reps), results in data/runs/completeness |
 | T24 | Evaluation metrics | Sat PM | T20 | done | PR #18 | taken over from Dev B, agreed |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
