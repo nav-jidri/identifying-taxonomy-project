@@ -1,4 +1,4 @@
-"""Generate grouped bar chart of classification accuracy by taxonomic rank (subset 'known')."""
+"""Generate grouped bar chart of classification accuracy by taxonomic rank (known and novel ASVs)."""
 
 from __future__ import annotations
 
@@ -13,7 +13,26 @@ import pandas as pd
 from scripts.figures._common import METHOD_COLORS, METHOD_LABELS, read_tsv, save_figure
 
 log = logging.getLogger(__name__)
-RANKS = ["family", "genus", "species"]
+RANKS = ["species", "genus", "family"]
+
+
+def _panel(ax, df: pd.DataFrame, subset: str, title: str) -> None:
+    sub = df[(df["subset"] == subset) & (df["rank"].isin(RANKS))].copy()
+    sub["accuracy"] = pd.to_numeric(sub["accuracy"], errors="coerce")
+    sub["n"] = pd.to_numeric(sub["n"], errors="coerce").fillna(0).astype(int)
+    methods = sorted(sub["method"].unique(), key=lambda m: (m != "cnn", m != "mmseqs2", m))
+    x = np.arange(len(RANKS))
+    bar_width = 0.8 / max(len(methods), 1)
+    for i, m in enumerate(methods):
+        accs = sub[sub["method"] == m].set_index("rank").reindex(RANKS)["accuracy"].to_numpy()
+        ax.bar(x - 0.4 + (i + 0.5) * bar_width, accs, width=bar_width, label=METHOD_LABELS.get(m, m),
+               color=METHOD_COLORS.get(m, None), edgecolor="black", linewidth=0.8)
+    n = int(sub["n"].max()) if len(sub) else 0
+    ax.set_xticks(x)
+    ax.set_xticklabels([r.capitalize() for r in RANKS])
+    ax.set_xlabel("Taxonomic Rank")
+    ax.set_ylim(0, 1.05)
+    ax.set_title(f"{title} (n={n})")
 
 
 def plot_accuracy_by_rank(run_dir: Path, out_path: Path) -> Path:
@@ -25,57 +44,15 @@ def plot_accuracy_by_rank(run_dir: Path, out_path: Path) -> Path:
         )
 
     df = read_tsv(metrics_path)
-    # Filter known subset and standard ranks
-    sub = df[(df["subset"] == "known") & (df["rank"].isin(RANKS))].copy()
-    if sub.empty:
+    if df[(df["subset"] == "known") & (df["rank"].isin(RANKS))].empty:
         raise ValueError(f"No 'known' subset rows found in {metrics_path}")
 
-    sub["accuracy"] = pd.to_numeric(sub["accuracy"], errors="coerce")
-    sub["n"] = pd.to_numeric(sub["n"], errors="coerce").fillna(0).astype(int)
-
-    methods = sorted(sub["method"].unique(), key=lambda m: (m != "cnn", m != "mmseqs2", m))
-
-    fig, ax = plt.subplots(figsize=(7, 5))
-    x = np.arange(len(RANKS))
-    n_methods = len(methods)
-    bar_width = 0.8 / max(n_methods, 1)
-
-    for i, m in enumerate(methods):
-        m_data = sub[sub["method"] == m].set_index("rank").reindex(RANKS)
-        accs = m_data["accuracy"].to_numpy()
-        ns = m_data["n"].to_numpy()
-        offsets = x - 0.4 + (i + 0.5) * bar_width
-        bars = ax.bar(
-            offsets,
-            accs,
-            width=bar_width,
-            label=METHOD_LABELS.get(m, m),
-            color=METHOD_COLORS.get(m, None),
-            edgecolor="black",
-            linewidth=0.8,
-        )
-        # Annotate n above bars
-        for bar, n_val, acc in zip(bars, ns, accs):
-            if not np.isnan(acc):
-                ax.annotate(
-                    f"n={n_val}",
-                    xy=(bar.get_x() + bar.get_width() / 2, bar.get_height()),
-                    xytext=(0, 3),
-                    textcoords="offset points",
-                    ha="center",
-                    va="bottom",
-                    fontsize=8,
-                    rotation=0,
-                )
-
-    ax.set_xticks(x)
-    ax.set_xticklabels([r.capitalize() for r in RANKS])
-    ax.set_xlabel("Taxonomic Rank")
-    ax.set_ylabel("Accuracy")
-    ax.set_ylim(0, 1.15)
-    ax.set_title("Classification Accuracy by Taxonomic Rank (Known Species)")
-    ax.legend(loc="lower right", framealpha=0.9)
-
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 5), sharey=True)
+    _panel(ax1, df, "known", "Known species")
+    _panel(ax2, df, "novel", "Novel species")
+    ax1.set_ylabel("Accuracy")
+    ax1.legend(loc="upper right", framealpha=0.9)
+    fig.suptitle("Classification Accuracy by Taxonomic Rank", fontsize=13)
     return save_figure(fig, out_path)
 
 

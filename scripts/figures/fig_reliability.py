@@ -1,4 +1,4 @@
-"""Generate CNN reliability diagram (15 bins) on validation split before and after temperature scaling."""
+"""Generate CNN reliability diagram (15 bins) on the test split (not used to fit the temperature) before and after temperature scaling."""
 
 from __future__ import annotations
 
@@ -19,36 +19,25 @@ from src.models.train import _encode, get_logits, load_reference
 log = logging.getLogger(__name__)
 
 
-def _get_val_logits_and_labels(reference_dir: Path) -> tuple[torch.Tensor, torch.Tensor]:
-    """Look for saved validation logits/probabilities; if none exist, compute them on CPU."""
+def _get_test_logits_and_labels(reference_dir: Path) -> tuple[torch.Tensor, torch.Tensor]:
+    """Logits of the test split (species that are classes); the temperature was not fitted on it."""
     model_dir = reference_dir / "model"
-    # Check for pre-saved logits
-    for candidate in ["val_logits.pt", "validation_logits.pt"]:
-        p = model_dir / candidate
-        if p.is_file():
-            log.info("Loading pre-saved validation logits from %s", p)
-            saved = torch.load(p, map_location="cpu")
-            return saved["logits"], saved["labels"]
-
-    log.info("No saved validation logits found; computing logits on validation split using CPU...")
     df = load_reference(reference_dir)
     species = sorted(df.loc[df["split"] == "train", "species"].unique())
     cls = {s: i for i, s in enumerate(species)}
 
-    va = df[df["split"] == "val"]
-    va = va[va["species"].isin(cls)]
-    if len(va) == 0:
-        raise ValueError(f"No validation sequences found matching training species in {reference_dir}")
+    te = df[df["split"] == "test"]
+    te = te[te["species"].isin(cls)]
+    if len(te) == 0:
+        raise ValueError(f"No test sequences found matching training species in {reference_dir}")
 
-    val_idx = _encode(va["seq"].tolist())
-    val_y = torch.tensor([cls[s] for s in va["species"]])
+    idx = _encode(te["seq"].tolist())
+    y = torch.tensor([cls[s] for s in te["species"]])
 
     model = CNN(len(species))
     model.load_state_dict(torch.load(model_dir / "model.pt", map_location="cpu"))
     model.eval()
-
-    val_logits = get_logits(model, val_idx, "cpu")
-    return val_logits, val_y
+    return get_logits(model, idx, "cpu"), y
 
 
 def _compute_diagram_bins(conf: np.ndarray, correct: np.ndarray, n_bins: int = 15):
@@ -80,7 +69,7 @@ def plot_reliability(reference_dir: Path, out_path: Path) -> Path:
     temp_info = json.loads(temp_path.read_text())
     t_val = float(temp_info.get("T", 1.0))
 
-    logits, labels = _get_val_logits_and_labels(reference_dir)
+    logits, labels = _get_test_logits_and_labels(reference_dir)
 
     # Before scaling (T = 1.0)
     conf_before, ok_before = _conf_correct(logits, labels, 1.0)
@@ -130,7 +119,7 @@ def plot_reliability(reference_dir: Path, out_path: Path) -> Path:
     ax2.set_title(f"Calibrated (T = {t_val:.3f})")
     ax2.legend(loc="upper left")
 
-    fig.suptitle("Reliability Diagram (Validation Split, 15 bins)", fontsize=13, y=1.02)
+    fig.suptitle("Reliability Diagram (test split, 15 bins)", fontsize=13, y=1.02)
     return save_figure(fig, out_path)
 
 
