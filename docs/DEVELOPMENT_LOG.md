@@ -237,3 +237,10 @@
 - Richness / Shannon absolute error vs truth: hard CNN 14.7 / 0.68 -> 21.3 / 1.16; hard MMseqs2 16.4 / 0.81 -> 24.2 / 1.62; soft CNN richness 14.0 -> 16.0, soft Shannon 0.25 -> 0.26 (flat).
 - Figures: data/runs/figures/ (five PNGs; mock_run for accuracy, diversity, UMAP; data/reference model for reliability).
 - Note: CNN species accuracy at 0% is 0.401 (mean of 3 seeds) vs 0.370 for the single model used in mock_run.
+
+## 2026-11-17 — Model v2 adopted, completeness v2, results (branches feat/cnn-robustness, fix/figures, chore/results-v2)
+- v2 = substitution rate 0.03 + tau_genus/tau_family (sweep 0.10-0.95, correct-minus-wrong score); final model in data/reference_v2 (seed 0): tau 0.75, tau_genus 0.30, tau_family 0.30, T 1.043, clean test accuracy 0.7638. data/reference/model (v1) untouched; v1 outputs kept as *_v1 under data/runs.
+- data/mock (final test, 617 ASVs), CNN v1 -> v2 (all): species 0.370 -> 0.389, genus 0.566 -> 0.828, family 0.770 -> 0.951; novel wrongly named 23.3% -> 28.9% (21 -> 26 of 90); unresolved 138 -> 21; all-known ECE 0.082 -> 0.107.
+- Completeness v2 (3 reps): CNN species 0.418 / 0.392 / 0.301 / 0.212 and genus 0.802 / 0.713 / 0.608 / 0.468 at 0 / 20 / 40 / 60% removed; soft Shannon error 0.23-0.26 (flat).
+- Real data (v2): 68 species / 29 genus / 2 family / 5 unresolved; hard CNN Shannon median 2.315 (v1 1.387; MMseqs2/BLAST 1.376) because asv_000001 (302,631 reads) is now a genus call; soft 1.595. One new species disagreement (asv_000032).
+- Figures: scripts/figures fixed (PR #27) and regenerated in data/runs/figures.
