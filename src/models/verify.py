@@ -23,7 +23,7 @@ from src.baseline.common import parse_hits
 from src.models.classify import assign_rank, cnn_probabilities
 
 log = logging.getLogger(__name__)
-CANDIDATES = (0.97, 0.975, 0.98, 0.985, 0.99)
+CANDIDATES = (0.93, 0.94, 0.95, 0.96, 0.97, 0.975, 0.98, 0.985, 0.99)
 MIN_COVERAGE = 0.9
 DEFAULT_ID_MIN = 0.98
 COLUMNS = ["asv_id", "method", "predicted_taxon", "rank", "confidence", "status", "cluster_id"]
@@ -132,11 +132,12 @@ def main() -> None:
     p.add_argument("--out-dir", type=Path, help="classify: write predictions.tsv here")
     p.add_argument("--tau", type=float, default=0.7)
     p.add_argument("--id-min", type=float, default=None)
+    p.add_argument("--candidates", type=float, nargs="+", default=list(CANDIDATES), help="id_min values to sweep")
     p.add_argument("--tune-truth", type=Path, help="tune id_min on this truth.tsv (validation mock) and save it")
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     if a.tune_truth:
-        best, table = tune_identity(a.asv_fasta, a.tune_truth, a.reference_dir, None if a.tau == 0.7 else a.tau)
+        best, table = tune_identity(a.asv_fasta, a.tune_truth, a.reference_dir, None if a.tau == 0.7 else a.tau, tuple(a.candidates))
         print(table.round(4).to_string(index=False), f"\nverify_identity = {best}")
     if a.out_dir:
         classify(a.asv_fasta, a.reference_dir, a.out_dir, a.tau, a.id_min)

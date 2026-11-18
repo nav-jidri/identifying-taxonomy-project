@@ -65,5 +65,10 @@ def test_end_to_end_on_fixture_and_tuning(tmp_path, monkeypatch):
     assert list(p.columns) == ["asv_id", "method", "predicted_taxon", "rank", "confidence", "status", "cluster_id"]
     assert set(p["method"]) == {"cnn_verified"} and set(p["rank"]) <= {"species", "genus", "family", "unresolved"}
     best, table = tune_identity(FIX / "mock" / "asv.fasta", FIX / "mock" / "truth.tsv", ref, tau=0.3)
-    assert best in (0.97, 0.975, 0.98, 0.985, 0.99) and len(table) == 5
+    assert best in (0.93, 0.94, 0.95, 0.96, 0.97, 0.975, 0.98, 0.985, 0.99) and len(table) == 9
     assert json.loads((ref / "model" / "config.json").read_text())["verify_identity"] == best
+
+
+def test_pipeline_accepts_cnn_verified():
+    from src.pipeline.run import ALLOWED_METHODS
+    assert "cnn_verified" in ALLOWED_METHODS
