@@ -7,25 +7,25 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
-| T00 | Repo setup | Fri night | — | todo | | |
-| T10 | Reference DB + split | Fri night → Sat AM | T00 | todo | | start the NCBI download first |
-| T11a | Pick real dataset | Fri night | — | todo | | verify accessions by hand |
-| T11 | Real eDNA → ASVs | Sat (background) | T11a | todo | | 3 samples first; skip if processed ASV table exists |
-| T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | todo | | review in coordinator chat |
-| T13 | Calibration + τ | Sat PM | T12 | todo | | review in coordinator chat |
-| T30 | Novelty clustering | Sun AM | T13 | todo | | review in coordinator chat |
-| T40-run | Run completeness experiment | Sun PM | T13, T23, T40 | todo | | ~10 trainings, M3 Pro |
+| T00 | Repo setup | Fri night | — | done | PR #1 | |
+| T10 | Reference DB + split | Fri night → Sat AM | T00 | done | PR #5 | 10,160 seqs, 7,466 species; in shared_data/reference |
+| T11a | Pick real dataset | Fri night | — | done | no PR (decision) | Kumar et al. 2022, PRJNA767409, MiF* libraries |
+| T11 | Real eDNA → ASVs | Sat (background) | T11a | done | PR #8 | 21 samples, 104 ASVs in shared_data/real |
+| T12 | Encoding + CNN + train + classify | Sat | T20 fixtures (then T10) | done | PR #7 | species test accuracy 0.754 |
+| T13 | Calibration + τ | Sat PM | T12 | done | PR #9 | T = 1.242, tau 0.75 |
+| T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
+| T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | done | no PR (run) | 12 runs (4 fractions x 3 reps), results in data/runs/completeness |
+| T24 | Evaluation metrics | Sat PM | T20 | done | PR #18 | taken over from Dev B, agreed |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
 
 | ID | Task | When | Depends on | Status | Branch / PR | Notes |
 |---|---|---|---|---|---|---|
-| T20 | Synthetic reference + mock communities | Fri night | T00 | todo | | FIRST: unblocks Dev A |
-| T21 | Diversity metrics | Fri night → Sat AM | — | todo | | |
-| T23 | MMseqs2 + BLAST baselines | Sat | T20 | todo | | rerun on shared_data/reference after T10 |
-| T24 | Evaluation metrics | Sat PM | T20 | todo | | review in coordinator chat |
-| T40 | Completeness harness | Sat night | T21, T23, T24 | todo | | Dev A runs it |
-| T41 | run_pipeline + figures | Sun | all above | todo | | integration test on fixtures |
+| T20 | Synthetic reference + mock communities | Fri night | T00 | done | feat/T20-simulator | FIRST: unblocks Dev A |
+| T21 | Diversity metrics | Fri night → Sat AM | — | done | feat/T21-diversity | |
+| T23 | MMseqs2 + BLAST baselines | Sat | T20 | done | PR #19 | rerun on shared_data/reference after T10 |
+| T40 | Completeness harness | Sat night | T21, T23, T24 | done | PR #20 | Dev A runs it |
+| T41 | run_pipeline + figures | Sun | all above | review | feat/T41-pipeline | integration test on fixtures |
 
 ## Sunday-night freeze checklist
 

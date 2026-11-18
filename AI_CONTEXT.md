@@ -33,8 +33,11 @@ of the current work.
   Default τ = 0.7 (tuned on validation data).
 - **Diversity:** natural-log Shannon H' = −Σ p ln p; Simpson D = 1 − Σ p²; richness = number of taxa.
   Computed at **species** level. Hard mode: only ASVs with status `assigned` and rank `species`.
-  Soft mode: E[n_j] = Σ_i count_i · P(j | x_i) over all ASVs in a sample; taxa with E[n_j] ≥ 1 count
-  toward richness.
+  Soft mode = expected diversity under the model's own uncertainty (CNN only). Richness = expected number of
+  species present = Σ_j [1 − Π_i (1 − P(j | x_i))] over the ASVs i of the sample (assumes independent ASVs;
+  a non-integer). Shannon and Simpson = mean over 200 seeded Monte Carlo draws in which every ASV is assigned
+  wholly to one species sampled from P(j | x_i), diversity computed on read counts. (Shannon of the expected
+  counts E[n_j] = Σ_i count_i · P(j | x_i) overestimates diversity and is not used.)
 - **Calibration:** temperature scaling fitted on the validation split. Report ECE (15 bins).
 - eDNA read counts are only a rough proxy for abundance (PCR bias). Say so wherever abundance is used.
 
@@ -115,7 +118,7 @@ Outputs:
 |---|---|
 | `predictions.tsv` | `asv_id, method, predicted_taxon, rank, confidence, status, cluster_id` |
 | `probabilities.parquet` | `asv_id, taxon, prob` (CNN only, species level, rows with prob ≥ 1e-4) |
-| `diversity.tsv` | `sample_id, method, mode, richness, shannon, simpson` |
+| `diversity.tsv` | `sample_id, method, mode, richness, shannon, simpson` (richness is an integer for `hard`, may be non-integer for `soft`) |
 | `metrics.tsv` | `method, rank, subset, n, accuracy, precision, recall, f1, ece` |
 
 Allowed values:
@@ -125,7 +128,8 @@ Allowed values:
   `low_confidence` = assigned only at genus or family; `unresolved` = nothing ≥ τ (predicted_taxon empty,
   rank `unresolved`).
 - `confidence` ∈ [0, 1] = probability of the reported taxon at the reported rank (baselines: percent
-  identity / 100).
+  identity / 100). Confidence for unresolved rows = best family-level probability (CNN) or best
+  identity/100 (baselines); evaluation ignores it.
 - `cluster_id`: integer from novelty clustering, empty if not clustered, `-1` = HDBSCAN noise.
 - `mode` ∈ `hard, soft` (`soft` only for `cnn`; `truth` uses `hard`).
 - `subset` ∈ `known, novel, all` (`known` = species in reference, `novel` = not in reference).
@@ -143,10 +147,14 @@ def train(reference_dir: Path, seed: int = 0, epochs: int = 30) -> Path:
 
 # src/diversity/metrics.py
 def compute_diversity(asv_table: Path, predictions: Path, out_path: Path,
-                      probabilities: Path | None = None) -> Path
+                      probabilities: Path | None = None, seed: int = 0, n_draws: int = 200) -> Path
+    # seed / n_draws: Monte Carlo for soft-mode Shannon and Simpson only (optional, backward compatible)
 
 # src/evaluation/metrics.py
-def evaluate(predictions: Path, truth: Path, reference_taxonomy: Path, out_path: Path) -> Path
+def evaluate(predictions: Path, truth: Path, reference_taxonomy: Path, out_path: Path,
+             probabilities: Path | None = None) -> Path
+    # probabilities (optional, backward compatible): ECE row over all known ASVs with the top species
+    # probability; default = species-rank calls only
 
 # src/uncertainty/novelty.py
 def cluster_unresolved(asv_fasta: Path, predictions: Path, reference_dir: Path,
