@@ -1,9 +1,10 @@
 {
   "name": "Hybopsis dorsalis",
   "rank": "species",
-  "common_names": [
-    "bigmouth shiner"
-  ],
+  "accepted_name": "Notropis dorsalis",
+  "also_known_as": "Hybopsis dorsalis",
+  "common_name": "Bigmouth shiner",
+  "common_names": [],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
   "class": null,
@@ -15,31 +16,43 @@
   "description": "The bigmouth shiner, is one of the 324 fish species found in Tennessee. It is a common minnow species found in the midwest region, but found as far as the east coast. There has been little information researched about this minnow outside of the general body plan and habitat. They are often found along with common shiner in streams.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bigmouth_shiner.jpg/330px-Bigmouth_shiner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Bigmouth_shiner",
-  "occurrence_count": 64,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bigmouth_shiner",
   "top_countries": [
     {
-      "country": "US",
-      "records": 58
+      "country": "United States",
+      "code": "US",
+      "records": 5910
     },
     {
-      "country": "CA",
-      "records": 4
+      "country": "China",
+      "code": "CN",
+      "records": 42
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 37
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "records": 5
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 6329,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/2366611",
+    "gbif": "https://www.gbif.org/species/2366615",
     "worms": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Bigmouth_shiner",
     "fishbase": "https://www.fishbase.se/summary/Hybopsis-dorsalis.html"
   },
-  "fetched_at": "2026-11-18T21:19:17+00:00",
+  "fetched_at": "2026-11-18T22:31:01+00:00",
   "sources_ok": [
     "gbif",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

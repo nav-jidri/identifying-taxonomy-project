@@ -1,0 +1,79 @@
+{
+  "name": "Cephalopholis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Cephalopholis is a genus of marine ray-finned fish, groupers from the subfamily Epinephelinae in the family Serranidae, which also includes the anthias and sea basses. Many of the species have the word \"hind\" as part of their common name in English.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Peacock_Grouper%2C_Semporna%2C_SA%2C_MY_imported_from_iNaturalist_photo_513996291.jpg/330px-Peacock_Grouper%2C_Semporna%2C_SA%2C_MY_imported_from_iNaturalist_photo_513996291.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cephalopholis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 49495
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 20589
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 15929
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 9544
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 8042
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7764
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 5233
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 4960
+    }
+  ],
+  "occurrence_count": 162989,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2388808",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206732",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cephalopholis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

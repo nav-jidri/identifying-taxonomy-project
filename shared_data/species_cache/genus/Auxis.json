@@ -1,0 +1,81 @@
+{
+  "name": "Auxis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Frigate Mackerels",
+  "common_names": [
+    "frigate tunas"
+  ],
+  "family": "Scombridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Auxis is a genus of ocean-dwelling ray-finned bony fish in the family Scombridae, and tribe Thunnini, also known as the tunas. Auxis, commonly and collectively called the frigate tunas, is one of five genera of tunas which comprise the Thunnini tribe.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Auroc_u0.png/330px-Auroc_u0.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Auxis",
+  "top_countries": [
+    {
+      "country": "Seychelles",
+      "code": "SC",
+      "records": 1020
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 976
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 833
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 745
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 700
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 519
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 513
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 392
+    }
+  ],
+  "occurrence_count": 14434,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374231",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126057",
+    "wikipedia": "https://en.wikipedia.org/wiki/Auxis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:13:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

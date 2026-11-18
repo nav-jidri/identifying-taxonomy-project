@@ -1,0 +1,81 @@
+{
+  "name": "Oligolepis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
+  "common_names": [
+    "barecheek gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Oligolepis is a genus of fish in the goby family Gobiidae, native to marine, fresh and brackish waters of the coastal areas of the Indian Ocean and the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Oligolepis_acutipennis.jpg/330px-Oligolepis_acutipennis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oligolepis",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 445
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 311
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 81
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 69
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 55
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 41
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 40
+    },
+    {
+      "country": "Micronesia, Federated States of",
+      "code": "FM",
+      "records": 26
+    }
+  ],
+  "occurrence_count": 1215,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2375946",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205856",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oligolepis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:41:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,8 +1,13 @@
 {
   "name": "Brevoortia",
   "rank": "genus",
-  "common_names": [],
-  "family": "Alosidae",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Menhaden",
+  "common_names": [
+    "Menhaden fish"
+  ],
+  "family": "Clupeidae",
   "order": "Clupeiformes",
   "class": "Teleostei",
   "habitat": {
@@ -10,21 +15,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": null,
-  "top_countries": [],
+  "description": "The genus Brevoortia are all species of menhaden, there are found mainly in western Atlantic and consist of the following species:Brevoortia aurea (Spix & Agassiz, 1829)  \nBrevoortia gunteri Hildebrand, 1948  \nBrevoortia patronus Goode, 1878  \nBrevoortia pectinata (Jenyns, 1842)  \nBrevoortia smithi Hildebrand, 1941  \nBrevoortia tyrannus (Latrobe, 1802)  ",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brevoortia_tyrannus1.jpg/330px-Brevoortia_tyrannus1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Brevoortia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 140924
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2246
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1570
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 655
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 301
+    },
+    {
+      "country": "Iceland",
+      "code": "IS",
+      "records": 189
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 93
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 18
+    }
+  ],
+  "occurrence_count": 146817,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": null,
+    "gbif": "https://www.gbif.org/species/2413161",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158688",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Brevoortia",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:21:40+00:00",
+  "fetched_at": "2026-11-18T22:15:03+00:00",
   "sources_ok": [
-    "worms"
-  ]
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

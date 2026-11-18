@@ -1,9 +1,10 @@
 {
   "name": "Ephippidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spadefishes",
   "common_names": [
-    "Spadefishes",
-    "spadefishes",
     "spadefishes, batfishes and scats"
   ],
   "family": "Ephippidae",
@@ -14,55 +15,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 84867,
+  "description": "Ephippidae is a family of percomorph fishes in the suborder Moronoidei of the order Acanthuriformes. These fishes, commonly known as spadefishes, are found in the tropical and temperate oceans of the world, except for the central Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Platax_teira.jpg/330px-Platax_teira.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ephippidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 60236
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 6464
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 2828
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 2034
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 1523
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 881
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 843
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 625
     }
   ],
+  "occurrence_count": 84867,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/4271",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151426",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ephippidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:36+00:00",
+  "fetched_at": "2026-11-18T22:59:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

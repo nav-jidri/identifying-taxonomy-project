@@ -1,0 +1,48 @@
+{
+  "name": "Poeciliopsis monacha",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Headwater Livebearer",
+  "common_names": [],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Poeciliopsis monacha, or the headwater livebearer, is a species of freshwater fish in the family Poeciliidae. It is endemic to Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Poeciliopsis_monacha",
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 72
+    },
+    {
+      "country": "Greece",
+      "code": "GR",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 246,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350462",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Poeciliopsis_monacha",
+    "fishbase": "https://www.fishbase.se/summary/Poeciliopsis-monacha.html"
+  },
+  "fetched_at": "2026-11-18T22:46:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

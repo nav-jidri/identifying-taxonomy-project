@@ -1,0 +1,79 @@
+{
+  "name": "Hollardia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Triacanthodidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Hollardia is a genus of marine ray-finned fishes belonging to the family Triacanthodidae, the spikefishes. These demersal fishes are found in the Western Atlantic Ocean, with one species being found in the Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Hollardia_goslinei_2.jpg/330px-Hollardia_goslinei_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hollardia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 217
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 26
+    },
+    {
+      "country": "Nicaragua",
+      "code": "NI",
+      "records": 15
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 14
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 12
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 10
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 7
+    }
+  ],
+  "occurrence_count": 371,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408041",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269412",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hollardia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

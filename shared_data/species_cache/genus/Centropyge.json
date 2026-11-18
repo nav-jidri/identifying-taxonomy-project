@@ -1,0 +1,79 @@
+{
+  "name": "Centropyge",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Dwarf Angelfishes",
+  "common_names": [],
+  "family": "Pomacanthidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Centropyge is a genus of ray-finned fish, marine angelfish belonging to the family Pomacanthidae found in the Atlantic, Indian and Pacific Ocean. These species do not exceed 15 cm in length and live in haremic structures with one dominant male and multiple females.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/AburaYakkoAd.jpg/330px-AburaYakkoAd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Centropyge",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 23183
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 8233
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 7625
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 5576
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5249
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 3273
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2812
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 1654
+    }
+  ],
+  "occurrence_count": 70950,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2396480",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206379",
+    "wikipedia": "https://en.wikipedia.org/wiki/Centropyge",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

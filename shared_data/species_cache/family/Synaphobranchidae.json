@@ -1,0 +1,81 @@
+{
+  "name": "Synaphobranchidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Arrowtooth Eels",
+  "common_names": [
+    "Cutthroat Eels",
+    "Deepsea Eels"
+  ],
+  "family": "Synaphobranchidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 8158
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 6763
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5308
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2942
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 2731
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1864
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 646
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 626
+    }
+  ],
+  "occurrence_count": 34941,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7170",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125436",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,10 +1,10 @@
 {
   "name": "Micropogonias",
   "rank": "genus",
-  "common_names": [
-    "Finebarbel Croakers",
-    "finebarbel croakers"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Finebarbel Croakers",
+  "common_names": [],
   "family": "Sciaenidae",
   "order": "Perciformes",
   "class": "Teleostei",
@@ -13,55 +13,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 239329,
+  "description": "Micropogonias is a genus of marine ray-finned fishes belonging to the family Sciaenidae, the drums and croakers. These fishes are found in the eastern Pacific and western Atlantic Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Micropogonias_undulatus_%28line_art%29.jpg/330px-Micropogonias_undulatus_%28line_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Micropogonias",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 158746
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 73584
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 2550
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 1424
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 1297
     },
     {
-      "country": "AR",
+      "country": "Argentina",
+      "code": "AR",
       "records": 194
     },
     {
-      "country": "GF",
+      "country": "French Guiana",
+      "code": "GF",
       "records": 84
     },
     {
-      "country": "UY",
+      "country": "Uruguay",
+      "code": "UY",
       "records": 62
     }
   ],
+  "occurrence_count": 239329,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2399854",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151157",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Micropogonias",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:20:37+00:00",
+  "fetched_at": "2026-11-18T22:37:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

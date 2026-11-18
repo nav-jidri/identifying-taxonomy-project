@@ -1,0 +1,65 @@
+{
+  "name": "Parahollardia lineata",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Jambeau",
+  "common_names": [
+    "Jambeau Spikefish"
+  ],
+  "family": "Triacanthodidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 133
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 21
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 9
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 6
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 181,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408048",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282046",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Parahollardia-lineata.html"
+  },
+  "fetched_at": "2026-11-18T22:44:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

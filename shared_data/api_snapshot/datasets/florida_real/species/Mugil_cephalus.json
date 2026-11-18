@@ -1,0 +1,232 @@
+{
+ "info": {
+  "name": "Mugil cephalus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Flathead grey mullet",
+  "common_names": [
+   "Black Mullet",
+   "Black True Mullet",
+   "Bright Mullet",
+   "Bully",
+   "Bully Mullet"
+  ],
+  "class": "Teleostei",
+  "order": "Mugiliformes",
+  "family": "Mugilidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The striped mullet is an important food fish species in the mullet family Mugilidae. It is found in coastal temperate, subtropical, and tropical waters worldwide. Its length is typically 30 to 75 centimetres. It is known with numerous English names, including the flathead mullet, flathead grey mullet, striped mullet, black mullet, bully mullet, common mullet, grey mullet, sea mullet, and mullet.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/M%C3%BAjol_%28Mugil_cephalus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_25.jpg/330px-M%C3%BAjol_%28Mugil_cephalus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Flathead_grey_mullet",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 211219
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 11323
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 7543
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 2038
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 1845
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 1409
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 1141
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 1048
+   }
+  ],
+  "occurrence_count": 246650,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/8189568",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983",
+   "wikipedia": "https://en.wikipedia.org/wiki/Flathead_grey_mullet",
+   "fishbase": "https://www.fishbase.se/summary/Mugil-cephalus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:38:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 20180,
+  "confidence": 0.9003697633743286,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 448
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 452
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 1124
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 555
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 847
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 71
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 463
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 174
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 369
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 107
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 1970
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 2057
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 3342
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 1002
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 2552
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 2547
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1360
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 737
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Mugil cephalus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Mugil cephalus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Mugil cephalus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

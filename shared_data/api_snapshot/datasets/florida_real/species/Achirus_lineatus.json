@@ -1,0 +1,124 @@
+{
+ "info": {
+  "name": "Achirus lineatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Lined Sole",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Pleuronectiformes",
+  "family": "Achiridae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The lined sole is a ray-finned flatfish found in the Western Atlantic. Its common length is 17 cm. Often considered a trash fish in commercial trawling, it is of little or no economic value.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Achirus_lineatus_SI.jpg/330px-Achirus_lineatus_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Achirus_lineatus",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 9556
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 2515
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 614
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 477
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 156
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 45
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 38
+   },
+   {
+    "country": "Costa Rica",
+    "code": "CR",
+    "records": 28
+   }
+  ],
+  "occurrence_count": 13700,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2408224",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279493",
+   "wikipedia": "https://en.wikipedia.org/wiki/Achirus_lineatus",
+   "fishbase": "https://www.fishbase.se/summary/Achirus-lineatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:10+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 299,
+  "confidence": 0.9825466283189015,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 144
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 80
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 75
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Achirus lineatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Achirus lineatus",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Achirus lineatus",
+    "rank": "species",
+    "identity": 99.42,
+    "agrees": true
+   }
+  ]
+ }
+}

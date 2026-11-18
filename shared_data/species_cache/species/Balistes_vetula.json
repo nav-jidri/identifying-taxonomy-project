@@ -1,12 +1,15 @@
 {
   "name": "Balistes vetula",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ol'wife",
   "common_names": [
-    "Ol'wife",
-    "Old Wife",
     "Queen Triggerfish",
-    "Queen triggerfish",
-    "Triggerfish"
+    "Triggerfish",
+    "Turbot",
+    "peroá",
+    "queen turbot"
   ],
   "family": "Balistidae",
   "order": "Tetraodontiformes",
@@ -16,58 +19,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 29197,
+  "description": "The queen triggerfish is a large triggerfish species found in the tropical Atlantic Ocean. Its body coloration ranges from steel grey to olive green, but around the mouth are orange areas with striking electric blue rays. This species is commonly found in coral reefs or rocky bottoms of the sea. Its diet is \nmainly composed of shelled invertebrates like crabs and sea urchins. When breeding, the queen triggerfish dig a sandpit with its fin to lay eggs and fiercely defend eggs. This species is an important food fish among Caribbean communities, often harvested by hook-and-lines or fish traps.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Balistes_vetula_-_01.jpg/330px-Balistes_vetula_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Balistes_vetula",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 17598
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 9028
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 770
     },
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 404
     },
     {
-      "country": "GP",
+      "country": "Guadeloupe",
+      "code": "GP",
       "records": 222
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 184
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 176
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 122
     }
   ],
-  "iucn": {
-    "category": "NEAR_THREATENED",
-    "code": "NT"
-  },
+  "occurrence_count": 29197,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2407103",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127397",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Balistes_vetula",
     "fishbase": "https://www.fishbase.se/summary/Balistes-vetula.html"
   },
-  "fetched_at": "2026-11-18T21:13:50+00:00",
+  "fetched_at": "2026-11-18T22:14:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

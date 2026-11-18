@@ -1,0 +1,83 @@
+{
+  "name": "Cobitidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Botiid Loaches",
+  "common_names": [
+    "Botiids",
+    "True Loaches",
+    "loaches"
+  ],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cobitidae, also known as the true loaches, is a family of Old World freshwater fish. They occur throughout Eurasia and in Morocco, and inhabit riverine ecosystems. Today, most \"loaches\" are placed in other families. The family includes about 260 described species. New species are being described regularly.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Cobitis_biwae%28Hamamatsu%2CShizuoka%2CJapan%2C2007%29.jpg/330px-Cobitis_biwae%28Hamamatsu%2CShizuoka%2CJapan%2C2007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cobitidae",
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 87665
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 31125
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 16194
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 15816
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 10895
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 5889
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 4277
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 3181
+    }
+  ],
+  "occurrence_count": 217463,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3385",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154174",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cobitidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

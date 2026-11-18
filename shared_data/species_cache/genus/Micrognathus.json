@@ -1,6 +1,9 @@
 {
   "name": "Micrognathus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Syngnathidae",
   "order": "Syngnathiformes",
@@ -10,55 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
+  "description": "Micrognathus is a genus of pipefishes, with these currently recognized species:Micrognathus andersonii (Bleeker, 1858) \nMicrognathus brevicorpus R. Fricke, 2004\nMicrognathus brevirostris (Rüppell, 1838)\nM. b. brevirostris (Rüppell, 1838) \nMicrognathus crinitus (Jenyns, 1842) \nMicrognathus erugatus Herald & C. E. Dawson, 1974\nMicrognathus micronotopterus (Fowler, 1938) \nMicrognathus natans C. E. Dawson, 1982 \nMicrognathus pygmaeus Fritzsche, 1981",
+  "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 1048,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Micrognathus",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 156
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 155
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 89
     },
     {
-      "country": "NC",
+      "country": "New Caledonia",
+      "code": "NC",
       "records": 89
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 42
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 36
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 30
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 29
     }
   ],
+  "occurrence_count": 1048,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2333168",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205622",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Micrognathus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:52+00:00",
+  "fetched_at": "2026-11-18T22:36:03+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

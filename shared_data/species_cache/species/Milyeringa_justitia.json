@@ -1,0 +1,43 @@
+{
+  "name": "Milyeringa justitia",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Barrow cave gudgeon",
+  "common_names": [],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Milyeringa justitia, the Barrow cave gudgeon, is a species of ray-finned fish belonging to the family Milyeringidae, the cave gudgeons. This cavefish is endemic to Western Australia.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Milyeringa_justitia",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 17,
+  "iucn": "Critically Endangered",
+  "iucn_code": "CR",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7359733",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Milyeringa_justitia",
+    "fishbase": "https://www.fishbase.se/summary/Milyeringa-justitia.html"
+  },
+  "fetched_at": "2026-11-18T22:38:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

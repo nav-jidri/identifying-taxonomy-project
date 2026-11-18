@@ -1,0 +1,61 @@
+{
+  "name": "Enoplosus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Angelfish",
+  "common_names": [
+    "Old wife fish"
+  ],
+  "family": "Enoplosidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Enoplosus armatus, commonly referred to as the old wife, is a species of centrarchiform ray-finned fish endemic to the temperate coastal waters of Australia. It is the only genus and species in the family Enoplosidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Enoplosus_armatus.jpg/330px-Enoplosus_armatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Old_wife",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9976
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 2
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 10049,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2391989",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269075",
+    "wikipedia": "https://en.wikipedia.org/wiki/Old_wife",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

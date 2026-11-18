@@ -1,0 +1,77 @@
+{
+  "name": "Opsariichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 12955
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 12466
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 7269
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1799
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 486
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 75
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "UZ",
+      "records": 18
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 15
+    }
+  ],
+  "occurrence_count": 35713,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2365476",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:42:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

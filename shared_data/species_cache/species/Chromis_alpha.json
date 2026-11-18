@@ -1,8 +1,10 @@
 {
   "name": "Chromis alpha",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Alpha Chromis",
   "common_names": [
-    "Alpha Chromis",
     "Yellow-speckled Chromis",
     "Yellow-spotted Puller",
     "Yellowspeckled Puller"
@@ -15,58 +17,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 604,
+  "description": "Chromis alpha, the yellow-speckled chromis, is a diurnal species of damselfish belonging to the genus Chromis. It can be found in the Indo-Pacific region from Christmas Island to the Society Islands, north to the Mariana Islands, south to New Caledonia, through Micronesia. It inhabits clear lagoons and seaward reefs appearing singly or in loose aggregations near caves or ledges. It is commonly found over branching corals and leeward coasts, and it feeds on plankton. It is oviparous, and the males of the species guard and aerate the eggs.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chromis_alpha.jpg/330px-Chromis_alpha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chromis_alpha",
   "top_countries": [
     {
-      "country": "AS",
+      "country": "American Samoa",
+      "code": "AS",
       "records": 66
     },
     {
-      "country": "GU",
+      "country": "Guam",
+      "code": "GU",
       "records": 64
     },
     {
-      "country": "MP",
+      "country": "Northern Mariana Islands",
+      "code": "MP",
       "records": 62
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 46
     },
     {
-      "country": "FJ",
+      "country": "Fiji",
+      "code": "FJ",
       "records": 46
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 44
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 37
     },
     {
-      "country": "PW",
+      "country": "Palau",
+      "code": "PW",
       "records": 36
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 604,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5212229",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273709",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Chromis_alpha",
     "fishbase": "https://www.fishbase.se/summary/Chromis-alpha.html"
   },
-  "fetched_at": "2026-11-18T21:11:31+00:00",
+  "fetched_at": "2026-11-18T22:18:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

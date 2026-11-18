@@ -1,0 +1,194 @@
+{
+ "comparison": [
+  {
+   "method": "Our model",
+   "species": 0.3549432739059968,
+   "genus": 0.8282009724473258,
+   "family": 0.9513776337115073,
+   "unknown_named_as_known": 0.18888888888888888
+  },
+  {
+   "method": "CNN only",
+   "species": 0.3889789303079417,
+   "genus": 0.8282009724473258,
+   "family": 0.9513776337115073,
+   "unknown_named_as_known": 0.28888888888888886
+  },
+  {
+   "method": "MMseqs2",
+   "species": 0.33063209076175043,
+   "genus": 0.7893030794165316,
+   "family": 0.9611021069692058,
+   "unknown_named_as_known": 0.07777777777777778
+  },
+  {
+   "method": "BLAST",
+   "species": 0.3387358184764992,
+   "genus": 0.7957860615883307,
+   "family": 0.9594813614262561,
+   "unknown_named_as_known": 0.07777777777777778
+  }
+ ],
+ "completeness": [
+  {
+   "completeness": 0.4,
+   "method": "BLAST",
+   "species": 0.1393841166936791,
+   "genus": 0.43003781739600216
+  },
+  {
+   "completeness": 0.4,
+   "method": "CNN only",
+   "species": 0.21177741761210156,
+   "genus": 0.4678552133981631
+  },
+  {
+   "completeness": 0.4,
+   "method": "MMseqs2",
+   "species": 0.13560237709346298,
+   "genus": 0.43165856293895194
+  },
+  {
+   "completeness": 0.6,
+   "method": "BLAST",
+   "species": 0.21663965424095086,
+   "genus": 0.5607779578606159
+  },
+  {
+   "completeness": 0.6,
+   "method": "CNN only",
+   "species": 0.3014586709886548,
+   "genus": 0.6077795786061588
+  },
+  {
+   "completeness": 0.6,
+   "method": "MMseqs2",
+   "species": 0.21231766612641814,
+   "genus": 0.5569962182603998
+  },
+  {
+   "completeness": 0.8,
+   "method": "BLAST",
+   "species": 0.27930848190167473,
+   "genus": 0.687196110210697
+  },
+  {
+   "completeness": 0.8,
+   "method": "CNN only",
+   "species": 0.39222042139384117,
+   "genus": 0.713128038897893
+  },
+  {
+   "completeness": 0.8,
+   "method": "MMseqs2",
+   "species": 0.2722852512155592,
+   "genus": 0.6823338735818476
+  },
+  {
+   "completeness": 1.0,
+   "method": "BLAST",
+   "species": 0.3387358184764992,
+   "genus": 0.7957860615883307
+  },
+  {
+   "completeness": 1.0,
+   "method": "CNN only",
+   "species": 0.4181523500810373,
+   "genus": 0.8017287952458131
+  },
+  {
+   "completeness": 1.0,
+   "method": "MMseqs2",
+   "species": 0.33063209076175043,
+   "genus": 0.7893030794165316
+  }
+ ],
+ "diversity_error": [
+  {
+   "completeness": 0.4,
+   "estimate": "BLAST",
+   "shannon_error": 1.5824539220151248
+  },
+  {
+   "completeness": 0.4,
+   "estimate": "CNN only",
+   "shannon_error": 1.0789540806055735
+  },
+  {
+   "completeness": 0.4,
+   "estimate": "Probabilistic",
+   "shannon_error": 0.26309108752072724
+  },
+  {
+   "completeness": 0.4,
+   "estimate": "MMseqs2",
+   "shannon_error": 1.6212269590630155
+  },
+  {
+   "completeness": 0.6,
+   "estimate": "BLAST",
+   "shannon_error": 1.2213657566674059
+  },
+  {
+   "completeness": 0.6,
+   "estimate": "CNN only",
+   "shannon_error": 0.969812520564295
+  },
+  {
+   "completeness": 0.6,
+   "estimate": "Probabilistic",
+   "shannon_error": 0.2495739293630375
+  },
+  {
+   "completeness": 0.6,
+   "estimate": "MMseqs2",
+   "shannon_error": 1.237131590813471
+  },
+  {
+   "completeness": 0.8,
+   "estimate": "BLAST",
+   "shannon_error": 0.9216969526339603
+  },
+  {
+   "completeness": 0.8,
+   "estimate": "CNN only",
+   "shannon_error": 0.6773698087530401
+  },
+  {
+   "completeness": 0.8,
+   "estimate": "Probabilistic",
+   "shannon_error": 0.22866189975297155
+  },
+  {
+   "completeness": 0.8,
+   "estimate": "MMseqs2",
+   "shannon_error": 0.9550402842792399
+  },
+  {
+   "completeness": 1.0,
+   "estimate": "BLAST",
+   "shannon_error": 0.7726913002412866
+  },
+  {
+   "completeness": 1.0,
+   "estimate": "CNN only",
+   "shannon_error": 0.6972485938068317
+  },
+  {
+   "completeness": 1.0,
+   "estimate": "Probabilistic",
+   "shannon_error": 0.24095158574942008
+  },
+  {
+   "completeness": 1.0,
+   "estimate": "MMseqs2",
+   "shannon_error": 0.8059812588669694
+  }
+ ],
+ "limitations": [
+  "On simulated communities, 19% of species missing from the reference are still named as a known species by our model (8% for MMseqs2, 8% for BLAST).",
+  "The reference is incomplete: when only 40% of its species are kept, species-level accuracy of the CNN falls from 42% to 21%.",
+  "Read counts are only a rough proxy for abundance (PCR bias), so diversity values are approximate.",
+  "The reference-completeness experiment was run for the CNN and the alignment baselines, not for the verified model."
+ ]
+}

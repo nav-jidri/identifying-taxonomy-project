@@ -1,0 +1,77 @@
+{
+  "name": "Papyrocranus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Notopteridae",
+  "order": "Osteoglossiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 89
+    },
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 88
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 58
+    },
+    {
+      "country": "Guinea",
+      "code": "GN",
+      "records": 41
+    },
+    {
+      "country": "Liberia",
+      "code": "LR",
+      "records": 34
+    },
+    {
+      "country": "Sierra Leone",
+      "code": "SL",
+      "records": 33
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 30
+    },
+    {
+      "country": "Cameroon",
+      "code": "CM",
+      "records": 23
+    }
+  ],
+  "occurrence_count": 523,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402282",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:43:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

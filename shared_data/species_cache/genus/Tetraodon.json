@@ -1,0 +1,81 @@
+{
+  "name": "Tetraodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "African Freshwater Pufferfishes",
+  "common_names": [
+    "swellfishes"
+  ],
+  "family": "Tetraodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tetraodon is a genus in the pufferfish family (Tetraodontidae) found in freshwater in Africa. It is the type genus of the family and historically included numerous other species; several Asian species were moved to the genera Dichotomyctere, Leiodon and Pao in 2013. The genus name comes from Ancient Greek τετρα- (tetra-), meaning \"four\", and ὀδούς (odoús), meaning \"tooth\", referring to the genus' four teeth.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tetraodon_mbu_2.jpg/330px-Tetraodon_mbu_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tetraodon",
+  "top_countries": [
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 454
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 102
+    },
+    {
+      "country": "Congo",
+      "code": "CG",
+      "records": 56
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 45
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 37
+    },
+    {
+      "country": "Central African Republic",
+      "code": "CF",
+      "records": 32
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 32
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 32
+    }
+  ],
+  "occurrence_count": 1705,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407434",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154803",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tetraodon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:56:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

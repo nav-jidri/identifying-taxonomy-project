@@ -1,0 +1,82 @@
+{
+  "name": "Abudefduf",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sergeant Fish",
+  "common_names": [
+    "Sergeant Majors",
+    "sergeants"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Abudefduf is a genus of fish in the family Pomacentridae. They are also known as the sergeant-majors. The name Abudefduf comes from Arabic word ابو دفدوف abu, \"the one with\"; and def, \"side\", and the intensive plural ending -duf. Thus, the genus' name means \"the one with prominent sides\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Corl0079_%2827327767923%29.jpg/330px-Corl0079_%2827327767923%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Abudefduf",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 41896
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 16375
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 12211
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 5784
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5577
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4159
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 2531
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 1766
+    }
+  ],
+  "occurrence_count": 123806,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2398621",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126044",
+    "wikipedia": "https://en.wikipedia.org/wiki/Abudefduf",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:08+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

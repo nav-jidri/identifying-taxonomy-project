@@ -1,0 +1,49 @@
+{
+  "name": "Macquaria australasica",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Macquarie perch",
+  "common_names": [
+    "Black Perch",
+    "Bream",
+    "Gouldburn Bream",
+    "Macca",
+    "Macquaries"
+  ],
+  "family": "Percichthyidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The Macquarie perch is an Australian native freshwater fish of the Murray-Darling river system. It is a member of the family Percichthyidae and is closely related to the golden perch.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Macquarie_perch.jpg/330px-Macquarie_perch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Macquarie_perch",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7953
+    }
+  ],
+  "occurrence_count": 7966,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5209326",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Macquarie_perch",
+    "fishbase": "https://www.fishbase.se/summary/Macquaria-australasica.html"
+  },
+  "fetched_at": "2026-11-18T22:35:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

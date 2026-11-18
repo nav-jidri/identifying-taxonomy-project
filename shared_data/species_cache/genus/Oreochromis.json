@@ -1,10 +1,11 @@
 {
   "name": "Oreochromis",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Blue Tilapias",
   "common_names": [
-    "Blue Tilapias",
-    "Magadi Tilapias",
-    "blue tilapias"
+    "Magadi Tilapias"
   ],
   "family": "Cichlidae",
   "order": "Perciformes",
@@ -17,53 +18,64 @@
   "description": "Oreochromis is a large genus of oreochromine cichlids, fishes endemic to Africa and the Middle East. A few species from this genus have been introduced far outside their native range and are important in aquaculture. Many others have very small ranges; some are seriously threatened, and O. ismailiaensis and O. lidole possibly are extinct. Although Oreochromis primarily are freshwater fish of rivers, lakes and similar habitats, several species can also thrive in brackish waters and some even survive in hypersaline conditions with a salinity that far surpasses that of seawater. In addition to overfishing and habitat loss, some of the more localized species are threatened by the introduction of other, more widespread Oreochromis species into their ranges. This is because they—in addition to competing for the local resources—often are able to hybridize.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Oreochromis_tanganicae_%28G%C3%BCnther%29.jpg/330px-Oreochromis_tanganicae_%28G%C3%BCnther%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Oreochromis",
-  "occurrence_count": 136725,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oreochromis",
   "top_countries": [
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 82349
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 7328
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 6878
     },
     {
-      "country": "ZA",
+      "country": "South Africa",
+      "code": "ZA",
       "records": 4784
     },
     {
-      "country": "UG",
+      "country": "Uganda",
+      "code": "UG",
       "records": 3988
     },
     {
-      "country": "TZ",
+      "country": "Tanzania",
+      "code": "TZ",
       "records": 3655
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 3425
     },
     {
-      "country": "MZ",
+      "country": "Mozambique",
+      "code": "MZ",
       "records": 3141
     }
   ],
+  "occurrence_count": 136725,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2372271",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206826",
     "wikipedia": "https://en.wikipedia.org/wiki/Oreochromis",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:16:24+00:00",
+  "fetched_at": "2026-11-18T22:43:00+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

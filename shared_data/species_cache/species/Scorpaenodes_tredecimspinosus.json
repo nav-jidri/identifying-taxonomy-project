@@ -1,10 +1,10 @@
 {
   "name": "Scorpaenodes tredecimspinosus",
   "rank": "species",
-  "common_names": [
-    "Deepreef Scorpionfish",
-    "deepreef scorpionfish"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Deepreef Scorpionfish",
+  "common_names": [],
   "family": "Scorpaenidae",
   "order": "Scorpaeniformes",
   "class": "Teleostei",
@@ -16,55 +16,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 227,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 64
     },
     {
-      "country": "CW",
+      "country": "Curaçao",
+      "code": "CW",
       "records": 36
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 23
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 19
     },
     {
-      "country": "TT",
+      "country": "Trinidad and Tobago",
+      "code": "TT",
       "records": 16
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 14
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 14
     },
     {
-      "country": "DM",
+      "country": "Dominica",
+      "code": "DM",
       "records": 6
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 227,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2334371",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274754",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Scorpaenodes-tredecimspinosus.html"
   },
-  "fetched_at": "2026-11-18T21:16:12+00:00",
+  "fetched_at": "2026-11-18T22:53:01+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

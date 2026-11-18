@@ -1,0 +1,71 @@
+{
+ "info": {
+  "name": "Inu saikaiensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": null,
+  "family": null,
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [],
+  "occurrence_count": null,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": null,
+   "worms": null,
+   "wikipedia": null,
+   "fishbase": null
+  },
+  "data_source": "unavailable",
+  "cached_at": null
+ },
+ "in_dataset": {
+  "total_reads": 751,
+  "confidence": 0.9707357488999195,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 751
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Inu saikaiensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Inu",
+    "rank": "genus",
+    "identity": 97.5,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Inu",
+    "rank": "genus",
+    "identity": 97.59,
+    "agrees": false
+   }
+  ]
+ }
+}

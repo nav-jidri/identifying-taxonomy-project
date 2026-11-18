@@ -1,0 +1,22 @@
+[
+ {
+  "id": "florida_real",
+  "name": "Mosquito Lagoon, Florida",
+  "location": "Atlantic coast of Florida, USA",
+  "description": "Real eDNA water samples, 12S MiFish-U marker.",
+  "is_simulated": false,
+  "citation": "Kumar et al. 2022, PLoS ONE, PRJNA767409",
+  "n_samples": 21,
+  "n_asvs": 104
+ },
+ {
+  "id": "mock_sim",
+  "name": "Simulated community",
+  "location": "Simulated sampling sites (no real location)",
+  "description": "Simulated eDNA communities with known composition, including species missing from the reference.",
+  "is_simulated": true,
+  "citation": null,
+  "n_samples": 10,
+  "n_asvs": 617
+ }
+]

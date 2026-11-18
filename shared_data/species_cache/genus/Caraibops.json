@@ -1,6 +1,9 @@
 {
   "name": "Caraibops",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Acropomatidae",
   "order": "Perciformes",
@@ -13,53 +16,64 @@
   "description": "The three-spine bass is a species of ray-finned fish from the family Synagropidae. It is a deep water species which is found in the western Atlantic from the northeastern Gulf of Mexico to Surinam. This fish was first formally described in 1984 as Synagrops trispinosus but in 2017 was placed in the monotypic genus Caraibops.",
   "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": "https://en.wikipedia.org/wiki/Three-spine_bass",
-  "occurrence_count": 122,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Three-spine_bass",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 35
     },
     {
-      "country": "HN",
+      "country": "Honduras",
+      "code": "HN",
       "records": 17
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 13
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 10
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 10
     },
     {
-      "country": "NI",
+      "country": "Nicaragua",
+      "code": "NI",
       "records": 5
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 5
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 3
     }
   ],
+  "occurrence_count": 122,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/9534093",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1310238",
     "wikipedia": "https://en.wikipedia.org/wiki/Three-spine_bass",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:22+00:00",
+  "fetched_at": "2026-11-18T22:16:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

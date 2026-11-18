@@ -1,11 +1,11 @@
 {
   "name": "Nettastomatidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Duckbill Eels",
   "common_names": [
-    "Duckbill Eels",
-    "Witch Eels",
-    "duckbill eels",
-    "Duckbill eels"
+    "Witch Eels"
   ],
   "family": "Nettastomatidae",
   "order": "Anguilliformes",
@@ -18,53 +18,64 @@
   "description": "Nettastomatidae, from Ancient Greek νῆττα (nêtta), meaning \"duck\", and στόμα (stóma), meaning \"mouth\", are a family of eels known as the duckbill eels or witch eels.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Venefica_tentaculata.jpg/330px-Venefica_tentaculata.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Nettastomatidae",
-  "occurrence_count": 6922,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Nettastomatidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 1831
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 566
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 384
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 305
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 304
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 256
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 171
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 169
     }
   ],
+  "occurrence_count": 6922,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2954",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125433",
     "wikipedia": "https://en.wikipedia.org/wiki/Nettastomatidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:10:27+00:00",
+  "fetched_at": "2026-11-18T23:00:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

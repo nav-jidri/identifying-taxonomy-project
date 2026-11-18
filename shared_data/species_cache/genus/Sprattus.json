@@ -1,6 +1,9 @@
 {
   "name": "Sprattus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Clupeidae",
   "order": "Clupeiformes",
@@ -13,52 +16,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 939627,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "EE",
+      "country": "Estonia",
+      "code": "EE",
       "records": 363676
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 136238
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 91295
     },
     {
-      "country": "DK",
+      "country": "Denmark",
+      "code": "DK",
       "records": 78720
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 61640
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 51255
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 50771
     },
     {
-      "country": "PL",
+      "country": "Poland",
+      "code": "PL",
       "records": 44495
     }
   ],
+  "occurrence_count": 939627,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2413443",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125723",
     "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:48+00:00",
+  "fetched_at": "2026-11-18T22:53:44+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

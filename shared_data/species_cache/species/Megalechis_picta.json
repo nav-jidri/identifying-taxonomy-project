@@ -1,8 +1,10 @@
 {
   "name": "Megalechis picta",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bartail Hoplo",
   "common_names": [
-    "Bartail Hoplo",
     "Hoplo catfish",
     "Tail-bar Hoplo"
   ],
@@ -14,57 +16,66 @@
     "brackish": null,
     "freshwater": null
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 259,
+  "description": "Megalechis picta, the Tail bar armored catfish, Tail bar hoplo or Spotted Hoplo, is a species of freshwater ray-finned fish belonging to the family Callichthyidae and the subfamily Callichthyinae, the armoured catfishes. M. picta occurs east of the Andes in the Amazon, Orinoco, and upper Essequibo River basins, and coastal rivers of northern Brazil.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Megalechis_picta.jpg/330px-Megalechis_picta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Megalechis_picta",
   "top_countries": [
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 153
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 62
     },
     {
-      "country": "PE",
+      "country": "Peru",
+      "code": "PE",
       "records": 14
     },
     {
-      "country": "GY",
+      "country": "Guyana",
+      "code": "GY",
       "records": 13
     },
     {
-      "country": "SR",
+      "country": "Suriname",
+      "code": "SR",
       "records": 4
     },
     {
-      "country": "BO",
+      "country": "Bolivia",
+      "code": "BO",
       "records": 3
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 3
     },
     {
-      "country": "EC",
+      "country": "Ecuador",
+      "code": "EC",
       "records": 2
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 259,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2342535",
     "worms": null,
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Megalechis_picta",
     "fishbase": "https://www.fishbase.se/summary/Megalechis-picta.html"
   },
-  "fetched_at": "2026-11-18T21:16:31+00:00",
+  "fetched_at": "2026-11-18T22:35:02+00:00",
   "sources_ok": [
-    "gbif"
-  ]
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

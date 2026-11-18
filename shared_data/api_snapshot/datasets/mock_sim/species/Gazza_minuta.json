@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Gazza minuta",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Ponyfish",
+  "common_names": [
+   "Toothed Pony-fish",
+   "Toothpony",
+   "toothed soapy"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Leiognathidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Gazza minuta, the toothpony or toothed ponyfish, is a species of marine ray-finned fish, a ponyfish from the family Leiognathidae. It is found in the Indo-Pacific from the Red Sea and the east African coast east through the Indian and Pacific Oceans to Australia and Tahiti north as far as the Ryukyu Islands. It occurs over sandy and silty bottoms, although the young prefer mangroves and silty reefs. it feeds using its protruding pipette-like mouth or using the gill rakers as seives. Its food consists of smaller fishes, crustaceans and polychaetes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gazza_minuta.jpg/330px-Gazza_minuta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gazza_minuta",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 3250
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 557
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 292
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 273
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 136
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 113
+   },
+   {
+    "country": "Vietnam",
+    "code": "VN",
+    "records": 81
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 63
+   }
+  ],
+  "occurrence_count": 5252,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5211384",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218451",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gazza_minuta",
+   "fishbase": "https://www.fishbase.se/summary/Gazza-minuta.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:27:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1115,
+  "confidence": 0.8418532924267209,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 1115
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Gazza minuta",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Gazza",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Gazza",
+    "rank": "genus",
+    "identity": 97.61,
+    "agrees": false
+   }
+  ]
+ }
+}

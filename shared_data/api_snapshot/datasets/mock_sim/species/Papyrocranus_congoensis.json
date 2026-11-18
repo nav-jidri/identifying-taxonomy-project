@@ -1,0 +1,97 @@
+{
+ "info": {
+  "name": "Papyrocranus congoensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Congo Marble Knifefish",
+  "common_names": [],
+  "class": null,
+  "order": "Osteoglossiformes",
+  "family": "Notopteridae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Congo, The Democratic Republic of the",
+    "code": "CD",
+    "records": 25
+   },
+   {
+    "country": "Congo",
+    "code": "CG",
+    "records": 16
+   },
+   {
+    "country": "Cameroon",
+    "code": "CM",
+    "records": 1
+   },
+   {
+    "country": "Guinea-Bissau",
+    "code": "GW",
+    "records": 1
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 45,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2402288",
+   "worms": null,
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Papyrocranus-congoensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:44:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 52,
+  "confidence": 0.9491949780629232,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 52
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Papyrocranus congoensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Papyrocranus congoensis",
+    "rank": "species",
+    "identity": 98.3,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Papyrocranus congoensis",
+    "rank": "species",
+    "identity": 98.31,
+    "agrees": true
+   }
+  ]
+ }
+}

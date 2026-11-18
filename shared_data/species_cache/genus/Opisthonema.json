@@ -1,12 +1,11 @@
 {
   "name": "Opisthonema",
   "rank": "genus",
-  "common_names": [
-    "Animals",
-    "animals",
-    "Animal"
-  ],
-  "family": "Dorosomatidae",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Thread Herrings",
+  "common_names": [],
+  "family": "Clupeidae",
   "order": "Clupeiformes",
   "class": "Teleostei",
   "habitat": {
@@ -17,53 +16,64 @@
   "description": "Opisthonema is a genus of herrings, the thread herrings, found in tropical waters of the Western Hemisphere. They get their name from a filamentous nature of the last ray of the dorsal fin. Currently, five species are in this genus.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Opisthonema",
-  "occurrence_count": 3001310742,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Opisthonema",
   "top_countries": [
     {
-      "country": "US",
-      "records": 1177047872
+      "country": "United States",
+      "code": "US",
+      "records": 21327
     },
     {
-      "country": "CA",
-      "records": 200403032
+      "country": "Colombia",
+      "code": "CO",
+      "records": 6770
     },
     {
-      "country": "GB",
-      "records": 170762433
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1794
     },
     {
-      "country": "AU",
-      "records": 140898217
+      "country": "Brazil",
+      "code": "BR",
+      "records": 500
     },
     {
-      "country": "SE",
-      "records": 122882659
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 383
     },
     {
-      "country": "FR",
-      "records": 116324791
+      "country": "Panama",
+      "code": "PA",
+      "records": 368
     },
     {
-      "country": "NL",
-      "records": 112987346
+      "country": "Canada",
+      "code": "CA",
+      "records": 362
     },
     {
-      "country": "NO",
-      "records": 84386773
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 302
     }
   ],
+  "occurrence_count": 32879,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/1",
+    "gbif": "https://www.gbif.org/species/2413254",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158694",
     "wikipedia": "https://en.wikipedia.org/wiki/Opisthonema",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:09:54+00:00",
+  "fetched_at": "2026-11-18T22:42:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

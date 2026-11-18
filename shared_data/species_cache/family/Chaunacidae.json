@@ -1,0 +1,82 @@
+{
+  "name": "Chaunacidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sea toad",
+  "common_names": [
+    "coffinfishes",
+    "gapers"
+  ],
+  "family": "Chaunacidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The sea toads and coffinfishes are a family, the Chaunacidae, of deep-sea ray-finned fishes belonging to the monotypic suborder Chaunacoidei within the order Lophiiformes, the anglerfishes. These are bottom-dwelling fishes found on the continental slopes of the Atlantic, Indian, and Pacific Oceans, at depths to at least 2,460 m (8,070 ft). There have also been findings of deep-sea anglerfishes off the coasts of Australia and New Caledonia. Other findings suggest some genera of Chaunacidae are found near volcanic slopes encrusted with manganese. Of the two genera in the family, Chaunacops are typically found at deeper depths than Chaunax, but with considerable overlap between the two genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sea_toad_%28Chaunacops_cf._melanostomus%29.jpg/330px-Sea_toad_%28Chaunacops_cf._melanostomus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sea_toad",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1249
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 590
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 515
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 321
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 264
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 186
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 168
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 143
+    }
+  ],
+  "occurrence_count": 5663,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3873",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125488",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sea_toad",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

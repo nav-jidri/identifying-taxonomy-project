@@ -1,0 +1,79 @@
+{
+  "name": "Nessorhamphus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Derichthyidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Nessorhamphus is a genus of eels in the family Derichthyidae. It currently contains the following species:Nessorhamphus danae E. J. Schmidt, 1931 \nNessorhamphus ingolfianus (E. J. Schmidt, 1912) ",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Nessorhamphus_ingolfianus_head.jpg/330px-Nessorhamphus_ingolfianus_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Nessorhamphus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 285
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 124
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 111
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 109
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 47
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 31
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 29
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 24
+    }
+  ],
+  "occurrence_count": 1140,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405405",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125630",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nessorhamphus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

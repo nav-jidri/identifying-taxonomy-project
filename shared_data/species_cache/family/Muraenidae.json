@@ -1,8 +1,10 @@
 {
   "name": "Muraenidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "moray eels",
   "common_names": [
-    "moray eels",
     "morays"
   ],
   "family": "Muraenidae",
@@ -13,55 +15,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 436208,
+  "description": "Moray eels, or Muraenidae, are a family of eels whose members are found worldwide. There are approximately 200 species in 16 genera which are almost exclusively marine, but several species are regularly seen in brackish water, and a few are found in fresh water.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Moray_eel.jpg/330px-Moray_eel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Moray_eel",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 306529
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 17914
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 10323
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 7693
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 6440
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 5338
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 5126
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 4696
     }
   ],
+  "occurrence_count": 436208,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2953",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125431",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Moray_eel",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:19:31+00:00",
+  "fetched_at": "2026-11-18T23:06:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

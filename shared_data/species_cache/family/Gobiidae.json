@@ -1,12 +1,12 @@
 {
   "name": "Gobiidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
   "common_names": [
-    "Gobies",
     "Goby",
-    "True Gobies",
-    "gobies",
-    "goby"
+    "True Gobies"
   ],
   "family": "Gobiidae",
   "order": "Perciformes",
@@ -19,53 +19,64 @@
   "description": "Gobiidae or gobies is a family of bony fish in the order Gobiiformes, one of the largest fish families comprising over 2,000 species in more than 200 genera. Most of gobiid fish are relatively small, typically less than 10 cm (3.9 in) in length, and the family includes some of the smallest vertebrates in the world, such as Trimmatom nanus and Pandaka pygmaea. Trimmatom nanus are under 1 cm long when fully grown, while the Pandaka pygmaea standard length is 9 mm (0.35 in), with a maximum known standard length of 11 mm (0.43 in). Some large gobies can reach over 30 cm (0.98 ft) in length, but that is exceptional. Generally, they are benthic or bottom-dwellers. Although few are important as food fish for humans, they are of great significance as prey species for other commercially important fish such as cod, haddock, sea bass and flatfish. Several gobiids are also of interest as aquarium fish, such as the dartfish of the genus Ptereleotris. Phylogenetic relationships of gobiids have been studied using molecular data.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gobius_niger_%28Stefano_Guerrieri%29_1.jpg/330px-Gobius_niger_%28Stefano_Guerrieri%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Gobiidae",
-  "occurrence_count": 1819791,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gobiidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 817467
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 158808
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 85812
     },
     {
-      "country": "BE",
+      "country": "Belgium",
+      "code": "BE",
       "records": 69255
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 67605
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 54439
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 46520
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 44998
     }
   ],
+  "occurrence_count": 1819791,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/4274",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125537",
     "wikipedia": "https://en.wikipedia.org/wiki/Gobiidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:13:03+00:00",
+  "fetched_at": "2026-11-18T22:27:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

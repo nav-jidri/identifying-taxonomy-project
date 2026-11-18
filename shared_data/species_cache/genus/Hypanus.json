@@ -1,0 +1,79 @@
+{
+  "name": "Hypanus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Dasyatidae",
+  "order": "Myliobatiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Hypanus is a genus of stingrays in the family Dasyatidae from warmer parts of the East Pacific and Atlantic, including the Caribbean and Gulf of Mexico. The genus was previous regarded as a junior synonym of the genus Dasyatis.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dasyatis_say_botany_bay.jpg/330px-Dasyatis_say_botany_bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hypanus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 79535
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 8719
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "code": "TC",
+      "records": 3425
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1338
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1023
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 837
+    },
+    {
+      "country": "Cayman Islands",
+      "code": "KY",
+      "records": 362
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 349
+    }
+  ],
+  "occurrence_count": 98676,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4853261",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042855",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hypanus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

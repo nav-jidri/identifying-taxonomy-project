@@ -1,0 +1,78 @@
+{
+  "name": "Hyporhamphus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Halfbeaks",
+  "common_names": [],
+  "family": "Hemiramphidae",
+  "order": "Beloniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 17515
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6259
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1805
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1258
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 563
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 536
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 474
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 273
+    }
+  ],
+  "occurrence_count": 34559,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2368819",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125696",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:31:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

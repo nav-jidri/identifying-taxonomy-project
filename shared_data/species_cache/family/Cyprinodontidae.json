@@ -1,0 +1,84 @@
+{
+  "name": "Cyprinodontidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pupfish",
+  "common_names": [
+    "Cyprinodontids",
+    "Egg-laying Tooth Carps",
+    "Killifishes",
+    "Toothcarps"
+  ],
+  "family": "Cyprinodontidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pupfish are a group of small killifish belonging to ten genera of the family Cyprinodontidae of ray-finned fish. Pupfish are especially noted for being found in extreme and isolated situations. They are primarily found in North America, South America, and the Caribbean region. As of August 2006, 120 nominal species and 9 subspecies were known. Several pupfish species are extinct and most extant species are listed. In the U.S., the most well-known pupfish species may be the Devils Hole pupfish, native to Devils Hole on the Nevada side of Death Valley National Park. Since 1995 the Devils Hole pupfish has been in a nearly steady decline, where it was close to extinction at 35–68 fish in 2013.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Macularius_stimulation.jpg/330px-Macularius_stimulation.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pupfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 80504
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 9257
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 4494
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 1568
+    },
+    {
+      "country": "Türkiye",
+      "code": "TR",
+      "records": 1452
+    },
+    {
+      "country": "Iran",
+      "code": "IR",
+      "records": 969
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 812
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 592
+    }
+  ],
+  "occurrence_count": 109623,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7656",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125466",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pupfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

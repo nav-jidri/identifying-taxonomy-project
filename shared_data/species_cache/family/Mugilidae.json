@@ -1,11 +1,11 @@
 {
   "name": "Mugilidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Grey Mullets",
   "common_names": [
-    "Grey Mullets",
-    "Mullets",
-    "grey mullets",
-    "mullets"
+    "Mullets"
   ],
   "family": "Mugilidae",
   "order": "Mugiliformes",
@@ -18,53 +18,64 @@
   "description": "The mullets or grey mullets are a family (Mugilidae) of ray-finned fish found worldwide in coastal temperate and tropical waters, and some species in fresh water. Mullets have served as an important source of food in Mediterranean Europe since Roman times. In ancient Egypt, people ate pickled and dried mullet called fesikh. The family includes about 78 species in 26 genera.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mugil_cephalus_Minorca.jpg/330px-Mugil_cephalus_Minorca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Mullet_(fish)",
-  "occurrence_count": 732389,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mullet_(fish)",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 282924
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 279664
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 36471
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 19202
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 14627
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 14244
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 5910
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 5640
     }
   ],
+  "occurrence_count": 732389,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8473",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125546",
     "wikipedia": "https://en.wikipedia.org/wiki/Mullet_(fish)",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:09:47+00:00",
+  "fetched_at": "2026-11-18T23:05:46+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

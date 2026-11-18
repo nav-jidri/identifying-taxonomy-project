@@ -1,0 +1,154 @@
+{
+ "info": {
+  "name": "Paralichthys albigutta",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Gulf flounder",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Pleuronectiformes",
+  "family": "Paralichthyidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The Gulf flounder is a species of saltwater flounder.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Gulf_flounder_fish.jpg/330px-A_Gulf_flounder_fish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gulf_flounder",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 32007
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 443
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 41
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 38
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 5
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 2
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 2
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 32575,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2408884",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158825",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gulf_flounder",
+   "fishbase": "https://www.fishbase.se/summary/Paralichthys-albigutta.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:44:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1651,
+  "confidence": 0.8714475237478422,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 367
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 27
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 453
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 339
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 218
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 245
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Paralichthys albigutta",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Paralichthys albigutta",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Paralichthys albigutta",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

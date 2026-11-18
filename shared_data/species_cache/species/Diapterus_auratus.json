@@ -1,12 +1,15 @@
 {
   "name": "Diapterus auratus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Irish mojarra",
   "common_names": [
     "Broad Shad",
-    "Broad shad",
-    "Irish Mojarra",
     "Irish Pompano",
-    "Irish mojarra"
+    "Mojarra",
+    "Muttonfish",
+    "Silver Perch"
   ],
   "family": "Gerreidae",
   "order": "Perciformes",
@@ -19,56 +22,64 @@
   "description": "Diapterus auratus, the Irish mojarra or Irish pompano, is a species of ray-finned fish from the family Gerreidae, the mojarras. Other common names for this species are the broad shad, silver perch and muttonfish. It is found in the warmer waters of the western Atlantic Ocean.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Irish_mojarra",
-  "occurrence_count": 5279,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Irish_mojarra",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 4172
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 496
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 352
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 54
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 24
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 18
     },
     {
-      "country": "CR",
+      "country": "Costa Rica",
+      "code": "CR",
       "records": 17
     },
     {
-      "country": "HN",
+      "country": "Honduras",
+      "code": "HN",
       "records": 16
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 5279,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2369330",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159726",
     "wikipedia": "https://en.wikipedia.org/wiki/Irish_mojarra",
     "fishbase": "https://www.fishbase.se/summary/Diapterus-auratus.html"
   },
-  "fetched_at": "2026-11-18T21:12:00+00:00",
+  "fetched_at": "2026-11-18T22:22:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

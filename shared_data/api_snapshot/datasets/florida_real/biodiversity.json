@@ -1,0 +1,593 @@
+{
+ "has_truth": false,
+ "samples": [
+  {
+   "sample_id": "SRR16118952",
+   "lat": 28.944331,
+   "lon": -80.861731,
+   "values": {
+    "our_model": {
+     "richness": 26.0,
+     "shannon": 2.432884634161873,
+     "simpson": 0.8546440565126492
+    },
+    "probabilistic": {
+     "richness": 38.91115905884128,
+     "shannon": 1.8700056987555809,
+     "simpson": 0.6505002260480393
+    },
+    "mmseqs2": {
+     "richness": 28.0,
+     "shannon": 1.5543660690081669,
+     "simpson": 0.5891141739329163
+    },
+    "blast": {
+     "richness": 28.0,
+     "shannon": 1.5543660690081669,
+     "simpson": 0.5891141739329163
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118954",
+   "lat": 28.9039,
+   "lon": -80.824,
+   "values": {
+    "our_model": {
+     "richness": 11.0,
+     "shannon": 1.622458381698891,
+     "simpson": 0.7350566387176514
+    },
+    "probabilistic": {
+     "richness": 16.918489356012394,
+     "shannon": 1.7266685241884776,
+     "simpson": 0.7111293623593177
+    },
+    "mmseqs2": {
+     "richness": 13.0,
+     "shannon": 1.297976915935886,
+     "simpson": 0.5684478947713516
+    },
+    "blast": {
+     "richness": 13.0,
+     "shannon": 1.297976915935886,
+     "simpson": 0.5684478947713516
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118955",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "values": {
+    "our_model": {
+     "richness": 22.0,
+     "shannon": 2.2507893838291957,
+     "simpson": 0.8565999264715894
+    },
+    "probabilistic": {
+     "richness": 38.88128441908366,
+     "shannon": 0.9478394107530127,
+     "simpson": 0.31937117572100754
+    },
+    "mmseqs2": {
+     "richness": 26.0,
+     "shannon": 0.7692232093767898,
+     "simpson": 0.2731330798157977
+    },
+    "blast": {
+     "richness": 26.0,
+     "shannon": 0.7692232093767898,
+     "simpson": 0.2731330798157977
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118957",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "values": {
+    "our_model": {
+     "richness": 16.0,
+     "shannon": 2.4582859793271394,
+     "simpson": 0.897425448254647
+    },
+    "probabilistic": {
+     "richness": 23.803289407247586,
+     "shannon": 1.2729718321924057,
+     "simpson": 0.4396262188237357
+    },
+    "mmseqs2": {
+     "richness": 16.0,
+     "shannon": 0.9774444554445695,
+     "simpson": 0.35421358957153326
+    },
+    "blast": {
+     "richness": 16.0,
+     "shannon": 0.9774444554445695,
+     "simpson": 0.35421358957153326
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118959",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "values": {
+    "our_model": {
+     "richness": 16.0,
+     "shannon": 2.0848186696677464,
+     "simpson": 0.8200939998745025
+    },
+    "probabilistic": {
+     "richness": 21.645427174011296,
+     "shannon": 0.7240159110387367,
+     "simpson": 0.25089372224969625
+    },
+    "mmseqs2": {
+     "richness": 18.0,
+     "shannon": 0.5844339087907621,
+     "simpson": 0.20797653119307713
+    },
+    "blast": {
+     "richness": 18.0,
+     "shannon": 0.5844339087907621,
+     "simpson": 0.20797653119307713
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118960",
+   "lat": 28.944331,
+   "lon": -80.861731,
+   "values": {
+    "our_model": {
+     "richness": 14.0,
+     "shannon": 1.7371164554831249,
+     "simpson": 0.7357369940488662
+    },
+    "probabilistic": {
+     "richness": 22.865929060705767,
+     "shannon": 1.0751008925994145,
+     "simpson": 0.4201590690809358
+    },
+    "mmseqs2": {
+     "richness": 17.0,
+     "shannon": 0.9579012060459523,
+     "simpson": 0.39229146413271143
+    },
+    "blast": {
+     "richness": 17.0,
+     "shannon": 0.9579012060459523,
+     "simpson": 0.39229146413271143
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118961",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "values": {
+    "our_model": {
+     "richness": 19.0,
+     "shannon": 2.20753523031604,
+     "simpson": 0.8409661382412478
+    },
+    "probabilistic": {
+     "richness": 29.619601774168128,
+     "shannon": 2.5205979419640054,
+     "simpson": 0.8708844406546141
+    },
+    "mmseqs2": {
+     "richness": 22.0,
+     "shannon": 2.031334422359655,
+     "simpson": 0.7971702065240984
+    },
+    "blast": {
+     "richness": 22.0,
+     "shannon": 2.031334422359655,
+     "simpson": 0.7971702065240984
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118962",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "values": {
+    "our_model": {
+     "richness": 17.0,
+     "shannon": 2.2373023950848183,
+     "simpson": 0.867176889995473
+    },
+    "probabilistic": {
+     "richness": 26.683109984722982,
+     "shannon": 1.493173376271643,
+     "simpson": 0.5508824779103001
+    },
+    "mmseqs2": {
+     "richness": 20.0,
+     "shannon": 1.1373041972615658,
+     "simpson": 0.4219308753756399
+    },
+    "blast": {
+     "richness": 20.0,
+     "shannon": 1.1373041972615658,
+     "simpson": 0.4219308753756399
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118963",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "values": {
+    "our_model": {
+     "richness": 18.0,
+     "shannon": 2.134317023071372,
+     "simpson": 0.8314782163493792
+    },
+    "probabilistic": {
+     "richness": 33.02896177488089,
+     "shannon": 2.4536307053636297,
+     "simpson": 0.8679694612981627
+    },
+    "mmseqs2": {
+     "richness": 21.0,
+     "shannon": 2.1229799144977712,
+     "simpson": 0.8126070856618791
+    },
+    "blast": {
+     "richness": 21.0,
+     "shannon": 2.1229799144977712,
+     "simpson": 0.8126070856618791
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118965",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "values": {
+    "our_model": {
+     "richness": 23.0,
+     "shannon": 1.7656599952249221,
+     "simpson": 0.6950737260996622
+    },
+    "probabilistic": {
+     "richness": 35.81562602349368,
+     "shannon": 1.560753713185816,
+     "simpson": 0.6219178543867132
+    },
+    "mmseqs2": {
+     "richness": 24.0,
+     "shannon": 1.3029520694447896,
+     "simpson": 0.5595259910889187
+    },
+    "blast": {
+     "richness": 24.0,
+     "shannon": 1.3029520694447896,
+     "simpson": 0.5595259910889187
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118966",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "values": {
+    "our_model": {
+     "richness": 10.0,
+     "shannon": 1.6123519645796347,
+     "simpson": 0.7521007670266552
+    },
+    "probabilistic": {
+     "richness": 21.326829091589726,
+     "shannon": 1.345706674174216,
+     "simpson": 0.5902381827931424
+    },
+    "mmseqs2": {
+     "richness": 13.0,
+     "shannon": 0.918189780763555,
+     "simpson": 0.3842257494984792
+    },
+    "blast": {
+     "richness": 14.0,
+     "shannon": 0.9331439181891983,
+     "simpson": 0.387240105069782
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118967",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "values": {
+    "our_model": {
+     "richness": 21.0,
+     "shannon": 2.48151449148524,
+     "simpson": 0.8787492933505141
+    },
+    "probabilistic": {
+     "richness": 32.78147865239963,
+     "shannon": 1.6993105487307134,
+     "simpson": 0.59312097188131
+    },
+    "mmseqs2": {
+     "richness": 20.0,
+     "shannon": 1.3811589781548923,
+     "simpson": 0.5225728559413401
+    },
+    "blast": {
+     "richness": 20.0,
+     "shannon": 1.3811589781548923,
+     "simpson": 0.5225728559413401
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118968",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "values": {
+    "our_model": {
+     "richness": 22.0,
+     "shannon": 2.1657137868361143,
+     "simpson": 0.843780890006909
+    },
+    "probabilistic": {
+     "richness": 33.16232895730943,
+     "shannon": 1.2758653896451702,
+     "simpson": 0.4545646280875242
+    },
+    "mmseqs2": {
+     "richness": 24.0,
+     "shannon": 0.9669689931820477,
+     "simpson": 0.36164541018376894
+    },
+    "blast": {
+     "richness": 24.0,
+     "shannon": 0.9669689931820477,
+     "simpson": 0.36164541018376894
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118970",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "values": {
+    "our_model": {
+     "richness": 29.0,
+     "shannon": 2.8017628510669272,
+     "simpson": 0.9150653228746184
+    },
+    "probabilistic": {
+     "richness": 46.33714149505056,
+     "shannon": 2.1672469483858343,
+     "simpson": 0.7124989450880318
+    },
+    "mmseqs2": {
+     "richness": 32.0,
+     "shannon": 1.8272287297479044,
+     "simpson": 0.6338556201389716
+    },
+    "blast": {
+     "richness": 32.0,
+     "shannon": 1.8272287297479044,
+     "simpson": 0.6338556201389716
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118971",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "values": {
+    "our_model": {
+     "richness": 22.0,
+     "shannon": 2.3993630338335077,
+     "simpson": 0.8451984445044751
+    },
+    "probabilistic": {
+     "richness": 32.36881212860975,
+     "shannon": 1.5953639362036443,
+     "simpson": 0.563031181966662
+    },
+    "mmseqs2": {
+     "richness": 24.0,
+     "shannon": 1.3762405475644113,
+     "simpson": 0.5131263905078797
+    },
+    "blast": {
+     "richness": 24.0,
+     "shannon": 1.3762405475644113,
+     "simpson": 0.5131263905078797
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118972",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "values": {
+    "our_model": {
+     "richness": 24.0,
+     "shannon": 2.2984729560805763,
+     "simpson": 0.8316668080294456
+    },
+    "probabilistic": {
+     "richness": 40.31601612773307,
+     "shannon": 1.5328626401355665,
+     "simpson": 0.5365216039545015
+    },
+    "mmseqs2": {
+     "richness": 27.0,
+     "shannon": 1.2653152281092126,
+     "simpson": 0.47432257396780897
+    },
+    "blast": {
+     "richness": 27.0,
+     "shannon": 1.2653152281092126,
+     "simpson": 0.47432257396780897
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118973",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "values": {
+    "our_model": {
+     "richness": 27.0,
+     "shannon": 2.328648318370433,
+     "simpson": 0.8209978039217104
+    },
+    "probabilistic": {
+     "richness": 40.72927799258781,
+     "shannon": 2.417069737959423,
+     "simpson": 0.8123976718193435
+    },
+    "mmseqs2": {
+     "richness": 28.0,
+     "shannon": 1.9933338844294741,
+     "simpson": 0.7522943506803506
+    },
+    "blast": {
+     "richness": 28.0,
+     "shannon": 1.9933338844294741,
+     "simpson": 0.7522943506803506
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118974",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "values": {
+    "our_model": {
+     "richness": 27.0,
+     "shannon": 2.409906619264144,
+     "simpson": 0.8624741586355107
+    },
+    "probabilistic": {
+     "richness": 38.2181612066521,
+     "shannon": 2.251882250208864,
+     "simpson": 0.7904435008504288
+    },
+    "mmseqs2": {
+     "richness": 31.0,
+     "shannon": 2.103374056463952,
+     "simpson": 0.7738200845702919
+    },
+    "blast": {
+     "richness": 31.0,
+     "shannon": 2.103374056463952,
+     "simpson": 0.7738200845702919
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118975",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "values": {
+    "our_model": {
+     "richness": 20.0,
+     "shannon": 2.347099620384871,
+     "simpson": 0.8749995233036747
+    },
+    "probabilistic": {
+     "richness": 29.671908225679783,
+     "shannon": 2.299030999632421,
+     "simpson": 0.8092281995659263
+    },
+    "mmseqs2": {
+     "richness": 23.0,
+     "shannon": 2.117363819195304,
+     "simpson": 0.7818390542025564
+    },
+    "blast": {
+     "richness": 23.0,
+     "shannon": 2.117363819195304,
+     "simpson": 0.7818390542025564
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118976",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "values": {
+    "our_model": {
+     "richness": 23.0,
+     "shannon": 2.6391353490381033,
+     "simpson": 0.9082558032179415
+    },
+    "probabilistic": {
+     "richness": 33.34859130483969,
+     "shannon": 2.0810668361532776,
+     "simpson": 0.7065540325820214
+    },
+    "mmseqs2": {
+     "richness": 28.0,
+     "shannon": 1.9865750284887738,
+     "simpson": 0.6919484109925684
+    },
+    "blast": {
+     "richness": 28.0,
+     "shannon": 1.9865750284887738,
+     "simpson": 0.6919484109925684
+    }
+   },
+   "truth": null
+  },
+  {
+   "sample_id": "SRR16118977",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "values": {
+    "our_model": {
+     "richness": 23.0,
+     "shannon": 2.744999399380686,
+     "simpson": 0.9227523896667624
+    },
+    "probabilistic": {
+     "richness": 32.88431615885425,
+     "shannon": 1.5323903446950016,
+     "simpson": 0.5177706796170609
+    },
+    "mmseqs2": {
+     "richness": 25.0,
+     "shannon": 1.3828021719192403,
+     "simpson": 0.48450039585751514
+    },
+    "blast": {
+     "richness": 25.0,
+     "shannon": 1.3828021719192403,
+     "simpson": 0.48450039585751514
+    }
+   },
+   "truth": null
+  }
+ ]
+}

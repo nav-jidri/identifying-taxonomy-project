@@ -1,13 +1,12 @@
 {
   "name": "Pogonias",
   "rank": "genus",
-  "common_names": [
-    "Animals",
-    "animals",
-    "Animal"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "black drums",
+  "common_names": [],
   "family": "Sciaenidae",
-  "order": "Eupercaria incertae sedis1",
+  "order": "Perciformes",
   "class": "Teleostei",
   "habitat": {
     "marine": true,
@@ -17,53 +16,64 @@
   "description": "Pogonias is a genus of ray-finned fish in the family Sciaenidae. It was formerly believed to be a monotypic genus only containing the black drum, but a second species was re-described in 2019.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pogonias_cromis_%28S0897%29_%2812639311174%29.jpg/330px-Pogonias_cromis_%28S0897%29_%2812639311174%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Pogonias",
-  "occurrence_count": 3001310742,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pogonias",
   "top_countries": [
     {
-      "country": "US",
-      "records": 1177047872
+      "country": "United States",
+      "code": "US",
+      "records": 60215
     },
     {
-      "country": "CA",
-      "records": 200403032
+      "country": "Brazil",
+      "code": "BR",
+      "records": 476
     },
     {
-      "country": "GB",
-      "records": 170762433
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 294
     },
     {
-      "country": "AU",
-      "records": 140898217
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 89
     },
     {
-      "country": "SE",
-      "records": 122882659
+      "country": "Argentina",
+      "code": "AR",
+      "records": 78
     },
     {
-      "country": "FR",
-      "records": 116324791
+      "country": "Mexico",
+      "code": "MX",
+      "records": 43
     },
     {
-      "country": "NL",
-      "records": 112987346
+      "country": "Italy",
+      "code": "IT",
+      "records": 16
     },
     {
-      "country": "NO",
-      "records": 84386773
+      "country": "Canada",
+      "code": "CA",
+      "records": 9
     }
   ],
+  "occurrence_count": 61605,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/1",
+    "gbif": "https://www.gbif.org/species/2386505",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159332",
     "wikipedia": "https://en.wikipedia.org/wiki/Pogonias",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:13+00:00",
+  "fetched_at": "2026-11-18T22:46:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Omosudis lowii",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Hammerjaw",
+  "common_names": [
+   "Omosudid",
+   "halterfish"
+  ],
+  "class": "Teleostei",
+  "order": "Aulopiformes",
+  "family": "Omosudidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The hammerjaw, Omosudis lowii, is a small deep-sea aulopiform fish, found worldwide in tropical and temperate waters to 4,000 m (13,000 ft) depth. It is the only representative of its family, Omosudidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Omosudis_noaa.jpg/330px-Omosudis_noaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hammerjaw",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 192
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 173
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 97
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 36
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 20
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 13
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 13
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 1095,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2401039",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272087",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hammerjaw",
+   "fishbase": "https://www.fishbase.se/summary/Omosudis-lowii.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:41:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1143,
+  "confidence": 0.9160700344976791,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 1143
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Omosudis lowii",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Omosudis lowii",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Omosudis lowii",
+    "rank": "species",
+    "identity": 98.81,
+    "agrees": true
+   }
+  ]
+ }
+}

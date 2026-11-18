@@ -1,0 +1,67 @@
+{
+  "name": "Xenurobrycon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Characidae",
+  "order": "Characiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 388
+    },
+    {
+      "country": "Paraguay",
+      "code": "PY",
+      "records": 113
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 23
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 20
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 17
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 11
+    }
+  ],
+  "occurrence_count": 593,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2353626",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:46+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

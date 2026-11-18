@@ -1,0 +1,81 @@
+{
+  "name": "Serrivomer lanceolatoides",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Short-tooth sawpalate",
+  "common_names": [
+    "Black Saw-toothed Eel"
+  ],
+  "family": "Serrivomeridae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The short-tooth sawpalate is an eel in the family Serrivomeridae. It was described by Johannes Schmidt in 1916 in its larval form, originally under the genus Leptocephalus, and later as a subspecies of Serrivomer sector by Roule & Bertin in 1929. It is a marine, deep water-dwelling eel which is known from the eastern central and western central Atlantic Ocean, including the Strait of Gibraltar, Cape Verde, the United States, the Bahamas and Bermuda, as well as the Strait of Gibraltar, Cape Verde, Canada and the United States. It dwells at a depth range of 150 to 6,000 metres. Males can reach a maximum total length of 65 centimetres (26 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Serrivomer_lanceolatoides.png/330px-Serrivomer_lanceolatoides.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Short-tooth_sawpalate",
+  "top_countries": [
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 106
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 85
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 54
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 45
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 28
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 20
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "CV",
+      "records": 8
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 7
+    }
+  ],
+  "occurrence_count": 553,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2403670",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126320",
+    "wikipedia": "https://en.wikipedia.org/wiki/Short-tooth_sawpalate",
+    "fishbase": "https://www.fishbase.se/summary/Serrivomer-lanceolatoides.html"
+  },
+  "fetched_at": "2026-11-18T23:06:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

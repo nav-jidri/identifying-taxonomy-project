@@ -1,9 +1,10 @@
 {
   "name": "Polypterus ornatipinnis",
   "rank": "species",
-  "common_names": [
-    "Ornate Bichir"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ornate Bichir",
+  "common_names": [],
   "family": "Polypteridae",
   "order": "Polypteriformes",
   "class": null,
@@ -12,57 +13,66 @@
     "brackish": null,
     "freshwater": null
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 389,
+  "description": "Polypterus ornatipinnis, the ornate bichir, is a bony fish of the family Polypteridae found in Lake Tanganyika and the Congo River basin in Central and East Africa. It is known from the Central African Republic, the Democratic Republic of the Congo, and Tanzania.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Polypterus_ornatipinnis_VA_01.jpg/330px-Polypterus_ornatipinnis_VA_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Polypterus_ornatipinnis",
   "top_countries": [
     {
-      "country": "CD",
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
       "records": 227
     },
     {
-      "country": "CF",
+      "country": "Central African Republic",
+      "code": "CF",
       "records": 23
     },
     {
-      "country": "CG",
+      "country": "Congo",
+      "code": "CG",
       "records": 17
     },
     {
-      "country": "AO",
+      "country": "Angola",
+      "code": "AO",
       "records": 16
     },
     {
-      "country": "TZ",
+      "country": "Tanzania",
+      "code": "TZ",
       "records": 12
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 5
     },
     {
-      "country": "CM",
+      "country": "Cameroon",
+      "code": "CM",
       "records": 4
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 1
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 389,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2346593",
     "worms": null,
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Polypterus_ornatipinnis",
     "fishbase": "https://www.fishbase.se/summary/Polypterus-ornatipinnis.html"
   },
-  "fetched_at": "2026-11-18T21:15:51+00:00",
+  "fetched_at": "2026-11-18T22:47:01+00:00",
   "sources_ok": [
-    "gbif"
-  ]
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

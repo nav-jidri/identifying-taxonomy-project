@@ -1,11 +1,11 @@
 {
   "name": "Elops",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ladyfishes",
   "common_names": [
-    "Ladyfishes",
-    "Ladyfishes and tenpounders",
-    "lady fishes",
-    "ladyfishes"
+    "Ladyfishes and tenpounders"
   ],
   "family": "Elopidae",
   "order": "Elopiformes",
@@ -15,55 +15,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 233127,
+  "description": "Elops is a genus of marine ray-finned fish found worldwide, and the only extant member of the ancient family Elopidae. They are commonly known as ladyfish, skipjacks, jack-rashes, or tenpounders.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Elops_saurus.jpg/330px-Elops_saurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elops",
   "top_countries": [
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 152565
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 72884
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1186
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 650
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 603
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 453
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 333
     },
     {
-      "country": "SN",
+      "country": "Senegal",
+      "code": "SN",
       "records": 323
     }
   ],
+  "occurrence_count": 233127,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2346674",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157873",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Elops",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:50+00:00",
+  "fetched_at": "2026-11-18T22:23:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

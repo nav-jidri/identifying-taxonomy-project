@@ -1,12 +1,13 @@
 {
   "name": "Callichthyidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Armored catfish",
   "common_names": [
-    "Armored catfish",
     "Callichthyid Armored Catfishes",
-    "armored catfishes",
-    "callichthyid armored catfishes",
-    "mailed catfishes"
+    "mailed catfishes",
+    "plated catfishes"
   ],
   "family": "Callichthyidae",
   "order": "Siluriformes",
@@ -16,54 +17,66 @@
     "brackish": null,
     "freshwater": null
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 30447,
+  "description": "Callichthyidae is a family of catfishes, called armored catfishes due to the two rows of bony plates along the lengths of their bodies. It contains some of the most popular freshwater aquarium fish, such as many species in the genus Corydoras.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Callichthys_callichthys.JPG/330px-Callichthys_callichthys.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Callichthyidae",
   "top_countries": [
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 15043
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 3495
     },
     {
-      "country": "PE",
+      "country": "Peru",
+      "code": "PE",
       "records": 1756
     },
     {
-      "country": "GF",
+      "country": "French Guiana",
+      "code": "GF",
       "records": 1393
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 1298
     },
     {
-      "country": "SR",
+      "country": "Suriname",
+      "code": "SR",
       "records": 1016
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 731
     },
     {
-      "country": "BO",
+      "country": "Bolivia",
+      "code": "BO",
       "records": 714
     }
   ],
+  "occurrence_count": 30447,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8975",
     "worms": null,
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Callichthyidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:16:37+00:00",
+  "fetched_at": "2026-11-18T22:58:01+00:00",
   "sources_ok": [
-    "gbif"
-  ]
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,9 +1,10 @@
 {
   "name": "Polypteridae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bichir",
   "common_names": [
-    "bichir",
-    "bichirs",
     "birchers",
     "lobed-finned pike",
     "reed fishes"
@@ -16,54 +17,66 @@
     "brackish": null,
     "freshwater": null
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 4616,
+  "description": "Bichirs and the reedfish comprise Polypteridae, a family of archaic ray-finned fishes and the only family in the order Polypteriformes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Delhezi.JPG/330px-Delhezi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bichir",
   "top_countries": [
     {
-      "country": "CD",
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
       "records": 913
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 361
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 283
     },
     {
-      "country": "BJ",
+      "country": "Benin",
+      "code": "BJ",
       "records": 254
     },
     {
-      "country": "GM",
+      "country": "Gambia",
+      "code": "GM",
       "records": 228
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 126
     },
     {
-      "country": "CG",
+      "country": "Congo",
+      "code": "CG",
       "records": 125
     },
     {
-      "country": "SD",
+      "country": "Sudan",
+      "code": "SD",
       "records": 125
     }
   ],
+  "occurrence_count": 4616,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5087",
     "worms": null,
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bichir",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:58+00:00",
+  "fetched_at": "2026-11-18T23:06:03+00:00",
   "sources_ok": [
-    "gbif"
-  ]
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,8 +1,10 @@
 {
   "name": "Atractosteus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Large Gars",
   "common_names": [
-    "Large Gars",
     "broadhead gars"
   ],
   "family": "Lepisosteidae",
@@ -16,53 +18,64 @@
   "description": "Atractosteus is a genus of gars in the family Lepisosteidae, with three extant species. It is one of two surviving gar genera alongside Lepisosteus.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alligator_Gar_10.JPG/330px-Alligator_Gar_10.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Atractosteus",
-  "occurrence_count": 49142,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atractosteus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 48191
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 280
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 72
     },
     {
-      "country": "GT",
+      "country": "Guatemala",
+      "code": "GT",
       "records": 63
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 47
     },
     {
-      "country": "CR",
+      "country": "Costa Rica",
+      "code": "CR",
       "records": 24
     },
     {
-      "country": "NI",
+      "country": "Nicaragua",
+      "code": "NI",
       "records": 20
     },
     {
-      "country": "UZ",
+      "country": "Uzbekistan",
+      "code": "UZ",
       "records": 16
     }
   ],
+  "occurrence_count": 49142,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2346750",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268439",
     "wikipedia": "https://en.wikipedia.org/wiki/Atractosteus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:13:25+00:00",
+  "fetched_at": "2026-11-18T22:13:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

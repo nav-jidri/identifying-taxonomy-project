@@ -1,0 +1,81 @@
+{
+  "name": "Misgurnus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pond Loaches",
+  "common_names": [
+    "Weatherfishes",
+    "Weatherloaches"
+  ],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 52107
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7402
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 3584
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 2427
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2049
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1879
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 1450
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 629
+    }
+  ],
+  "occurrence_count": 76210,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2367906",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154344",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:38:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

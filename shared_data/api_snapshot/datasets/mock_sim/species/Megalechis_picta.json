@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Megalechis picta",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Bartail Hoplo",
+  "common_names": [
+   "Hoplo catfish",
+   "Tail-bar Hoplo"
+  ],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Callichthyidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Megalechis picta, the Tail bar armored catfish, Tail bar hoplo or Spotted Hoplo, is a species of freshwater ray-finned fish belonging to the family Callichthyidae and the subfamily Callichthyinae, the armoured catfishes. M. picta occurs east of the Andes in the Amazon, Orinoco, and upper Essequibo River basins, and coastal rivers of northern Brazil.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Megalechis_picta.jpg/330px-Megalechis_picta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Megalechis_picta",
+  "top_countries": [
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 153
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 62
+   },
+   {
+    "country": "Peru",
+    "code": "PE",
+    "records": 14
+   },
+   {
+    "country": "Guyana",
+    "code": "GY",
+    "records": 13
+   },
+   {
+    "country": "Suriname",
+    "code": "SR",
+    "records": 4
+   },
+   {
+    "country": "Bolivia",
+    "code": "BO",
+    "records": 3
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 3
+   },
+   {
+    "country": "Ecuador",
+    "code": "EC",
+    "records": 2
+   }
+  ],
+  "occurrence_count": 259,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2342535",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Megalechis_picta",
+   "fishbase": "https://www.fishbase.se/summary/Megalechis-picta.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:35:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 63,
+  "confidence": 0.9729934930801392,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S06",
+    "lat": 13.103,
+    "lon": -64.981,
+    "reads": 63
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Megalechis picta",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Megalechis picta",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Megalechis picta",
+    "rank": "species",
+    "identity": 99.43,
+    "agrees": true
+   }
+  ]
+ }
+}

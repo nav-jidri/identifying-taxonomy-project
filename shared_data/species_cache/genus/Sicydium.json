@@ -1,30 +1,81 @@
 {
   "name": "Sicydium",
   "rank": "genus",
-  "common_names": [],
-  "family": "Oxudercidae",
-  "order": "Gobiiformes",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "American Rockclimbing Gobies",
+  "common_names": [
+    "Stone-Biting Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
   "class": "Teleostei",
   "habitat": {
     "marine": true,
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": null,
-  "top_countries": [],
+  "description": "Sicydium is a genus of gobies native to fast-flowing streams and rivers of the Americas with a couple species native to Middle Africa.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Olivo_%28aka%2C_Ceti%29_%28English%3DSirajo_Goby%29_%28Taxonomy%3DSicydium_plumieri%29.jpg/330px-Olivo_%28aka%2C_Ceti%29_%28English%3DSirajo_Goby%29_%28Taxonomy%3DSicydium_plumieri%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sicydium",
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 630
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 596
+    },
+    {
+      "country": "Guadeloupe",
+      "code": "GP",
+      "records": 573
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 348
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 275
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 178
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "records": 92
+    },
+    {
+      "country": "Dominica",
+      "code": "DM",
+      "records": 90
+    }
+  ],
+  "occurrence_count": 4725,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": null,
+    "gbif": "https://www.gbif.org/species/2375403",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270886",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sicydium",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:59+00:00",
+  "fetched_at": "2026-11-18T22:52:03+00:00",
   "sources_ok": [
-    "worms"
-  ]
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

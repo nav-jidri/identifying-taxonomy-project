@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Anguilla rostrata",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "American eel",
+  "common_names": [
+   "Atlantic Eel",
+   "Boston Eel",
+   "Common Eel",
+   "Eel",
+   "Elver (joven)"
+  ],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Anguillidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The American eel is a facultative catadromous eel found on the eastern coast of North America. Freshwater eels are fish belonging to the elopomorph superorder, a group of phylogenetically ancient teleosts. The American eel has a slender, supple, snake-like body that is covered with a mucus layer, which makes the eel appear to be naked and slimy despite the presence of minute scales. A long dorsal fin runs from the middle of the back and is continuous with a similar ventral fin. Pelvic fins are absent, and relatively small pectoral fins can be found near the midline, followed by the head and gill covers. Variations exist in coloration, from olive green, brown shading to greenish-yellow and light gray or white on the belly. Eels from clear water are often lighter than those from dark, tannic acid streams.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg/330px-American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/American_eel",
+  "top_countries": [
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 42548
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 37451
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 552
+   },
+   {
+    "country": "Singapore",
+    "code": "SG",
+    "records": 434
+   },
+   {
+    "country": "Dominican Republic",
+    "code": "DO",
+    "records": 214
+   },
+   {
+    "country": "Turks and Caicos Islands",
+    "code": "TC",
+    "records": 167
+   },
+   {
+    "country": "Germany",
+    "code": "DE",
+    "records": 104
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 90
+   }
+  ],
+  "occurrence_count": 84205,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5212956",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158562",
+   "wikipedia": "https://en.wikipedia.org/wiki/American_eel",
+   "fishbase": "https://www.fishbase.se/summary/Anguilla-rostrata.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:11+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 73,
+  "confidence": 0.8052842617034912,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 73
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Anguilla rostrata",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Anguilla",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Anguilla",
+    "rank": "genus",
+    "identity": 97.66,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Schistura",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Schistura is a genus of fish in the stone loach family Nemacheilidae native to the streams and rivers of the southern and eastern Asia. Some of these species are troglobitic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Schistura_mahnerti.jpg/330px-Schistura_mahnerti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Schistura",
+  "top_countries": [
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 2648
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 822
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 788
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 642
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 469
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "LK",
+      "records": 252
+    },
+    {
+      "country": "Nepal",
+      "code": "NP",
+      "records": 172
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 165
+    }
+  ],
+  "occurrence_count": 6751,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2357673",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270823",
+    "wikipedia": "https://en.wikipedia.org/wiki/Schistura",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:52:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

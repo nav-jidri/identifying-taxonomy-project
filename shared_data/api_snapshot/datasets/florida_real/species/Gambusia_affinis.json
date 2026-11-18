@@ -1,0 +1,146 @@
+{
+ "info": {
+  "name": "Gambusia affinis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Mosquitofish",
+  "common_names": [
+   "Spotted Gambusia",
+   "Western mosquitofish, Mosquito fish",
+   "western mosquitofish"
+  ],
+  "class": "Teleostei",
+  "order": "Cyprinodontiformes",
+  "family": "Poeciliidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The western mosquitofish is a North American freshwater poeciliid fish, also known commonly, if ambiguously, as simply mosquitofish or by its generic name, Gambusia, or by the common name gambezi. Its sister species, the eastern mosquitofish is also referred to by these names.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gambusia_affinis_male.jpg/330px-Gambusia_affinis_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mosquitofish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 70878
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 5785
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 5435
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 2172
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 1977
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 1664
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 1645
+   },
+   {
+    "country": "Chile",
+    "code": "CL",
+    "records": 360
+   }
+  ],
+  "occurrence_count": 95500,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2350580",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159325",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mosquitofish",
+   "fishbase": "https://www.fishbase.se/summary/Gambusia-affinis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:27:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 466,
+  "confidence": 0.9817685386397808,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 86
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 128
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 36
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 35
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 180
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Gambusia affinis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Gambusia affinis",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Gambusia affinis",
+    "rank": "species",
+    "identity": 98.84,
+    "agrees": true
+   }
+  ]
+ }
+}

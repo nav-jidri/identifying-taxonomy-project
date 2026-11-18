@@ -1,0 +1,83 @@
+{
+ "info": {
+  "name": "Macquaria australasica",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Macquarie perch",
+  "common_names": [
+   "Black Perch",
+   "Bream",
+   "Gouldburn Bream",
+   "Macca",
+   "Macquaries"
+  ],
+  "class": null,
+  "order": "Perciformes",
+  "family": "Percichthyidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The Macquarie perch is an Australian native freshwater fish of the Murray-Darling river system. It is a member of the family Percichthyidae and is closely related to the golden perch.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Macquarie_perch.jpg/330px-Macquarie_perch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Macquarie_perch",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 7953
+   }
+  ],
+  "occurrence_count": 7966,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5209326",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Macquarie_perch",
+   "fishbase": "https://www.fishbase.se/summary/Macquaria-australasica.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:35:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 480,
+  "confidence": 0.9727540753781796,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 480
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Macquaria australasica",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Macquaria australasica",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Macquaria australasica",
+    "rank": "species",
+    "identity": 98.21,
+    "agrees": true
+   }
+  ]
+ }
+}

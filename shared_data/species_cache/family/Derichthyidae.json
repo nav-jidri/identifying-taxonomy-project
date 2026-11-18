@@ -1,0 +1,81 @@
+{
+  "name": "Derichthyidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Neck Eels",
+  "common_names": [
+    "longneck eels"
+  ],
+  "family": "Derichthyidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Longneck eels or neck eels are a family, Derichthyidae, of eels. They are pelagic fishes, found in the middle and depths of most oceans. The name comes from Greek deres meaning \"neck\" and ichthys meaning \"fish\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Derichthys_serpentinus.jpg/330px-Derichthys_serpentinus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Longneck_eel",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 624
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 229
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 197
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 172
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 119
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 42
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 35
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 31
+    }
+  ],
+  "occurrence_count": 2453,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7166",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125428",
+    "wikipedia": "https://en.wikipedia.org/wiki/Longneck_eel",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:58+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

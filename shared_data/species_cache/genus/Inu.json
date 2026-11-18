@@ -1,0 +1,81 @@
+{
+  "name": "Inu",
+  "rank": "genus",
+  "accepted_name": "Luciogobius",
+  "also_known_as": "Inu",
+  "common_name": "Gobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Luciogobius is a genus of goby in the subfamily of Oxudercidae, commonly called worm gobies. It is distributed along the coast of northeastern Asia, where species can be found in Korea, China, Taiwan, Vietnam, and Japan. Most species occur in Japan, and several are endemic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Luciogobius_guttatus.jpg/330px-Luciogobius_guttatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Luciogobius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 6884
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 430
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 48
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 19
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 12
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 7
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 3
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 7771,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2375470",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=296876",
+    "wikipedia": "https://en.wikipedia.org/wiki/Luciogobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:31:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": [
+    "INU"
+  ]
+}

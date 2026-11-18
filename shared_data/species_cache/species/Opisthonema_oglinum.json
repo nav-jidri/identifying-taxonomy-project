@@ -1,8 +1,10 @@
 {
   "name": "Opisthonema oglinum",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic thread herring",
   "common_names": [
-    "Atlantic thread herring",
     "Greenback",
     "Threadfin",
     "Threadfin Herring",
@@ -19,56 +21,64 @@
   "description": "The Atlantic thread herring is a herring-like fish in the family Clupeidae.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
-  "occurrence_count": 29656,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 21292
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 6487
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 495
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 382
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 235
     },
     {
-      "country": "GF",
+      "country": "French Guiana",
+      "code": "GF",
       "records": 229
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 49
     },
     {
-      "country": "TT",
+      "country": "Trinidad and Tobago",
+      "code": "TT",
       "records": 40
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 29656,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5214551",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158695",
     "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
     "fishbase": "https://www.fishbase.se/summary/Opisthonema-oglinum.html"
   },
-  "fetched_at": "2026-11-18T21:09:50+00:00",
+  "fetched_at": "2026-11-18T22:42:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,79 @@
+{
+  "name": "Halichoeres",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Wrasses",
+  "common_names": [],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Halichoeres are a genus of wrasses found in the Atlantic, Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Halichoeres_marginatus_EOL.jpg/330px-Halichoeres_marginatus_EOL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Halichoeres",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 494503
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 24321
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 20267
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 16692
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 7425
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 7317
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 5531
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 5340
+    }
+  ],
+  "occurrence_count": 641543,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2381823",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158813",
+    "wikipedia": "https://en.wikipedia.org/wiki/Halichoeres",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:29:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

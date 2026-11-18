@@ -1,0 +1,85 @@
+{
+  "name": "Coris dorsomacula",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pale-barred Coris",
+  "common_names": [
+    "Pale-barred Coris Wrasse",
+    "Pink-lined Coris",
+    "Pink-lined Rainbow Wrasse",
+    "Pink-lined Wrasse",
+    "Spotfin Coris"
+  ],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Coris dorsomacula the pale-barred coris, is a species of ray-finned fish in the genus Coris The scientific name of the species was first validly published in 1908 by Fowler.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pale-barred_Coris%2C_%E5%BE%8C%E5%A3%81%E6%B9%96%E5%8C%97%E5%81%B4%E8%8A%B1%E5%9C%92%EF%BC%88%E5%A2%BE%E4%B8%81%EF%BC%89_imported_from_iNaturalist_photo_89564346_%28cropped%29.jpg/330px-Pale-barred_Coris%2C_%E5%BE%8C%E5%A3%81%E6%B9%96%E5%8C%97%E5%81%B4%E8%8A%B1%E5%9C%92%EF%BC%88%E5%A2%BE%E4%B8%81%EF%BC%89_imported_from_iNaturalist_photo_89564346_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Coris_dorsomacula",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 717
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 235
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 81
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 51
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 45
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 43
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 27
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 23
+    }
+  ],
+  "occurrence_count": 1289,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5209823",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273554",
+    "wikipedia": "https://en.wikipedia.org/wiki/Coris_dorsomacula",
+    "fishbase": "https://www.fishbase.se/summary/Coris-dorsomacula.html"
+  },
+  "fetched_at": "2026-11-18T22:19:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

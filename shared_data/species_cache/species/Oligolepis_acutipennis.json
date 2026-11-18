@@ -1,0 +1,84 @@
+{
+  "name": "Oligolepis acutipennis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longtail Goby",
+  "common_names": [
+    "Paintedfin Goby",
+    "Spotted Teardrop Goby",
+    "barecheek goby",
+    "sharptail goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Oligolepis acutipennis, the sharptail goby, is a species of goby native to marine, freshwater and brackish waters along the coasts of Indo-West Pacific region. This species can reach a length of 12 centimetres (4.7 in) TL.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Oligolepis_acutipennis.jpg/330px-Oligolepis_acutipennis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oligolepis_acutipennis",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 330
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 73
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 62
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 59
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 54
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 39
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 36
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 12
+    }
+  ],
+  "occurrence_count": 727,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5208855",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219521",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oligolepis_acutipennis",
+    "fishbase": "https://www.fishbase.se/summary/Oligolepis-acutipennis.html"
+  },
+  "fetched_at": "2026-11-18T22:41:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

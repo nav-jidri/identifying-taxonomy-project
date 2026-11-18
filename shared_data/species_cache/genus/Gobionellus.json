@@ -1,0 +1,80 @@
+{
+  "name": "Gobionellus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Darter Gobies",
+  "common_names": [
+    "Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 878
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 606
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 503
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 142
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 90
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 62
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 54
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 42
+    }
+  ],
+  "occurrence_count": 2875,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2375703",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159751",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Eviota",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Eviotas",
+  "common_names": [
+    "dwarfgobies",
+    "redspot dwarfgoby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Eviota is a genus of fishes in the family Gobiidae. Species of the genus are commonly known as dwarfgobies and found in the Indo-Pacific region from Japan to Australia and from Africa to Pitcairn Island. Species of the genus Eviota are mainly associated with coral reefs. Many of these fish are short-lived, with life cycles as brief as 3.5 weeks in the tropics. Some species are hermaphrodites and some representatives live symbiotically among the tentacles of the mushroom coral.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/ShoriIHZ.jpg/330px-ShoriIHZ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Eviota",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6999
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 5329
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1477
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 1423
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 1267
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 1115
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 872
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 826
+    }
+  ],
+  "occurrence_count": 26526,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376138",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205965",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eviota",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:26:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

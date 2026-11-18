@@ -1,0 +1,79 @@
+{
+  "name": "Gorgasia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Garden eels",
+  "common_names": [],
+  "family": "Congridae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Gorgasia is one of the two genera that belong to the subfamily Heterocongrinae. This genus is classified by the behavioral pattern of burrowing 75% of their bodies in the sandy substrate they live in and protruding their upper body into the water current above, giving the appearance that they are planted into the ground. This protruding behavior serves a multipurpose functionality to their survival.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Heteroconger_at_Shedd_Aquarium.jpg/330px-Heteroconger_at_Shedd_Aquarium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gorgasia",
+  "top_countries": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 76
+    },
+    {
+      "country": "Barbados",
+      "code": "BB",
+      "records": 67
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 65
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 54
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 43
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 36
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 35
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 35
+    }
+  ],
+  "occurrence_count": 1019,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2403050",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204975",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gorgasia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

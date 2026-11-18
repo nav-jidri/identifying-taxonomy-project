@@ -1,12 +1,12 @@
 {
   "name": "Esocidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pickerels",
   "common_names": [
-    "Pickerels",
     "Pikes",
-    "Pikes and Allied Mudminnows",
-    "pickerels",
-    "pikes"
+    "Pikes and Allied Mudminnows"
   ],
   "family": "Esocidae",
   "order": "Esociformes",
@@ -16,55 +16,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 402014,
+  "description": "Esocidae is a family of ray-finned fish in the order Salmoniformes, which contains pike, pickerel, and mudminnows. While the family traditionally only contained the genus Esox, recent genetic and paleontological research have recovered Novumbra and Dallia as members of the family Esocidae, being closer related to Esox than Umbra. Fossil specimens from the Mesozoic in North America have been assigned as two additional genera in this family, although they may actually be more basal.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Extant_Esocidae.png/330px-Extant_Esocidae.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Esocidae",
   "top_countries": [
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 115009
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 79259
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 73386
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 49897
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 17002
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 14957
     },
     {
-      "country": "BE",
+      "country": "Belgium",
+      "code": "BE",
       "records": 8273
     },
     {
-      "country": "NO",
+      "country": "Norway",
+      "code": "NO",
       "records": 6991
     }
   ],
+  "occurrence_count": 402014,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7662",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154207",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Esocidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:22:47+00:00",
+  "fetched_at": "2026-11-18T22:59:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

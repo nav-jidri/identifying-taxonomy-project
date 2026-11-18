@@ -1,0 +1,79 @@
+{
+  "name": "Elacatinus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Neon Gobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Elacatinus is a genus of small marine gobies, often known collectively as the neon gobies. Although only one species, E. oceanops, is technically the \"neon goby\", because of their similar appearance, other members of the genus are generally labeled neon gobies, as well. Except for a single East Pacific species, all reside in warmer parts of the West Atlantic, including the Caribbean and Gulf of Mexico. They are known for engaging in symbiosis with other marine creatures by providing them cleaning service that consists of getting rid of ectoparasites on their bodies. In return, Elacatinus species obtain their primary source of food, ectoparasites.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Elacatinus_evelynae.jpg/330px-Elacatinus_evelynae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elacatinus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 91692
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 7563
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2075
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 736
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 502
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 288
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 276
+    },
+    {
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
+      "records": 268
+    }
+  ],
+  "occurrence_count": 105324,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376682",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269045",
+    "wikipedia": "https://en.wikipedia.org/wiki/Elacatinus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

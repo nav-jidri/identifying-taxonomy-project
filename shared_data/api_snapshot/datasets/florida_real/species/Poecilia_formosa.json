@@ -1,0 +1,152 @@
+{
+ "info": {
+  "name": "Poecilia formosa",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Amazon molly",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Cyprinodontiformes",
+  "family": "Poeciliidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Amazon molly is a freshwater fish native to the warm waters of northeastern Mexico and the southern parts of the U.S. state of Texas. It reproduces through gynogenesis, and essentially all individuals are females. The common name of \"Amazon molly,\" acknowledges this trait as a reference to the Amazon warriors, a female-run society in Greek mythology. The Amazon molly is a hybrid species, and its parent species are the sailfin molly and the Atlantic molly. In 1932, this species was the first vertebrate confirmed to be capable of asexual reproduction.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pofor_u0.gif/330px-Pofor_u0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Amazon_molly",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1170
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 425
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 2
+   },
+   {
+    "country": "Guatemala",
+    "code": "GT",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 1763,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5203783",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275347",
+   "wikipedia": "https://en.wikipedia.org/wiki/Amazon_molly",
+   "fishbase": "https://www.fishbase.se/summary/Poecilia-formosa.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:46:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 502,
+  "confidence": 0.8601863980293274,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 42
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 7
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 46
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 240
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 27
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 65
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 49
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 21
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Poecilia formosa",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Poecilia formosa",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Poecilia formosa",
+    "rank": "species",
+    "identity": 98.83,
+    "agrees": true
+   }
+  ]
+ }
+}

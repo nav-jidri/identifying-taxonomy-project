@@ -1,0 +1,82 @@
+{
+  "name": "Gambusia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mosquitofishes",
+  "common_names": [
+    "Topminnmows",
+    "gambusias"
+  ],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Gambusia is a large genus of viviparous fish in the family Poeciliidae. Gambusia contains over 40 species, most of which are principally found in freshwater habitats, though some species may also be found in brackish or saltwater habitats. The genus Gambusia comes from the Cuban term gambusino which means 'free-lance miner' or may be related to Spanish gamusino, an imaginary animal used in a practical joke similar to the snipe hunt. \nThe type species is the Cuban gambusia, G. punctata. The greatest species richness is in Mexico, Texas, and the Greater Antilles, but species are also found elsewhere in the eastern and southern United States, the Bahamas, Central America, and Colombia. Gambusia species are often called topminnows, or simply gambusias; they are also known as mosquitofish, which, however, refers more specifically to two species, G. affinis and G. holbrooki, which are often introduced into ponds to eat mosquito larvae. As a consequence, they have been introduced widely outside their native range, and frequently become invasive, threatening local species. G. affinis and G. holbrooki are now established in many parts of the world and are likely to continue to spread as climatic conditions change. They are only occasionally kept in aquariums, due to their relative lack of color and the highly aggressive nature of the aforementioned mosquitofish species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/G_Sexradiata_Female_%28125598807%29.jpeg/330px-G_Sexradiata_Female_%28125598807%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gambusia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 92485
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 30471
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 9316
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 7738
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 7653
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 5460
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 3797
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 2172
+    }
+  ],
+  "occurrence_count": 176093,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2349552",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159323",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gambusia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:27:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Hapalogenys nigripinnis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Black grunt",
+  "common_names": [
+    "Skewband Grunt"
+  ],
+  "family": "Hapalogenyidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Hapalogenys nigripinnis, the short barbeled velvetchin or short barbeled grunter is a species of marine ray-finned fish, a velvetchin belonging to the family Hapalogenyidae. It is found in the north western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Naturalis_Biodiversity_Center_-_RMNH.ART.331_-_Hapalogenys_nigripinnis_%28Temminck_and_Schlegel%29_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg/330px-thumbnail.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hapalogenys_nigripinnis",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 132
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 78
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 32
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 17
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 3
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 1
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 286,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386486",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280993",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hapalogenys_nigripinnis",
+    "fishbase": "https://www.fishbase.se/summary/Hapalogenys-nigripinnis.html"
+  },
+  "fetched_at": "2026-11-18T22:29:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

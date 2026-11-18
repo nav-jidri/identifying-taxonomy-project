@@ -1,6 +1,9 @@
 {
   "name": "Heptranchias perlo",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sharpnose sevengill shark",
   "common_names": [
     "Narrowhead Seven-gill Shark",
     "One-finned Shark",
@@ -19,56 +22,64 @@
   "description": "The sharpnose sevengill shark, also known as one-finned shark, perlon shark, sevengill cow shark, sharpsnouted sevengill or slender sevengill, is a species of shark in the family Hexanchidae, and the only living species in the genus Heptranchias. Found almost circumglobally in deep water, it is one of the few species of sharks with seven pairs of gill slits as opposed to the usual five. The other shark species with seven gill slits is the broadnose sevengill shark. Though small, this shark is an active, voracious predator of invertebrates and fish. When caught, this species is notably defensive and will attempt to bite. It is of minor commercial importance.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Heptranchias_perlo.jpg/330px-Heptranchias_perlo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Sharpnose_sevengill_shark",
-  "occurrence_count": 2169,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sharpnose_sevengill_shark",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 518
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 204
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 120
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 110
     },
     {
-      "country": "GA",
+      "country": "Gabon",
+      "code": "GA",
       "records": 81
     },
     {
-      "country": "GH",
+      "country": "Ghana",
+      "code": "GH",
       "records": 77
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 74
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 69
     }
   ],
-  "iucn": {
-    "category": "NEAR_THREATENED",
-    "code": "NT"
-  },
+  "occurrence_count": 2169,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2420586",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105832",
     "wikipedia": "https://en.wikipedia.org/wiki/Sharpnose_sevengill_shark",
     "fishbase": "https://www.fishbase.se/summary/Heptranchias-perlo.html"
   },
-  "fetched_at": "2026-11-18T21:22:13+00:00",
+  "fetched_at": "2026-11-18T22:29:45+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

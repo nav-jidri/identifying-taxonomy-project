@@ -1,0 +1,85 @@
+{
+  "name": "Scombridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Albacores",
+  "common_names": [
+    "Bonitos",
+    "Mackerels",
+    "Tunas",
+    "Tunas and mackerels",
+    "Tunnies"
+  ],
+  "family": "Scombridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Scombridae is a family of marine ray-finned fish that consists of 51 extant species in 15 genera and two subfamilies, many of which are the most important and familiar commercial food fishes. All but one species are in the subfamily Scombrinae, which include mackerel, tuna and bonito; while the only exception is the butterfly kingfish, which is the sole member of subfamily Gasterochismatinae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Banc_de_thons_albacores_%28Thunnus_albacares%29_%28Ifremer_00568-68027_-_25188%29.jpg/330px-Banc_de_thons_albacores_%28Thunnus_albacares%29_%28Ifremer_00568-68027_-_25188%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Scombridae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 630406
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 197848
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 99853
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 89598
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 53478
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 51739
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 42499
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 36452
+    }
+  ],
+  "occurrence_count": 1507812,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8596",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125559",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scombridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:52:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Pseudancistrus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Pseudancistrus is a genus of freshwater ray-finned fishes belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Hypostominae, the suckermouth catfishes. The catfishes in this genus are found in South America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Descent_of_Man_Appleton_1875_Fig_031.jpg/330px-Descent_of_Man_Appleton_1875_Fig_031.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudancistrus",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 453
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 452
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 224
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 77
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 63
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 21
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 12
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 1366,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339879",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudancistrus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:48:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

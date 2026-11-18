@@ -1,0 +1,43 @@
+{
+  "name": "Neoplecostomus corumba",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Neoplecostomus corumba is a species of freshwater ray-finned fish belonging to the family Loricariidae, the suckermouth armoured catfishes, and the subfamily Hypoptopomatinae, the cascudinhos. This catfish is endemic to Brazil.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Neoplecostomus_corumba",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 33
+    }
+  ],
+  "occurrence_count": 44,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339398",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Neoplecostomus_corumba",
+    "fishbase": "https://www.fishbase.se/summary/Neoplecostomus-corumba.html"
+  },
+  "fetched_at": "2026-11-18T23:06:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

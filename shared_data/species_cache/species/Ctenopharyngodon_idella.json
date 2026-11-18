@@ -1,12 +1,14 @@
 {
   "name": "Ctenopharyngodon idella",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Grass carp",
   "common_names": [
     "Chinese Grass Carp",
-    "Grass Carp",
-    "Grass carp",
     "White Amur",
-    "grass carp"
+    "silver orfe",
+    "mud carp"
   ],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
@@ -19,56 +21,64 @@
   "description": "The grass carp is a species of large herbivorous freshwater fish in the family Cyprinidae, native to the Pacific Far East, with a native range stretching from northern Vietnam to the Amur River on the Sino-Russian border. This Asian carp is the only species of the genus Ctenopharyngodon.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2x_amur_b%C3%ADl%C3%BD.jpg/330px-2x_amur_b%C3%ADl%C3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Grass_carp",
-  "occurrence_count": 15239,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Grass_carp",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 7264
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 3295
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 602
     },
     {
-      "country": "BE",
+      "country": "Belgium",
+      "code": "BE",
       "records": 420
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 374
     },
     {
-      "country": "DK",
+      "country": "Denmark",
+      "code": "DK",
       "records": 368
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 301
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 265
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 15239,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2362030",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154314",
     "wikipedia": "https://en.wikipedia.org/wiki/Grass_carp",
     "fishbase": "https://www.fishbase.se/summary/Ctenopharyngodon-idella.html"
   },
-  "fetched_at": "2026-11-18T21:13:16+00:00",
+  "fetched_at": "2026-11-18T22:20:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,80 @@
+{
+  "name": "Carcharhinus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gray Sharks",
+  "common_names": [
+    "Typical Requiem Sharks"
+  ],
+  "family": "Carcharhinidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 656205
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 146031
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 11627
+    },
+    {
+      "country": "Faroe Islands",
+      "code": "FO",
+      "records": 7749
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 6521
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4564
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 3631
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3352
+    }
+  ],
+  "occurrence_count": 883014,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2417963",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105719",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:02:33+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

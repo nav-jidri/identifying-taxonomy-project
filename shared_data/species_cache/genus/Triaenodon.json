@@ -1,0 +1,79 @@
+{
+  "name": "Triaenodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Carcharhinidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The whitetip reef shark is a species of requiem shark, in the family Carcharhinidae. It is the only extant species of genus Triaenodon. A small shark that does not usually exceed 1.6 m (5.2 ft) in length, this species is easily recognizable by its slender body and short but broad head, as well as tubular skin flaps beside the nostrils, oval eyes with vertical pupils, and white-tipped dorsal and caudal fins. One of the most common sharks found on Indo-Pacific coral reefs, the whitetip reef shark occurs as far west as South Africa and as far east as Central America. It is typically found on or near the bottom in clear water, at a depth of 8–40 m (26–131 ft).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Carcharhinus_albimarginatus-shark.jpg/330px-Carcharhinus_albimarginatus-shark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Whitetip_reef_shark",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 26567
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 1106
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1006
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 570
+    },
+    {
+      "country": "Maldives",
+      "code": "MV",
+      "records": 439
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 430
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 415
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 378
+    }
+  ],
+  "occurrence_count": 34259,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2418205",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=203966",
+    "wikipedia": "https://en.wikipedia.org/wiki/Whitetip_reef_shark",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:56:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Characidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "American Characins",
+  "common_names": [
+    "Characids",
+    "tetras"
+  ],
+  "family": "Characidae",
+  "order": "Characiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": true
+  },
+  "description": "Characidae, the characids, is a family of freshwater subtropical and tropical fish belonging to the order Characiformes. They are found throughout much of Central and South America, including such major waterways as the Amazon and Orinoco Rivers. These fish vary in length; many are less than 3 cm (1.2 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lambari-transparente_%28Charax_stenopterus%29.jpg/330px-Lambari-transparente_%28Charax_stenopterus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Characidae",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 170517
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 134762
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 32464
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 14428
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 13781
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 12341
+    },
+    {
+      "country": "Paraguay",
+      "code": "PY",
+      "records": 9763
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 8080
+    }
+  ],
+  "occurrence_count": 450066,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7201",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151961",
+    "wikipedia": "https://en.wikipedia.org/wiki/Characidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

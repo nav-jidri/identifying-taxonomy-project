@@ -1,0 +1,82 @@
+{
+  "name": "Sphyrna",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bonnethead Sharks",
+  "common_names": [
+    "Hammerhead shark",
+    "Hammerheads"
+  ],
+  "family": "Sphyrnidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Sphyrna is a genus of hammerhead sharks with a cosmopolitan distribution in the world's oceans. Members of Sphyrna have a tendency to inhabit coastal waters along the intertidal zone rather than the open ocean, as their prey such as invertebrates, fish, rays, small crustaceans, and other benthic organisms hide in the sands and sediment along these zones. Members of Sphyrna are also known by synonyms such as Zygaena, Cestracion, and Sphyrichthys. The earliest species described of this genus was Sphyrna zygaena by Carl Linnaeus in 1758, while the latest described member, Sphyrna alleni, was described in 2024.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hammerhead_shark.jpg/330px-Hammerhead_shark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sphyrna",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 54418
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 14648
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2065
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1439
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 1334
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1025
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 946
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 593
+    }
+  ],
+  "occurrence_count": 84981,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2418788",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105730",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sphyrna",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:53:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

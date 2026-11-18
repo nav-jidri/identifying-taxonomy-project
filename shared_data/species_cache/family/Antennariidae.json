@@ -1,12 +1,13 @@
 {
   "name": "Antennariidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anglerfishes",
   "common_names": [
-    "Anglerfishes",
     "Frogfishes",
     "Sea Mice",
-    "Toadfishes",
-    "anglerfishes"
+    "Toadfishes"
   ],
   "family": "Antennariidae",
   "order": "Lophiiformes",
@@ -19,53 +20,64 @@
   "description": "Frogfishes are any member of the anglerfish family Antennariidae, of the order Lophiiformes. Antennariids are known as anglerfish in Australia, where the term \"frogfish\" refers to members of the unrelated family Batrachoididae. Frogfishes are found in almost all tropical and subtropical oceans and seas around the world, the primary exception being the Mediterranean Sea.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Antennarius_striatus_%288492976355%29.jpg/330px-Antennarius_striatus_%288492976355%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Frogfish",
-  "occurrence_count": 78052,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Frogfish",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 57968
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 4176
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 2181
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 1520
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 1454
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 744
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 722
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 493
     }
   ],
+  "occurrence_count": 78052,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7677",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125484",
     "wikipedia": "https://en.wikipedia.org/wiki/Frogfish",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:20:18+00:00",
+  "fetched_at": "2026-11-18T23:04:55+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

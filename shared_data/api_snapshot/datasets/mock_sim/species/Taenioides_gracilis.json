@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Taenioides gracilis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Slender Eel Goby",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 124
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 9
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 6
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 5
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 4
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 3
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 3
+   },
+   {
+    "country": "Madagascar",
+    "code": "MG",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 166,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2378340",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219577",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Taenioides-gracilis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:56:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 125,
+  "confidence": 0.9719250102043152,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 125
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Taenioides gracilis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Taenioides",
+    "rank": "genus",
+    "identity": 98.2,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Taenioides",
+    "rank": "genus",
+    "identity": 98.23,
+    "agrees": false
+   }
+  ]
+ }
+}

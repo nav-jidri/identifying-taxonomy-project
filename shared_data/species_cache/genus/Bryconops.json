@@ -1,0 +1,78 @@
+{
+  "name": "Bryconops",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Iguanodectidae",
+  "order": "Characiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Bryconops is a genus of freshwater ray-finned fish in the family Iguanodectidae from South America. It consists of small fish, all under half-a-foot long, with slender bodies and silvery scales, though there is some mild color variation. Several species can be identified by way of a humeral patch, and others have a reddish ocellus, or eyespot, on one or both lobes of the dorsal fin.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bryconops_cf_caudomaculatus.jpg/330px-Bryconops_cf_caudomaculatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bryconops",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 6519
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 1652
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 1480
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1150
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 889
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 660
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 198
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 108
+    }
+  ],
+  "occurrence_count": 12862,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2354256",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bryconops",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:16:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

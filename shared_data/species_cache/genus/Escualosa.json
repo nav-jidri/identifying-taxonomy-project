@@ -1,0 +1,79 @@
+{
+  "name": "Escualosa",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "White Sardines",
+  "common_names": [],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Escualosa is a genus of fishes in the herring family, Dorosomatidae. The genus currently contains two described species. They are found in Indo-Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Escualosa_thoracata_02.jpg/330px-Escualosa_thoracata_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Escualosa",
+  "top_countries": [
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 222
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 209
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 104
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 92
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 68
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 53
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 35
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 30
+    }
+  ],
+  "occurrence_count": 958,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412567",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269112",
+    "wikipedia": "https://en.wikipedia.org/wiki/Escualosa",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:24:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

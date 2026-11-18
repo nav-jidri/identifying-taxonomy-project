@@ -1,0 +1,79 @@
+{
+  "name": "Polynemidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Threadfins",
+  "common_names": [],
+  "family": "Polynemidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Threadfins are silvery grey ray-finned fish of the family Polynemidae. Found in tropical to subtropical waters throughout the world, the threadfin family contains nine genera and about 40 species. A distantly related species sometimes known by the name threadfin, Scyris indica, is properly the Indian threadfish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Atlantic_threadfin_%28_Polydactylus_octonemus_%29.jpg/330px-Atlantic_threadfin_%28_Polydactylus_octonemus_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Threadfin",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 55227
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 8665
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1335
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1116
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1013
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 649
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 602
+    },
+    {
+      "country": "Guinea",
+      "code": "GN",
+      "records": 563
+    }
+  ],
+  "occurrence_count": 79390,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8592",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125551",
+    "wikipedia": "https://en.wikipedia.org/wiki/Threadfin",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,69 +1,79 @@
 {
   "name": "Prionotus",
   "rank": "genus",
-  "common_names": [
-    "Animals",
-    "animals",
-    "Animal"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "North American Searobins",
+  "common_names": [],
   "family": "Triglidae",
-  "order": "Perciformes",
+  "order": "Scorpaeniformes",
   "class": "Teleostei",
   "habitat": {
     "marine": true,
     "brackish": true,
     "freshwater": false
   },
-  "description": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia. Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.",
+  "description": "Prionotus is a genus of marine ray-finned fishes belonging to the family Triglidae, one of two genera belonging to the subfamily Prionotinae, the searobins. These fishes are found in the Western Atlantic Ocean and eastern Pacific Ocean, in the waters off the Americas.",
   "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Animal_diversity_b.png/330px-Animal_diversity_b.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Animal",
-  "occurrence_count": 3001310742,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg/330px-Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Prionotus",
   "top_countries": [
     {
-      "country": "US",
-      "records": 1177047872
+      "country": "United States",
+      "code": "US",
+      "records": 75747
     },
     {
-      "country": "CA",
-      "records": 200403032
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2637
     },
     {
-      "country": "GB",
-      "records": 170762433
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1935
     },
     {
-      "country": "AU",
-      "records": 140898217
+      "country": "Brazil",
+      "code": "BR",
+      "records": 986
     },
     {
-      "country": "SE",
-      "records": 122882659
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 896
     },
     {
-      "country": "FR",
-      "records": 116324791
+      "country": "Peru",
+      "code": "PE",
+      "records": 528
     },
     {
-      "country": "NL",
-      "records": 112987346
+      "country": "Argentina",
+      "code": "AR",
+      "records": 412
     },
     {
-      "country": "NO",
-      "records": 84386773
+      "country": "Panama",
+      "code": "PA",
+      "records": 190
     }
   ],
+  "occurrence_count": 85036,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/1",
+    "gbif": "https://www.gbif.org/species/2336541",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159569",
-    "wikipedia": "https://en.wikipedia.org/wiki/Animal",
+    "wikipedia": "https://en.wikipedia.org/wiki/Prionotus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:13:42+00:00",
+  "fetched_at": "2026-11-18T22:47:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

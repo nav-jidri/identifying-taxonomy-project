@@ -1,0 +1,79 @@
+{
+  "name": "Catostomidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "suckers",
+  "common_names": [],
+  "family": "Catostomidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Catostomidae are the suckers of the order Cypriniformes, with about 78 species in this family of freshwater fishes. The Catostomidae are almost exclusively native to North America. The only exceptions are Catostomus catostomus, found in both North America and Russia, and Myxocyprinus asiaticus found only in China. In the Ozarks they are a common food fish and a festival is held each year to celebrate them. The bigmouth buffalo, Ictiobus cyprinellus, can reach an age up to 127 years, making it the oldest known freshwater teleost by more than 50 years.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/White_Sucker%2C_Catostomus_commersonii.jpg/330px-White_Sucker%2C_Catostomus_commersonii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Catostomidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 252553
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 17553
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2852
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 201
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 64
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 58
+    },
+    {
+      "country": "Heard Island and McDonald Islands",
+      "code": "HM",
+      "records": 32
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 22
+    }
+  ],
+  "occurrence_count": 285645,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3384",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154179",
+    "wikipedia": "https://en.wikipedia.org/wiki/Catostomidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

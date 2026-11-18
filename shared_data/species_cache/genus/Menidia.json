@@ -1,0 +1,79 @@
+{
+  "name": "Menidia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic Silversides",
+  "common_names": [],
+  "family": "Atherinopsidae",
+  "order": "Atheriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Menidia is a genus of Neotropical silversides native to freshwater, brackish and marine habitats along the Atlantic and Gulf of Mexico coasts of North America, ranging from the Gulf of Saint Lawrence in Canada to the Yucatán Peninsula in Mexico. The species M. clarkhubbsi, an all-female species, reproduces asexually.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Menidia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 125391
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 7362
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1236
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 443
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 302
+    },
+    {
+      "country": "Botswana",
+      "code": "BW",
+      "records": 17
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 11
+    },
+    {
+      "country": "Namibia",
+      "code": "NA",
+      "records": 6
+    }
+  ],
+  "occurrence_count": 135758,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412291",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159225",
+    "wikipedia": "https://en.wikipedia.org/wiki/Menidia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:36:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

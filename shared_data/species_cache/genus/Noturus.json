@@ -1,0 +1,73 @@
+{
+  "name": "Noturus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "madtoms",
+  "common_names": [],
+  "family": "Ictaluridae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Madtoms are freshwater catfishes of the genus Noturus of the family Ictaluridae. It is the most species-rich genus of catfish in North America, native to the central and eastern United States, and adjacent parts of Canada. Their fin spines contain a mild venom with a sting comparable to that of a honey bee.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Noturus_placidus.jpg/330px-Noturus_placidus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Madtom",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 43729
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1537
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 112
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 51
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 21
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "records": 7
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 50605,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2341007",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Madtom",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:41:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Periophthalmus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mudskippers",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Periophthalmus is a genus of fish in the family Oxudercidae that is native to coastal mangrove woods and shrubland in the Indo-Pacific region, except for P. barbarus, which lives on the Atlantic coast of Africa. It is one of the genera commonly known as mudskippers. Periophthalmus fishes are remarkable for using limited terrestrial locomotion and jumping to live temporarily out of water to feed on insects and small invertebrates. All Periophthalmus species are aggressive and territorial.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Periophthalmus_argentilineatus_Thailand.jpg/330px-Periophthalmus_argentilineatus_Thailand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Periophthalmus",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1581
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1359
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 894
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 780
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 696
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 693
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 453
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 329
+    }
+  ],
+  "occurrence_count": 10500,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376952",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205192",
+    "wikipedia": "https://en.wikipedia.org/wiki/Periophthalmus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:45:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Pimelodidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Flat-Hosed Catfishes",
+  "common_names": [
+    "Pimelodid Catfishes",
+    "Sorubims",
+    "long-whiskered catfishes"
+  ],
+  "family": "Pimelodidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Pimelodidae, commonly known as the long-whiskered catfishes, are a family of catfishes native to South America. The family has a wide variety of body plans, and includes the largest South American catfish species, the piraíba. Many species, including the piraíba, are locally valued as food, and even more species are of interest to aquaria.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Steindachneridion_melanodermatum_148811335.jpg/330px-Steindachneridion_melanodermatum_148811335.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pimelodidae",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 87982
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 50822
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 9700
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 5185
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 2592
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 2044
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 2023
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 927
+    }
+  ],
+  "occurrence_count": 165159,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5163",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154427",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pimelodidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:01:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

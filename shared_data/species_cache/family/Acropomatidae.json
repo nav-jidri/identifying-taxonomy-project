@@ -1,9 +1,10 @@
 {
   "name": "Acropomatidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lanternbellies",
   "common_names": [
-    "Lanternbellies",
-    "lanternbellies",
     "temperate ocean-basses"
   ],
   "family": "Acropomatidae",
@@ -17,53 +18,64 @@
   "description": "Acropomatidae is a family of ray-finned fish in the order Acropomatiformes, commonly known as lanternbellies. Acropoma species are notable for having light-emitting organs along their undersides. They are found in all temperate and tropical oceans, usually at depths of several hundred meters. There are about 32 species in as many as 9 genera, although some authorities recognise fewer genera than Fishbase does.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Expl7061_%289737931758%29.jpg/330px-Expl7061_%289737931758%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Acropomatidae",
-  "occurrence_count": 16669,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acropomatidae",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 5972
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 2154
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 1487
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 1122
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 690
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 379
     },
     {
-      "country": "NC",
+      "country": "New Caledonia",
+      "code": "NC",
       "records": 270
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 242
     }
   ],
+  "occurrence_count": 16669,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8486",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151434",
     "wikipedia": "https://en.wikipedia.org/wiki/Acropomatidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:26+00:00",
+  "fetched_at": "2026-11-18T22:58:00+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

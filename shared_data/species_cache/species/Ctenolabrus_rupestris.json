@@ -1,12 +1,13 @@
 {
   "name": "Ctenolabrus rupestris",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Goldsinny wrasse",
   "common_names": [
     "Gold-sinny",
-    "Goldsinny",
-    "Goldsinny wrasse",
     "Goldsinny wrasse, Goldsinny",
-    "Goldsinny-wrasse"
+    "Rock Cook"
   ],
   "family": "Labridae",
   "order": "Perciformes",
@@ -19,56 +20,64 @@
   "description": "The goldsinny wrasse is a species of ray-finned fish, a wrasse from the family Labridae which is native to the eastern Atlantic Ocean and associated seas. This species is the only known member of its genus.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ctenolabrus_rupestris.jpg/330px-Ctenolabrus_rupestris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
-  "occurrence_count": 38339,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
   "top_countries": [
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 13470
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 10294
     },
     {
-      "country": "NO",
+      "country": "Norway",
+      "code": "NO",
       "records": 4613
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 3646
     },
     {
-      "country": "PT",
+      "country": "Portugal",
+      "code": "PT",
       "records": 1973
     },
     {
-      "country": "IE",
+      "country": "Ireland",
+      "code": "IE",
       "records": 1537
     },
     {
-      "country": "JE",
+      "country": "Jersey",
+      "code": "JE",
       "records": 1076
     },
     {
-      "country": "DK",
+      "country": "Denmark",
+      "code": "DK",
       "records": 830
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 38339,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2383163",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126964",
     "wikipedia": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
     "fishbase": "https://www.fishbase.se/summary/Ctenolabrus-rupestris.html"
   },
-  "fetched_at": "2026-11-18T21:15:05+00:00",
+  "fetched_at": "2026-11-18T22:20:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

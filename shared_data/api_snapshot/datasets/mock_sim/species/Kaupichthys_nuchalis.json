@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Kaupichthys nuchalis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Collared eel",
+  "common_names": [
+   "Collared False Moray"
+  ],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Chlopsidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The collared eel is an eel in the family Chlopsidae. It was described by James Erwin Böhlke in 1967. It is a tropical, marine eel known from coral reefs in the western Atlantic Ocean, including Texas, USA; the Bahamas, the Antilles, northern South America, the northwestern Gulf of Mexico, and the Caribbean. It is a benthic, solitary eel that primarily resides in tubular sponges. Males can reach a maximum total length of 16 centimetres (6.3 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kaupichthys_nuchalis_SI.jpg/330px-Kaupichthys_nuchalis_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Collared_eel",
+  "top_countries": [
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 32
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 21
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 21
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 19
+   },
+   {
+    "country": "United States Minor Outlying Islands",
+    "code": "UM",
+    "records": 9
+   },
+   {
+    "country": "Cayman Islands",
+    "code": "KY",
+    "records": 7
+   },
+   {
+    "country": "Dominica",
+    "code": "DM",
+    "records": 6
+   },
+   {
+    "country": "Dominican Republic",
+    "code": "DO",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 174,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2405448",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275432",
+   "wikipedia": "https://en.wikipedia.org/wiki/Collared_eel",
+   "fishbase": "https://www.fishbase.se/summary/Kaupichthys-nuchalis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:31:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 441,
+  "confidence": 0.9233748072128988,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 441
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Kaupichthys nuchalis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Kaupichthys nuchalis",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Kaupichthys nuchalis",
+    "rank": "species",
+    "identity": 98.25,
+    "agrees": true
+   }
+  ]
+ }
+}

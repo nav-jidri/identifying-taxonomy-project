@@ -1,9 +1,10 @@
 {
   "name": "Sicydium salvini",
   "rank": "species",
-  "common_names": [
-    "Multispotted Goby"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Multispotted Goby",
+  "common_names": [],
   "family": "Gobiidae",
   "order": "Perciformes",
   "class": "Teleostei",
@@ -15,52 +16,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 896,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 531
     },
     {
-      "country": "CR",
+      "country": "Costa Rica",
+      "code": "CR",
       "records": 117
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 113
     },
     {
-      "country": "NI",
+      "country": "Nicaragua",
+      "code": "NI",
       "records": 49
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 43
     },
     {
-      "country": "SV",
+      "country": "El Salvador",
+      "code": "SV",
       "records": 31
     },
     {
-      "country": "GT",
+      "country": "Guatemala",
+      "code": "GT",
       "records": 5
     },
     {
-      "country": "EC",
+      "country": "Ecuador",
+      "code": "EC",
       "records": 4
     }
   ],
+  "occurrence_count": 896,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5208753",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282781",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Sicydium-salvini.html"
   },
-  "fetched_at": "2026-11-18T21:12:58+00:00",
+  "fetched_at": "2026-11-18T22:53:02+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

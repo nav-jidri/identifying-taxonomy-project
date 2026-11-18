@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Notacanthus chemnitzii",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Cosmopolitan Spineback",
+  "common_names": [
+   "Largescale Tapirfish",
+   "Snubnosed spiny eel, Spiny-eel",
+   "Spiny-eel",
+   "snubnosed spiny eel"
+  ],
+  "class": "Teleostei",
+  "order": "Notacanthiformes",
+  "family": "Notacanthidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The snub-nosed spiny eel is a member of the family Notacanthidae, the deep-sea spiny eels, which are not true eels (Anguilliformes). The snub-nosed spiny eel exists in waters all over the world, except in the tropics, ranging in color from light tan to bluish grey in small ones to dark brown in large ones. Its primary food is sea anemones. The eel usually lives in deep waters, mostly more than 200 m below the surface. Female snub-nosed spiny eels reach maturity around 18 years old, and are larger than 55 cm in length at maturity. Males reach maturity around 14 years and are larger than 66 cm in length.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Snub-nosed_spiny_eel",
+  "top_countries": [
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 1014
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 563
+   },
+   {
+    "country": "Greenland",
+    "code": "GL",
+    "records": 155
+   },
+   {
+    "country": "Ireland",
+    "code": "IE",
+    "records": 97
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 71
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 66
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 40
+   },
+   {
+    "country": "Iceland",
+    "code": "IS",
+    "records": 22
+   }
+  ],
+  "occurrence_count": 2554,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2405532",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126643",
+   "wikipedia": "https://en.wikipedia.org/wiki/Snub-nosed_spiny_eel",
+   "fishbase": "https://www.fishbase.se/summary/Notacanthus-chemnitzii.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:40:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 161,
+  "confidence": 0.973019452198692,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 161
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Notacanthus chemnitzii",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Notacanthus chemnitzii",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Notacanthus chemnitzii",
+    "rank": "species",
+    "identity": 98.27,
+    "agrees": true
+   }
+  ]
+ }
+}

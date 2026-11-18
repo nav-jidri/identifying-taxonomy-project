@@ -1,10 +1,10 @@
 {
   "name": "Prionotus scitulus",
   "rank": "species",
-  "common_names": [
-    "leopard searobin",
-    "Leopard Searobin"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "leopard searobin",
+  "common_names": [],
   "family": "Triglidae",
   "order": "Scorpaeniformes",
   "class": "Teleostei",
@@ -13,58 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 2047,
+  "description": "Prionotus scitulus, the leopard sea robin, is a species of marine ray-finned fish belonging to the family Triglidae, the sea robins. This fish is found in the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg/330px-Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Prionotus_scitulus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 1889
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 47
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 41
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 7
     },
     {
-      "country": "GF",
+      "country": "French Guiana",
+      "code": "GF",
       "records": 4
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 3
     },
     {
-      "country": "TO",
+      "country": "Tonga",
+      "code": "TO",
       "records": 2
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 2
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 2047,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7677037",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159575",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Prionotus_scitulus",
     "fishbase": "https://www.fishbase.se/summary/Prionotus-scitulus.html"
   },
-  "fetched_at": "2026-11-18T21:13:39+00:00",
+  "fetched_at": "2026-11-18T22:47:03+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,9 +1,11 @@
 {
   "name": "Fundulus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Topminnows",
   "common_names": [
-    "Animals",
-    "animals",
+    "Typical Topminnows",
     "Animal"
   ],
   "family": "Fundulidae",
@@ -14,56 +16,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia. Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.",
+  "description": "Fundulus is a genus of ray-finned fishes in the superfamily Funduloidea, family Fundulidae. It belongs to the order of toothcarps (Cyprinodontiformes), and therein the large suborder Cyprinodontoidei. Most of its closest living relatives are egg-laying, with the notable exception of the splitfin livebearers (Goodeidae).",
   "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Animal_diversity_b.png/330px-Animal_diversity_b.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Animal",
-  "occurrence_count": 3001310742,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fundulus_catenatus.jpg/330px-Fundulus_catenatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Fundulus",
   "top_countries": [
     {
-      "country": "US",
-      "records": 1177047872
+      "country": "United States",
+      "code": "US",
+      "records": 215533
     },
     {
-      "country": "CA",
-      "records": 200403032
+      "country": "Canada",
+      "code": "CA",
+      "records": 10826
     },
     {
-      "country": "GB",
-      "records": 170762433
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3914
     },
     {
-      "country": "AU",
-      "records": 140898217
+      "country": "Spain",
+      "code": "ES",
+      "records": 1754
     },
     {
-      "country": "SE",
-      "records": 122882659
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 457
     },
     {
-      "country": "FR",
-      "records": 116324791
+      "country": "China",
+      "code": "CN",
+      "records": 81
     },
     {
-      "country": "NL",
-      "records": 112987346
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 78
     },
     {
-      "country": "NO",
-      "records": 84386773
+      "country": "Cuba",
+      "code": "CU",
+      "records": 21
     }
   ],
+  "occurrence_count": 238803,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/1",
+    "gbif": "https://www.gbif.org/species/2347676",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159292",
-    "wikipedia": "https://en.wikipedia.org/wiki/Animal",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fundulus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:42+00:00",
+  "fetched_at": "2026-11-18T22:26:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

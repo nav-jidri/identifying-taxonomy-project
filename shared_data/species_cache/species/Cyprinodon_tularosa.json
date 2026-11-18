@@ -1,0 +1,49 @@
+{
+  "name": "Cyprinodon tularosa",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "White Sands pupfish",
+  "common_names": [],
+  "family": "Cyprinodontidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The White Sands pupfish is an endangered species of pupfish from the family Cyprinodontidae. The native range of the White Sands pupfish included the Pleistocene Lake Otero and its surrounding tributaries. Currently, the extant populations of White Sands pupfish reside on the Tularosa Basin in White Sands, New Mexico, United States. Four populations of White Sands pupfish exist: native populations found in Salt Creek and Malpais Spring, and two introduced populations in Mound Spring and Lost River.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Cyprinodon_tularosa%2C_New_Mexico%2C_US_imported_from_iNaturalist_photo_176722386.jpg/330px-Cyprinodon_tularosa%2C_New_Mexico%2C_US_imported_from_iNaturalist_photo_176722386.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/White_Sands_pupfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 494
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 543,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2347878",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276023",
+    "wikipedia": "https://en.wikipedia.org/wiki/White_Sands_pupfish",
+    "fishbase": "https://www.fishbase.se/summary/Cyprinodon-tularosa.html"
+  },
+  "fetched_at": "2026-11-18T22:21:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

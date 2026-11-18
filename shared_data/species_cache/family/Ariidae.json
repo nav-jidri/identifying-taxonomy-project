@@ -1,0 +1,82 @@
+{
+  "name": "Ariidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ariid catfish",
+  "common_names": [
+    "Sea Catfishes",
+    "fork-tailed catfishes"
+  ],
+  "family": "Ariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Ariidae or ariid catfish are a family of catfish that mainly live in marine waters with many freshwater and brackish water species. They are found worldwide in tropical to warm temperate zones. The family includes about 143 species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bagre_marinus_%28line_art%29.jpg/330px-Bagre_marinus_%28line_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ariidae",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 265128
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 152204
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 16320
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 8381
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3641
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 2996
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2196
+    },
+    {
+      "country": "Mauritania",
+      "code": "MR",
+      "records": 1316
+    }
+  ],
+  "occurrence_count": 467983,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4512",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154659",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ariidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

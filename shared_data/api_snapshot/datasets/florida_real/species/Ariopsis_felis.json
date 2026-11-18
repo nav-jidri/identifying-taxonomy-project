@@ -1,0 +1,235 @@
+{
+ "info": {
+  "name": "Ariopsis felis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Hardhead catfish",
+  "common_names": [
+   "Hardhead",
+   "hardhead sea catfish"
+  ],
+  "class": "Teleostei",
+  "order": "Siluriformes",
+  "family": "Ariidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The hardhead catfish is a species of sea catfish from the northwest Atlantic and Gulf of Mexico, and similar to the gafftopsail catfish. It is one of eight species in the genus Ariopsis. The common name, hardhead catfish, is derived from the presence of a hard, bony plate extending rearward toward the dorsal fin from a line between the catfish's eyes. It is an elongated marine catfish that reaches up to 28 in (70 cm) in length and 12 lb (5.5 kg) in weight. Their typical weight is less than 1 lb (450 g), but they commonly reach up to 3 lb (1.4 kg). They are often a dirty gray color on top, with white undersides.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arius_felis.jpg/330px-Arius_felis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hardhead_catfish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 91012
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 731
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 512
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 9
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 6
+   },
+   {
+    "country": "Guatemala",
+    "code": "GT",
+    "records": 3
+   },
+   {
+    "country": "Nicaragua",
+    "code": "NI",
+    "records": 2
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 92601,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5202927",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158709",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hardhead_catfish",
+   "fishbase": "https://www.fishbase.se/summary/Ariopsis-felis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:13:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 9226,
+  "confidence": 0.9041844811391448,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 397
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 44
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 464
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 233
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 51
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 46
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 3922
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 146
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 436
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 37
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 799
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 12
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 23
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 117
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 29
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 125
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 11
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 708
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 484
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 290
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 852
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Ariopsis felis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Ariopsis felis",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Ariopsis felis",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

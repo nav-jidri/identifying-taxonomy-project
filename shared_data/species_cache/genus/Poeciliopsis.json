@@ -1,0 +1,79 @@
+{
+  "name": "Poeciliopsis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "desert topminnows",
+  "common_names": [],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Poeciliopsis is a genus of poeciliid fishes that primarily are native to Mexico and Central America. The only exceptions are P. turrubarensis where the range extends into Colombia, and P. occidentalis where the range extends into Arizona and New Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gila_topminnow_Poeciliopsis_occidentalis.jpg/330px-Gila_topminnow_Poeciliopsis_occidentalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Poeciliopsis",
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 11604
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 2189
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1479
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 606
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 345
+    },
+    {
+      "country": "El Salvador",
+      "code": "SV",
+      "records": 236
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 139
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 52
+    }
+  ],
+  "occurrence_count": 19787,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350457",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270464",
+    "wikipedia": "https://en.wikipedia.org/wiki/Poeciliopsis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

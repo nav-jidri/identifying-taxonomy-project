@@ -1,0 +1,42 @@
+{
+  "name": "Rhinogobius biwaensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Biwayoshinobori Goby",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 49
+    }
+  ],
+  "occurrence_count": 49,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/9562299",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Rhinogobius-biwaensis.html"
+  },
+  "fetched_at": "2026-11-18T22:51:02+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

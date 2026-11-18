@@ -1,0 +1,54 @@
+{
+  "name": "Danionidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Danios",
+  "common_names": [],
+  "family": "Danionidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The danionins are a group of small, slender \"minnow-type\" pelagic freshwater fish in the family Danionidae of the suborder Cyprinoidei. Species of this group are in the genera clades Danio and Devario, based on the latest phylogenetic research by Fang et al in 2009.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zebrafisch.jpg/330px-Zebrafisch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Danionin",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 1
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 11,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/10087461",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1517455",
+    "wikipedia": "https://en.wikipedia.org/wiki/Danionin",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:59+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

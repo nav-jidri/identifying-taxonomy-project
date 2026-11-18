@@ -1,0 +1,79 @@
+{
+  "name": "Lampanyctus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Lampanyctus is a genus of lanternfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lampanyctus_macdonaldi.jpg/330px-Lampanyctus_macdonaldi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lampanyctus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5927
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4121
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 3885
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 3273
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3183
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1858
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 1373
+    },
+    {
+      "country": "Greenland",
+      "code": "GL",
+      "records": 1190
+    }
+  ],
+  "occurrence_count": 45414,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405956",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125825",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lampanyctus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:32:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

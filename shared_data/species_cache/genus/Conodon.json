@@ -1,0 +1,79 @@
+{
+  "name": "Conodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Haemulidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Conodon, from Ancient Greek κῶνος (kōnos), meaning \"cone\", and ὀδούς (odoús), meaning \"tooth\", is a genus of grunts native to the Pacific and Atlantic coasts of the Americas.\nThe currently recognized species in this genus are:Conodon macrops Hildebrand, 1946 \nConodon nobilis Linnaeus, 1758 \nConodon serrifer D. S. Jordan & C. H. Gilbert, 1882 ",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Conodon_nobilis.jpg/330px-Conodon_nobilis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Conodon",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1358
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 930
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 255
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 113
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 45
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 33
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 29
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 24
+    }
+  ],
+  "occurrence_count": 3042,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2382781",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268832",
+    "wikipedia": "https://en.wikipedia.org/wiki/Conodon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

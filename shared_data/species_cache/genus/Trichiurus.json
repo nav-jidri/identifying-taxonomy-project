@@ -1,0 +1,80 @@
+{
+  "name": "Trichiurus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cutlassfishes",
+  "common_names": [
+    "hairtails"
+  ],
+  "family": "Trichiuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 35522
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 11911
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3480
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2596
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1500
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 916
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 736
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 522
+    }
+  ],
+  "occurrence_count": 63065,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2389398",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126098",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

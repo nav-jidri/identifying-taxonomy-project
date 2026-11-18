@@ -1,0 +1,79 @@
+{
+  "name": "Diaphus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Diaphus is a genus of lanternfishes. It is the most species-rich lanternfish genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Diaphus_metopoclampus.jpg/330px-Diaphus_metopoclampus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Diaphus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 11333
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9371
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 6448
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2794
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 2298
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1958
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1411
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1138
+    }
+  ],
+  "occurrence_count": 62139,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2406168",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125819",
+    "wikipedia": "https://en.wikipedia.org/wiki/Diaphus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:22:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

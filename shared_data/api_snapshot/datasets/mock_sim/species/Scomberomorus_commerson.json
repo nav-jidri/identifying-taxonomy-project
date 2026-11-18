@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Scomberomorus commerson",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Narrow-barred Spanish mackerel",
+  "common_names": [
+   "Spanish mackerel"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Scombridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The narrow-barred Spanish mackerel is a mackerel of the family Scombridae found in a wide-ranging area in Southeast Asia, but as far west as the east coast of Africa and from the Middle East and along the northern coastal areas of the Indian Ocean, and as far east as the South West Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sccom_u0.gif/330px-Sccom_u0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Narrow-barred_Spanish_mackerel",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 2225
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 887
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 249
+   },
+   {
+    "country": "Israel",
+    "code": "IL",
+    "records": 137
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 129
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 86
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 86
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 81
+   }
+  ],
+  "occurrence_count": 4742,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2374255",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127024",
+   "wikipedia": "https://en.wikipedia.org/wiki/Narrow-barred_Spanish_mackerel",
+   "fishbase": "https://www.fishbase.se/summary/Scomberomorus-commerson.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:52:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1357,
+  "confidence": 0.9627504348754883,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S06",
+    "lat": 13.103,
+    "lon": -64.981,
+    "reads": 1357
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Scomberomorus commerson",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Scomberomorus commerson",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Scomberomorus commerson",
+    "rank": "species",
+    "identity": 98.23,
+    "agrees": true
+   }
+  ]
+ }
+}

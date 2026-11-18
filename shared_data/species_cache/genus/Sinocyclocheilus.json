@@ -1,0 +1,48 @@
+{
+  "name": "Sinocyclocheilus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Golden-line Fishes",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Sinocyclocheilus is a genus of freshwater cyprinid fish endemic to the karst landscapes of southwestern China, predominantly in the provinces of Guizhou, Yunnan, and the Guangxi Zhuang Autonomous Region. Almost all of its species live in or around caves and most of these have adaptions typical of cavefish such as a lack of scales, lack of pigmentation and reduced eyes. Several species have an unusual hunchbacked appearance and some of the cave-dwellers have a \"horn\" on the back, the function of which is unclear. In contrast, the non-cave or surface-associated lineages within the genus lack many of these highly specialized features. Adult sizes vary across species, but many reach up to ~23 cm (9.1 in) in total length. Many species are highly restricted in range and have small populations. Conservation status of evaluated species is often of concern, while many species populations in the genus have yet to be evaluated by the IUCN.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Zhao_et_al._-_2011_-_Out_of_sight_out_of_mind_current_knowledge_of_Chinese_cave_fishes.png/330px-Zhao_et_al._-_2011_-_Out_of_sight_out_of_mind_current_knowledge_of_Chinese_cave_fishes.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sinocyclocheilus",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 288
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 474,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359891",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sinocyclocheilus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:53:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

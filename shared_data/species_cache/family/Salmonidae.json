@@ -1,12 +1,13 @@
 {
   "name": "Salmonidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Salmonids",
   "common_names": [
-    "Salmonids",
-    "Salmons",
     "Trouts",
     "Trouts And Salmons",
-    "salmonids"
+    "Salmons, Trouts, And Whitefishes"
   ],
   "family": "Salmonidae",
   "order": "Salmoniformes",
@@ -16,55 +17,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 7341190,
+  "description": "Salmonidae is a family of ray-finned fish, the only extant member of the suborder Salmonoidei, consisting of 11 extant genera and over 200 species collectively known as \"salmonids\" or \"salmonoids\". The family includes salmon, trout, char, graylings, freshwater whitefishes, taimens and lenoks, all coldwater mid-level predatory fish that inhabit the subarctic and cool temperate waters of the Northern Hemisphere. The Atlantic salmon, whose Latin name became that of its genus Salmo, is also the eponym of the family and order names.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/OncorhynchusTschawytscha2.jpg/330px-OncorhynchusTschawytscha2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Salmonidae",
   "top_countries": [
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 2871032
     },
     {
-      "country": "NO",
+      "country": "Norway",
+      "code": "NO",
       "records": 1502493
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1176717
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 718124
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 285144
     },
     {
-      "country": "GL",
+      "country": "Greenland",
+      "code": "GL",
       "records": 222705
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 150993
     },
     {
-      "country": "CH",
+      "country": "Switzerland",
+      "code": "CH",
       "records": 60020
     }
   ],
+  "occurrence_count": 7341190,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8615",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125587",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Salmonidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:47+00:00",
+  "fetched_at": "2026-11-18T23:02:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

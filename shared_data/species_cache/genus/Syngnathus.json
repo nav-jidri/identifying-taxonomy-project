@@ -1,0 +1,81 @@
+{
+  "name": "Syngnathus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pipefish",
+  "common_names": [
+    "Seaweed Pipefishes"
+  ],
+  "family": "Syngnathidae",
+  "order": "Syngnathiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Syngnathus is a genus of fish in the family Syngnathidae found in marine, brackish and sometimes fresh waters of the Atlantic, Indian and Pacific Ocean. Fossils of these species are found from the Oligocene to the Pleistocene. They are known from various localities of Greece, Italy, Germany and United States. The name comes from Ancient Greek σύν (sún), meaning \"together\", and γνάθος (gnáthos), meaning \"jaw\", referring to the fused jaw that the species have in common.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Syngnathus_acus.jpg/330px-Syngnathus_acus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Syngnathus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 224033
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 14238
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 14234
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5589
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 4551
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 3741
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 3005
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 2586
+    }
+  ],
+  "occurrence_count": 293374,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2332887",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126227",
+    "wikipedia": "https://en.wikipedia.org/wiki/Syngnathus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Percina",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Logperches",
+  "common_names": [
+    "roughbelly darters"
+  ],
+  "family": "Percidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Percina is a genus of small freshwater ray-finned fish belonging to the subfamily Etheostomatinae, which is part of the family Percidae. The Percidae family also includes the perches, ruffes and pikeperches from North America. Along with similar fishes in other genera, members of Percina are commonly known as \"darters\". More specifically, the genus as a whole is known as roughbelly darters, while certain species of Percina displaying vertical bars on their flanks are called logperches.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Percina_kathae.jpg/330px-Percina_kathae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Percina",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 74232
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 2275
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 68
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 32
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 7
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2
+    },
+    {
+      "country": "Finland",
+      "code": "FI",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 83054,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2382030",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270338",
+    "wikipedia": "https://en.wikipedia.org/wiki/Percina",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:45:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

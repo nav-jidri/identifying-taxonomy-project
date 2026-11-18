@@ -1,0 +1,82 @@
+{
+  "name": "Stomiidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Dragonfishes",
+  "common_names": [
+    "barbeled dragonfishes",
+    "scaly dragonfishes"
+  ],
+  "family": "Stomiidae",
+  "order": "Stomiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Stomiidae is a family of deep-sea ray-finned fish, including the barbeled dragonfishes, that live in all oceans in a wide range of depths. They are quite small, ranging around 15 to 26 centimetres long, and they exhibit a strong sexual dimorphism. These fish are apex predators and have enormous jaws filled with fang-like teeth; their specially adapted neurocranium and upper-jaw system allows them to open their jaws to more than 100 degrees. This ability allows them to consume extremely large prey, often 50% greater than their standard length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Photostomias.jpg/330px-Photostomias.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Stomiidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 34910
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 7406
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5186
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4877
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 4774
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 3587
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 3036
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 2574
+    }
+  ],
+  "occurrence_count": 110937,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2225",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125604",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stomiidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

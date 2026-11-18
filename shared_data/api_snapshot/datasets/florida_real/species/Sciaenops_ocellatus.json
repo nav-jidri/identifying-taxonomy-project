@@ -1,0 +1,153 @@
+{
+ "info": {
+  "name": "Sciaenops ocellatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Red drum",
+  "common_names": [
+   "Drum",
+   "Redfish",
+   "Spotted Bass",
+   "channel bass"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sciaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The red drum, also known as redfish, channel bass, puppy drum, spottail bass, or simply red, is a game fish found in the Atlantic Ocean from Massachusetts to Florida and in the Gulf of Mexico from Florida to northern Mexico. It is the only species in the genus Sciaenops.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Redfish_or_Red_drum.webp/330px-Redfish_or_Red_drum.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Red_drum",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 62901
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 380
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 37
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 31
+   },
+   {
+    "country": "Hong Kong",
+    "code": "HK",
+    "records": 11
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 11
+   },
+   {
+    "country": "Mayotte",
+    "code": "YT",
+    "records": 7
+   },
+   {
+    "country": "Israel",
+    "code": "IL",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 64263,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400222",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159335",
+   "wikipedia": "https://en.wikipedia.org/wiki/Red_drum",
+   "fishbase": "https://www.fishbase.se/summary/Sciaenops-ocellatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:52:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1002,
+  "confidence": 0.9263333678245544,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 36
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 308
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 201
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 196
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 259
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Sciaenops ocellatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Sciaenops ocellatus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Sciaenops ocellatus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

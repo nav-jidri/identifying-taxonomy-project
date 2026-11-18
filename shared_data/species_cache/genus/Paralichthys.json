@@ -1,0 +1,81 @@
+{
+  "name": "Paralichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Southern Flounders",
+  "common_names": [
+    "Summer Flounders"
+  ],
+  "family": "Paralichthyidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Paralichthys is a genus of large-tooth flounders. Most species are native to the coastal waters of the Americas, but P. olivaceus is from northeast Asia. The largest species reaches about 1.5 m (5 ft) in length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Paralichthys-olivaceus-Federal-Way-3583.jpg/330px-Paralichthys-olivaceus-Federal-Way-3583.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paralichthys",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 272103
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 6638
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 1981
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1848
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 947
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 901
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 443
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 407
+    }
+  ],
+  "occurrence_count": 287061,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408863",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158823",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paralichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:44:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

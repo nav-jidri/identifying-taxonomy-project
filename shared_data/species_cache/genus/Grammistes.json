@@ -1,0 +1,79 @@
+{
+  "name": "Grammistes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The goldenstriped soapfish, also known as the lined soapfish, golden-striped bass, radio fish, sixline soapfish, six-lined perch or white-lined rock cod, is a species of marine ray-finned fish, related to the groupers and classified within the subfamily Epinephelinae of the family Serranidae. It has a wide Indo-Pacific distribution.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/NunoS.jpg/330px-NunoS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goldenstriped_soapfish",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 324
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 231
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 159
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 128
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 116
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 114
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 88
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 87
+    }
+  ],
+  "occurrence_count": 2196,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374459",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205340",
+    "wikipedia": "https://en.wikipedia.org/wiki/Goldenstriped_soapfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,462 @@
+[
+ {
+  "name": "Leiostomus xanthurus",
+  "common_name": "Spot",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Spot_%28_Leiostomus_xanthurus_%29.jpg/330px-Spot_%28_Leiostomus_xanthurus_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 21,
+  "reads": 21546,
+  "confidence": 0.9698430299758911,
+  "verified": true
+ },
+ {
+  "name": "Mugil cephalus",
+  "common_name": "Flathead grey mullet",
+  "family": "Mugilidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/M%C3%BAjol_%28Mugil_cephalus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_25.jpg/330px-M%C3%BAjol_%28Mugil_cephalus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2021-09-09%2C_DD_25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 20,
+  "reads": 20180,
+  "confidence": 0.9003697633743286,
+  "verified": true
+ },
+ {
+  "name": "Eucinostomus gula",
+  "common_name": "Common mojarra",
+  "family": "Gerreidae",
+  "image_url": null,
+  "n_samples": 18,
+  "reads": 19116,
+  "confidence": 0.9935824275016785,
+  "verified": true
+ },
+ {
+  "name": "Lagodon rhomboides",
+  "common_name": "Bream",
+  "family": "Sparidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lagodon_rhomboides_220344931_%28cropped%29.jpg/330px-Lagodon_rhomboides_220344931_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 21,
+  "reads": 16382,
+  "confidence": 0.8497125506401062,
+  "verified": true
+ },
+ {
+  "name": "Ariopsis felis",
+  "common_name": "Hardhead catfish",
+  "family": "Ariidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arius_felis.jpg/330px-Arius_felis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 21,
+  "reads": 9226,
+  "confidence": 0.9041844811391448,
+  "verified": true
+ },
+ {
+  "name": "Lutjanus griseus",
+  "common_name": "Black Sarge Snapper",
+  "family": "Lutjanidae",
+  "image_url": null,
+  "n_samples": 19,
+  "reads": 7245,
+  "confidence": 0.8161159753799438,
+  "verified": true
+ },
+ {
+  "name": "Fundulus confluentus",
+  "common_name": "Killifish",
+  "family": "Fundulidae",
+  "image_url": null,
+  "n_samples": 16,
+  "reads": 6563,
+  "confidence": 0.8300987482070923,
+  "verified": true
+ },
+ {
+  "name": "Diapterus auratus",
+  "common_name": "Irish mojarra",
+  "family": "Gerreidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 17,
+  "reads": 6365,
+  "confidence": 0.9853657484054565,
+  "verified": true
+ },
+ {
+  "name": "Cynoscion nebulosus",
+  "common_name": "Seatrout",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Spotted_seatrout_fish_cynoscion_nebulosus.jpg/330px-Spotted_seatrout_fish_cynoscion_nebulosus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 16,
+  "reads": 6046,
+  "confidence": 0.8029806017875671,
+  "verified": true
+ },
+ {
+  "name": "Archosargus probatocephalus",
+  "common_name": "Convict Fish",
+  "family": "Sparidae",
+  "image_url": null,
+  "n_samples": 19,
+  "reads": 4943,
+  "confidence": 0.8467566967010498,
+  "verified": true
+ },
+ {
+  "name": "Ulaema lefroyi",
+  "common_name": "Mottled mojarra",
+  "family": "Gerreidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mottled_mojarra_Eucinostomus_lefroyi_%284686629810%29.jpg/330px-Mottled_mojarra_Eucinostomus_lefroyi_%284686629810%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 16,
+  "reads": 4712,
+  "confidence": 0.996484556202168,
+  "verified": true
+ },
+ {
+  "name": "Centropomus undecimalis",
+  "common_name": "Common snook",
+  "family": "Centropomidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Centropomus.jpg/330px-Centropomus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 13,
+  "reads": 4184,
+  "confidence": 0.9631590843200684,
+  "verified": true
+ },
+ {
+  "name": "Elops saurus",
+  "common_name": "Ladyfish, Tenpounder",
+  "family": "Elopidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Elops_saurus.jpg/330px-Elops_saurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 15,
+  "reads": 3493,
+  "confidence": 0.9660917278725815,
+  "verified": true
+ },
+ {
+  "name": "Bairdiella chrysoura",
+  "common_name": "American silver perch",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Silver_perch_%28_Bairdiella_chrysoura_%29.jpg/330px-Silver_perch_%28_Bairdiella_chrysoura_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 18,
+  "reads": 2517,
+  "confidence": 0.9535689353942871,
+  "verified": true
+ },
+ {
+  "name": "Anchoa mitchilli",
+  "common_name": "Anchovy",
+  "family": "Engraulidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Anchoa_mitchilli_SERC_121520_0193.jpg/330px-Anchoa_mitchilli_SERC_121520_0193.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 19,
+  "reads": 2460,
+  "confidence": 0.7886056301312718,
+  "verified": true
+ },
+ {
+  "name": "Fundulus heteroclitus",
+  "common_name": "Mummichog",
+  "family": "Fundulidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mummichog.jpg/330px-Mummichog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 8,
+  "reads": 2033,
+  "confidence": 0.8789290292358023,
+  "verified": true
+ },
+ {
+  "name": "Micropogonias undulatus",
+  "common_name": "Atlantic croaker",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg/330px-Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 8,
+  "reads": 1911,
+  "confidence": 0.9648340940475464,
+  "verified": true
+ },
+ {
+  "name": "Paralichthys albigutta",
+  "common_name": "Gulf flounder",
+  "family": "Paralichthyidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Gulf_flounder_fish.jpg/330px-A_Gulf_flounder_fish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 8,
+  "reads": 1651,
+  "confidence": 0.8714475237478422,
+  "verified": true
+ },
+ {
+  "name": "Myrophis punctatus",
+  "common_name": "Speckled worm eel",
+  "family": "Ophichthidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Myrophis_punctatus_%28S0733%29_%2812460944924%29.jpg/330px-Myrophis_punctatus_%28S0733%29_%2812460944924%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 11,
+  "reads": 1507,
+  "confidence": 0.9862871766090393,
+  "verified": true
+ },
+ {
+  "name": "Floridichthys carpio",
+  "common_name": "goldspotted killifish",
+  "family": "Cyprinodontidae",
+  "image_url": null,
+  "n_samples": 8,
+  "reads": 1463,
+  "confidence": 0.965128481388092,
+  "verified": true
+ },
+ {
+  "name": "Mugil trichodon",
+  "common_name": "Fantail Mullet",
+  "family": "Mugilidae",
+  "image_url": null,
+  "n_samples": 8,
+  "reads": 1385,
+  "confidence": 0.9868095498653096,
+  "verified": true
+ },
+ {
+  "name": "Strongylura notata",
+  "common_name": "Longjaw",
+  "family": "Belonidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Redfin_Needlefish_JG.jpg/330px-Redfin_Needlefish_JG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 4,
+  "reads": 1346,
+  "confidence": 0.9908693566984798,
+  "verified": true
+ },
+ {
+  "name": "Cyprinodon tularosa",
+  "common_name": "White Sands pupfish",
+  "family": "Cyprinodontidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Cyprinodon_tularosa%2C_New_Mexico%2C_US_imported_from_iNaturalist_photo_176722386.jpg/330px-Cyprinodon_tularosa%2C_New_Mexico%2C_US_imported_from_iNaturalist_photo_176722386.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 7,
+  "reads": 1195,
+  "confidence": 0.7684265971183777,
+  "verified": true
+ },
+ {
+  "name": "Opisthonema oglinum",
+  "common_name": "Atlantic thread herring",
+  "family": "Clupeidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 6,
+  "reads": 1082,
+  "confidence": 0.9853835347179124,
+  "verified": true
+ },
+ {
+  "name": "Strongylura marina",
+  "common_name": "Agujon",
+  "family": "Belonidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 8,
+  "reads": 1025,
+  "confidence": 0.9477872252464294,
+  "verified": true
+ },
+ {
+  "name": "Sciaenops ocellatus",
+  "common_name": "Red drum",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Redfish_or_Red_drum.webp/330px-Redfish_or_Red_drum.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 7,
+  "reads": 1002,
+  "confidence": 0.9263333678245544,
+  "verified": true
+ },
+ {
+  "name": "Fundulus majalis",
+  "common_name": "Striped killifish",
+  "family": "Fundulidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Striped_killifish%2C_male.jpg/330px-Striped_killifish%2C_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 3,
+  "reads": 542,
+  "confidence": 0.7501135468482971,
+  "verified": true
+ },
+ {
+  "name": "Poecilia formosa",
+  "common_name": "Amazon molly",
+  "family": "Poeciliidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pofor_u0.gif/330px-Pofor_u0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 11,
+  "reads": 502,
+  "confidence": 0.8601863980293274,
+  "verified": true
+ },
+ {
+  "name": "Megalops atlanticus",
+  "common_name": "Atlantic tarpon",
+  "family": "Megalopidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Megalops_atlanticus.jpg/330px-Megalops_atlanticus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 5,
+  "reads": 478,
+  "confidence": 0.9877235889434814,
+  "verified": true
+ },
+ {
+  "name": "Gambusia affinis",
+  "common_name": "Mosquitofish",
+  "family": "Poeciliidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gambusia_affinis_male.jpg/330px-Gambusia_affinis_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 6,
+  "reads": 466,
+  "confidence": 0.9817685386397808,
+  "verified": true
+ },
+ {
+  "name": "Sphoeroides parvus",
+  "common_name": "Least puffer",
+  "family": "Tetraodontidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sphoeroides_parvus.jpg/330px-Sphoeroides_parvus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 1,
+  "reads": 405,
+  "confidence": 0.9443039298057556,
+  "verified": true
+ },
+ {
+  "name": "Harengula jaguana",
+  "common_name": "Scaled sardine",
+  "family": "Clupeidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Harengula_jaguana.jpg/330px-Harengula_jaguana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 5,
+  "reads": 342,
+  "confidence": 0.9447737336158752,
+  "verified": true
+ },
+ {
+  "name": "Pomatomus saltator",
+  "common_name": "Ancho",
+  "family": "Pomatomidae",
+  "image_url": null,
+  "n_samples": 1,
+  "reads": 328,
+  "confidence": 0.9951484799385071,
+  "verified": true
+ },
+ {
+  "name": "Achirus lineatus",
+  "common_name": "Lined Sole",
+  "family": "Achiridae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Achirus_lineatus_SI.jpg/330px-Achirus_lineatus_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 3,
+  "reads": 299,
+  "confidence": 0.9825466283189015,
+  "verified": true
+ },
+ {
+  "name": "Menticirrhus americanus",
+  "common_name": "Carolina Whiting",
+  "family": "Sciaenidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Menticirrhus_americanus.jpg/330px-Menticirrhus_americanus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 4,
+  "reads": 279,
+  "confidence": 0.9693325757980347,
+  "verified": true
+ },
+ {
+  "name": "Bagre marinus",
+  "common_name": "gafftopsail catfish",
+  "family": "Ariidae",
+  "image_url": null,
+  "n_samples": 4,
+  "reads": 269,
+  "confidence": 0.9907658339433068,
+  "verified": true
+ },
+ {
+  "name": "Opsanus tau",
+  "common_name": "Oyster toadfish",
+  "family": "Batrachoididae",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/OysterToadfish.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "n_samples": 5,
+  "reads": 220,
+  "confidence": 0.9473710287700999,
+  "verified": true
+ },
+ {
+  "name": "Eucinostomus jonesii",
+  "common_name": "slender mojarra",
+  "family": "Gerreidae",
+  "image_url": null,
+  "n_samples": 3,
+  "reads": 219,
+  "confidence": 0.9866008162498474,
+  "verified": true
+ },
+ {
+  "name": "Erotelis smaragdus",
+  "common_name": "Emerald Goby",
+  "family": "Eleotridae",
+  "image_url": null,
+  "n_samples": 3,
+  "reads": 184,
+  "confidence": 0.9863508343696594,
+  "verified": true
+ },
+ {
+  "name": "Paralichthys lethostigma",
+  "common_name": "Fluke",
+  "family": "Paralichthyidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paralichthys_lethostigma.jpg/330px-Paralichthys_lethostigma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 2,
+  "reads": 180,
+  "confidence": 0.9420718550682068,
+  "verified": true
+ },
+ {
+  "name": "Ctenogobius boleosoma",
+  "common_name": "Darter goby",
+  "family": "Gobiidae",
+  "image_url": null,
+  "n_samples": 3,
+  "reads": 147,
+  "confidence": 0.9738643181567289,
+  "verified": true
+ },
+ {
+  "name": "Chaetodipterus faber",
+  "common_name": "Atlantic spadefish",
+  "family": "Ephippidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Atlantic_Spadefish_PLW_edit.jpg/330px-Atlantic_Spadefish_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 3,
+  "reads": 143,
+  "confidence": 0.9244287014007568,
+  "verified": true
+ },
+ {
+  "name": "Bathygobius lacertus",
+  "common_name": "Checkerboard Frillfin",
+  "family": "Gobiidae",
+  "image_url": null,
+  "n_samples": 4,
+  "reads": 129,
+  "confidence": 0.884717043518096,
+  "verified": true
+ },
+ {
+  "name": "Anguilla rostrata",
+  "common_name": "American eel",
+  "family": "Anguillidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg/330px-American_eel_%28Anguilla_rostrata%29_%284015394951%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 1,
+  "reads": 76,
+  "confidence": 0.7593127489089966,
+  "verified": true
+ },
+ {
+  "name": "Hypanus sabinus",
+  "common_name": "Atlantic stingray",
+  "family": "Dasyatidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dasyatis_sabina_florida.jpg/330px-Dasyatis_sabina_florida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 10,
+  "reads": 60,
+  "confidence": 0.9426515698432922,
+  "verified": true
+ },
+ {
+  "name": "Ophichthus gomesii",
+  "common_name": "Shrimp eel",
+  "family": "Ophichthidae",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fish4361_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4361_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "n_samples": 1,
+  "reads": 15,
+  "confidence": 0.9166918992996216,
+  "verified": true
+ }
+]

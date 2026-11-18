@@ -1,0 +1,226 @@
+{
+ "info": {
+  "name": "Lutjanus griseus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Black Sarge Snapper",
+  "common_names": [
+   "Black pargue",
+   "Gray Snapper",
+   "Gray silk",
+   "Lawyer",
+   "Mangrove Snapper"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Lutjanidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 68129
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 6949
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 953
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 382
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 344
+   },
+   {
+    "country": "Virgin Islands, U.S.",
+    "code": "VI",
+    "records": 236
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 231
+   },
+   {
+    "country": "Guadeloupe",
+    "code": "GP",
+    "records": 229
+   }
+  ],
+  "occurrence_count": 79096,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2384986",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159797",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Lutjanus-griseus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:35:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 7245,
+  "confidence": 0.8161159753799438,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 381
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 188
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 188
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 175
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 39
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 380
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 123
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 569
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 182
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 689
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 173
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1081
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 203
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 514
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 185
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 296
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 770
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 629
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 480
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Lutjanus griseus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Lutjanus griseus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Lutjanus griseus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

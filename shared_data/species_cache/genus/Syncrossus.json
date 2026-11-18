@@ -1,0 +1,78 @@
+{
+  "name": "Syncrossus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Syncrossus is a genus of six loaches, many of which are popular in the aquarium fish trade. They are primarily found in Southeast Asia, but S. berdmorei also occurs marginally outside this region in far northeastern India. It is one of eight genera in its family.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Syncrossus_hymenophysa_Bleeker.jpg/330px-Syncrossus_hymenophysa_Bleeker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Syncrossus",
+  "top_countries": [
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 171
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 106
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 51
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 25
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 18
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 17
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 13
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 11
+    }
+  ],
+  "occurrence_count": 498,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2368150",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Syncrossus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

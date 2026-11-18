@@ -1,0 +1,85 @@
+{
+  "name": "Cynoscion nebulosus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Seatrout",
+  "common_names": [
+    "Speckled Seatrout",
+    "Speckled Trout",
+    "Spotted Squeteague",
+    "Spotted Trout",
+    "spotted seatrout"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Spotted seatrout, also known as speckled trout, is a common estuarine fish found in the southern United States along coasts of Gulf of Mexico and the coastal Atlantic Ocean from Maryland to Florida. While most of these fish are caught on shallow, grassy flats, spotted seatrout reside in virtually any inshore waters, from the surf of outside islands to far up coastal rivers, where they often come for shelter during cold weather. Contrary to its name, the spotted seatrout is not a member of the trout family (Salmonidae), but of the drum family (Sciaenidae). It is popular for commercial and especially recreational fishing in coastal waters of the southeastern United States. Adults reach 19–37 inches in length and 3–17 pounds in weight.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Spotted_seatrout_fish_cynoscion_nebulosus.jpg/330px-Spotted_seatrout_fish_cynoscion_nebulosus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cynoscion_nebulosus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 63044
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 262
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 259
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 5
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 2
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 2
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 1
+    },
+    {
+      "country": "Jamaica",
+      "code": "JM",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 64089,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400015",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159312",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cynoscion_nebulosus",
+    "fishbase": "https://www.fishbase.se/summary/Cynoscion-nebulosus.html"
+  },
+  "fetched_at": "2026-11-18T22:21:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

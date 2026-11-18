@@ -1,0 +1,79 @@
+{
+  "name": "Chelon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Chelon is a genus of mullets found in coastal marine waters, estuaries and rivers in the Atlantic Ocean and Arabian Sea.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chelon",
+  "top_countries": [
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 14341
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 12359
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 3470
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 1714
+    },
+    {
+      "country": "Mauritania",
+      "code": "MR",
+      "records": 1713
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 1465
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 1380
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 846
+    }
+  ],
+  "occurrence_count": 43318,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400862",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126030",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chelon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:18:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,6 +1,9 @@
 {
   "name": "Opsanus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Batrachoididae",
   "order": "Batrachoidiformes",
@@ -13,53 +16,64 @@
   "description": "Opsanus is a genus of toadfishes found in the western Atlantic Ocean. It currently has six recognised species, with the latest one described in 2005.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Opsanus_beta_1.jpg/330px-Opsanus_beta_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Opsanus",
-  "occurrence_count": 33467,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Opsanus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 31998
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 443
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 385
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 217
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 79
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 18
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 15
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 12
     }
   ],
+  "occurrence_count": 33467,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2350904",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158781",
     "wikipedia": "https://en.wikipedia.org/wiki/Opsanus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:19:01+00:00",
+  "fetched_at": "2026-11-18T22:42:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

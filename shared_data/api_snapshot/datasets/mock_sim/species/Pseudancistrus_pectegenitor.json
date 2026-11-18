@@ -1,0 +1,77 @@
+{
+ "info": {
+  "name": "Pseudancistrus pectegenitor",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Loricariidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Colossimystax pectegenitor is a species of catfish in the family Loricariidae. It is native to South America, where it occurs in the main channel of the Orinoco near the mouth of the Ventuari River, as well as in the Casiquiare canal. The species is usually found in areas with flowing water near large rocky outcrops. It reaches 24.2 cm (9.5 in) SL. It is the only member of the monospecific genus Colossimystax, which forms a tribe with its also monotypic sister genus Stellantia.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Colossimystax",
+  "top_countries": [
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 7
+   }
+  ],
+  "occurrence_count": 9,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5202279",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Colossimystax",
+   "fishbase": "https://www.fishbase.se/summary/Pseudancistrus-pectegenitor.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:48:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 39,
+  "confidence": 0.952146556132879,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 39
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pseudancistrus pectegenitor",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pseudancistrus pectegenitor",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pseudancistrus pectegenitor",
+    "rank": "species",
+    "identity": 98.82,
+    "agrees": true
+   }
+  ]
+ }
+}

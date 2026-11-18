@@ -1,0 +1,111 @@
+{
+ "info": {
+  "name": "Fundulus majalis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Striped killifish",
+  "common_names": [
+   "Killifish"
+  ],
+  "class": "Teleostei",
+  "order": "Cyprinodontiformes",
+  "family": "Fundulidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The striped killifish, also called the striped mummichog, is a North American species of fundulid killifish. It lives in salt and brackish waters in shallow coastal regions from New Hampshire to Florida, and in the northern Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Striped_killifish%2C_male.jpg/330px-Striped_killifish%2C_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Striped_killifish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 3336
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 32
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 6
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 5
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 3421,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5203628",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159308",
+   "wikipedia": "https://en.wikipedia.org/wiki/Striped_killifish",
+   "fishbase": "https://www.fishbase.se/summary/Fundulus-majalis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:27:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 542,
+  "confidence": 0.7501135468482971,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 138
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 252
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 152
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Fundulus majalis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Fundulus majalis",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Fundulus majalis",
+    "rank": "species",
+    "identity": 98.81,
+    "agrees": true
+   }
+  ]
+ }
+}

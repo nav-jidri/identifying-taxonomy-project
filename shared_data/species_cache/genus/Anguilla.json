@@ -1,0 +1,83 @@
+{
+  "name": "Anguilla",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Eel",
+  "common_names": [
+    "Freshwater Eels",
+    "River Eels",
+    "Animal"
+  ],
+  "family": "Anguillidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Anguilla is a British Overseas Territory of the Caribbean region in the North Atlantic Ocean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin. The territory consists of the main island of Anguilla, approximately 16 miles long by 3 miles (5 km) wide at its widest point, together with a number of much smaller islands and cays with no permanent population. The territory's capital is The Valley. The total land area of the territory is 35 square miles (91 km2), with a population of approximately 15,753 in 2021.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Anguilla.svg/330px-Flag_of_Anguilla.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anguilla",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 504276
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 381620
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 79196
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 66834
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 56774
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 42692
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 40956
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 38110
+    }
+  ],
+  "occurrence_count": 1323031,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2403092",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125620",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anguilla",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

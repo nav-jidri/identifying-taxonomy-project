@@ -1,0 +1,58 @@
+{
+  "name": "Gobionidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gudgeons",
+  "common_names": [],
+  "family": "Gobionidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": null,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 38
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 20
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 3
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 63,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/10445099",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1517460",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

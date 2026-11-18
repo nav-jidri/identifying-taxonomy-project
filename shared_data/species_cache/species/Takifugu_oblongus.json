@@ -1,0 +1,81 @@
+{
+  "name": "Takifugu oblongus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lattice Blaasop",
+  "common_names": [
+    "Lattice Blaasop, Oblong Blow Fish",
+    "oblong blowfish"
+  ],
+  "family": "Tetraodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 126
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 83
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 38
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 29
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 28
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 28
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 20
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 17
+    }
+  ],
+  "occurrence_count": 539,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407581",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219959",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Takifugu-oblongus.html"
+  },
+  "fetched_at": "2026-11-18T22:56:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

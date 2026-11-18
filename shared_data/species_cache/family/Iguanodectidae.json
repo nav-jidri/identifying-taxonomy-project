@@ -1,0 +1,80 @@
+{
+  "name": "Iguanodectidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Iguana Tetras",
+  "common_names": [
+    "Iguanodectid Characins"
+  ],
+  "family": "Iguanodectidae",
+  "order": "Characiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Iguanodectidae is a family of freshwater fish in the order Characiformes that lives in South America. It contains three genera: Iguanodectes, Piabucus, and Bryconops. Several species in the family, such as the green line lizard tetra, the tailspot tetra, and the orangefin tetra, are sometimes taken as aquarium fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Iguanodectes_geisleri_-_AquaPorteDoree.JPG/330px-Iguanodectes_geisleri_-_AquaPorteDoree.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Iguanodectidae",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 8145
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 1896
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 1777
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1345
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 1116
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 685
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 368
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 211
+    }
+  ],
+  "occurrence_count": 15844,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7009509",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Iguanodectidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:59:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

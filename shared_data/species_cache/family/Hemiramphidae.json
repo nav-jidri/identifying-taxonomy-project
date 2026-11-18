@@ -1,0 +1,82 @@
+{
+  "name": "Hemiramphidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ballyhoos",
+  "common_names": [
+    "Halfbeaks",
+    "Needle-fishes"
+  ],
+  "family": "Hemiramphidae",
+  "order": "Beloniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Hemiramphidae is a family of fishes that are commonly called halfbeaks, spipe fish or spipefish. They are a geographically widespread and numerically abundant family of epipelagic fish inhabiting warm waters around the world. The halfbeaks are named for their distinctive jaws, in which the lower jaws are significantly longer than the upper jaws. The similar viviparous halfbeaks have often been included in this family.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Halfbeak",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 51649
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 8064
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5425
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2854
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2662
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2167
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 905
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 802
+    }
+  ],
+  "occurrence_count": 89184,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7191",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125453",
+    "wikipedia": "https://en.wikipedia.org/wiki/Halfbeak",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

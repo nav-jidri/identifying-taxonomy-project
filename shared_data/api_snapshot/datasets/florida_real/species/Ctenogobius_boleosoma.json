@@ -1,0 +1,124 @@
+{
+ "info": {
+  "name": "Ctenogobius boleosoma",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Darter goby",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 31751
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 414
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 211
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 155
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 72
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 34
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 26
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 25
+   }
+  ],
+  "occurrence_count": 32914,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2375376",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159750",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Ctenogobius-boleosoma.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:20:45+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 147,
+  "confidence": 0.9738643181567289,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 24
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 66
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 57
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Ctenogobius boleosoma",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Ctenogobius boleosoma",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Ctenogobius boleosoma",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

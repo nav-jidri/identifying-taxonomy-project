@@ -1,0 +1,48 @@
+{
+  "name": "Retropinna semoni",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Australian smelt",
+  "common_names": [
+    "Kantari",
+    "Smelt",
+    "Victorian Smelt"
+  ],
+  "family": "Retropinnidae",
+  "order": "Osmeriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Australian smelt is a small, pelagic silvery freshwater fish found in large numbers in waters of the south eastern Australian mainland.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/FMIB_45574_Retropinna_semoni.jpeg/330px-FMIB_45574_Retropinna_semoni.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Australian_smelt",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 29225
+    }
+  ],
+  "occurrence_count": 29242,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2410423",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282569",
+    "wikipedia": "https://en.wikipedia.org/wiki/Australian_smelt",
+    "fishbase": "https://www.fishbase.se/summary/Retropinna-semoni.html"
+  },
+  "fetched_at": "2026-11-18T22:50:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

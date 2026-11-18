@@ -1,8 +1,10 @@
 {
   "name": "Lepisosteidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "gar pikes",
   "common_names": [
-    "gar pikes",
     "garfishes",
     "gars"
   ],
@@ -17,53 +19,64 @@
   "description": "Gars are an ancient group of ray-finned fish in the family Lepisosteidae. They comprise seven living species of fish in two genera that inhabit fresh, brackish, and occasionally marine waters of eastern North America, Central America and Cuba in the Caribbean, though extinct members of the family were more widespread. They are the only surviving members of the Ginglymodi, a clade of fish which first appeared during the Triassic period, over 240 million years ago, and are one of only two surviving groups of holosteian fish, alongside the bowfins, which have a similar distribution.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lepisosteus_oculatus.jpg/330px-Lepisosteus_oculatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Gar",
-  "occurrence_count": 178414,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gar",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 173935
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1178
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 470
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 131
     },
     {
-      "country": "GT",
+      "country": "Guatemala",
+      "code": "GT",
       "records": 68
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 56
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 50
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 40
     }
   ],
+  "occurrence_count": 178414,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/3716",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154640",
     "wikipedia": "https://en.wikipedia.org/wiki/Gar",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:13:28+00:00",
+  "fetched_at": "2026-11-18T23:05:21+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

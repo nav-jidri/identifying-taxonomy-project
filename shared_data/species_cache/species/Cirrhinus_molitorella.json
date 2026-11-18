@@ -1,9 +1,10 @@
 {
   "name": "Cirrhinus molitorella",
   "rank": "species",
-  "common_names": [
-    "Mud Carp"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mud Carp",
+  "common_names": [],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
   "class": null,
@@ -15,55 +16,63 @@
   "description": "Disymphia molitorella is a species of ray-finned fish in a monospecific genus found mainly in southern China and Vietnam.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cirrhinus_molitorella.jpg/330px-Cirrhinus_molitorella.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Disymphia",
-  "occurrence_count": 572,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Disymphia",
   "top_countries": [
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 332
     },
     {
-      "country": "VN",
+      "country": "Vietnam",
+      "code": "VN",
       "records": 81
     },
     {
-      "country": "TH",
+      "country": "Thailand",
+      "code": "TH",
       "records": 45
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 29
     },
     {
-      "country": "LA",
+      "country": "Laos",
+      "code": "LA",
       "records": 25
     },
     {
-      "country": "KH",
+      "country": "Cambodia",
+      "code": "KH",
       "records": 14
     },
     {
-      "country": "SG",
+      "country": "Singapore",
+      "code": "SG",
       "records": 2
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 1
     }
   ],
-  "iucn": {
-    "category": "NEAR_THREATENED",
-    "code": "NT"
-  },
+  "occurrence_count": 572,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5206449",
     "worms": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Disymphia",
     "fishbase": "https://www.fishbase.se/summary/Cirrhinus-molitorella.html"
   },
-  "fetched_at": "2026-11-18T21:20:01+00:00",
+  "fetched_at": "2026-11-18T22:19:00+00:00",
   "sources_ok": [
     "gbif",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

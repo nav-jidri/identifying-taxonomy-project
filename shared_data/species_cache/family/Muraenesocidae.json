@@ -1,0 +1,81 @@
+{
+  "name": "Muraenesocidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "False Conger Eels",
+  "common_names": [
+    "False congers",
+    "Pike-congers"
+  ],
+  "family": "Muraenesocidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 930
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 483
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 257
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 220
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 130
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 127
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 126
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 122
+    }
+  ],
+  "occurrence_count": 4365,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2952",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125430",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:39:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

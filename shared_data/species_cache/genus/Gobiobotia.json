@@ -1,0 +1,64 @@
+{
+  "name": "Gobiobotia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Gobiobotia is a genus of freshwater ray-finned fishes belonging to the family Gobionidae, the gudgeons. The species in this genus are found in eastern Asia and are typically small bottom dwellers.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Gobiobotia_brevibarba.jpg/330px-Gobiobotia_brevibarba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gobiobotia",
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 1496
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 326
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 69
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 11
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 2047,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2363359",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269241",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gobiobotia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:27:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

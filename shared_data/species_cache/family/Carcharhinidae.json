@@ -1,0 +1,78 @@
+{
+  "name": "Carcharhinidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Requiem Shark",
+  "common_names": [],
+  "family": "Carcharhinidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 803142
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 332111
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 49854
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 19687
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 15197
+    },
+    {
+      "country": "Faroe Islands",
+      "code": "FO",
+      "records": 8301
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 7675
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 7381
+    }
+  ],
+  "occurrence_count": 1326613,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2211",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105689",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

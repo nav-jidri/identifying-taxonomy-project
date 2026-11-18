@@ -1,6 +1,9 @@
 {
   "name": "Ostorhinchus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Apogonidae",
   "order": "Perciformes",
@@ -10,55 +13,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 59723,
+  "description": "Ostorhinchus is a genus of ray-finned fish in the family Apogonidae native to the Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Moluccan_Cardinalfishes_%28Ostorhinchus_monospilus%29_%288461324739%29.jpg/330px-Moluccan_Cardinalfishes_%28Ostorhinchus_monospilus%29_%288461324739%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostorhinchus",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 31198
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 9711
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 2677
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 2452
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 1200
     },
     {
-      "country": "FJ",
+      "country": "Fiji",
+      "code": "FJ",
       "records": 805
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 795
     },
     {
-      "country": "NC",
+      "country": "New Caledonia",
+      "code": "NC",
       "records": 676
     }
   ],
+  "occurrence_count": 59723,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2392252",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=297317",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostorhinchus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:55+00:00",
+  "fetched_at": "2026-11-18T22:43:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

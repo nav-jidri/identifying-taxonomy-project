@@ -1,0 +1,82 @@
+{
+  "name": "Caranx",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bigeye Jacks",
+  "common_names": [
+    "Cavallas",
+    "Crevallies",
+    "Kingfishes"
+  ],
+  "family": "Carangidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 159108
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 46935
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 44369
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 16176
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4834
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4348
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 3634
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3097
+    }
+  ],
+  "occurrence_count": 328717,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390749",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125936",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:02:36+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Cyprinodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pupfishes",
+  "common_names": [
+    "Typical Pupfishes"
+  ],
+  "family": "Cyprinodontidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cyprinodon is a genus of pupfishes found in waters that range from fresh to hypersaline. The genus is primarily found in Mexico, the Caribbean Islands and southern United States, but C. variegatus occurs as far north as Massachusetts and along the entire Gulf of Mexico coastline, and C. dearborni and C. variegatus are found in northern South America. Many species have tiny ranges and are highly threatened, in some cases already extinct. Cyprinodon are small; the largest reaches 10 cm (3.9 in) in length and most other species only reach about half that size.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Owens_pupfish_%28Cyprinodon_radiosus%29.jpg/330px-Owens_pupfish_%28Cyprinodon_radiosus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cyprinodon",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 70738
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 7934
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 576
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 182
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 80
+    },
+    {
+      "country": "Dominican Republic",
+      "code": "DO",
+      "records": 76
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 70
+    },
+    {
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
+      "records": 34
+    }
+  ],
+  "occurrence_count": 81932,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346622",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159283",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cyprinodon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:21:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

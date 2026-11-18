@@ -1,0 +1,44 @@
+{
+  "name": "Leptobotia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Leptobotia is a genus of fish in the family Botiidae endemic to China.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Leptobotia",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 186
+    }
+  ],
+  "occurrence_count": 487,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2368271",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269651",
+    "wikipedia": "https://en.wikipedia.org/wiki/Leptobotia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:33:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

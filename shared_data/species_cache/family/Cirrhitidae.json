@@ -1,0 +1,79 @@
+{
+  "name": "Cirrhitidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hawkfishes",
+  "common_names": [],
+  "family": "Cirrhitidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Cirrhitidae, the hawkfishes, are a family of marine ray-finned fishes found in tropical seas and which are associated with coral reefs.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cirrhitus_pinnulatus_453523814.jpg/330px-Cirrhitus_pinnulatus_453523814.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cirrhitidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 33857
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 8590
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 7229
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6221
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 5994
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 2849
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 2532
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2429
+    }
+  ],
+  "occurrence_count": 92856,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8523",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151475",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cirrhitidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

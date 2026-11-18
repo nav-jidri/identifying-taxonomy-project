@@ -1,0 +1,77 @@
+{
+  "name": "Labiobarbus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 254
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 227
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 201
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 101
+    },
+    {
+      "country": "Ethiopia",
+      "code": "ET",
+      "records": 87
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 53
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 36
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 6
+    }
+  ],
+  "occurrence_count": 1166,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366242",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:31:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

@@ -1,11 +1,12 @@
 {
   "name": "Mugil",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Mullets",
   "common_names": [
-    "Common Mullets",
     "Gray Mullets",
-    "Mullet",
-    "gray mullets"
+    "Mullet"
   ],
   "family": "Mugilidae",
   "order": "Mugiliformes",
@@ -18,53 +19,64 @@
   "description": "Mugil is a genus of mullets in the family Mugilidae. Members of Mugil are found worldwide in tropical, subtropical, and temperate coastal marine waters, but they may also enter estuaries and rivers.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mugil_cephalus_Minorca.jpg/330px-Mugil_cephalus_Minorca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Mugil",
-  "occurrence_count": 607439,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mugil",
   "top_countries": [
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 279295
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 273728
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 11562
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 7593
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 4996
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 3778
     },
     {
-      "country": "MR",
+      "country": "Mauritania",
+      "code": "MR",
       "records": 2447
     },
     {
-      "country": "MZ",
+      "country": "Mozambique",
+      "code": "MZ",
       "records": 2355
     }
   ],
+  "occurrence_count": 607439,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7822511",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126032",
     "wikipedia": "https://en.wikipedia.org/wiki/Mugil",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:09:44+00:00",
+  "fetched_at": "2026-11-18T22:38:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

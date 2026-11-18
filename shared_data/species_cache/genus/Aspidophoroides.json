@@ -1,6 +1,9 @@
 {
   "name": "Aspidophoroides",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Agonidae",
   "order": "Scorpaeniformes",
@@ -13,53 +16,64 @@
   "description": "Aspidophoroides is a genus of poachers native to the northern Pacific and Atlantic oceans.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aspidophoroides_monopterygius.jpg/330px-Aspidophoroides_monopterygius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Aspidophoroides",
-  "occurrence_count": 21662,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Aspidophoroides",
   "top_countries": [
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 17746
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 2971
     },
     {
-      "country": "GL",
+      "country": "Greenland",
+      "code": "GL",
       "records": 584
     },
     {
-      "country": "RU",
+      "country": "Russian Federation",
+      "code": "RU",
       "records": 141
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 25
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 20
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 6
     },
     {
-      "country": "PM",
+      "country": "Saint Pierre and Miquelon",
+      "code": "PM",
       "records": 5
     }
   ],
+  "occurrence_count": 21662,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2337192",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159458",
     "wikipedia": "https://en.wikipedia.org/wiki/Aspidophoroides",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:01+00:00",
+  "fetched_at": "2026-11-18T22:13:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

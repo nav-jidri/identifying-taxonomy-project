@@ -1,0 +1,126 @@
+{
+ "info": {
+  "name": "Chaetodipterus faber",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic spadefish",
+  "common_names": [
+   "Ocena Cobbler"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Ephippidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The Atlantic spadefish is a species of marine ray-finned fish belonging to the family Ephippidae, the spadefishes. It is the symbol of the North Carolina Aquariums.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Atlantic_Spadefish_PLW_edit.jpg/330px-Atlantic_Spadefish_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 59654
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 2376
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1617
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 356
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 289
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 274
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 189
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 67
+   }
+  ],
+  "occurrence_count": 65596,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2394320",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159703",
+   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+   "fishbase": "https://www.fishbase.se/summary/Chaetodipterus-faber.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:18:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 143,
+  "confidence": 0.9244287014007568,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 20
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 53
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 70
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Chaetodipterus faber",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Chaetodipterus faber",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Chaetodipterus faber",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

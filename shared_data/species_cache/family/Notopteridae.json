@@ -1,0 +1,82 @@
+{
+  "name": "Notopteridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Old World Knifefishes",
+  "common_names": [
+    "featherbacks",
+    "featherfin knifefishes",
+    "knifefish"
+  ],
+  "family": "Notopteridae",
+  "order": "Osteoglossiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 587
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 548
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 398
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 271
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 153
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 149
+    },
+    {
+      "country": "Congo",
+      "code": "CG",
+      "records": 136
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 136
+    }
+  ],
+  "occurrence_count": 4070,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4231",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154643",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:01:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Notropis stramineus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sand shiner",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The sand shiner is a species of freshwater ray-finned fish belonging to the family Leuciscidae, the shiners, daces and minnows. Sand shiners live in open clear water streams with sandy bottoms where they feed in schools on aquatic and terrestrial insects, bottom ooze and diatoms.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Notropis_stramineus.jpg/330px-Notropis_stramineus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sand_shiner",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 20247
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 357
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 246
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 98
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "records": 8
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 22690,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362216",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sand_shiner",
+    "fishbase": "https://www.fishbase.se/summary/Notropis-stramineus.html"
+  },
+  "fetched_at": "2026-11-18T22:41:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

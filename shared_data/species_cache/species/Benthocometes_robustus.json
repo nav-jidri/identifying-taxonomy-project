@@ -1,8 +1,10 @@
 {
   "name": "Benthocometes robustus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Robust Cusk-eel",
   "common_names": [
-    "Robust Cusk-eel",
     "Yellow cusk-eel"
   ],
   "family": "Ophidiidae",
@@ -16,55 +18,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 163,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 42
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 27
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 24
     },
     {
-      "country": "CW",
+      "country": "Curaçao",
+      "code": "CW",
       "records": 12
     },
     {
-      "country": "PT",
+      "country": "Portugal",
+      "code": "PT",
       "records": 11
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 9
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 8
     },
     {
-      "country": "HN",
+      "country": "Honduras",
+      "code": "HN",
       "records": 5
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 163,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2346002",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126667",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Benthocometes-robustus.html"
   },
-  "fetched_at": "2026-11-18T21:20:46+00:00",
+  "fetched_at": "2026-11-18T22:15:03+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

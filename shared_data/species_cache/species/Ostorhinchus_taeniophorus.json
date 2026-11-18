@@ -1,10 +1,11 @@
 {
   "name": "Ostorhinchus taeniophorus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ninestripe Cardinal",
   "common_names": [
-    "Ninestripe Cardinal",
     "Pearly-line Cardinalfish",
-    "Pearly-lined Cardinalfish",
     "reef-flat cardinalfish"
   ],
   "family": "Apogonidae",
@@ -15,58 +16,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 1343,
+  "description": "Ostorhinchus is a genus of ray-finned fish in the family Apogonidae native to the Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Moluccan_Cardinalfishes_%28Ostorhinchus_monospilus%29_%288461324739%29.jpg/330px-Moluccan_Cardinalfishes_%28Ostorhinchus_monospilus%29_%288461324739%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostorhinchus",
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 346
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 116
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 93
     },
     {
-      "country": "NC",
+      "country": "New Caledonia",
+      "code": "NC",
       "records": 70
     },
     {
-      "country": "FJ",
+      "country": "Fiji",
+      "code": "FJ",
       "records": 60
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 59
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 44
     },
     {
-      "country": "PG",
+      "country": "Papua New Guinea",
+      "code": "PG",
       "records": 43
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 1343,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5962025",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712689",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostorhinchus",
     "fishbase": "https://www.fishbase.se/summary/Ostorhinchus-taeniophorus.html"
   },
-  "fetched_at": "2026-11-18T21:22:37+00:00",
+  "fetched_at": "2026-11-18T22:43:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

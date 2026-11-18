@@ -1,0 +1,83 @@
+{
+  "name": "Siganus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rabbitfish",
+  "common_names": [
+    "Foxfaces",
+    "Rabbit-fishes",
+    "Spinefoots"
+  ],
+  "family": "Siganidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Rabbitfishes or spinefoots, genus Siganus, are perciform fishes in the family Siganidae. It is the only extant genus in its family and has 29 species. In some now obsolete classifications, the species having prominent face stripes—colloquially called foxfaces–are in the genus Lo. Other species, such as the masked spinefoot, show a reduced form of the stripe pattern. Rabbitfishes are native to shallow waters in the Indo-Pacific, but S. luridus and S. rivulatus have become established in the eastern Mediterranean via Lessepsian migration. They are commercially important food fish, and can be used in the preparation of dishes such as bagoong.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2_Siganus_rivulatus_Creta2011_7597c.JPG/330px-2_Siganus_rivulatus_Creta2011_7597c.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rabbitfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 27288
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 25974
+    },
+    {
+      "country": "Greece",
+      "code": "GR",
+      "records": 4021
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 3698
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3557
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 2927
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 2689
+    },
+    {
+      "country": "Malta",
+      "code": "MT",
+      "records": 2448
+    }
+  ],
+  "occurrence_count": 96478,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390168",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126071",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rabbitfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:53:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

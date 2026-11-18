@@ -1,10 +1,10 @@
 {
   "name": "Uropterygius macularius",
   "rank": "species",
-  "common_names": [
-    "marbled moray",
-    "Marbled Moray"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "marbled moray",
+  "common_names": [],
   "family": "Muraenidae",
   "order": "Anguilliformes",
   "class": "Teleostei",
@@ -16,56 +16,64 @@
   "description": "Uropterygius macularius is a moray eel found in coral reefs in the western Atlantic Ocean. It is commonly known as the marbled moray.",
   "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
-  "occurrence_count": 287,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
   "top_countries": [
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 33
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 30
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 30
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 30
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 29
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 22
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 16
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 15
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 287,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2404147",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277951",
     "wikipedia": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
     "fishbase": "https://www.fishbase.se/summary/Uropterygius-macularius.html"
   },
-  "fetched_at": "2026-11-18T21:19:24+00:00",
+  "fetched_at": "2026-11-18T22:57:04+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

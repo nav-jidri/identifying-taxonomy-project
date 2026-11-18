@@ -1,0 +1,78 @@
+{
+  "name": "Lepidotrigla",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 15968
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 4627
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 3716
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2322
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 1354
+    },
+    {
+      "country": "Croatia",
+      "code": "HR",
+      "records": 424
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 365
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 349
+    }
+  ],
+  "occurrence_count": 32991,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2336663",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126179",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:32:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

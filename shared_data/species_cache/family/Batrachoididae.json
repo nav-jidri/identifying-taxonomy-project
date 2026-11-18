@@ -1,10 +1,11 @@
 {
   "name": "Batrachoididae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Frogfishes",
   "common_names": [
-    "Frogfishes",
-    "Toadfishes",
-    "toadfishes"
+    "Toadfishes"
   ],
   "family": "Batrachoididae",
   "order": "Batrachoidiformes",
@@ -17,53 +18,64 @@
   "description": "Batrachoididae is the only family in the ray-finned fish order Batrachoidiformes. Members of this family are usually called toadfish or frogfish: both the English common name and scientific name refer to their toad-like appearance.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Opsanus_beta_1.jpg/330px-Opsanus_beta_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Batrachoididae",
-  "occurrence_count": 205224,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Batrachoididae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 182106
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 7605
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 2067
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 1698
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1459
     },
     {
-      "country": "PT",
+      "country": "Portugal",
+      "code": "PT",
       "records": 1372
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 1227
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 643
     }
   ],
+  "occurrence_count": 205224,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7187",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125450",
     "wikipedia": "https://en.wikipedia.org/wiki/Batrachoididae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:19:04+00:00",
+  "fetched_at": "2026-11-18T22:58:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

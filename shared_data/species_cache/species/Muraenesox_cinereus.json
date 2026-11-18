@@ -1,0 +1,85 @@
+{
+  "name": "Muraenesox cinereus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Daggertooth pike conger",
+  "common_names": [
+    "Arabian Pike Eel",
+    "Conger Pike",
+    "Darkfin Pike Eel",
+    "Malaysian Pike",
+    "Pike Eel"
+  ],
+  "family": "Muraenesocidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The daggertooth pike conger also known as the darkfin pike eel in Australia, to distinguish it from the related pike-eel, is a species of eel in the pike conger family, Muraenesocidae. They primarily live on soft bottoms in marine and brackish waters down to a depth of 800 m (2,600 ft), but may enter freshwater. They commonly grow to about 1.5 m (4.9 ft) in length, but may grow as long as 2.2 m (7.2 ft). Daggertooth pike congers occur in the Red Sea, on the coast of the northern Indian Ocean, and in the West Pacific from Indochina to Japan. A single specimen was also reported in the Mediterranean Sea off Israel in 1982.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200032.tif/lossy-page1-330px-Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200032.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Daggertooth_pike_conger",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 379
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 165
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 130
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 120
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 72
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 56
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 35
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 23
+    }
+  ],
+  "occurrence_count": 1249,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405369",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126296",
+    "wikipedia": "https://en.wikipedia.org/wiki/Daggertooth_pike_conger",
+    "fishbase": "https://www.fishbase.se/summary/Muraenesox-cinereus.html"
+  },
+  "fetched_at": "2026-11-18T23:06:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

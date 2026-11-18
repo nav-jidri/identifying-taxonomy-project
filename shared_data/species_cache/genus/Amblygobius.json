@@ -1,0 +1,79 @@
+{
+  "name": "Amblygobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Amblygobius is a genus of fish in the family Gobiidae found in the Indian and Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Amblygobius_semicinctus.jpg/330px-Amblygobius_semicinctus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Amblygobius",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3174
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 651
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 532
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 452
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 437
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 293
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 272
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 174
+    }
+  ],
+  "occurrence_count": 8559,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2378278",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206069",
+    "wikipedia": "https://en.wikipedia.org/wiki/Amblygobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

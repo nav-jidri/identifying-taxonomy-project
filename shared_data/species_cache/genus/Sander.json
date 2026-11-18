@@ -1,0 +1,81 @@
+{
+  "name": "Sander",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pikeperches",
+  "common_names": [
+    "Zanders"
+  ],
+  "family": "Percidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "A sander is a power tool used to smooth surfaces by abrasion with sandpaper. Sanders have a means to attach the sandpaper and a mechanism to move it rapidly contained within a housing with means to handhold it or fix it to a workbench. Woodworking sanders are usually powered electrically, and those used in auto-body repair work are usually powered by compressed air. There are many different types of sanders for different purposes. Multipurpose power tools and electric drills may have sander attachments.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Random_orbit_sander.jpg/330px-Random_orbit_sander.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sander",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 64196
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 47494
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 21822
+    },
+    {
+      "country": "Finland",
+      "code": "FI",
+      "records": 14880
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 10740
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 7225
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 4041
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 3635
+    }
+  ],
+  "occurrence_count": 189059,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2382151",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151307",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sander",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:51:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

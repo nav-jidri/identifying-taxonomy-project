@@ -1,0 +1,74 @@
+{
+  "name": "Macquaria",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Percichthyidae",
+  "order": "Perciformes",
+  "class": "Chromadorea",
+  "habitat": {
+    "marine": true,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Macquaria is a genus of medium-sized, predatory temperate perches endemic to the rivers of eastern Australia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Macquarie_perch_%28Macquaria_australasica%29_at_Sea_Life_Melbourne_Aquarium.jpg/330px-Macquarie_perch_%28Macquaria_australasica%29_at_Sea_Life_Melbourne_Aquarium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Macquaria",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 63540
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 4
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 1
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 1
+    },
+    {
+      "country": "Pakistan",
+      "code": "PK",
+      "records": 1
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 63687,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2380493",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=582958",
+    "wikipedia": "https://en.wikipedia.org/wiki/Macquaria",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:35:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

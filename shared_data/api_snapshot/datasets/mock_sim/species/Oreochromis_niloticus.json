@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Oreochromis niloticus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Nile tilapia",
+  "common_names": [
+   "Nile mouthbreeder"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Cichlidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Nile tilapia is a species of tilapia, a cichlid occurring naturally in parts of Africa and the Levant, though numerous introduced populations exist outside its natural range. This current wide range is caused by its high commercial value as a food fish, where it is marketed as mango fish, nilotica, or boulti, along with many other names, both local and foreign. Due to its value, the Nile tilapia is widely aquacultured across the world due to its hardiness and a mode of reproduction conducive to mass rearing, namely mouthbrooding, and various attempts have been made to increase production yields, including hybridization with other tilapias.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Til%C3%A1pia_ou_Sarotherodon_niloticus_2.jpg/330px-Til%C3%A1pia_ou_Sarotherodon_niloticus_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Nile_tilapia",
+  "top_countries": [
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 81250
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 5161
+   },
+   {
+    "country": "Uganda",
+    "code": "UG",
+    "records": 2522
+   },
+   {
+    "country": "Egypt",
+    "code": "EG",
+    "records": 1402
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1293
+   },
+   {
+    "country": "Tanzania",
+    "code": "TZ",
+    "records": 1221
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1210
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 902
+   }
+  ],
+  "occurrence_count": 102251,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/4285694",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293639",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nile_tilapia",
+   "fishbase": "https://www.fishbase.se/summary/Oreochromis-niloticus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:43:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 13,
+  "confidence": 0.868178454729227,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 13
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Oreochromis niloticus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Oreochromis niloticus",
+    "rank": "species",
+    "identity": 99.3,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Oreochromis niloticus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

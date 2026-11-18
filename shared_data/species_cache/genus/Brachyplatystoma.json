@@ -1,0 +1,81 @@
+{
+  "name": "Brachyplatystoma",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Goliath Catfishes",
+  "common_names": [
+    "Piraíbas"
+  ],
+  "family": "Pimelodidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Brachyplatystoma is a genus of catfish from the family Pimelodidae sometimes collectively termed the goliath catfishes. As this common name indicates, this genus includes some of the largest species of catfish, including the piraíba, B. filamentosum, which reaches up to 3.6 metres (12 ft) in length; though the other species do not reach this length. Brachyplatystoma are found in the Amazon and Orinoco basins, and other tropical freshwater and brackish habitats in South America. All species are migratory, which makes them important as food fish across their wide range. Some are also kept as aquarium fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Brachyplatystoma_spp.png/330px-Brachyplatystoma_spp.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Brachyplatystoma",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 10132
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 2039
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1723
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 373
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 199
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 89
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 83
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 39
+    }
+  ],
+  "occurrence_count": 14780,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2338817",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268586",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brachyplatystoma",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:15:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

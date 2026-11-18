@@ -1,0 +1,53 @@
+{
+  "name": "Noturus miurus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Brindled madtom",
+  "common_names": [],
+  "family": "Ictaluridae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The brindled madtom is a small catfish of the family Ictaluridae that is native to the eastern United States.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Noturus_miurus_%28Madtom%29.jpg/330px-Noturus_miurus_%28Madtom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Brindled_madtom",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3042
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 137
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 3819,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2341024",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Brindled_madtom",
+    "fishbase": "https://www.fishbase.se/summary/Noturus-miurus.html"
+  },
+  "fetched_at": "2026-11-18T22:41:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

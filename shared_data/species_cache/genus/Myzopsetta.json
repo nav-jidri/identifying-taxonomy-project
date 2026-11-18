@@ -1,0 +1,81 @@
+{
+  "name": "Myzopsetta",
+  "rank": "genus",
+  "accepted_name": "Limanda",
+  "also_known_as": "Myzopsetta",
+  "common_name": "Dabs",
+  "common_names": [
+    "Mud Dabs"
+  ],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Limanda is a genus of righteye flounders native to the northern Atlantic and Pacific oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Limanda_limanda.jpg/330px-Limanda_limanda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Limanda",
+  "top_countries": [
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 265442
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 187543
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 163883
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 154321
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 125373
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 56495
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 38755
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 33119
+    }
+  ],
+  "occurrence_count": 1106015,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5213949",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=297179",
+    "wikipedia": "https://en.wikipedia.org/wiki/Limanda",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

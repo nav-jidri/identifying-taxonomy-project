@@ -1,9 +1,10 @@
 {
   "name": "Richardsonius",
   "rank": "genus",
-  "common_names": [
-    "redside shiners"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "redside shiners",
+  "common_names": [],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
   "class": "Teleostei",
@@ -15,37 +16,44 @@
   "description": "Richardsonius is a genus of freshwater ray-finned fishes belonging to the family Leuciscidae, the shiners, daces and minnows. The fishes in this genus are found in western North America. Commonly known as redside shiners, that term is also used to refer to Richardsonius balteatus specifically. \nThe genus is named after naturalist Sir John Richardson (1787–1865), who described R. balteatus in 1836.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Redside_shiner.jpg/330px-Redside_shiner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Richardsonius",
-  "occurrence_count": 5449,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Richardsonius",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 4306
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1067
     },
     {
-      "country": "KP",
+      "country": "North Korea",
+      "code": "KP",
       "records": 3
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 1
     }
   ],
+  "occurrence_count": 5449,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2362393",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270757",
     "wikipedia": "https://en.wikipedia.org/wiki/Richardsonius",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:21:03+00:00",
+  "fetched_at": "2026-11-18T22:50:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

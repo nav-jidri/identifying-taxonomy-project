@@ -1,0 +1,85 @@
+{
+  "name": "Bathygobius cocosensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Coco's Frillgoby",
+  "common_names": [
+    "Cocos Goby",
+    "Cocos frillfin goby",
+    "Common Goby",
+    "Dusky Sand-goby",
+    "Tidepool Goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Bathygobius is a circumtropical genus of fish in the family Gobiidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg/330px-Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bathygobius",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 998
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 750
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 208
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 194
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 154
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 65
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 63
+    },
+    {
+      "country": "Guam",
+      "code": "GU",
+      "records": 27
+    }
+  ],
+  "occurrence_count": 2801,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377109",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209216",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bathygobius",
+    "fishbase": "https://www.fishbase.se/summary/Bathygobius-cocosensis.html"
+  },
+  "fetched_at": "2026-11-18T22:14:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

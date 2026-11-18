@@ -1,10 +1,10 @@
 {
   "name": "Eucinostomus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mojarras",
   "common_names": [
-    "Mojarras",
-    "mojarras",
-    "mojarritas",
     "shortspine mojarras"
   ],
   "family": "Gerreidae",
@@ -15,55 +15,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 180362,
+  "description": "Eucinostomus is a genus of ray-finned fish in the family Gerreidae (mojarras). They are native to the Atlantic and Pacific coasts of the Americas.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mojarra_-_Eucinostomus_sp..jpg/330px-Mojarra_-_Eucinostomus_sp..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Eucinostomus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 160453
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 6912
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 2576
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 2374
     },
     {
-      "country": "SN",
+      "country": "Senegal",
+      "code": "SN",
       "records": 1302
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 901
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 472
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 429
     }
   ],
+  "occurrence_count": 180362,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2369470",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159731",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Eucinostomus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:11:44+00:00",
+  "fetched_at": "2026-11-18T22:25:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Perca flavescens",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "American Perch",
+  "common_names": [
+   "American Yellow Perch",
+   "European Perch",
+   "Green Hornet",
+   "Jack Perch",
+   "Lake Perch"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Percidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 82059
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 7379
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 52
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 3
+   },
+   {
+    "country": "Armenia",
+    "code": "AM",
+    "records": 2
+   },
+   {
+    "country": "Mongolia",
+    "code": "MN",
+    "records": 2
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 1
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 89847,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2382004",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275313",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Perca-flavescens.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:45:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 182,
+  "confidence": 0.7636299133300781,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 182
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Perca flavescens",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Perca flavescens",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Perca flavescens",
+    "rank": "species",
+    "identity": 98.82,
+    "agrees": true
+   }
+  ]
+ }
+}

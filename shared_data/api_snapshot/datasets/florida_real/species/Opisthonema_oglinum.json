@@ -1,0 +1,147 @@
+{
+ "info": {
+  "name": "Opisthonema oglinum",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic thread herring",
+  "common_names": [
+   "Greenback",
+   "Threadfin",
+   "Threadfin Herring",
+   "herring"
+  ],
+  "class": "Teleostei",
+  "order": "Clupeiformes",
+  "family": "Clupeidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The Atlantic thread herring is a herring-like fish in the family Clupeidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 21292
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 6487
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 495
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 382
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 235
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 229
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 49
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 40
+   }
+  ],
+  "occurrence_count": 29656,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5214551",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158695",
+   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
+   "fishbase": "https://www.fishbase.se/summary/Opisthonema-oglinum.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:42:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1082,
+  "confidence": 0.9853835347179124,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 179
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 11
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 67
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 443
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 47
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 335
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Opisthonema oglinum",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Opisthonema",
+    "rank": "genus",
+    "identity": 97.1,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Opisthonema",
+    "rank": "genus",
+    "identity": 97.16,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -1,10 +1,11 @@
 {
   "name": "Strongylura notata",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longjaw",
   "common_names": [
-    "Longjaw",
-    "redfin needlefish",
-    "Redfin Needlefish"
+    "redfin needlefish"
   ],
   "family": "Belonidae",
   "order": "Beloniformes",
@@ -17,56 +18,64 @@
   "description": "Strongylura notata, the redfin needlefish or agujon, is a species of fish in the family Belonidae.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Redfin_Needlefish_JG.jpg/330px-Redfin_Needlefish_JG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Strongylura_notata",
-  "occurrence_count": 27846,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Strongylura_notata",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 26923
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 443
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 137
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 114
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 64
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 35
     },
     {
-      "country": "HN",
+      "country": "Honduras",
+      "code": "HN",
       "records": 14
     },
     {
-      "country": "JM",
+      "country": "Jamaica",
+      "code": "JM",
       "records": 11
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 27846,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5712291",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293747",
     "wikipedia": "https://en.wikipedia.org/wiki/Strongylura_notata",
     "fishbase": "https://www.fishbase.se/summary/Strongylura-notata.html"
   },
-  "fetched_at": "2026-11-18T21:20:26+00:00",
+  "fetched_at": "2026-11-18T22:54:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

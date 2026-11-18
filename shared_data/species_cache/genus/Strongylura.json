@@ -1,11 +1,10 @@
 {
   "name": "Strongylura",
   "rank": "genus",
-  "common_names": [
-    "Animals",
-    "animals",
-    "Animal"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Needlefishes",
+  "common_names": [],
   "family": "Belonidae",
   "order": "Beloniformes",
   "class": "Teleostei",
@@ -17,53 +16,64 @@
   "description": "Strongylura is a genus of needlefishes from the family Belonidae which is distributed throughout the tropical and warmer temperate waters of the world, including some species which live in freshwater.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Strongylura",
-  "occurrence_count": 3001310742,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Strongylura",
   "top_countries": [
     {
-      "country": "US",
-      "records": 1177047872
+      "country": "United States",
+      "code": "US",
+      "records": 64474
     },
     {
-      "country": "CA",
-      "records": 200403032
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1328
     },
     {
-      "country": "GB",
-      "records": 170762433
+      "country": "Colombia",
+      "code": "CO",
+      "records": 982
     },
     {
-      "country": "AU",
-      "records": 140898217
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 927
     },
     {
-      "country": "SE",
-      "records": 122882659
+      "country": "Australia",
+      "code": "AU",
+      "records": 915
     },
     {
-      "country": "FR",
-      "records": 116324791
+      "country": "Brazil",
+      "code": "BR",
+      "records": 431
     },
     {
-      "country": "NL",
-      "records": 112987346
+      "country": "Japan",
+      "code": "JP",
+      "records": 340
     },
     {
-      "country": "NO",
-      "records": 84386773
+      "country": "Singapore",
+      "code": "SG",
+      "records": 259
     }
   ],
+  "occurrence_count": 73049,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": "https://www.gbif.org/species/1",
+    "gbif": "https://www.gbif.org/species/2369083",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159253",
     "wikipedia": "https://en.wikipedia.org/wiki/Strongylura",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:20:29+00:00",
+  "fetched_at": "2026-11-18T22:54:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,79 @@
+{
+  "name": "Satyrichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Peristediidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Satyrichthys is a genus of marine ray-finned fish belonging to the subfamily Peristediinae, the armoured gurnards or armored searobins. These fishes are found in the Indo-Pacific region.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Satyrichthys_rieffeli.jpg/330px-Satyrichthys_rieffeli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Satyrichthys",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 502
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 151
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 103
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 81
+    },
+    {
+      "country": "Namibia",
+      "code": "NA",
+      "records": 73
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 58
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 26
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 26
+    }
+  ],
+  "occurrence_count": 1228,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2335012",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204059",
+    "wikipedia": "https://en.wikipedia.org/wiki/Satyrichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:51:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

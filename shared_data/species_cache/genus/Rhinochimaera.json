@@ -1,0 +1,79 @@
+{
+  "name": "Rhinochimaera",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Rhinochimaeridae",
+  "order": "Chimaeriformes",
+  "class": "Holocephali",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Rhinochimaera is a genus of cartilaginous fish in the family Rhinochimaeridae, with these species:Rhinochimaera africana Compagno, Stehmann & Ebert, 1990 \nRhinochimaera atlantica Holt & Byrne, 1909 \nRhinochimaera costaricana Vidaurre-Quesada, Salas-Jimenez, Carvajal-Rodriguez, Lara-Quesada, Santos, Araripe & Angulo, 2026 \nRhinochimaera pacifica Mitsukuri, 1895 ",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fis00634_19590587798_o.jpg/330px-Fis00634_19590587798_o.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinochimaera",
+  "top_countries": [
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 3981
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 203
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 203
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 192
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 53
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 36
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 28
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 21
+    }
+  ],
+  "occurrence_count": 5089,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2417442",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105736",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rhinochimaera",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:50:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

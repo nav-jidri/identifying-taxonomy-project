@@ -1,0 +1,1391 @@
+{
+ "groups": [
+  {
+   "group_id": "cluster_1",
+   "label": "Likely a common mullet",
+   "rank": "genus",
+   "taxon": "Mugil",
+   "family": "Mugilidae",
+   "info": {
+    "name": "Mugil",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Common Mullets",
+    "common_names": [
+     "Gray Mullets",
+     "Mullet"
+    ],
+    "class": "Teleostei",
+    "order": "Mugiliformes",
+    "family": "Mugilidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Mugil is a genus of mullets in the family Mugilidae. Members of Mugil are found worldwide in tropical, subtropical, and temperate coastal marine waters, but they may also enter estuaries and rivers.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mugil_cephalus_Minorca.jpg/330px-Mugil_cephalus_Minorca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Mugil",
+    "top_countries": [
+     {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 279295
+     },
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 273728
+     },
+     {
+      "country": "Australia",
+      "code": "AU",
+      "records": 11562
+     },
+     {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7593
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4996
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3778
+     },
+     {
+      "country": "Mauritania",
+      "code": "MR",
+      "records": 2447
+     },
+     {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2355
+     }
+    ],
+    "occurrence_count": 607439,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/7822511",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126032",
+     "wikipedia": "https://en.wikipedia.org/wiki/Mugil",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:38:01+00:00"
+   },
+   "confidence": 0.6405057871192904,
+   "best_identity": 100.0,
+   "possibly_novel": false,
+   "n_asvs": 6,
+   "reads": 307122,
+   "samples": [
+    "SRR16118952",
+    "SRR16118954",
+    "SRR16118955",
+    "SRR16118957",
+    "SRR16118959",
+    "SRR16118960",
+    "SRR16118961",
+    "SRR16118962",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118975",
+    "SRR16118976",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "cluster_3",
+   "label": "Likely a common anchovy",
+   "rank": "genus",
+   "taxon": "Anchoa",
+   "family": "Engraulidae",
+   "info": {
+    "name": "Anchoa",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Common Anchovies",
+    "common_names": [],
+    "class": "Teleostei",
+    "order": "Clupeiformes",
+    "family": "Engraulidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Anchoa is a genus of ray-finned fishes in the family Engraulidae. It currently consists of 35 species.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dusky_anchovy_%28_Anchoa_lyolepis_%29.jpg/330px-Dusky_anchovy_%28_Anchoa_lyolepis_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Anchoa",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 257903
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2991
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2429
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1566
+     },
+     {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 1401
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 760
+     },
+     {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 496
+     },
+     {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 477
+     }
+    ],
+    "occurrence_count": 270772,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2413860",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158697",
+     "wikipedia": "https://en.wikipedia.org/wiki/Anchoa",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:12:11+00:00"
+   },
+   "confidence": 0.6417312937895127,
+   "best_identity": 99.42,
+   "possibly_novel": false,
+   "n_asvs": 9,
+   "reads": 24126,
+   "samples": [
+    "SRR16118952",
+    "SRR16118954",
+    "SRR16118955",
+    "SRR16118957",
+    "SRR16118959",
+    "SRR16118960",
+    "SRR16118961",
+    "SRR16118962",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118975",
+    "SRR16118976",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "cluster_0",
+   "label": "Likely from family Haemulidae",
+   "rank": "genus",
+   "taxon": "Conodon",
+   "family": "Haemulidae",
+   "info": {
+    "name": "Conodon",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": null,
+    "common_names": [],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Haemulidae",
+    "habitat": {
+     "marine": true,
+     "brackish": false,
+     "freshwater": false
+    },
+    "description": "Conodon, from Ancient Greek κῶνος (kōnos), meaning \"cone\", and ὀδούς (odoús), meaning \"tooth\", is a genus of grunts native to the Pacific and Atlantic coasts of the Americas.\nThe currently recognized species in this genus are:Conodon macrops Hildebrand, 1946 \nConodon nobilis Linnaeus, 1758 \nConodon serrifer D. S. Jordan & C. H. Gilbert, 1882 ",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Conodon_nobilis.jpg/330px-Conodon_nobilis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Conodon",
+    "top_countries": [
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1358
+     },
+     {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 930
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 255
+     },
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 113
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 45
+     },
+     {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 33
+     },
+     {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 29
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 24
+     }
+    ],
+    "occurrence_count": 3042,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2382781",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268832",
+     "wikipedia": "https://en.wikipedia.org/wiki/Conodon",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:19:02+00:00"
+   },
+   "confidence": 0.4906901195863611,
+   "best_identity": 97.61,
+   "possibly_novel": false,
+   "n_asvs": 5,
+   "reads": 8351,
+   "samples": [
+    "SRR16118952",
+    "SRR16118954",
+    "SRR16118955",
+    "SRR16118957",
+    "SRR16118959",
+    "SRR16118960",
+    "SRR16118961",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "cluster_4",
+   "label": "Likely a porcupinefish",
+   "rank": "genus",
+   "taxon": "Diodon",
+   "family": "Diodontidae",
+   "info": {
+    "name": "Diodon",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Porcupinefishes",
+    "common_names": [
+     "Spiny balloonfish"
+    ],
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Diodontidae",
+    "habitat": {
+     "marine": true,
+     "brackish": false,
+     "freshwater": false
+    },
+    "description": "Porcupinefishes or balloonfishes are any of the various species of the genus Diodon, the type genus of Diodontidae.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Diodon_hystrix_431078274.jpg/330px-Diodon_hystrix_431078274.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Diodon",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 38950
+     },
+     {
+      "country": "Australia",
+      "code": "AU",
+      "records": 11290
+     },
+     {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 4774
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3805
+     },
+     {
+      "country": "Japan",
+      "code": "JP",
+      "records": 935
+     },
+     {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 886
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 884
+     },
+     {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 739
+     }
+    ],
+    "occurrence_count": 74715,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2406531",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126231",
+     "wikipedia": "https://en.wikipedia.org/wiki/Diodon",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T23:05:00+00:00"
+   },
+   "confidence": 0.5540894178591901,
+   "best_identity": 98.82,
+   "possibly_novel": false,
+   "n_asvs": 6,
+   "reads": 7648,
+   "samples": [
+    "SRR16118952",
+    "SRR16118955",
+    "SRR16118957",
+    "SRR16118960",
+    "SRR16118961",
+    "SRR16118962",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118975",
+    "SRR16118976",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "cluster_2",
+   "label": "Likely a spot",
+   "rank": "genus",
+   "taxon": "Leiostomus",
+   "family": "Sciaenidae",
+   "info": {
+    "name": "Leiostomus",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Spots",
+    "common_names": [],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Sciaenidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": false
+    },
+    "description": null,
+    "description_source": null,
+    "image_url": null,
+    "image_credit_url": null,
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 167098
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 879
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 194
+     },
+     {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5
+     },
+     {
+      "country": "Martinique",
+      "code": "MQ",
+      "records": 5
+     },
+     {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2
+     },
+     {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 2
+     },
+     {
+      "country": "France",
+      "code": "FR",
+      "records": 2
+     }
+    ],
+    "occurrence_count": 168457,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2399431",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159321",
+     "wikipedia": null,
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:33:02+00:00"
+   },
+   "confidence": 0.5904888874484561,
+   "best_identity": 100.0,
+   "possibly_novel": false,
+   "n_asvs": 3,
+   "reads": 2379,
+   "samples": [
+    "SRR16118952",
+    "SRR16118954",
+    "SRR16118955",
+    "SRR16118959",
+    "SRR16118960",
+    "SRR16118962",
+    "SRR16118963",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118975",
+    "SRR16118976",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "genus_Gobiosoma",
+   "label": "Likely a goby",
+   "rank": "genus",
+   "taxon": "Gobiosoma",
+   "family": "Gobiidae",
+   "info": {
+    "name": "Gobiosoma",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Gobies",
+    "common_names": [
+     "Naked Gobies"
+    ],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Gobiidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Gobiosoma is a genus of gobies native to fresh, brackish and marine waters of the Americas.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Captured_naked_goby.jpg/330px-Captured_naked_goby.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Gobiosoma",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 57299
+     },
+     {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2087
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1022
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 338
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 221
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 166
+     },
+     {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 62
+     },
+     {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 50
+     }
+    ],
+    "occurrence_count": 61677,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/3237964",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=826651",
+     "wikipedia": "https://en.wikipedia.org/wiki/Gobiosoma",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:28:01+00:00"
+   },
+   "confidence": 0.9952605860307813,
+   "best_identity": 98.81,
+   "possibly_novel": false,
+   "n_asvs": 1,
+   "reads": 1588,
+   "samples": [
+    "SRR16118954",
+    "SRR16118955",
+    "SRR16118959",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118976"
+   ]
+  },
+  {
+   "group_id": "cluster_5",
+   "label": "Likely a shrimp goby",
+   "rank": "genus",
+   "taxon": "Ctenogobius",
+   "family": "Gobiidae",
+   "info": {
+    "name": "Ctenogobius",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Shrimp Gobies",
+    "common_names": [],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Gobiidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Ctenogobius is a genus of gobies with a wide distribution in fresh, brackish and marine waters.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ctenogobius_boleosoma.jpg/330px-Ctenogobius_boleosoma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Ctenogobius",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 50793
+     },
+     {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2813
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1295
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1002
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 245
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 214
+     },
+     {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 186
+     },
+     {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 116
+     }
+    ],
+    "occurrence_count": 57741,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2375337",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159747",
+     "wikipedia": "https://en.wikipedia.org/wiki/Ctenogobius",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:20:00+00:00"
+   },
+   "confidence": 0.3825005703318655,
+   "best_identity": 100.0,
+   "possibly_novel": false,
+   "n_asvs": 5,
+   "reads": 1484,
+   "samples": [
+    "SRR16118952",
+    "SRR16118955",
+    "SRR16118961",
+    "SRR16118962",
+    "SRR16118963",
+    "SRR16118965",
+    "SRR16118966",
+    "SRR16118967",
+    "SRR16118968",
+    "SRR16118970",
+    "SRR16118971",
+    "SRR16118972",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118975",
+    "SRR16118976",
+    "SRR16118977"
+   ]
+  },
+  {
+   "group_id": "genus_Brevoortia",
+   "label": "Likely a menhaden",
+   "rank": "genus",
+   "taxon": "Brevoortia",
+   "family": "Clupeidae",
+   "info": {
+    "name": "Brevoortia",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Menhaden",
+    "common_names": [
+     "Menhaden fish"
+    ],
+    "class": "Teleostei",
+    "order": "Clupeiformes",
+    "family": "Clupeidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": false
+    },
+    "description": "The genus Brevoortia are all species of menhaden, there are found mainly in western Atlantic and consist of the following species:Brevoortia aurea (Spix & Agassiz, 1829)  \nBrevoortia gunteri Hildebrand, 1948  \nBrevoortia patronus Goode, 1878  \nBrevoortia pectinata (Jenyns, 1842)  \nBrevoortia smithi Hildebrand, 1941  \nBrevoortia tyrannus (Latrobe, 1802)  ",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brevoortia_tyrannus1.jpg/330px-Brevoortia_tyrannus1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Brevoortia",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 140924
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2246
+     },
+     {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1570
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 655
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 301
+     },
+     {
+      "country": "Iceland",
+      "code": "IS",
+      "records": 189
+     },
+     {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 93
+     },
+     {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 18
+     }
+    ],
+    "occurrence_count": 146817,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2413161",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158688",
+     "wikipedia": "https://en.wikipedia.org/wiki/Brevoortia",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:15:03+00:00"
+   },
+   "confidence": 0.7206054925918579,
+   "best_identity": 99.42,
+   "possibly_novel": false,
+   "n_asvs": 1,
+   "reads": 476,
+   "samples": [
+    "SRR16118960",
+    "SRR16118973",
+    "SRR16118974",
+    "SRR16118976"
+   ]
+  },
+  {
+   "group_id": "genus_Dormitator",
+   "label": "Likely a sleeper",
+   "rank": "genus",
+   "taxon": "Dormitator",
+   "family": "Eleotridae",
+   "info": {
+    "name": "Dormitator",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Sleepers",
+    "common_names": [
+     "fat sleepers"
+    ],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Eleotridae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Dormitator is a genus of fishes in the family Eleotridae found in marine, fresh and brackish waters on either side of the Atlantic Ocean, with one species occurring along the Pacific coast of the Americas.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/FMIB_38175_Dormitator_maculatus_%28Bloch%29.jpeg/330px-FMIB_38175_Dormitator_maculatus_%28Bloch%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Dormitator",
+    "top_countries": [
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1537
+     },
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 1301
+     },
+     {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1107
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 390
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 201
+     },
+     {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 154
+     },
+     {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 91
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 78
+     }
+    ],
+    "occurrence_count": 6027,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2386399",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159699",
+     "wikipedia": "https://en.wikipedia.org/wiki/Dormitator",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:22:02+00:00"
+   },
+   "confidence": 0.4535066783428192,
+   "best_identity": 96.41,
+   "possibly_novel": true,
+   "n_asvs": 1,
+   "reads": 438,
+   "samples": [
+    "SRR16118952",
+    "SRR16118963"
+   ]
+  },
+  {
+   "group_id": "genus_Bathygobius",
+   "label": "Likely a mapo",
+   "rank": "genus",
+   "taxon": "Bathygobius",
+   "family": "Gobiidae",
+   "info": {
+    "name": "Bathygobius",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Mapos",
+    "common_names": [
+     "frillfin gobies"
+    ],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Gobiidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": "Bathygobius is a circumtropical genus of fish in the family Gobiidae.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg/330px-Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Bathygobius",
+    "top_countries": [
+     {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3842
+     },
+     {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3071
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2709
+     },
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 2246
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1227
+     },
+     {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 1040
+     },
+     {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 888
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 691
+     }
+    ],
+    "occurrence_count": 23502,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2377014",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204736",
+     "wikipedia": "https://en.wikipedia.org/wiki/Bathygobius",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:14:02+00:00"
+   },
+   "confidence": 0.9964358266629461,
+   "best_identity": 97.01,
+   "possibly_novel": false,
+   "n_asvs": 1,
+   "reads": 403,
+   "samples": [
+    "SRR16118967",
+    "SRR16118970"
+   ]
+  },
+  {
+   "group_id": "genus_Myrophis",
+   "label": "Likely a worm eel",
+   "rank": "genus",
+   "taxon": "Myrophis",
+   "family": "Ophichthidae",
+   "info": {
+    "name": "Myrophis",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Worm Eels",
+    "common_names": [],
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Ophichthidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": false
+    },
+    "description": "Myrophis is a genus of eels in the snake eel family Ophichthidae.",
+    "description_source": "Wikipedia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Myrophis%2C_Larval_Head_%28Worm_Eel%29.jpg/330px-Myrophis%2C_Larval_Head_%28Worm_Eel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit_url": "https://en.wikipedia.org/wiki/Myrophis",
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 3770
+     },
+     {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 323
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 318
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 311
+     },
+     {
+      "country": "Barbados",
+      "code": "BB",
+      "records": 223
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 181
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 128
+     },
+     {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 123
+     }
+    ],
+    "occurrence_count": 6128,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2403413",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158641",
+     "wikipedia": "https://en.wikipedia.org/wiki/Myrophis",
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:39:02+00:00"
+   },
+   "confidence": 0.9279733787552686,
+   "best_identity": 95.93,
+   "possibly_novel": true,
+   "n_asvs": 1,
+   "reads": 128,
+   "samples": [
+    "SRR16118976"
+   ]
+  },
+  {
+   "group_id": "genus_Gobionellus",
+   "label": "Likely a darter goby",
+   "rank": "genus",
+   "taxon": "Gobionellus",
+   "family": "Gobiidae",
+   "info": {
+    "name": "Gobionellus",
+    "accepted_name": null,
+    "also_known_as": null,
+    "rank": "genus",
+    "common_name": "Darter Gobies",
+    "common_names": [
+     "Gobies"
+    ],
+    "class": "Teleostei",
+    "order": "Perciformes",
+    "family": "Gobiidae",
+    "habitat": {
+     "marine": true,
+     "brackish": true,
+     "freshwater": true
+    },
+    "description": null,
+    "description_source": null,
+    "image_url": null,
+    "image_credit_url": null,
+    "top_countries": [
+     {
+      "country": "United States",
+      "code": "US",
+      "records": 878
+     },
+     {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 606
+     },
+     {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 503
+     },
+     {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 142
+     },
+     {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 90
+     },
+     {
+      "country": "Panama",
+      "code": "PA",
+      "records": 62
+     },
+     {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 54
+     },
+     {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 42
+     }
+    ],
+    "occurrence_count": 2875,
+    "iucn": null,
+    "iucn_code": null,
+    "monotypic_of": null,
+    "links": {
+     "gbif": "https://www.gbif.org/species/2375703",
+     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159751",
+     "wikipedia": null,
+     "fishbase": null
+    },
+    "data_source": "cache",
+    "cached_at": "2026-11-18T22:28:02+00:00"
+   },
+   "confidence": 0.8438523411750793,
+   "best_identity": 96.39,
+   "possibly_novel": true,
+   "n_asvs": 1,
+   "reads": 57,
+   "samples": [
+    "SRR16118970"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 3.5180037,
+   "y": 5.969974,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 1.4502977,
+   "y": 7.9906063,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 1.0848467,
+   "y": 7.1687117,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 2.1097095,
+   "y": 6.243119,
+   "group_id": "cluster_0"
+  },
+  {
+   "x": 2.9043021,
+   "y": 8.186456,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 2.704779,
+   "y": 6.580724,
+   "group_id": "cluster_2"
+  },
+  {
+   "x": 2.597386,
+   "y": 7.976549,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 3.1626902,
+   "y": 5.808526,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 3.489696,
+   "y": 6.283273,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 0.68639386,
+   "y": 7.9407816,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 1.9534826,
+   "y": 8.36719,
+   "group_id": "cluster_5"
+  },
+  {
+   "x": 2.5650327,
+   "y": 7.452491,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 0.66632026,
+   "y": 8.461834,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 2.0331109,
+   "y": 7.762969,
+   "group_id": "genus_Dormitator"
+  },
+  {
+   "x": 0.3708173,
+   "y": 8.228618,
+   "group_id": "genus_Brevoortia"
+  },
+  {
+   "x": 0.6662099,
+   "y": 7.2511625,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 1.7521287,
+   "y": 8.74998,
+   "group_id": "cluster_5"
+  },
+  {
+   "x": 1.9335313,
+   "y": 6.6203756,
+   "group_id": "cluster_0"
+  },
+  {
+   "x": 3.4737444,
+   "y": 5.7030272,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 3.2085316,
+   "y": 7.92831,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 3.423601,
+   "y": 6.8092823,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 2.038618,
+   "y": 8.955472,
+   "group_id": "cluster_5"
+  },
+  {
+   "x": 1.5198821,
+   "y": 8.940607,
+   "group_id": "cluster_5"
+  },
+  {
+   "x": 1.606229,
+   "y": 6.13107,
+   "group_id": "cluster_0"
+  },
+  {
+   "x": 1.6140455,
+   "y": 7.339189,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 0.44650257,
+   "y": 7.7435093,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 2.6779182,
+   "y": 6.1705256,
+   "group_id": "cluster_2"
+  },
+  {
+   "x": 1.2689853,
+   "y": 7.6205707,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 2.4398897,
+   "y": 8.169557,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 2.0163848,
+   "y": 5.947606,
+   "group_id": "cluster_0"
+  },
+  {
+   "x": 3.0560918,
+   "y": 7.546322,
+   "group_id": "cluster_4"
+  },
+  {
+   "x": 2.2680097,
+   "y": 5.750539,
+   "group_id": "cluster_0"
+  },
+  {
+   "x": 3.1817877,
+   "y": 6.6056037,
+   "group_id": "cluster_1"
+  },
+  {
+   "x": 0.46381223,
+   "y": 7.0989323,
+   "group_id": "cluster_3"
+  },
+  {
+   "x": 1.8035207,
+   "y": 9.312886,
+   "group_id": "cluster_5"
+  },
+  {
+   "x": 2.4861403,
+   "y": 6.85236,
+   "group_id": "cluster_2"
+  }
+ ]
+}

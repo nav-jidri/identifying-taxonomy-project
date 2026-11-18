@@ -1,0 +1,81 @@
+{
+  "name": "Cynoscion",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sea Trout",
+  "common_names": [
+    "Weak Fishes"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cynoscion is a genus of marine ray-finned fish belonging to the family, Sciaenidae, the drums and croakers. These fish are found off the coasts of North and South America in the western Atlantic and eastern Pacific Oceans. Many fish in this genus have been given the common name weakfish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cynoscion_arenarius.jpg/330px-Cynoscion_arenarius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cynoscion",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 175180
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3879
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1991
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1869
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 1255
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 257
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 255
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 151
+    }
+  ],
+  "occurrence_count": 187432,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399982",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159304",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cynoscion",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:21:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

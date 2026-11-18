@@ -1,0 +1,73 @@
+{
+  "name": "Eviota abax",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sand-table Dwarfgoby",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 523
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 31
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 7
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 1
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1
+    },
+    {
+      "country": "British Indian Ocean Territory",
+      "code": "IO",
+      "records": 1
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 606,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376152",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278579",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Eviota-abax.html"
+  },
+  "fetched_at": "2026-11-18T23:05:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

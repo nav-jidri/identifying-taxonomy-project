@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Ophichthus gomesii",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Shrimp eel",
+  "common_names": [
+   "Pallid Snake Eel"
+  ],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Ophichthidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The shrimp eel is an eel in the family Ophichthidae. It was described by Francis de Laporte de Castelnau in 1855. It is a common inshore species of eel usually found in the shallow Gulf of Mexico and the high-salinity bays where it inhabits muddy habitats.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fish4361_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4361_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Shrimp_eel",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 883
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 217
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 136
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 132
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 32
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 8
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 6
+   },
+   {
+    "country": "Barbados",
+    "code": "BB",
+    "records": 5
+   }
+  ],
+  "occurrence_count": 1503,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5213186",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271955",
+   "wikipedia": "https://en.wikipedia.org/wiki/Shrimp_eel",
+   "fishbase": "https://www.fishbase.se/summary/Ophichthus-gomesii.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:42:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 15,
+  "confidence": 0.9166918992996216,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 15
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Ophichthus gomesii",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Ophichthus gomesii",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Ophichthus gomesii",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

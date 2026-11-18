@@ -1,0 +1,98 @@
+{
+ "info": {
+  "name": "Metaloricaria paucidens",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Loricariidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Metaloricaria paucidens is a species of freshwater ray-finned fish belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish is found in Amapá, Brazil, French Guiana and Suriname, where it is found in the Oyapock and Marowijne River basins. This species grows to a standard length of 27 centimetres (11 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Metaloricaria_paucidens",
+  "top_countries": [
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 147
+   },
+   {
+    "country": "Suriname",
+    "code": "SR",
+    "records": 23
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 7
+   },
+   {
+    "country": "Peru",
+    "code": "PE",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 178,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2340048",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Metaloricaria_paucidens",
+   "fishbase": "https://www.fishbase.se/summary/Metaloricaria-paucidens.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:36:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 476,
+  "confidence": 0.9537289116312476,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 104
+   },
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 372
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Metaloricaria paucidens",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Metaloricaria",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Metaloricaria paucidens",
+    "rank": "species",
+    "identity": 98.23,
+    "agrees": true
+   }
+  ]
+ }
+}

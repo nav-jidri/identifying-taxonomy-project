@@ -1,0 +1,81 @@
+{
+  "name": "Atherinopsidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "New World Silversides",
+  "common_names": [
+    "neotropical silversides"
+  ],
+  "family": "Atherinopsidae",
+  "order": "Atheriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The neotropical silversides are a family, Atherinopsidae, of fishes in the order Atheriniformes. About 112 species in 13 genera are distributed throughout the tropical and temperate waters of the New World, including both marine and freshwater habitats. The familiar grunions and Atlantic silverside belong to this family.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Neotropical_silverside",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 341415
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 11647
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 7900
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 6084
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 5900
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 5669
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 862
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 558
+    }
+  ],
+  "occurrence_count": 386912,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2957",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=266995",
+    "wikipedia": "https://en.wikipedia.org/wiki/Neotropical_silverside",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:55+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

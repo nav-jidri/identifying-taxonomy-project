@@ -1,0 +1,79 @@
+{
+  "name": "Ulaema",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The mottled mojarra is a species of mojarra native to the Atlantic and Gulf of Mexico coasts of the Americas from North Carolina to Brazil, where adults can be found off sandy shorelines. This species grows to 23 cm (9.1 in) total length, and is sometimes classified in the monotypic genus Ulaema.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mottled_mojarra_Eucinostomus_lefroyi_%284686629810%29.jpg/330px-Mottled_mojarra_Eucinostomus_lefroyi_%284686629810%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mottled_mojarra",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1041
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 450
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 166
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 82
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 48
+    },
+    {
+      "country": "Barbados",
+      "code": "BB",
+      "records": 29
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 16
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 1957,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369364",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=298008",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mottled_mojarra",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

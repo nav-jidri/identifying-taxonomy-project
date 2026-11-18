@@ -1,10 +1,10 @@
 {
   "name": "Sarotherodon",
   "rank": "genus",
-  "common_names": [
-    "Brushtooth Tilapias",
-    "brushtooth tilapias"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Brushtooth Tilapias",
+  "common_names": [],
   "family": "Cichlidae",
   "order": "Perciformes",
   "class": "Teleostei",
@@ -13,55 +13,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 5731,
+  "description": "Sarotherodon is a genus of oreochromine cichlids that are native to the northern half of Africa, with a single species, S. galilaeus, also ranging into the Levant. A couple of species from this genus have been introduced far outside their native range, and are important in aquaculture. Most other species have small ranges and some are seriously threatened. They mainly inhabit fresh and brackish water, but a few can live in salt water. Species in this genus, as well as those in several other oreochromine and tilapiine genera, share the common name \"tilapia\" and historically they were included in the genus Tilapia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sagalgf0.gif/330px-Sagalgf0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sarotherodon",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 1160
     },
     {
-      "country": "SN",
+      "country": "Senegal",
+      "code": "SN",
       "records": 566
     },
     {
-      "country": "CM",
+      "country": "Cameroon",
+      "code": "CM",
       "records": 493
     },
     {
-      "country": "MR",
+      "country": "Mauritania",
+      "code": "MR",
       "records": 450
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 298
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 263
     },
     {
-      "country": "IL",
+      "country": "Israel",
+      "code": "IL",
       "records": 225
     },
     {
-      "country": "CD",
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
       "records": 224
     }
   ],
+  "occurrence_count": 5731,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2372885",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270804",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sarotherodon",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:21:51+00:00",
+  "fetched_at": "2026-11-18T22:51:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

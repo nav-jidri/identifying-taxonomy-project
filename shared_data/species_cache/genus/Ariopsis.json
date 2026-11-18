@@ -1,0 +1,80 @@
+{
+  "name": "Ariopsis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Ariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 91079
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1182
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 748
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 713
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 138
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 76
+    },
+    {
+      "country": "El Salvador",
+      "code": "SV",
+      "records": 52
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 49
+    }
+  ],
+  "occurrence_count": 94599,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8289906",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158708",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:13:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Ariopsis"
+  ]
+}

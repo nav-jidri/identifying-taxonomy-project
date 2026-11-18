@@ -1,11 +1,11 @@
 {
   "name": "Lactophrys bicaudalis",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spotted trunkfish",
   "common_names": [
-    "Spotted Trunkfish",
-    "Spotted trunkfish",
-    "Trunkfish",
-    "spotted trunkfish"
+    "Trunkfish"
   ],
   "family": "Ostraciidae",
   "order": "Tetraodontiformes",
@@ -15,58 +15,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 22154,
+  "description": "The spotted trunkfish is a member of the family Ostraciidae. It lives in reefs throughout the Caribbean, as well as the southwestern Atlantic Ocean. It gets its name from the black spots on its whitish or yellow-golden body. In Caribbean countries, it is colloquially known as the boxfish, cow-fish or shellfish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Spotted_Trunkfish%2C_Cozumel%2C_MX-QR%2C_MX_imported_from_iNaturalist_photo_58964225.jpg/330px-Spotted_Trunkfish%2C_Cozumel%2C_MX-QR%2C_MX_imported_from_iNaturalist_photo_58964225.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spotted_trunkfish",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 18491
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 2380
     },
     {
-      "country": "BQ",
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
       "records": 193
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 176
     },
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 134
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 125
     },
     {
-      "country": "HN",
+      "country": "Honduras",
+      "code": "HN",
       "records": 100
     },
     {
-      "country": "KY",
+      "country": "Cayman Islands",
+      "code": "KY",
       "records": 67
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 22154,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2408100",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275874",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Spotted_trunkfish",
     "fishbase": "https://www.fishbase.se/summary/Lactophrys-bicaudalis.html"
   },
-  "fetched_at": "2026-11-18T21:12:36+00:00",
+  "fetched_at": "2026-11-18T22:32:00+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

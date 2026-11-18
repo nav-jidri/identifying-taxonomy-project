@@ -1,6 +1,9 @@
 {
   "name": "Kaupichthys",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Chlopsidae",
   "order": "Anguilliformes",
@@ -10,55 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
+  "description": "Kaupichthys is a genus of eels in the family Chlopsidae.",
+  "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 2164,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Kaupichthys",
   "top_countries": [
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 193
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 138
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 130
     },
     {
-      "country": "FJ",
+      "country": "Fiji",
+      "code": "FJ",
       "records": 122
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 103
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 101
     },
     {
-      "country": "BM",
+      "country": "Bermuda",
+      "code": "BM",
       "records": 81
     },
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 74
     }
   ],
+  "occurrence_count": 2164,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2405447",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158575",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Kaupichthys",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:22:53+00:00",
+  "fetched_at": "2026-11-18T22:31:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

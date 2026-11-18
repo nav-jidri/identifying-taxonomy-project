@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Liopropoma carmabi",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Candy Bass",
+  "common_names": [
+   "Candy basslet",
+   "Carmabi Fish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Serranidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Liopropoma carmabi, the candy basslet, is a species of fish in the family Liopropomatidae.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Liopropoma_carmabi",
+  "top_countries": [
+   {
+    "country": "Curaçao",
+    "code": "CW",
+    "records": 47
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 14
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 6
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 6
+   },
+   {
+    "country": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "records": 5
+   },
+   {
+    "country": "Virgin Islands, U.S.",
+    "code": "VI",
+    "records": 5
+   },
+   {
+    "country": "Dominica",
+    "code": "DM",
+    "records": 4
+   },
+   {
+    "country": "Saint Barthélemy",
+    "code": "BL",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 105,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2387887",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275937",
+   "wikipedia": "https://en.wikipedia.org/wiki/Liopropoma_carmabi",
+   "fishbase": "https://www.fishbase.se/summary/Liopropoma-carmabi.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:33:04+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 384,
+  "confidence": 0.9548529737318555,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 384
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Liopropoma carmabi",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Liopropoma carmabi",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Liopropoma carmabi",
+    "rank": "species",
+    "identity": 98.22,
+    "agrees": true
+   }
+  ]
+ }
+}

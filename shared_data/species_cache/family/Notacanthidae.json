@@ -1,10 +1,11 @@
 {
   "name": "Notacanthidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "deep-sea spiny eels",
   "common_names": [
-    "deep-sea spiny eels",
-    "spiny eels",
-    "Spiny eels"
+    "spiny eels"
   ],
   "family": "Notacanthidae",
   "order": "Notacanthiformes",
@@ -17,52 +18,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 14503,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 5644
     },
     {
-      "country": "IE",
+      "country": "Ireland",
+      "code": "IE",
       "records": 2734
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1222
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 669
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 618
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 586
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 567
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 332
     }
   ],
+  "occurrence_count": 14503,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8474",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125501",
     "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:11:57+00:00",
+  "fetched_at": "2026-11-18T23:01:02+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

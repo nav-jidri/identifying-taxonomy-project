@@ -1,12 +1,12 @@
 {
   "name": "Dasyatis",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Stingrays",
   "common_names": [
-    "Stingrays",
     "fintail stingrays",
-    "parsnips",
-    "stingray",
-    "stingrays"
+    "parsnips"
   ],
   "family": "Dasyatidae",
   "order": "Myliobatiformes",
@@ -16,56 +16,66 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": "Dasyatis is a genus of stingray in the family Dasyatidae that is native to the Atlantic, including the Mediterranean. In a 2016 taxonomic revision, many of the species formerly assigned to Dasyatis were reassigned to other genera.",
-  "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Common_stingray_tynemouth.jpg/330px-Common_stingray_tynemouth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Dasyatis",
-  "occurrence_count": 14479,
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 5637
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 1956
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 1036
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 415
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 414
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 350
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 334
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 303
     }
   ],
+  "occurrence_count": 14479,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2419449",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105751",
-    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatis",
+    "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:31+00:00",
+  "fetched_at": "2026-11-18T22:22:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms",
-    "wikipedia"
-  ]
+    "worms"
+  ],
+  "skipped_pages": []
 }

@@ -1,7 +1,9 @@
-"""Fill the species-info cache for every taxon in a predictions.tsv (run once online, demo offline)."""
+"""Fill the species-info cache for every taxon in predictions.tsv files (run once online, demo offline)."""
 
 import argparse
 import logging
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pandas as pd
@@ -11,30 +13,32 @@ from src.species_info.lookup import CACHE_DIR, get_info
 log = logging.getLogger(__name__)
 
 
-def prefill(predictions: list[Path], methods: list[str] | None = None, cache_dir: Path = CACHE_DIR) -> dict:
+def prefill(predictions: list[Path], methods: list[str] | None = None, cache_dir: Path = CACHE_DIR,
+            workers: int = 8) -> dict:
+    t0 = time.time()
     df = pd.concat([pd.read_csv(p, sep="\t", dtype=str, keep_default_na=False) for p in predictions])
     if methods:
         df = df[df["method"].isin(methods)]
     df = df[df["predicted_taxon"] != ""]
-    taxa = {(t, r) for t, r in zip(df["predicted_taxon"], df["rank"])}
+    taxa = set(zip(df["predicted_taxon"], df["rank"]))
+    taxa |= {(n.split()[0], "genus") for n, r in taxa if r == "species"}
+    results: dict = {}
+
+    def run(batch):
+        with ThreadPoolExecutor(workers) as ex:
+            for key, info in zip(batch, ex.map(lambda k: get_info(*k, mode="live_first", cache_dir=cache_dir), batch)):
+                results[key] = info
+
+    run(sorted(taxa))
+    fams = {(i["family"], "family") for (n, r), i in results.items() if r == "species" and i.get("family")} - set(results)
+    run(sorted(fams))
     status = {"found": 0, "partial": 0, "failed": 0}
-    done = set()
-    for name, rank in sorted(taxa, key=lambda x: ("species", "genus", "family").index(x[1])):
-        todo = [(name, rank)]
-        if rank == "species":
-            todo.append((name.split()[0], "genus"))
-        for n, r in todo:
-            if (n, r) in done:
-                continue
-            done.add((n, r))
-            info = get_info(n, r, cache_dir)
-            if rank == "species" and r == "species" and info.get("family"):
-                todo.append((info["family"], "family"))
-            ok = len(info["sources_ok"])
-            status["found" if ok == 3 else "partial" if ok else "failed"] += 1
-            if not ok or ok < 3:
-                log.info("%s (%s): sources ok = %s", n, r, info["sources_ok"])
-    return status | {"taxa": len(done)}
+    for (n, r), info in results.items():
+        ok = len(info["sources_ok"]) if info["data_source"] == "live" else 0
+        status["found" if ok == 3 else "partial" if ok else "failed"] += 1
+        if ok < 3:
+            log.info("%s (%s): sources ok = %s", n, r, info["sources_ok"] if ok else "none (cache kept if any)")
+    return status | {"taxa": len(results), "seconds": round(time.time() - t0, 1)}
 
 
 def main() -> None:
@@ -42,9 +46,10 @@ def main() -> None:
     p.add_argument("--predictions", type=Path, nargs="+", required=True)
     p.add_argument("--methods", nargs="*")
     p.add_argument("--cache-dir", type=Path, default=CACHE_DIR)
+    p.add_argument("--workers", type=int, default=8)
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    print(prefill(a.predictions, a.methods, a.cache_dir))
+    print(prefill(a.predictions, a.methods, a.cache_dir, a.workers))
 
 
 if __name__ == "__main__":

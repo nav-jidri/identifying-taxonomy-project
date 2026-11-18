@@ -1,6 +1,9 @@
 {
   "name": "Scorpaenodes",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Scorpaenidae",
   "order": "Scorpaeniformes",
@@ -13,53 +16,64 @@
   "description": "Scorpaenodes is a widespread genus of marine ray-finned fish belonging to the family Scorpaenidae, the scorpionfishes. The fishes in this genus are found to the Atlantic, Indian and Pacific Ocean.",
   "description_source": "Wikipedia",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Scorpaenodes_guamensis.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "image_page_url": "https://en.wikipedia.org/wiki/Scorpaenodes",
-  "occurrence_count": 45051,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Scorpaenodes",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 33502
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 1543
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 1178
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 1062
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 542
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 462
     },
     {
-      "country": "PT",
+      "country": "Portugal",
+      "code": "PT",
       "records": 434
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 425
     }
   ],
+  "occurrence_count": 45051,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2334361",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126172",
     "wikipedia": "https://en.wikipedia.org/wiki/Scorpaenodes",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:16:15+00:00",
+  "fetched_at": "2026-11-18T22:52:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

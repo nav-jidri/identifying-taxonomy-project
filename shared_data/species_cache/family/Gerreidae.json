@@ -1,10 +1,11 @@
 {
   "name": "Gerreidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mojarras",
   "common_names": [
-    "Mojarras",
-    "Silverbiddies",
-    "mojarras"
+    "Silverbiddies"
   ],
   "family": "Gerreidae",
   "order": "Perciformes",
@@ -14,55 +15,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 397935,
+  "description": "The mojarras are a family, Gerreidae, of fish in the order Perciformes. The family includes about 53 species found worldwide in tropical and warm temperate regions. They mostly inhabit coastal salt and brackish waters, although some occur in fresh water.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kurosagi1201.jpg/330px-Kurosagi1201.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mojarra",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 187529
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 129225
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 22343
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 11531
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 9508
     },
     {
-      "country": "MZ",
+      "country": "Mozambique",
+      "code": "MZ",
       "records": 7444
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 4941
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 3045
     }
   ],
+  "occurrence_count": 397935,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/4273",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151456",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Mojarra",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:11:47+00:00",
+  "fetched_at": "2026-11-18T23:05:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

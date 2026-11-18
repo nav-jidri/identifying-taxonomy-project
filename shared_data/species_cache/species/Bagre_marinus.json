@@ -1,0 +1,80 @@
+{
+  "name": "Bagre marinus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "gafftopsail catfish",
+  "common_names": [
+    "gafftopsail sea catfish"
+  ],
+  "family": "Ariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 60436
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 320
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 241
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 161
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 82
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 40
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 19
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 15
+    }
+  ],
+  "occurrence_count": 61609,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5202981",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158713",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Bagre-marinus.html"
+  },
+  "fetched_at": "2026-11-18T22:14:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}
