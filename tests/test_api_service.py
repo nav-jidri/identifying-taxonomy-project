@@ -37,9 +37,10 @@ def test_summary_and_datasets():
 def test_dataset_endpoints(i):
     assert s.status(i) == {"state": "done", "step": None, "progress": 1.0, "message": None}
     o = s.overview(i)
-    assert set(o) == {"dataset", "counts", "samples", "top_species", "agreement"}
+    assert set(o) == {"dataset", "counts", "samples", "top_species", "top_dna", "agreement"}
     assert set(o["counts"]) == {"species", "genus_or_family", "unknown_groups", "samples"}
     assert o["counts"]["samples"] == len(o["samples"]) == o["dataset"]["n_samples"]
+    assert len(o["top_dna"]) == 5
     assert all(set(p) == {"sample_id", "site", "lat", "lon", "date", "reads"} and isinstance(p["reads"], int) for p in o["samples"])
     assert set(o["agreement"]) == {"compared_with", "shared_species_calls", "agree"}
     assert o["agreement"]["agree"] <= o["agreement"]["shared_species_calls"]
