@@ -1,0 +1,69 @@
+{
+  "name": "Ophichthidae",
+  "rank": "family",
+  "common_names": [
+    "Worm Eels",
+    "snake eels",
+    "worm eels"
+  ],
+  "family": "Ophichthidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Ophichthidae is a family of fish in the order Anguilliformes, commonly known as the snake eels. The term \"Ophichthidae\" comes from Greek ophis (\"serpent\") and ichthys (\"fish\"). Snake eels are also burrowing eels. They are named for their physical appearance, as they have long, cylindrical, snake-like bodies. This family is found worldwide in tropical to warm temperate waters. They inhabit a wide range of habitats, from coastal shallows and even rivers, to depths below 800 m (2,600 ft). Most species are bottom dwellers, hiding in mud or sand to capture their prey of crustaceans and small fish, but some are pelagic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aprognathodon_platyventris_-_pone.0010676.g015.png/330px-Aprognathodon_platyventris_-_pone.0010676.g015.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Ophichthidae",
+  "occurrence_count": 70896,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 29442
+    },
+    {
+      "country": "PR",
+      "records": 6061
+    },
+    {
+      "country": "AU",
+      "records": 3285
+    },
+    {
+      "country": "MX",
+      "records": 2499
+    },
+    {
+      "country": "JP",
+      "records": 2096
+    },
+    {
+      "country": "CL",
+      "records": 1543
+    },
+    {
+      "country": "ZZ",
+      "records": 1262
+    },
+    {
+      "country": "BR",
+      "records": 1201
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2955",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125434",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ophichthidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

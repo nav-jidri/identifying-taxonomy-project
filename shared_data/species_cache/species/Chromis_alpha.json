@@ -1,0 +1,72 @@
+{
+  "name": "Chromis alpha",
+  "rank": "species",
+  "common_names": [
+    "Alpha Chromis",
+    "Yellow-speckled Chromis",
+    "Yellow-spotted Puller",
+    "Yellowspeckled Puller"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 604,
+  "top_countries": [
+    {
+      "country": "AS",
+      "records": 66
+    },
+    {
+      "country": "GU",
+      "records": 64
+    },
+    {
+      "country": "MP",
+      "records": 62
+    },
+    {
+      "country": "AU",
+      "records": 46
+    },
+    {
+      "country": "FJ",
+      "records": 46
+    },
+    {
+      "country": "PF",
+      "records": 44
+    },
+    {
+      "country": "PH",
+      "records": 37
+    },
+    {
+      "country": "PW",
+      "records": 36
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212229",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273709",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Chromis-alpha.html"
+  },
+  "fetched_at": "2026-11-18T21:11:31+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

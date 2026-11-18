@@ -1,0 +1,54 @@
+{
+  "name": "Hybopsis",
+  "rank": "genus",
+  "common_names": [
+    "bigeye chubs"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Hybopsis is a genus of freshwater ray-finned fishes belonging to the family Leuciscidae, the shiners, daces and minnows. This fishes in this genus are found in North America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bigeye_chub.jpg/330px-Bigeye_chub.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Hybopsis",
+  "occurrence_count": 12469,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 11194
+    },
+    {
+      "country": "MX",
+      "records": 28
+    },
+    {
+      "country": "CA",
+      "records": 4
+    },
+    {
+      "country": "ZZ",
+      "records": 4
+    },
+    {
+      "country": "GE",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366610",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hybopsis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:20+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Kaupichthys nuchalis",
+  "rank": "species",
+  "common_names": [
+    "Collared Eel",
+    "Collared False Moray",
+    "Collared eel",
+    "collared eel"
+  ],
+  "family": "Chlopsidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 174,
+  "top_countries": [
+    {
+      "country": "ZZ",
+      "records": 32
+    },
+    {
+      "country": "BS",
+      "records": 21
+    },
+    {
+      "country": "US",
+      "records": 21
+    },
+    {
+      "country": "BZ",
+      "records": 19
+    },
+    {
+      "country": "UM",
+      "records": 9
+    },
+    {
+      "country": "KY",
+      "records": 7
+    },
+    {
+      "country": "DM",
+      "records": 6
+    },
+    {
+      "country": "DO",
+      "records": 6
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405448",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275432",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Kaupichthys-nuchalis.html"
+  },
+  "fetched_at": "2026-11-18T21:22:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

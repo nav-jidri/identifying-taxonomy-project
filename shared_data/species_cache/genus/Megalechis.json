@@ -1,0 +1,63 @@
+{
+  "name": "Megalechis",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Callichthyidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 1815,
+  "top_countries": [
+    {
+      "country": "BR",
+      "records": 731
+    },
+    {
+      "country": "GF",
+      "records": 202
+    },
+    {
+      "country": "CO",
+      "records": 179
+    },
+    {
+      "country": "PE",
+      "records": 138
+    },
+    {
+      "country": "GY",
+      "records": 118
+    },
+    {
+      "country": "SR",
+      "records": 114
+    },
+    {
+      "country": "VE",
+      "records": 84
+    },
+    {
+      "country": "BO",
+      "records": 66
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2342523",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:16:34+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

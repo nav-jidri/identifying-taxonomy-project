@@ -1,0 +1,43 @@
+{
+  "name": "Richardsonius egregius",
+  "rank": "species",
+  "common_names": [
+    "Lahontan Redside",
+    "Lahontan Redside Shiner",
+    "Lahontan shiner"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 776,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 767
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362394",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019697",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Richardsonius-egregius.html"
+  },
+  "fetched_at": "2026-11-18T21:21:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

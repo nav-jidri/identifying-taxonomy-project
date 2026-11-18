@@ -1,0 +1,68 @@
+{
+  "name": "Chlopsidae",
+  "rank": "family",
+  "common_names": [
+    "False Morays",
+    "False moray eels",
+    "false morays"
+  ],
+  "family": "Chlopsidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 4387,
+  "top_countries": [
+    {
+      "country": "BS",
+      "records": 448
+    },
+    {
+      "country": "US",
+      "records": 291
+    },
+    {
+      "country": "ZZ",
+      "records": 251
+    },
+    {
+      "country": "BM",
+      "records": 225
+    },
+    {
+      "country": "PF",
+      "records": 183
+    },
+    {
+      "country": "AU",
+      "records": 154
+    },
+    {
+      "country": "FJ",
+      "records": 148
+    },
+    {
+      "country": "PH",
+      "records": 146
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2950",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125426",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

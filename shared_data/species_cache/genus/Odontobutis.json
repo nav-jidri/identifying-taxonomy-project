@@ -1,0 +1,67 @@
+{
+  "name": "Odontobutis",
+  "rank": "genus",
+  "common_names": [
+    "Shovel-snouts"
+  ],
+  "family": "Odontobutidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Odontobutis is a genus of freshwater sleepers native to East Asia and Vietnam. Species in this genus are generally ambush predators with stout bodies, large heads and a wide, rounded pectoral fins. They can be found in small ponds, lakes and river habitats, often in fresh water or brackish water. This genus evolved during the early Miocene epoch during the Neogene period.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Odontobutis_obscura2.jpg/330px-Odontobutis_obscura2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Odontobutis",
+  "occurrence_count": 24310,
+  "top_countries": [
+    {
+      "country": "KR",
+      "records": 18266
+    },
+    {
+      "country": "JP",
+      "records": 5017
+    },
+    {
+      "country": "CN",
+      "records": 342
+    },
+    {
+      "country": "VN",
+      "records": 249
+    },
+    {
+      "country": "TW",
+      "records": 3
+    },
+    {
+      "country": "HK",
+      "records": 1
+    },
+    {
+      "country": "KP",
+      "records": 1
+    },
+    {
+      "country": "PH",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390036",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270071",
+    "wikipedia": "https://en.wikipedia.org/wiki/Odontobutis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:09+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

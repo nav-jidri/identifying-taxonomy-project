@@ -1,0 +1,74 @@
+{
+  "name": "Pogonias cromis",
+  "rank": "species",
+  "common_names": [
+    "Banded Drum",
+    "Big Drum",
+    "Drumfish",
+    "Drummer",
+    "Gray drum"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The black drum, also known as the drum or drummer, is a species of marine ray-finned fish belonging to the family Sciaenidae, the drums and croakers. It is found in the western Atlantic Ocean off the eastern coast of North and South America. Though most specimens are generally found in the 5-30 lb (2–14 kg) range, the largest black drum was just over 113 lb (51 kg), while in Argentina in 1971, a 48 kg black drum was captured. They are often black and/or gray in color with juvenile fish having distinctive dark stripes over a gray body. Their teeth are rounded and they have powerful jaws capable of crushing oysters and other shellfish. Black drum are capable of producing tones between 100 Hz and 500 Hz when performing mating calls.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pogonias_cromis_-_SERC.jpg/330px-Pogonias_cromis_-_SERC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Black_drum",
+  "occurrence_count": 60981,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 59783
+    },
+    {
+      "country": "BR",
+      "records": 476
+    },
+    {
+      "country": "ZZ",
+      "records": 179
+    },
+    {
+      "country": "UY",
+      "records": 89
+    },
+    {
+      "country": "AR",
+      "records": 77
+    },
+    {
+      "country": "MX",
+      "records": 35
+    },
+    {
+      "country": "CA",
+      "records": 9
+    },
+    {
+      "country": "BZ",
+      "records": 5
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212349",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159333",
+    "wikipedia": "https://en.wikipedia.org/wiki/Black_drum",
+    "fishbase": "https://www.fishbase.se/summary/Pogonias-cromis.html"
+  },
+  "fetched_at": "2026-11-18T21:14:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

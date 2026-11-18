@@ -1,0 +1,71 @@
+{
+  "name": "Uropterygius macularius",
+  "rank": "species",
+  "common_names": [
+    "marbled moray",
+    "Marbled Moray"
+  ],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Uropterygius macularius is a moray eel found in coral reefs in the western Atlantic Ocean. It is commonly known as the marbled moray.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
+  "occurrence_count": 287,
+  "top_countries": [
+    {
+      "country": "VI",
+      "records": 33
+    },
+    {
+      "country": "BR",
+      "records": 30
+    },
+    {
+      "country": "PA",
+      "records": 30
+    },
+    {
+      "country": "US",
+      "records": 30
+    },
+    {
+      "country": "ZZ",
+      "records": 29
+    },
+    {
+      "country": "BS",
+      "records": 22
+    },
+    {
+      "country": "BZ",
+      "records": 16
+    },
+    {
+      "country": "CO",
+      "records": 15
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2404147",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277951",
+    "wikipedia": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
+    "fishbase": "https://www.fishbase.se/summary/Uropterygius-macularius.html"
+  },
+  "fetched_at": "2026-11-18T21:19:24+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

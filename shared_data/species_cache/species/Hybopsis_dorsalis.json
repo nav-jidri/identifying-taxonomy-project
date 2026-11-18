@@ -1,0 +1,45 @@
+{
+  "name": "Hybopsis dorsalis",
+  "rank": "species",
+  "common_names": [
+    "bigmouth shiner"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The bigmouth shiner, is one of the 324 fish species found in Tennessee. It is a common minnow species found in the midwest region, but found as far as the east coast. There has been little information researched about this minnow outside of the general body plan and habitat. They are often found along with common shiner in streams.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bigmouth_shiner.jpg/330px-Bigmouth_shiner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Bigmouth_shiner",
+  "occurrence_count": 64,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 58
+    },
+    {
+      "country": "CA",
+      "records": 4
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366611",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bigmouth_shiner",
+    "fishbase": "https://www.fishbase.se/summary/Hybopsis-dorsalis.html"
+  },
+  "fetched_at": "2026-11-18T21:19:17+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

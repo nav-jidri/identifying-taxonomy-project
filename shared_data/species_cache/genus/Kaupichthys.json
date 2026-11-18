@@ -1,0 +1,64 @@
+{
+  "name": "Kaupichthys",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Chlopsidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2164,
+  "top_countries": [
+    {
+      "country": "BS",
+      "records": 193
+    },
+    {
+      "country": "PF",
+      "records": 138
+    },
+    {
+      "country": "US",
+      "records": 130
+    },
+    {
+      "country": "FJ",
+      "records": 122
+    },
+    {
+      "country": "ZZ",
+      "records": 103
+    },
+    {
+      "country": "AU",
+      "records": 101
+    },
+    {
+      "country": "BM",
+      "records": 81
+    },
+    {
+      "country": "VI",
+      "records": 74
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405447",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158575",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:53+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

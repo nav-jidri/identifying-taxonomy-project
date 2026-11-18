@@ -1,0 +1,59 @@
+{
+  "name": "Fundulus majalis",
+  "rank": "species",
+  "common_names": [
+    "Killifish",
+    "Striped Killifish",
+    "striped killifish"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 3421,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 3336
+    },
+    {
+      "country": "ZZ",
+      "records": 32
+    },
+    {
+      "country": "CA",
+      "records": 6
+    },
+    {
+      "country": "MX",
+      "records": 5
+    },
+    {
+      "country": "PA",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203628",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159308",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Fundulus-majalis.html"
+  },
+  "fetched_at": "2026-11-18T21:14:39+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

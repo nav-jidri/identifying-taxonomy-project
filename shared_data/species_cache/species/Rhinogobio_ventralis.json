@@ -1,0 +1,37 @@
+{
+  "name": "Rhinogobio ventralis",
+  "rank": "species",
+  "common_names": [
+    "Long-fin Rhino Gudgeon"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 39,
+  "top_countries": [
+    {
+      "country": "CN",
+      "records": 35
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359778",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Rhinogobio-ventralis.html"
+  },
+  "fetched_at": "2026-11-18T21:20:40+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Barbatula oreas",
+  "rank": "species",
+  "common_names": [],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2835,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 2662
+    },
+    {
+      "country": "RU",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5204875",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Barbatula-oreas.html"
+  },
+  "fetched_at": "2026-11-18T21:12:07+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

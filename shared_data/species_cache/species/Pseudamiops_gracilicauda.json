@@ -1,0 +1,71 @@
+{
+  "name": "Pseudamiops gracilicauda",
+  "rank": "species",
+  "common_names": [
+    "Graceful-tailed cardinalfish",
+    "Slendertail Cardinalfish",
+    "Graceful-tailed Cardinalfish"
+  ],
+  "family": "Apogonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 253,
+  "top_countries": [
+    {
+      "country": "PF",
+      "records": 67
+    },
+    {
+      "country": "JP",
+      "records": 30
+    },
+    {
+      "country": "AU",
+      "records": 17
+    },
+    {
+      "country": "SB",
+      "records": 16
+    },
+    {
+      "country": "FJ",
+      "records": 15
+    },
+    {
+      "country": "US",
+      "records": 14
+    },
+    {
+      "country": "NC",
+      "records": 13
+    },
+    {
+      "country": "PH",
+      "records": 13
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2397616",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209301",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Pseudamiops-gracilicauda.html"
+  },
+  "fetched_at": "2026-11-18T21:11:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

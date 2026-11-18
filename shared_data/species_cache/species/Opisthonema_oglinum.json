@@ -1,0 +1,74 @@
+{
+  "name": "Opisthonema oglinum",
+  "rank": "species",
+  "common_names": [
+    "Atlantic thread herring",
+    "Greenback",
+    "Threadfin",
+    "Threadfin Herring",
+    "herring"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The Atlantic thread herring is a herring-like fish in the family Clupeidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
+  "occurrence_count": 29656,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 21292
+    },
+    {
+      "country": "CO",
+      "records": 6487
+    },
+    {
+      "country": "BR",
+      "records": 495
+    },
+    {
+      "country": "ZZ",
+      "records": 382
+    },
+    {
+      "country": "MX",
+      "records": 235
+    },
+    {
+      "country": "GF",
+      "records": 229
+    },
+    {
+      "country": "PA",
+      "records": 49
+    },
+    {
+      "country": "TT",
+      "records": 40
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5214551",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158695",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_thread_herring",
+    "fishbase": "https://www.fishbase.se/summary/Opisthonema-oglinum.html"
+  },
+  "fetched_at": "2026-11-18T21:09:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

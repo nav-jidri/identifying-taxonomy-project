@@ -1,0 +1,65 @@
+{
+  "name": "Callionymus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Callionymidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Callionymus is a genus of dragonets found mostly in the Indian and Pacific oceans with a few species occurring in the Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Callionymus_lyra.jpg/330px-Callionymus_lyra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Callionymus",
+  "occurrence_count": 362549,
+  "top_countries": [
+    {
+      "country": "GB",
+      "records": 113970
+    },
+    {
+      "country": "IE",
+      "records": 47210
+    },
+    {
+      "country": "FR",
+      "records": 44822
+    },
+    {
+      "country": "NL",
+      "records": 30258
+    },
+    {
+      "country": "DK",
+      "records": 26778
+    },
+    {
+      "country": "DE",
+      "records": 19009
+    },
+    {
+      "country": "US",
+      "records": 18249
+    },
+    {
+      "country": "ES",
+      "records": 13299
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2333601",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125930",
+    "wikipedia": "https://en.wikipedia.org/wiki/Callionymus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:21:28+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

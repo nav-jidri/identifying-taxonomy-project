@@ -1,0 +1,59 @@
+{
+  "name": "Odontobutis obscura",
+  "rank": "species",
+  "common_names": [],
+  "family": "Odontobutidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The dark sleeper, is a species of freshwater ray-finned fish belonging to the family Odontobutidae, the Asian freshwater sleepers. This fish is found in Eastern Asia. It is a commercially important species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Donko071007-2.jpg/330px-Donko071007-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Dark_sleeper",
+  "occurrence_count": 5106,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 4918
+    },
+    {
+      "country": "CN",
+      "records": 48
+    },
+    {
+      "country": "KR",
+      "records": 29
+    },
+    {
+      "country": "VN",
+      "records": 4
+    },
+    {
+      "country": "PH",
+      "records": 1
+    },
+    {
+      "country": "TW",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390043",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dark_sleeper",
+    "fishbase": "https://www.fishbase.se/summary/Odontobutis-obscura.html"
+  },
+  "fetched_at": "2026-11-18T21:13:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

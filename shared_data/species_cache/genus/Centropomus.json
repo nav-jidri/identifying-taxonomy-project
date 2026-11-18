@@ -1,0 +1,69 @@
+{
+  "name": "Centropomus",
+  "rank": "genus",
+  "common_names": [
+    "Snooks",
+    "robalos",
+    "snooks"
+  ],
+  "family": "Centropomidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Centropomus is a genus of predominantly marine fish comprising the family Centropomidae. The type species is Centropomus undecimalis, the common snook. Commonly known as snooks or róbalos, the Centropomus species are native to tropical and subtropical waters of the western Atlantic and eastern Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Centropomus_undecimalis1.jpg/330px-Centropomus_undecimalis1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Centropomus",
+  "occurrence_count": 114474,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 67992
+    },
+    {
+      "country": "US",
+      "records": 38237
+    },
+    {
+      "country": "BR",
+      "records": 2768
+    },
+    {
+      "country": "MX",
+      "records": 1674
+    },
+    {
+      "country": "PA",
+      "records": 647
+    },
+    {
+      "country": "PR",
+      "records": 552
+    },
+    {
+      "country": "CR",
+      "records": 410
+    },
+    {
+      "country": "GF",
+      "records": 279
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2356959",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268680",
+    "wikipedia": "https://en.wikipedia.org/wiki/Centropomus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:21:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

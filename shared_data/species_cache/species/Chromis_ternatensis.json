@@ -1,0 +1,73 @@
+{
+  "name": "Chromis ternatensis",
+  "rank": "species",
+  "common_names": [
+    "Blue Puller",
+    "Golden Chromis",
+    "Swallowtail Puller",
+    "Ternate chromis",
+    "golden chromis"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 4997,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 2192
+    },
+    {
+      "country": "ID",
+      "records": 332
+    },
+    {
+      "country": "PH",
+      "records": 326
+    },
+    {
+      "country": "US",
+      "records": 261
+    },
+    {
+      "country": "TO",
+      "records": 194
+    },
+    {
+      "country": "FJ",
+      "records": 184
+    },
+    {
+      "country": "TW",
+      "records": 122
+    },
+    {
+      "country": "PW",
+      "records": 108
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212275",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212810",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Chromis-ternatensis.html"
+  },
+  "fetched_at": "2026-11-18T21:21:36+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

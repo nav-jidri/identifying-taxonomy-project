@@ -1,0 +1,70 @@
+{
+  "name": "Cottidae",
+  "rank": "family",
+  "common_names": [
+    "Baikal Sculpins",
+    "Bullheads",
+    "Cottid Sculpins",
+    "Cottids",
+    "Scaleless Sculpins"
+  ],
+  "family": "Cottidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 3141678,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 1442172
+    },
+    {
+      "country": "US",
+      "records": 685730
+    },
+    {
+      "country": "FR",
+      "records": 633084
+    },
+    {
+      "country": "SE",
+      "records": 115831
+    },
+    {
+      "country": "GB",
+      "records": 70288
+    },
+    {
+      "country": "NL",
+      "records": 35292
+    },
+    {
+      "country": "DE",
+      "records": 26824
+    },
+    {
+      "country": "JP",
+      "records": 17832
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8621",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125589",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:16:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

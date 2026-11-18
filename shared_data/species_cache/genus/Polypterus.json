@@ -1,0 +1,66 @@
+{
+  "name": "Polypterus",
+  "rank": "genus",
+  "common_names": [
+    "Bichirs",
+    "bichir"
+  ],
+  "family": "Polypteridae",
+  "order": "Polypteriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 3351,
+  "top_countries": [
+    {
+      "country": "CD",
+      "records": 913
+    },
+    {
+      "country": "GM",
+      "records": 228
+    },
+    {
+      "country": "BJ",
+      "records": 211
+    },
+    {
+      "country": "CG",
+      "records": 124
+    },
+    {
+      "country": "SD",
+      "records": 121
+    },
+    {
+      "country": "NG",
+      "records": 82
+    },
+    {
+      "country": "CI",
+      "records": 72
+    },
+    {
+      "country": "CM",
+      "records": 69
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346574",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:15:54+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

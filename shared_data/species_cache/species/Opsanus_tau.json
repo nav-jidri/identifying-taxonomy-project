@@ -1,0 +1,70 @@
+{
+  "name": "Opsanus tau",
+  "rank": "species",
+  "common_names": [
+    "Oyster Toadfish",
+    "oyster toadfish"
+  ],
+  "family": "Batrachoididae",
+  "order": "Batrachoidiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 3907,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 3284
+    },
+    {
+      "country": "PR",
+      "records": 443
+    },
+    {
+      "country": "MX",
+      "records": 14
+    },
+    {
+      "country": "BR",
+      "records": 7
+    },
+    {
+      "country": "ZZ",
+      "records": 7
+    },
+    {
+      "country": "GE",
+      "records": 5
+    },
+    {
+      "country": "CA",
+      "records": 4
+    },
+    {
+      "country": "TT",
+      "records": 3
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350910",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158782",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Opsanus-tau.html"
+  },
+  "fetched_at": "2026-11-18T21:18:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

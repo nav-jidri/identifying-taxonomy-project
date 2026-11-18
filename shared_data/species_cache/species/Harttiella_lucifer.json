@@ -1,0 +1,42 @@
+{
+  "name": "Harttiella lucifer",
+  "rank": "species",
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 42,
+  "top_countries": [
+    {
+      "country": "GF",
+      "records": 39
+    },
+    {
+      "country": "FR",
+      "records": 3
+    }
+  ],
+  "iucn": {
+    "category": "ENDANGERED",
+    "code": "EN"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/7192946",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Harttiella-lucifer.html"
+  },
+  "fetched_at": "2026-11-18T21:17:38+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

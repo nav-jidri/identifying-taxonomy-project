@@ -1,0 +1,71 @@
+{
+  "name": "Cichlidae",
+  "rank": "family",
+  "common_names": [
+    "Breams",
+    "Mojarras",
+    "South American Cichlids",
+    "Tilapias",
+    "cichlid"
+  ],
+  "family": "Cichlidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cichlids are a large, diverse, and widespread family of percomorph fish in the family Cichlidae, order Cichliformes. At least 1,760 species have been scientifically described, making it one of the largest vertebrate families, with only the Cyprinidae being more speciose. New species are discovered annually, and many species remain undescribed. The actual number of species is therefore unknown, with estimates varying between 2,000 and 3,000. They are native to the Neotropics, Africa, the Middle East, and the Indian subcontinent, although some species have been introduced worldwide.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sea_Life_Centre%2C_Blackpool_2016_009_-_Malawi_Cichlid.jpg/330px-Sea_Life_Centre%2C_Blackpool_2016_009_-_Malawi_Cichlid.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Cichlid",
+  "occurrence_count": 631022,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 165237
+    },
+    {
+      "country": "BR",
+      "records": 74608
+    },
+    {
+      "country": "TZ",
+      "records": 45139
+    },
+    {
+      "country": "CD",
+      "records": 32151
+    },
+    {
+      "country": "MX",
+      "records": 28709
+    },
+    {
+      "country": "US",
+      "records": 28436
+    },
+    {
+      "country": "ZM",
+      "records": 18704
+    },
+    {
+      "country": "MZ",
+      "records": 16787
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8522",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151383",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cichlid",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:16:27+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

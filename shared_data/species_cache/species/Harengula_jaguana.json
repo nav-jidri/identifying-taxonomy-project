@@ -1,0 +1,73 @@
+{
+  "name": "Harengula jaguana",
+  "rank": "species",
+  "common_names": [
+    "Guiana Harring",
+    "Guiana Herring",
+    "Hardback Herring",
+    "Herring",
+    "Pilchard"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 53300,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 50574
+    },
+    {
+      "country": "ZZ",
+      "records": 606
+    },
+    {
+      "country": "BR",
+      "records": 537
+    },
+    {
+      "country": "MX",
+      "records": 495
+    },
+    {
+      "country": "PR",
+      "records": 463
+    },
+    {
+      "country": "BZ",
+      "records": 228
+    },
+    {
+      "country": "TT",
+      "records": 40
+    },
+    {
+      "country": "VE",
+      "records": 27
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412960",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277551",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Harengula-jaguana.html"
+  },
+  "fetched_at": "2026-11-18T21:20:53+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

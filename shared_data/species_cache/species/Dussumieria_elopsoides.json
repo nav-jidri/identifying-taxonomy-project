@@ -1,0 +1,73 @@
+{
+  "name": "Dussumieria elopsoides",
+  "rank": "species",
+  "common_names": [
+    "Rainbow Round Herring",
+    "Slender Sardine",
+    "Slender rainbow sardine",
+    "Van Hasselt's Sprat",
+    "Van Hasselt's sprat"
+  ],
+  "family": "Dussumieriidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2158,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 1622
+    },
+    {
+      "country": "ID",
+      "records": 47
+    },
+    {
+      "country": "IN",
+      "records": 45
+    },
+    {
+      "country": "TR",
+      "records": 45
+    },
+    {
+      "country": "TW",
+      "records": 43
+    },
+    {
+      "country": "PH",
+      "records": 42
+    },
+    {
+      "country": "IL",
+      "records": 37
+    },
+    {
+      "country": "TH",
+      "records": 37
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412966",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212259",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Dussumieria-elopsoides.html"
+  },
+  "fetched_at": "2026-11-18T21:18:36+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

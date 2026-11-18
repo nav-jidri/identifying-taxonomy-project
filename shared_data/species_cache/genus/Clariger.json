@@ -1,0 +1,46 @@
+{
+  "name": "Clariger",
+  "rank": "genus",
+  "common_names": [
+    "Clariger Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 409,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 387
+    },
+    {
+      "country": "TW",
+      "records": 8
+    },
+    {
+      "country": "KR",
+      "records": 3
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376070",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268786",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:56+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

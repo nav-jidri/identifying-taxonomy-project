@@ -1,0 +1,68 @@
+{
+  "name": "Eleotridae",
+  "rank": "family",
+  "common_names": [
+    "Sleeper Gobies",
+    "Sleepers",
+    "sleepers"
+  ],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 205894,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 92307
+    },
+    {
+      "country": "NZ",
+      "records": 70820
+    },
+    {
+      "country": "MX",
+      "records": 4112
+    },
+    {
+      "country": "JP",
+      "records": 3927
+    },
+    {
+      "country": "ID",
+      "records": 2498
+    },
+    {
+      "country": "US",
+      "records": 2312
+    },
+    {
+      "country": "CO",
+      "records": 2120
+    },
+    {
+      "country": "BR",
+      "records": 2031
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4268",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151420",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

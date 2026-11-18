@@ -1,0 +1,53 @@
+{
+  "name": "Gymnogobius castaneus",
+  "rank": "species",
+  "common_names": [
+    "Chestnut Goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 1930,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 1826
+    },
+    {
+      "country": "RU",
+      "records": 27
+    },
+    {
+      "country": "KR",
+      "records": 12
+    },
+    {
+      "country": "CN",
+      "records": 2
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376336",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=314519",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Gymnogobius-castaneus.html"
+  },
+  "fetched_at": "2026-11-18T21:22:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

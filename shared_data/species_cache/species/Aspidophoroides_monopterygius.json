@@ -1,0 +1,68 @@
+{
+  "name": "Aspidophoroides monopterygius",
+  "rank": "species",
+  "common_names": [
+    "Aleutian alligatorfish",
+    "Atlantic alligatorfish",
+    "alligatorfish"
+  ],
+  "family": "Agonidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 18909,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 16053
+    },
+    {
+      "country": "US",
+      "records": 2421
+    },
+    {
+      "country": "GL",
+      "records": 234
+    },
+    {
+      "country": "RU",
+      "records": 34
+    },
+    {
+      "country": "JP",
+      "records": 20
+    },
+    {
+      "country": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "KR",
+      "records": 6
+    },
+    {
+      "country": "PM",
+      "records": 5
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2337193",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159459",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Aspidophoroides-monopterygius.html"
+  },
+  "fetched_at": "2026-11-18T21:16:58+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

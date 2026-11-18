@@ -1,0 +1,66 @@
+{
+  "name": "Dussumieria",
+  "rank": "genus",
+  "common_names": [
+    "Rainbow Sardines"
+  ],
+  "family": "Dussumieriidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2981,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 1707
+    },
+    {
+      "country": "IN",
+      "records": 182
+    },
+    {
+      "country": "TW",
+      "records": 113
+    },
+    {
+      "country": "PH",
+      "records": 108
+    },
+    {
+      "country": "ID",
+      "records": 99
+    },
+    {
+      "country": "TZ",
+      "records": 98
+    },
+    {
+      "country": "TH",
+      "records": 82
+    },
+    {
+      "country": "IL",
+      "records": 52
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412965",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125718",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:18:39+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Echidna leucotaenia",
+  "rank": "species",
+  "common_names": [
+    "White-banded Moray Eel",
+    "Whiteface Moray",
+    "whiteface moray"
+  ],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Echidna leucotaenia, the whiteface moray, also known as the white-banded moray eel, is a moray eel. It was described by Schultz in 1943. It is a tropical, marine and freshwater eel which is known from the Indo-Pacific, including East Africa, the Line Islands, the Tuamotu Islands, and Johnston Island. It dwells at a depth range of 0 to 24 metres, and leads a benthic lifestyle in reefs. Males can reach a maximum total length of 75 centimetres (30 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Echidna_leucotaenia",
+  "occurrence_count": 174,
+  "top_countries": [
+    {
+      "country": "PF",
+      "records": 44
+    },
+    {
+      "country": "MH",
+      "records": 19
+    },
+    {
+      "country": "FM",
+      "records": 12
+    },
+    {
+      "country": "IO",
+      "records": 11
+    },
+    {
+      "country": "NC",
+      "records": 11
+    },
+    {
+      "country": "KI",
+      "records": 10
+    },
+    {
+      "country": "SC",
+      "records": 7
+    },
+    {
+      "country": "AS",
+      "records": 6
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5213095",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217470",
+    "wikipedia": "https://en.wikipedia.org/wiki/Echidna_leucotaenia",
+    "fishbase": "https://www.fishbase.se/summary/Echidna-leucotaenia.html"
+  },
+  "fetched_at": "2026-11-18T21:20:09+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

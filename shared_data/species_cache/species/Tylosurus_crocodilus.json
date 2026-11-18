@@ -1,0 +1,74 @@
+{
+  "name": "Tylosurus crocodilus",
+  "rank": "species",
+  "common_names": [
+    "Hound needlefish",
+    "crocodile needlefish",
+    "hound needlefish",
+    "houndfish",
+    "Hound Needlefish"
+  ],
+  "family": "Belonidae",
+  "order": "Beloniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The houndfish, or more specifically the crocodile needlefish is a game fish of the family Belonidae, the needlefishes. It is the largest member of its family, growing up to 5 feet (1.5 m) in length and 10 pounds (4.5 kg) in weight.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tylosurus_crocodilus.jpg/330px-Tylosurus_crocodilus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Houndfish",
+  "occurrence_count": 22912,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 17477
+    },
+    {
+      "country": "AU",
+      "records": 532
+    },
+    {
+      "country": "PR",
+      "records": 500
+    },
+    {
+      "country": "JP",
+      "records": 366
+    },
+    {
+      "country": "PH",
+      "records": 352
+    },
+    {
+      "country": "ID",
+      "records": 242
+    },
+    {
+      "country": "ZA",
+      "records": 234
+    },
+    {
+      "country": "MX",
+      "records": 226
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/4286150",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159259",
+    "wikipedia": "https://en.wikipedia.org/wiki/Houndfish",
+    "fishbase": "https://www.fishbase.se/summary/Tylosurus-crocodilus.html"
+  },
+  "fetched_at": "2026-11-18T21:10:30+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

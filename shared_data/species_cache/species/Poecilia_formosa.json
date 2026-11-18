@@ -1,0 +1,54 @@
+{
+  "name": "Poecilia formosa",
+  "rank": "species",
+  "common_names": [
+    "Amazon molly",
+    "Amazon Molly"
+  ],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 1763,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1170
+    },
+    {
+      "country": "MX",
+      "records": 425
+    },
+    {
+      "country": "ZZ",
+      "records": 2
+    },
+    {
+      "country": "GT",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203783",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275347",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Poecilia-formosa.html"
+  },
+  "fetched_at": "2026-11-18T21:18:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Notacanthidae",
+  "rank": "family",
+  "common_names": [
+    "deep-sea spiny eels",
+    "spiny eels",
+    "Spiny eels"
+  ],
+  "family": "Notacanthidae",
+  "order": "Notacanthiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 14503,
+  "top_countries": [
+    {
+      "country": "NZ",
+      "records": 5644
+    },
+    {
+      "country": "IE",
+      "records": 2734
+    },
+    {
+      "country": "CA",
+      "records": 1222
+    },
+    {
+      "country": "AU",
+      "records": 669
+    },
+    {
+      "country": "JP",
+      "records": 618
+    },
+    {
+      "country": "CL",
+      "records": 586
+    },
+    {
+      "country": "ES",
+      "records": 567
+    },
+    {
+      "country": "ZZ",
+      "records": 332
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8474",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125501",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

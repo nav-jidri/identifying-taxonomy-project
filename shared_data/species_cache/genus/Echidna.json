@@ -1,0 +1,69 @@
+{
+  "name": "Echidna",
+  "rank": "genus",
+  "common_names": [
+    "Animals",
+    "animals",
+    "Animal"
+  ],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Echidnas, sometimes known as spiny anteaters, are quill-covered monotremes belonging to the family Tachyglossidae, living in Australia and New Guinea. The four extant species of echidnas and the platypus are the only living mammals that lay eggs and the only surviving members of the order Monotremata. The diet of some species consists of ants and termites, but they are not closely related to the American true anteaters or to hedgehogs. Their young are called puggles.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Short-beaked_echidna_in_ANBG.jpg/330px-Short-beaked_echidna_in_ANBG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Echidna",
+  "occurrence_count": 3001310742,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1177047872
+    },
+    {
+      "country": "CA",
+      "records": 200403032
+    },
+    {
+      "country": "GB",
+      "records": 170762433
+    },
+    {
+      "country": "AU",
+      "records": 140898217
+    },
+    {
+      "country": "SE",
+      "records": 122882659
+    },
+    {
+      "country": "FR",
+      "records": 116324791
+    },
+    {
+      "country": "NL",
+      "records": 112987346
+    },
+    {
+      "country": "NO",
+      "records": 84386773
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/1",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206151",
+    "wikipedia": "https://en.wikipedia.org/wiki/Echidna",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

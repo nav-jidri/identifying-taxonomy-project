@@ -1,0 +1,64 @@
+{
+  "name": "Lepophidium",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 8129,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 5414
+    },
+    {
+      "country": "MX",
+      "records": 806
+    },
+    {
+      "country": "ZZ",
+      "records": 614
+    },
+    {
+      "country": "CO",
+      "records": 340
+    },
+    {
+      "country": "CA",
+      "records": 132
+    },
+    {
+      "country": "PA",
+      "records": 129
+    },
+    {
+      "country": "GF",
+      "records": 61
+    },
+    {
+      "country": "SR",
+      "records": 59
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2345591",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158761",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Nettastomatidae",
+  "rank": "family",
+  "common_names": [
+    "Duckbill Eels",
+    "Witch Eels",
+    "duckbill eels",
+    "Duckbill eels"
+  ],
+  "family": "Nettastomatidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Nettastomatidae, from Ancient Greek νῆττα (nêtta), meaning \"duck\", and στόμα (stóma), meaning \"mouth\", are a family of eels known as the duckbill eels or witch eels.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Venefica_tentaculata.jpg/330px-Venefica_tentaculata.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Nettastomatidae",
+  "occurrence_count": 6922,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1831
+    },
+    {
+      "country": "ZZ",
+      "records": 566
+    },
+    {
+      "country": "MX",
+      "records": 384
+    },
+    {
+      "country": "JP",
+      "records": 305
+    },
+    {
+      "country": "AU",
+      "records": 304
+    },
+    {
+      "country": "TW",
+      "records": 256
+    },
+    {
+      "country": "ID",
+      "records": 171
+    },
+    {
+      "country": "ES",
+      "records": 169
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2954",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125433",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nettastomatidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:27+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

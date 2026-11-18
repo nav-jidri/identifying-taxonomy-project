@@ -1,0 +1,43 @@
+{
+  "name": "Acheilognathus longipinnis",
+  "rank": "species",
+  "common_names": [
+    "Deepbodied Bitterling",
+    "Deepbody bitterling",
+    "Itasenpara Bitterling"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The Deepbody bitterling or Itasenpara bitterling is a species of freshwater ray-finned fish belonging the family of Acheilognathidae. It is endemic to central and southern Japan. It grows to a maximum length of 8.0 cm.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Acheilognathus_longipinnis2.jpg/330px-Acheilognathus_longipinnis2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Deepbody_bitterling",
+  "occurrence_count": 379,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 370
+    }
+  ],
+  "iucn": {
+    "category": "ENDANGERED",
+    "code": "EN"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359437",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Deepbody_bitterling",
+    "fishbase": "https://www.fishbase.se/summary/Acheilognathus-longipinnis.html"
+  },
+  "fetched_at": "2026-11-18T21:12:26+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

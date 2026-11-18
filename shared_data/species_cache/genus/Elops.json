@@ -1,0 +1,69 @@
+{
+  "name": "Elops",
+  "rank": "genus",
+  "common_names": [
+    "Ladyfishes",
+    "Ladyfishes and tenpounders",
+    "lady fishes",
+    "ladyfishes"
+  ],
+  "family": "Elopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 233127,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 152565
+    },
+    {
+      "country": "US",
+      "records": 72884
+    },
+    {
+      "country": "BR",
+      "records": 1186
+    },
+    {
+      "country": "MX",
+      "records": 650
+    },
+    {
+      "country": "CI",
+      "records": 603
+    },
+    {
+      "country": "PR",
+      "records": 453
+    },
+    {
+      "country": "AU",
+      "records": 333
+    },
+    {
+      "country": "SN",
+      "records": 323
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346674",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157873",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

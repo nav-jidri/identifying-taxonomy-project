@@ -1,0 +1,54 @@
+{
+  "name": "Fundulus diaphanus",
+  "rank": "species",
+  "common_names": [
+    "Banded Killifish",
+    "banded killifish"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 11180,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 8252
+    },
+    {
+      "country": "CA",
+      "records": 2821
+    },
+    {
+      "country": "ZZ",
+      "records": 2
+    },
+    {
+      "country": "MX",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5712054",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159296",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Fundulus-diaphanus.html"
+  },
+  "fetched_at": "2026-11-18T21:21:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

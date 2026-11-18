@@ -1,0 +1,71 @@
+{
+  "name": "Serranidae",
+  "rank": "family",
+  "common_names": [
+    "Groupers",
+    "Rock-cods",
+    "Rockcods",
+    "Sea Basses",
+    "Sea Basses And Groupers"
+  ],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Serranidae is a family of marine fish belonging to the order Perciformes. The family used to contain about 450 species in 65 genera, including some of the sea basses and groupers, but taxonomic revisions split out Epinephelinae (groupers), Grammistini (soapfish), and Anthiadinae (anthias); as a consequence, this family is now much less speciose. Representatives of this group live in tropical and subtropical seas worldwide.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Serranus_cabrilla_451099998.jpg/330px-Serranus_cabrilla_451099998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Serranidae",
+  "occurrence_count": 2230446,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1517624
+    },
+    {
+      "country": "AU",
+      "records": 169695
+    },
+    {
+      "country": "PR",
+      "records": 138893
+    },
+    {
+      "country": "BR",
+      "records": 32342
+    },
+    {
+      "country": "FR",
+      "records": 25862
+    },
+    {
+      "country": "ES",
+      "records": 22399
+    },
+    {
+      "country": "UM",
+      "records": 18714
+    },
+    {
+      "country": "MX",
+      "records": 18691
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8597",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125561",
+    "wikipedia": "https://en.wikipedia.org/wiki/Serranidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:23+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

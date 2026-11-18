@@ -1,0 +1,66 @@
+{
+  "name": "Trimmatom",
+  "rank": "genus",
+  "common_names": [
+    "Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 1062,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 272
+    },
+    {
+      "country": "PF",
+      "records": 163
+    },
+    {
+      "country": "AU",
+      "records": 111
+    },
+    {
+      "country": "FJ",
+      "records": 56
+    },
+    {
+      "country": "PW",
+      "records": 52
+    },
+    {
+      "country": "IO",
+      "records": 45
+    },
+    {
+      "country": "ID",
+      "records": 43
+    },
+    {
+      "country": "PH",
+      "records": 36
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377151",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205437",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:36+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

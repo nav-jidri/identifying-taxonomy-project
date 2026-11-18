@@ -1,0 +1,65 @@
+{
+  "name": "Halieutichthys",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Ogcocephalidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Halieutichthys is a genus of marine ray-finned fishes belonging to the family Ogcocephalidae, the deep-sea batfishes or sea bats. The fishes in this genus are found in the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Halieutichthys_aculeatus_2.jpg/330px-Halieutichthys_aculeatus_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Halieutichthys",
+  "occurrence_count": 2687,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1719
+    },
+    {
+      "country": "ZZ",
+      "records": 281
+    },
+    {
+      "country": "MX",
+      "records": 241
+    },
+    {
+      "country": "SR",
+      "records": 40
+    },
+    {
+      "country": "BS",
+      "records": 39
+    },
+    {
+      "country": "GY",
+      "records": 33
+    },
+    {
+      "country": "CO",
+      "records": 32
+    },
+    {
+      "country": "CU",
+      "records": 26
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2415007",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159189",
+    "wikipedia": "https://en.wikipedia.org/wiki/Halieutichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:15:23+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

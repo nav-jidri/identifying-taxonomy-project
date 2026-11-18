@@ -1,0 +1,72 @@
+{
+  "name": "Atractosteus spatula",
+  "rank": "species",
+  "common_names": [
+    "Gator Gar",
+    "alligator gar",
+    "Alligator Gar"
+  ],
+  "family": "Lepisosteidae",
+  "order": "Lepisosteiformes",
+  "class": "Holostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The alligator gar is a euryhaline ray-finned fish in the clade Ginglymodi of the infraclass Holostei, being most closely related to the bowfins. It is the largest species in the gar family (Lepisosteidae), and is among the largest freshwater fishes in North America. The fossil record traces its group's existence back to the Early Cretaceous over 100 million years ago. Gars are often referred to as \"primitive fishes\" or \"living fossils\", because they have retained some morphological characteristics of their early ancestors, such as a spiral valve intestine, which is also common to the digestive system of sharks, and the ability to breathe in both air and water. Their common name was derived from their resemblance to the American alligator, particularly their broad snouts and long, sharp teeth. It is suggested that an alligator gar can grow up to 10 ft (3.0 m) in length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alligator_Gar_10.JPG/330px-Alligator_Gar_10.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Alligator_gar",
+  "occurrence_count": 48144,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 47763
+    },
+    {
+      "country": "MX",
+      "records": 69
+    },
+    {
+      "country": "ZZ",
+      "records": 16
+    },
+    {
+      "country": "JP",
+      "records": 10
+    },
+    {
+      "country": "TH",
+      "records": 10
+    },
+    {
+      "country": "TW",
+      "records": 7
+    },
+    {
+      "country": "CR",
+      "records": 5
+    },
+    {
+      "country": "ID",
+      "records": 5
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346754",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279822",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alligator_gar",
+    "fishbase": "https://www.fishbase.se/summary/Atractosteus-spatula.html"
+  },
+  "fetched_at": "2026-11-18T21:13:22+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

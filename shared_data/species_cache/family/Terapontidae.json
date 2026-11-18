@@ -1,0 +1,68 @@
+{
+  "name": "Terapontidae",
+  "rank": "family",
+  "common_names": [
+    "grunters",
+    "thornfishes",
+    "tigerperches"
+  ],
+  "family": "Terapontidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 68161,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 48709
+    },
+    {
+      "country": "MZ",
+      "records": 4612
+    },
+    {
+      "country": "JP",
+      "records": 3288
+    },
+    {
+      "country": "PH",
+      "records": 1767
+    },
+    {
+      "country": "TW",
+      "records": 1472
+    },
+    {
+      "country": "ID",
+      "records": 958
+    },
+    {
+      "country": "IN",
+      "records": 791
+    },
+    {
+      "country": "CN",
+      "records": 625
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5072",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125568",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:23:33+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

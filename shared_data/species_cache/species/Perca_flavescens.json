@@ -1,0 +1,74 @@
+{
+  "name": "Perca flavescens",
+  "rank": "species",
+  "common_names": [
+    "American Perch",
+    "American Yellow Perch",
+    "American perch",
+    "European Perch",
+    "Green Hornet"
+  ],
+  "family": "Percidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The yellow perch, commonly referred to as perch, striped perch, American perch or preacher is a freshwater ray-finned fish from the perch family Percidae, native to much of central North America, particularly the Great Lakes–St. Lawrence River basin and the Upper Mississippi River catchment. It was first described in 1814 by Samuel Latham Mitchill from New York, and is closely related and morphologically similar to the European perch, and is sometimes considered a subspecies of its European counterpart.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Yellow_Perch_%28Perca_flavescens%29_%28cropped%29.jpg/330px-Yellow_Perch_%28Perca_flavescens%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Yellow_perch",
+  "occurrence_count": 89847,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 82059
+    },
+    {
+      "country": "CA",
+      "records": 7379
+    },
+    {
+      "country": "BZ",
+      "records": 52
+    },
+    {
+      "country": "CN",
+      "records": 3
+    },
+    {
+      "country": "AM",
+      "records": 2
+    },
+    {
+      "country": "MN",
+      "records": 2
+    },
+    {
+      "country": "GB",
+      "records": 1
+    },
+    {
+      "country": "MX",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2382004",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275313",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yellow_perch",
+    "fishbase": "https://www.fishbase.se/summary/Perca-flavescens.html"
+  },
+  "fetched_at": "2026-11-18T21:22:23+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Lophiodes",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Lophiidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Lophiodes is a genus of marine ray-finned fishes belonging to the family Lophiidae, the goosefishes, monkfishes and anglers. It is one of four extant genera in the family Lophiidae. The fish in this genus are found in the Atlantic, Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lophiodes_miacanthus.jpg/330px-Lophiodes_miacanthus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Lophiodes",
+  "occurrence_count": 2920,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 502
+    },
+    {
+      "country": "MX",
+      "records": 232
+    },
+    {
+      "country": "US",
+      "records": 181
+    },
+    {
+      "country": "NG",
+      "records": 128
+    },
+    {
+      "country": "TW",
+      "records": 128
+    },
+    {
+      "country": "PH",
+      "records": 110
+    },
+    {
+      "country": "JP",
+      "records": 99
+    },
+    {
+      "country": "PA",
+      "records": 92
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2415017",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205817",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lophiodes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:18:29+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

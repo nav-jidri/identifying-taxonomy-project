@@ -1,0 +1,73 @@
+{
+  "name": "Sprattus sprattus",
+  "rank": "species",
+  "common_names": [
+    "Brisling",
+    "European sprat",
+    "European sprat, Sprat",
+    "Garvie",
+    "Garvock"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 800900,
+  "top_countries": [
+    {
+      "country": "EE",
+      "records": 363676
+    },
+    {
+      "country": "GB",
+      "records": 91291
+    },
+    {
+      "country": "DK",
+      "records": 78720
+    },
+    {
+      "country": "SE",
+      "records": 61640
+    },
+    {
+      "country": "NL",
+      "records": 51255
+    },
+    {
+      "country": "DE",
+      "records": 50549
+    },
+    {
+      "country": "PL",
+      "records": 44495
+    },
+    {
+      "country": "LV",
+      "records": 15251
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413452",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126425",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Sprattus-sprattus.html"
+  },
+  "fetched_at": "2026-11-18T21:17:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

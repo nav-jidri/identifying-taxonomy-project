@@ -1,0 +1,67 @@
+{
+  "name": "Sarotherodon",
+  "rank": "genus",
+  "common_names": [
+    "Brushtooth Tilapias",
+    "brushtooth tilapias"
+  ],
+  "family": "Cichlidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 5731,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1160
+    },
+    {
+      "country": "SN",
+      "records": 566
+    },
+    {
+      "country": "CM",
+      "records": 493
+    },
+    {
+      "country": "MR",
+      "records": 450
+    },
+    {
+      "country": "CI",
+      "records": 298
+    },
+    {
+      "country": "NG",
+      "records": 263
+    },
+    {
+      "country": "IL",
+      "records": 225
+    },
+    {
+      "country": "CD",
+      "records": 224
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2372885",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270804",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:21:51+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Lophotidae",
+  "rank": "family",
+  "common_names": [
+    "Crestfishes",
+    "crestfishes"
+  ],
+  "family": "Lophotidae",
+  "order": "Lampriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Crestfishes, family Lophotidae, are lampriform fishes found in most oceans. It consists of two extant and four extinct genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Lophotus_capellei.jpg/330px-Lophotus_capellei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Crestfish",
+  "occurrence_count": 276,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 37
+    },
+    {
+      "country": "JP",
+      "records": 36
+    },
+    {
+      "country": "ZA",
+      "records": 34
+    },
+    {
+      "country": "US",
+      "records": 30
+    },
+    {
+      "country": "MX",
+      "records": 12
+    },
+    {
+      "country": "ZZ",
+      "records": 11
+    },
+    {
+      "country": "ES",
+      "records": 8
+    },
+    {
+      "country": "BM",
+      "records": 7
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3713",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125479",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crestfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Liopropoma carmabi",
+  "rank": "species",
+  "common_names": [
+    "Candy Bass",
+    "Candy basslet",
+    "Carmabi Fish",
+    "candy basslet",
+    "Candy Basslet"
+  ],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Liopropoma carmabi, the candy basslet, is a species of fish in the family Liopropomatidae.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Liopropoma_carmabi",
+  "occurrence_count": 105,
+  "top_countries": [
+    {
+      "country": "CW",
+      "records": 47
+    },
+    {
+      "country": "BZ",
+      "records": 14
+    },
+    {
+      "country": "BR",
+      "records": 6
+    },
+    {
+      "country": "ZZ",
+      "records": 6
+    },
+    {
+      "country": "BQ",
+      "records": 5
+    },
+    {
+      "country": "VI",
+      "records": 5
+    },
+    {
+      "country": "DM",
+      "records": 4
+    },
+    {
+      "country": "BL",
+      "records": 3
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387887",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275937",
+    "wikipedia": "https://en.wikipedia.org/wiki/Liopropoma_carmabi",
+    "fishbase": "https://www.fishbase.se/summary/Liopropoma-carmabi.html"
+  },
+  "fetched_at": "2026-11-18T21:12:17+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

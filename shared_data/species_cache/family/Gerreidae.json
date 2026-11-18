@@ -1,0 +1,68 @@
+{
+  "name": "Gerreidae",
+  "rank": "family",
+  "common_names": [
+    "Mojarras",
+    "Silverbiddies",
+    "mojarras"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 397935,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 187529
+    },
+    {
+      "country": "CO",
+      "records": 129225
+    },
+    {
+      "country": "AU",
+      "records": 22343
+    },
+    {
+      "country": "MX",
+      "records": 11531
+    },
+    {
+      "country": "PR",
+      "records": 9508
+    },
+    {
+      "country": "MZ",
+      "records": 7444
+    },
+    {
+      "country": "BR",
+      "records": 4941
+    },
+    {
+      "country": "JP",
+      "records": 3045
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4273",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151456",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

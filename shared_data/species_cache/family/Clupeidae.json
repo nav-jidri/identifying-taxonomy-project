@@ -1,0 +1,71 @@
+{
+  "name": "Clupeidae",
+  "rank": "family",
+  "common_names": [
+    "Clupeids",
+    "Hering",
+    "Herring",
+    "Herrings",
+    "Herrings and Sprats"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Clupeidae is a small family of clupeiform ray-finned fishes, comprising the true herrings and sprats, inhabiting temperate marine habitats in both hemispheres. Members of the family have a body protected with shiny cycloid scales, a single dorsal fin, and a fusiform body for quick, evasive swimming and pursuit of prey composed of small planktonic animals. Due to their small size and position in the lower trophic level of many marine food webs, the levels of methylmercury they bioaccumulate are very low, reducing the risk of mercury poisoning when consumed.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Clupea_harengus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_page_url": "https://en.wikipedia.org/wiki/Clupeidae",
+  "occurrence_count": 6588173,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 2581437
+    },
+    {
+      "country": "CL",
+      "records": 944205
+    },
+    {
+      "country": "US",
+      "records": 733420
+    },
+    {
+      "country": "GB",
+      "records": 408136
+    },
+    {
+      "country": "EE",
+      "records": 367645
+    },
+    {
+      "country": "DK",
+      "records": 243596
+    },
+    {
+      "country": "SE",
+      "records": 215465
+    },
+    {
+      "country": "NL",
+      "records": 187409
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7332",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125464",
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupeidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:09:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

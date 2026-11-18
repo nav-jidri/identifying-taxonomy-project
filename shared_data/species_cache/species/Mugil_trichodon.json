@@ -1,0 +1,73 @@
+{
+  "name": "Mugil trichodon",
+  "rank": "species",
+  "common_names": [
+    "Fantail Mullet",
+    "Mullet",
+    "Silver Mullet",
+    "Whirligig Mullet",
+    "White Mullet"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 388,
+  "top_countries": [
+    {
+      "country": "MX",
+      "records": 91
+    },
+    {
+      "country": "US",
+      "records": 83
+    },
+    {
+      "country": "BR",
+      "records": 32
+    },
+    {
+      "country": "BM",
+      "records": 25
+    },
+    {
+      "country": "BS",
+      "records": 19
+    },
+    {
+      "country": "PR",
+      "records": 12
+    },
+    {
+      "country": "JM",
+      "records": 10
+    },
+    {
+      "country": "PA",
+      "records": 10
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400602",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273660",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Mugil-trichodon.html"
+  },
+  "fetched_at": "2026-11-18T21:09:41+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

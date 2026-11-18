@@ -1,0 +1,70 @@
+{
+  "name": "Salmonidae",
+  "rank": "family",
+  "common_names": [
+    "Salmonids",
+    "Salmons",
+    "Trouts",
+    "Trouts And Salmons",
+    "salmonids"
+  ],
+  "family": "Salmonidae",
+  "order": "Salmoniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 7341190,
+  "top_countries": [
+    {
+      "country": "FR",
+      "records": 2871032
+    },
+    {
+      "country": "NO",
+      "records": 1502493
+    },
+    {
+      "country": "CA",
+      "records": 1176717
+    },
+    {
+      "country": "US",
+      "records": 718124
+    },
+    {
+      "country": "SE",
+      "records": 285144
+    },
+    {
+      "country": "GL",
+      "records": 222705
+    },
+    {
+      "country": "GB",
+      "records": 150993
+    },
+    {
+      "country": "CH",
+      "records": 60020
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8615",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125587",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:15:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Erotelis smaragdus",
+  "rank": "species",
+  "common_names": [
+    "Emerald Goby",
+    "Emerald Sleeper",
+    "Emerald sleeper",
+    "emerald sleeper"
+  ],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 372,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 124
+    },
+    {
+      "country": "BZ",
+      "records": 42
+    },
+    {
+      "country": "MX",
+      "records": 37
+    },
+    {
+      "country": "PA",
+      "records": 24
+    },
+    {
+      "country": "CU",
+      "records": 23
+    },
+    {
+      "country": "BR",
+      "records": 22
+    },
+    {
+      "country": "ZZ",
+      "records": 17
+    },
+    {
+      "country": "BS",
+      "records": 14
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386437",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280710",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Erotelis-smaragdus.html"
+  },
+  "fetched_at": "2026-11-18T21:10:40+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Barbatula",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Barbatula is a genus of fish in the family Nemacheilidae native to Europe and Asia. They are found in streams, rivers and lakes, and the genus also includes Europe's only cavefish, which only was discovered in the Danube–Aachtopf system in Germany in 2015.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Barbatula_barbatula_by_OpenCage.jpg/330px-Barbatula_barbatula_by_OpenCage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Barbatula",
+  "occurrence_count": 758670,
+  "top_countries": [
+    {
+      "country": "FR",
+      "records": 610673
+    },
+    {
+      "country": "BE",
+      "records": 52112
+    },
+    {
+      "country": "GB",
+      "records": 20050
+    },
+    {
+      "country": "NL",
+      "records": 18336
+    },
+    {
+      "country": "DE",
+      "records": 15947
+    },
+    {
+      "country": "ES",
+      "records": 13430
+    },
+    {
+      "country": "KR",
+      "records": 6695
+    },
+    {
+      "country": "CH",
+      "records": 4341
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2357544",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Barbatula",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

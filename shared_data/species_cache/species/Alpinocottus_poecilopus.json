@@ -1,0 +1,30 @@
+{
+  "name": "Alpinocottus poecilopus",
+  "rank": "species",
+  "common_names": [],
+  "family": "Cottidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": null,
+  "top_countries": [],
+  "iucn": null,
+  "links": {
+    "gbif": null,
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1912698",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Alpinocottus-poecilopus.html"
+  },
+  "fetched_at": "2026-11-18T21:16:39+00:00",
+  "sources_ok": [
+    "worms"
+  ]
+}

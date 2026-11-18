@@ -1,0 +1,67 @@
+{
+  "name": "Anchoa",
+  "rank": "genus",
+  "common_names": [
+    "Common Anchovies",
+    "common anchovies"
+  ],
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 270772,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 257903
+    },
+    {
+      "country": "MX",
+      "records": 2991
+    },
+    {
+      "country": "ZZ",
+      "records": 2429
+    },
+    {
+      "country": "BR",
+      "records": 1566
+    },
+    {
+      "country": "PR",
+      "records": 1401
+    },
+    {
+      "country": "PA",
+      "records": 760
+    },
+    {
+      "country": "CO",
+      "records": 496
+    },
+    {
+      "country": "GF",
+      "records": 477
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413860",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158697",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:51+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

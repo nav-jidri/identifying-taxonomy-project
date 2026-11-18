@@ -1,0 +1,68 @@
+{
+  "name": "Atractosteus",
+  "rank": "genus",
+  "common_names": [
+    "Large Gars",
+    "broadhead gars"
+  ],
+  "family": "Lepisosteidae",
+  "order": "Lepisosteiformes",
+  "class": "Holostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Atractosteus is a genus of gars in the family Lepisosteidae, with three extant species. It is one of two surviving gar genera alongside Lepisosteus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alligator_Gar_10.JPG/330px-Alligator_Gar_10.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Atractosteus",
+  "occurrence_count": 49142,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 48191
+    },
+    {
+      "country": "MX",
+      "records": 280
+    },
+    {
+      "country": "ZZ",
+      "records": 72
+    },
+    {
+      "country": "GT",
+      "records": 63
+    },
+    {
+      "country": "CU",
+      "records": 47
+    },
+    {
+      "country": "CR",
+      "records": 24
+    },
+    {
+      "country": "NI",
+      "records": 20
+    },
+    {
+      "country": "UZ",
+      "records": 16
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346750",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268439",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atractosteus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:25+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

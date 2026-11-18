@@ -1,0 +1,55 @@
+{
+  "name": "Symphurus orientalis",
+  "rank": "species",
+  "common_names": [],
+  "family": "Cynoglossidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 299,
+  "top_countries": [
+    {
+      "country": "TW",
+      "records": 259
+    },
+    {
+      "country": "JP",
+      "records": 30
+    },
+    {
+      "country": "PH",
+      "records": 5
+    },
+    {
+      "country": "KR",
+      "records": 2
+    },
+    {
+      "country": "VU",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2409522",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274266",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Symphurus-orientalis.html"
+  },
+  "fetched_at": "2026-11-18T21:15:30+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

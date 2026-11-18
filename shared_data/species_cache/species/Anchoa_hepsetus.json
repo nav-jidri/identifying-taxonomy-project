@@ -1,0 +1,73 @@
+{
+  "name": "Anchoa hepsetus",
+  "rank": "species",
+  "common_names": [
+    "Anchovy",
+    "Anchovy Fry",
+    "Broad-striped Anchovy",
+    "Broad-striped anchovy",
+    "Striped Anchovy"
+  ],
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 18959,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 17380
+    },
+    {
+      "country": "ZZ",
+      "records": 710
+    },
+    {
+      "country": "MX",
+      "records": 480
+    },
+    {
+      "country": "BR",
+      "records": 22
+    },
+    {
+      "country": "VE",
+      "records": 22
+    },
+    {
+      "country": "VI",
+      "records": 19
+    },
+    {
+      "country": "GT",
+      "records": 17
+    },
+    {
+      "country": "PA",
+      "records": 17
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413913",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158698",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Anchoa-hepsetus.html"
+  },
+  "fetched_at": "2026-11-18T21:19:48+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

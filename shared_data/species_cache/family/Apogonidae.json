@@ -1,0 +1,70 @@
+{
+  "name": "Apogonidae",
+  "rank": "family",
+  "common_names": [
+    "Cardinalfish",
+    "Cardinalfishes",
+    "cardinal fish",
+    "cardinalfishes"
+  ],
+  "family": "Apogonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cardinalfishes are a family, Apogonidae, of ray-finned fishes found in the Atlantic, Indian, and Pacific Oceans; they are chiefly marine, but some species are found in brackish water and a few are found in fresh water. A handful of species are kept in aquariums and are popular as small, peaceful, and colourful fish. The family includes about 370 species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pterapogon_kauderni.jpg/330px-Pterapogon_kauderni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Apogonidae",
+  "occurrence_count": 466726,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 276027
+    },
+    {
+      "country": "AU",
+      "records": 65541
+    },
+    {
+      "country": "JP",
+      "records": 22353
+    },
+    {
+      "country": "PR",
+      "records": 11628
+    },
+    {
+      "country": "PH",
+      "records": 8616
+    },
+    {
+      "country": "ID",
+      "records": 6769
+    },
+    {
+      "country": "FR",
+      "records": 5675
+    },
+    {
+      "country": "FJ",
+      "records": 3689
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4236",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125518",
+    "wikipedia": "https://en.wikipedia.org/wiki/Apogonidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:08+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Eucinostomus",
+  "rank": "genus",
+  "common_names": [
+    "Mojarras",
+    "mojarras",
+    "mojarritas",
+    "shortspine mojarras"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 180362,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 160453
+    },
+    {
+      "country": "MX",
+      "records": 6912
+    },
+    {
+      "country": "BR",
+      "records": 2576
+    },
+    {
+      "country": "PR",
+      "records": 2374
+    },
+    {
+      "country": "SN",
+      "records": 1302
+    },
+    {
+      "country": "PA",
+      "records": 901
+    },
+    {
+      "country": "CI",
+      "records": 472
+    },
+    {
+      "country": "CO",
+      "records": 429
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369470",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159731",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

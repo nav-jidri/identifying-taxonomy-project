@@ -1,0 +1,73 @@
+{
+  "name": "Mugil cephalus",
+  "rank": "species",
+  "common_names": [
+    "Black Mullet",
+    "Black True Mullet",
+    "Black true mullet",
+    "Bright Mullet",
+    "Bully"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 246650,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 211219
+    },
+    {
+      "country": "AU",
+      "records": 11323
+    },
+    {
+      "country": "JP",
+      "records": 7543
+    },
+    {
+      "country": "KR",
+      "records": 2038
+    },
+    {
+      "country": "MZ",
+      "records": 1845
+    },
+    {
+      "country": "ES",
+      "records": 1409
+    },
+    {
+      "country": "MX",
+      "records": 1141
+    },
+    {
+      "country": "NZ",
+      "records": 1048
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/8189568",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Mugil-cephalus.html"
+  },
+  "fetched_at": "2026-11-18T21:22:33+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}
