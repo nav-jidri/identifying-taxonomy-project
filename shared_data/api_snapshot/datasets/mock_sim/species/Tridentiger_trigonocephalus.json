@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Tridentiger trigonocephalus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Chameleon goby",
+  "common_names": [
+   "Japanese Goby",
+   "Striped Tripletooth Goby",
+   "Trident Goby"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The chameleon goby is a species of ray-finned fish native to marine and brackish waters along the coasts of eastern Asia. It has also spread to other parts of the world where it is found in waters with varying degrees of salinity.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/T.trigonocephalus.jpg/330px-T.trigonocephalus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chameleon_goby",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 1785
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 1568
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 209
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 191
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 127
+   },
+   {
+    "country": "Netherlands",
+    "code": "NL",
+    "records": 28
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 20
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 4640,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2376462",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283049",
+   "wikipedia": "https://en.wikipedia.org/wiki/Chameleon_goby",
+   "fishbase": "https://www.fishbase.se/summary/Tridentiger-trigonocephalus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:56:45+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 286,
+  "confidence": 0.8884213937746062,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S06",
+    "lat": 13.103,
+    "lon": -64.981,
+    "reads": 286
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Tridentiger trigonocephalus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Tridentiger",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Tridentiger",
+    "rank": "genus",
+    "identity": 97.61,
+    "agrees": false
+   }
+  ]
+ }
+}

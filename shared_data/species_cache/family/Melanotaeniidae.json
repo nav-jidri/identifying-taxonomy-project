@@ -1,0 +1,80 @@
+{
+  "name": "Melanotaeniidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "blue eyes",
+  "common_names": [
+    "rainbow fishes"
+  ],
+  "family": "Melanotaeniidae",
+  "order": "Atheriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 30229
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1358
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 890
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 74
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 69
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 25
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 10
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 33212,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7174",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151839",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:36:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

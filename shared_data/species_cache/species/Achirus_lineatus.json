@@ -1,0 +1,79 @@
+{
+  "name": "Achirus lineatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lined Sole",
+  "common_names": [],
+  "family": "Achiridae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The lined sole is a ray-finned flatfish found in the Western Atlantic. Its common length is 17 cm. Often considered a trash fish in commercial trawling, it is of little or no economic value.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Achirus_lineatus_SI.jpg/330px-Achirus_lineatus_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Achirus_lineatus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 9556
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2515
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 614
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 477
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 156
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 45
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 38
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 28
+    }
+  ],
+  "occurrence_count": 13700,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408224",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279493",
+    "wikipedia": "https://en.wikipedia.org/wiki/Achirus_lineatus",
+    "fishbase": "https://www.fishbase.se/summary/Achirus-lineatus.html"
+  },
+  "fetched_at": "2026-11-18T22:12:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

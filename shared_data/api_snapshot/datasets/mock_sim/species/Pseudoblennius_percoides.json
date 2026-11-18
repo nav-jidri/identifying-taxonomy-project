@@ -1,0 +1,82 @@
+{
+ "info": {
+  "name": "Pseudoblennius percoides",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Sunrise",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Scorpaeniformes",
+  "family": "Cottidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 1073
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 56
+   }
+  ],
+  "occurrence_count": 1143,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2333897",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282410",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Pseudoblennius-percoides.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:49:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1179,
+  "confidence": 0.7688570022583008,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 1179
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pseudoblennius percoides",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pseudoblennius percoides",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pseudoblennius percoides",
+    "rank": "species",
+    "identity": 99.41,
+    "agrees": true
+   }
+  ]
+ }
+}

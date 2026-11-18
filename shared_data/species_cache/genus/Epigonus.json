@@ -1,0 +1,78 @@
+{
+  "name": "Epigonus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Epigonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 28839
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 4890
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 2116
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1209
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 791
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 551
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 244
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 227
+    }
+  ],
+  "occurrence_count": 42108,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2395026",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125967",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

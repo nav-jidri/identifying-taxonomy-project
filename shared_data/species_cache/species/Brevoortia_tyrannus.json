@@ -1,12 +1,15 @@
 {
   "name": "Brevoortia tyrannus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic Menhaden",
   "common_names": [
-    "Atlantic Menhaden",
-    "Atlantic menhaden",
     "Bony Fish",
     "Bugfish",
-    "Bunker"
+    "Bunker",
+    "Fatback",
+    "Menhadem"
   ],
   "family": "Clupeidae",
   "order": "Clupeiformes",
@@ -19,55 +22,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 7625,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 5554
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1430
     },
     {
-      "country": "IS",
+      "country": "Iceland",
+      "code": "IS",
       "records": 189
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 14
     },
     {
-      "country": "AR",
+      "country": "Argentina",
+      "code": "AR",
       "records": 13
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 13
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 11
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 3
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 7625,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5214544",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158691",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Brevoortia-tyrannus.html"
   },
-  "fetched_at": "2026-11-18T21:21:39+00:00",
+  "fetched_at": "2026-11-18T22:16:02+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

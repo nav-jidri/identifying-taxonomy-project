@@ -1,10 +1,11 @@
 {
   "name": "Mugilogobius",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
   "common_names": [
-    "Gobies",
-    "Mullet Gobies",
-    "mullet gobies"
+    "Mullet Gobies"
   ],
   "family": "Gobiidae",
   "order": "Perciformes",
@@ -17,53 +18,64 @@
   "description": "Mugilogobius is a genus of fish in the family Oxudercidae. They are found in fresh, brackish and marine water of the Indo-Pacific region. Several of the freshwater species have highly restricted distributions.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mugilogobius_abei_%28Shizuoka%2CJapan%29.jpg/330px-Mugilogobius_abei_%28Shizuoka%2CJapan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Mugilogobius",
-  "occurrence_count": 5236,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mugilogobius",
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 2180
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 984
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 394
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 293
     },
     {
-      "country": "SG",
+      "country": "Singapore",
+      "code": "SG",
       "records": 216
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 132
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 116
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 95
     }
   ],
+  "occurrence_count": 5236,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2376832",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204411",
     "wikipedia": "https://en.wikipedia.org/wiki/Mugilogobius",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:18:06+00:00",
+  "fetched_at": "2026-11-18T22:38:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

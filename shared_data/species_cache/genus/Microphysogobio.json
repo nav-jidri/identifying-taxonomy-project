@@ -1,9 +1,10 @@
 {
   "name": "Microphysogobio",
   "rank": "genus",
-  "common_names": [
-    "Longnose Gudgeons"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longnose Gudgeons",
+  "common_names": [],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
   "class": "Teleostei",
@@ -12,56 +13,66 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": "Microphysogobio is a genus of freshwater fish in the family Gobionidae, the gudgeons. The fishes in this genus are native to East Asia.",
-  "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Microphysogobio_alticorpus.jpg/330px-Microphysogobio_alticorpus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Microphysogobio",
-  "occurrence_count": 32424,
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 29830
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 1550
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 310
     },
     {
-      "country": "VN",
+      "country": "Vietnam",
+      "code": "VN",
       "records": 140
     },
     {
-      "country": "RU",
+      "country": "Russian Federation",
+      "code": "RU",
       "records": 10
     },
     {
-      "country": "KP",
+      "country": "North Korea",
+      "code": "KP",
       "records": 1
     },
     {
-      "country": "NA",
+      "country": "Namibia",
+      "code": "NA",
       "records": 1
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 1
     }
   ],
+  "occurrence_count": 32424,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2367312",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269873",
-    "wikipedia": "https://en.wikipedia.org/wiki/Microphysogobio",
+    "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:02+00:00",
+  "fetched_at": "2026-11-18T22:37:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms",
-    "wikipedia"
-  ]
+    "worms"
+  ],
+  "skipped_pages": []
 }

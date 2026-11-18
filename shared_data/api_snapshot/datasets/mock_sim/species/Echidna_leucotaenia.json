@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Echidna leucotaenia",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "White-banded Moray Eel",
+  "common_names": [
+   "Whiteface Moray"
+  ],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Muraenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Echidna leucotaenia, the whiteface moray, also known as the white-banded moray eel, is a moray eel. It was described by Schultz in 1943. It is a tropical, marine and freshwater eel which is known from the Indo-Pacific, including East Africa, the Line Islands, the Tuamotu Islands, and Johnston Island. It dwells at a depth range of 0 to 24 metres, and leads a benthic lifestyle in reefs. Males can reach a maximum total length of 75 centimetres (30 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Echidna_leucotaenia",
+  "top_countries": [
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 44
+   },
+   {
+    "country": "Marshall Islands",
+    "code": "MH",
+    "records": 19
+   },
+   {
+    "country": "Micronesia, Federated States of",
+    "code": "FM",
+    "records": 12
+   },
+   {
+    "country": "British Indian Ocean Territory",
+    "code": "IO",
+    "records": 11
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 11
+   },
+   {
+    "country": "Kiribati",
+    "code": "KI",
+    "records": 10
+   },
+   {
+    "country": "Seychelles",
+    "code": "SC",
+    "records": 7
+   },
+   {
+    "country": "American Samoa",
+    "code": "AS",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 174,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5213095",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217470",
+   "wikipedia": "https://en.wikipedia.org/wiki/Echidna_leucotaenia",
+   "fishbase": "https://www.fishbase.se/summary/Echidna-leucotaenia.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:23:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2600,
+  "confidence": 0.7560782432556152,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 2600
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Echidna leucotaenia",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Echidna",
+    "rank": "genus",
+    "identity": 98.8,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Echidna",
+    "rank": "genus",
+    "identity": 98.81,
+    "agrees": false
+   }
+  ]
+ }
+}

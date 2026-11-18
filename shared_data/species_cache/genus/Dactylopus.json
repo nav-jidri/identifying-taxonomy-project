@@ -1,0 +1,79 @@
+{
+  "name": "Dactylopus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Callionymidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Dactylopus is a genus of dragonets native to the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Fingered_Dragonet_-_Dactylopus_dactylopus_2.jpg/330px-Fingered_Dragonet_-_Dactylopus_dactylopus_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dactylopus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 715
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 255
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 190
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 55
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 37
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 33
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 28
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 23
+    }
+  ],
+  "occurrence_count": 1410,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386593",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=296469",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dactylopus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:21:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

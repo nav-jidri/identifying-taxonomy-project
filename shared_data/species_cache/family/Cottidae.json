@@ -1,12 +1,15 @@
 {
   "name": "Cottidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Baikal Sculpins",
   "common_names": [
-    "Baikal Sculpins",
     "Bullheads",
     "Cottid Sculpins",
     "Cottids",
-    "Scaleless Sculpins"
+    "Scaleless Sculpins",
+    "Sculpins"
   ],
   "family": "Cottidae",
   "order": "Scorpaeniformes",
@@ -19,52 +22,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 3141678,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 1442172
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 685730
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 633084
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 115831
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 70288
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 35292
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 26824
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 17832
     }
   ],
+  "occurrence_count": 3141678,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8621",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125589",
     "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:16:44+00:00",
+  "fetched_at": "2026-11-18T22:20:02+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

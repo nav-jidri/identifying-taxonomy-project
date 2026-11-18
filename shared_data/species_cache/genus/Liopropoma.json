@@ -1,6 +1,9 @@
 {
   "name": "Liopropoma",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Serranidae",
   "order": "Perciformes",
@@ -10,56 +13,66 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": "Liopropoma is a genus of marine ray-finned fish in the family Liopropomatidae. They are sometimes seen in the marine aquarium trade.",
-  "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Liopropoma_aberrans.jpg/330px-Liopropoma_aberrans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Liopropoma",
-  "occurrence_count": 55712,
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 47834
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 5094
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 338
     },
     {
-      "country": "CW",
+      "country": "Curaçao",
+      "code": "CW",
       "records": 228
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 158
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 152
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 140
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 105
     }
   ],
+  "occurrence_count": 55712,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2387849",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159229",
-    "wikipedia": "https://en.wikipedia.org/wiki/Liopropoma",
+    "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:20+00:00",
+  "fetched_at": "2026-11-18T22:33:45+00:00",
   "sources_ok": [
     "gbif",
-    "worms",
-    "wikipedia"
-  ]
+    "worms"
+  ],
+  "skipped_pages": []
 }

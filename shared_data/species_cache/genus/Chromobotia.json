@@ -1,0 +1,77 @@
+{
+  "name": "Chromobotia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 62
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 8
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 6
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 5
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 3
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 2
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 2
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 225,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2367814",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:18:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

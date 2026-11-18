@@ -1,0 +1,79 @@
+{
+  "name": "Nezumia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Macrouridae",
+  "order": "Gadiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Nezumia is a genus of rattails. The generic name derives from the Japanese 鼠 (nezumi), meaning \"mouse\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nezumia_cyrano.jpg/330px-Nezumia_cyrano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Nezumia",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 20853
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 5648
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 3307
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2332
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 2087
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 739
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 700
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 607
+    }
+  ],
+  "occurrence_count": 42105,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2416858",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125754",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nezumia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

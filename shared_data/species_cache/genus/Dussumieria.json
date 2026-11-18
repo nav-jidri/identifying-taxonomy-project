@@ -1,9 +1,10 @@
 {
   "name": "Dussumieria",
   "rank": "genus",
-  "common_names": [
-    "Rainbow Sardines"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rainbow Sardines",
+  "common_names": [],
   "family": "Dussumieriidae",
   "order": "Clupeiformes",
   "class": "Teleostei",
@@ -12,55 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
+  "description": "Dussumieria is the genus of rainbow sardines, a group within the round herring family Dussumieriidae. They are found in Indo-Pacific.",
+  "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 2981,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dussumieria",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 1707
     },
     {
-      "country": "IN",
+      "country": "India",
+      "code": "IN",
       "records": 182
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 113
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 108
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 99
     },
     {
-      "country": "TZ",
+      "country": "Tanzania",
+      "code": "TZ",
       "records": 98
     },
     {
-      "country": "TH",
+      "country": "Thailand",
+      "code": "TH",
       "records": 82
     },
     {
-      "country": "IL",
+      "country": "Israel",
+      "code": "IL",
       "records": 52
     }
   ],
+  "occurrence_count": 2981,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2412965",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125718",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dussumieria",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:18:39+00:00",
+  "fetched_at": "2026-11-18T22:23:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

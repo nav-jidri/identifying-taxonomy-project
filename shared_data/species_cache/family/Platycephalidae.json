@@ -1,0 +1,81 @@
+{
+  "name": "Platycephalidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Flatheads",
+  "common_names": [
+    "Typical Flatheads"
+  ],
+  "family": "Platycephalidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Platycephalidae are a family of marine ray-finned fish, most commonly referred to as flatheads. They ambush predators which lay on the seabed, being demersal. The family ranges throughout the Indo-Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fringe-Lipped_Flathead.jpg/330px-Fringe-Lipped_Flathead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Platycephalidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 139242
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4118
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1852
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1090
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 886
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 867
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 613
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 555
+    }
+  ],
+  "occurrence_count": 157559,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5101",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125593",
+    "wikipedia": "https://en.wikipedia.org/wiki/Platycephalidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

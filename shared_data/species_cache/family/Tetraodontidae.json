@@ -1,0 +1,85 @@
+{
+  "name": "Tetraodontidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Blaasops",
+  "common_names": [
+    "Blowfishes",
+    "Globefishes",
+    "Pufferfish",
+    "Puffers",
+    "Rabbitfishes"
+  ],
+  "family": "Tetraodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tetraodontidae is a family of marine and freshwater fish in the order Tetraodontiformes. The family includes many familiar species variously called pufferfishes, puffers, balloonfishes, blowfishes, blowers, blowies, bubblefishes, globefishes, swellfishes, toadfishes, toadies, botetes, toadle, honey toads, sugar toads, and sea squabs. They are morphologically similar to the closely related porcupinefish, which have large external spines. The family name comes from Ancient Greek τετρα- (tetra-), meaning \"four\", and ὀδούς (odoús), meaning \"tooth\", referring to the four teeth of the type genus Tetraodon.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tetraodon-hispidus.jpg/330px-Tetraodon-hispidus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tetraodontidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 174166
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 52543
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 11614
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 11117
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 8563
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 8317
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 6023
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 4443
+    }
+  ],
+  "occurrence_count": 355197,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2219",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125612",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tetraodontidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

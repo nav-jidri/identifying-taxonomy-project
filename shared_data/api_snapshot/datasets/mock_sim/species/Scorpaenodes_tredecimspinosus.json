@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Scorpaenodes tredecimspinosus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Deepreef Scorpionfish",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Scorpaeniformes",
+  "family": "Scorpaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 64
+   },
+   {
+    "country": "Curaçao",
+    "code": "CW",
+    "records": 36
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 23
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 19
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 16
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 14
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 14
+   },
+   {
+    "country": "Dominica",
+    "code": "DM",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 227,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2334371",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274754",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Scorpaenodes-tredecimspinosus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:53:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 292,
+  "confidence": 0.9761446118354797,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 292
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Scorpaenodes tredecimspinosus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Scorpaenodes tredecimspinosus",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Scorpaenodes tredecimspinosus",
+    "rank": "species",
+    "identity": 98.82,
+    "agrees": true
+   }
+  ]
+ }
+}

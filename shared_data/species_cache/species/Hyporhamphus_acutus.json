@@ -1,0 +1,80 @@
+{
+  "name": "Hyporhamphus acutus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Acute Halfbeak",
+  "common_names": [
+    "Pacific halfbeak"
+  ],
+  "family": "Hemiramphidae",
+  "order": "Beloniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 38
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 27
+    },
+    {
+      "country": "Marshall Islands",
+      "code": "MH",
+      "records": 24
+    },
+    {
+      "country": "Kiribati",
+      "code": "KI",
+      "records": 12
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 11
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 9
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 9
+    },
+    {
+      "country": "Cook Islands",
+      "code": "CK",
+      "records": 6
+    }
+  ],
+  "occurrence_count": 215,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4286172",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=213173",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Hyporhamphus-acutus.html"
+  },
+  "fetched_at": "2026-11-18T23:05:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

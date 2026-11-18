@@ -1,0 +1,54 @@
+{
+  "name": "Retropinnidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "New Zealand smelts",
+  "common_names": [],
+  "family": "Retropinnidae",
+  "order": "Osmeriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Retropinnidae are a family of bony fishes that contains the Southern Hemisphere smelts and graylings. They are the only members of the suborder Retropinnoidei. They are closely related to the northern smelts (Osmeroidei), which they greatly resemble, but not to the northern graylings (Thymallus). Species from this family are only found in southeastern Australia and New Zealand, although a fossil otolith suggests that they may have also inhabited southern South America during the Neogene. Although a few species are partly marine, most inhabit fresh or brackish water.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Retropinna_retropinna_%28New_Zealand_smelt%29.gif/330px-Retropinna_retropinna_%28New_Zealand_smelt%29.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Retropinnidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 30943
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 6589
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 37585,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8483",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154214",
+    "wikipedia": "https://en.wikipedia.org/wiki/Retropinnidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

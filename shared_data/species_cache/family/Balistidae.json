@@ -1,11 +1,11 @@
 {
   "name": "Balistidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Filefishes",
   "common_names": [
-    "Filefishes",
-    "Triggerfishes",
-    "filefishes",
-    "triggerfishes"
+    "Triggerfishes"
   ],
   "family": "Balistidae",
   "order": "Tetraodontiformes",
@@ -18,53 +18,64 @@
   "description": "Triggerfish are one of 41 species of marine, ray-finned fishes belonging to the family Balistidae. Often brightly colored and marked by lines and spots, they inhabit tropical and subtropical oceans throughout the world, with the greatest species richness in the Indo-Pacific. Most are found in relatively shallow, coastal habitats, especially at coral reefs, but a few, such as the oceanic triggerfish, are pelagic, inhabiting the open ocean.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Balistes_vetula_-_01.jpg/330px-Balistes_vetula_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Triggerfish",
-  "occurrence_count": 429471,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Triggerfish",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 256658
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 25114
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 19496
     },
     {
-      "country": "AS",
+      "country": "American Samoa",
+      "code": "AS",
       "records": 11238
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 11068
     },
     {
-      "country": "UM",
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
       "records": 8614
     },
     {
-      "country": "MP",
+      "country": "Northern Mariana Islands",
+      "code": "MP",
       "records": 7159
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 6474
     }
   ],
+  "occurrence_count": 429471,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5899",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125607",
     "wikipedia": "https://en.wikipedia.org/wiki/Triggerfish",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:10:17+00:00",
+  "fetched_at": "2026-11-18T23:04:56+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

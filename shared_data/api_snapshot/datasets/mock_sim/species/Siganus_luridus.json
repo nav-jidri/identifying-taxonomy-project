@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Siganus luridus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Dusky spinefoot",
+  "common_names": [
+   "squaretail rabbitfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Siganidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The dusky spinefoot, also known as the squaretail rabbitfish, is a species of marine ray-finned fish, a rabbitfish belonging to the family Siganidae. It is native to the western Indian Ocean which has spread to the Mediterranean Sea through the Suez Canal. Its fin spines contain venom. It is regarded as a food fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Siganus_luridus_Karpathos_02.jpg/330px-Siganus_luridus_Karpathos_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dusky_spinefoot",
+  "top_countries": [
+   {
+    "country": "Greece",
+    "code": "GR",
+    "records": 2388
+   },
+   {
+    "country": "Malta",
+    "code": "MT",
+    "records": 1241
+   },
+   {
+    "country": "Italy",
+    "code": "IT",
+    "records": 696
+   },
+   {
+    "country": "Croatia",
+    "code": "HR",
+    "records": 615
+   },
+   {
+    "country": "Egypt",
+    "code": "EG",
+    "records": 321
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 278
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 142
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 111
+   }
+  ],
+  "occurrence_count": 6426,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2390262",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127044",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dusky_spinefoot",
+   "fishbase": "https://www.fishbase.se/summary/Siganus-luridus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:53:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2,
+  "confidence": 0.8036260008811951,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 2
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Siganus luridus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Siganus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Siganus",
+    "rank": "genus",
+    "identity": 97.65,
+    "agrees": false
+   }
+  ]
+ }
+}

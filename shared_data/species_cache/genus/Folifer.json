@@ -1,0 +1,64 @@
+{
+  "name": "Folifer",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Folifer is a monospecific genus of brackish and freshwater ray-finned fish belonging to the Cyprinidae family. The only species in the genus is Folifer brevifilis, a fish widely distributed throughout Southeast Asia and southern China, including Hainan.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Folifer",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 26
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 14
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 9
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 3
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 64,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2364281",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269164",
+    "wikipedia": "https://en.wikipedia.org/wiki/Folifer",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:26:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

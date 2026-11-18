@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Sarotherodon melanotheron",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Blackchin tilapia",
+  "common_names": [
+   "African blackchin tilapia",
+   "blackchin mouthbreeder"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Cichlidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The blackchin tilapia, formerly Tilapia melanotheron, T. heudelotii and T. leonensis, is a species of cichlid native to coastal west Africa. It is a paternal mouthbrooder which has been introduced to Asia and North America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Blackchin_tilapia.png/330px-Blackchin_tilapia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Blackchin_tilapia",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1154
+   },
+   {
+    "country": "Senegal",
+    "code": "SN",
+    "records": 452
+   },
+   {
+    "country": "Mauritania",
+    "code": "MR",
+    "records": 347
+   },
+   {
+    "country": "Côte d'Ivoire",
+    "code": "CI",
+    "records": 193
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 151
+   },
+   {
+    "country": "Nigeria",
+    "code": "NG",
+    "records": 121
+   },
+   {
+    "country": "Gambia",
+    "code": "GM",
+    "records": 120
+   },
+   {
+    "country": "Benin",
+    "code": "BJ",
+    "records": 95
+   }
+  ],
+  "occurrence_count": 3144,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/4285710",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293732",
+   "wikipedia": "https://en.wikipedia.org/wiki/Blackchin_tilapia",
+   "fishbase": "https://www.fishbase.se/summary/Sarotherodon-melanotheron.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:51:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1384,
+  "confidence": 0.8006849662761468,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 1384
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Sarotherodon melanotheron",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Sarotherodon melanotheron",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Sarotherodon melanotheron",
+    "rank": "species",
+    "identity": 98.21,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "info": {
+  "name": "Bathygobius lacertus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Checkerboard Frillfin",
+  "common_names": [
+   "Checkerboard Frillfin Goby"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 43
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 40
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 31
+   },
+   {
+    "country": "Virgin Islands, U.S.",
+    "code": "VI",
+    "records": 24
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 21
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 12
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 11
+   },
+   {
+    "country": "Curaçao",
+    "code": "CW",
+    "records": 7
+   }
+  ],
+  "occurrence_count": 219,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/7382528",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=933118",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Bathygobius-lacertus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:15:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 129,
+  "confidence": 0.884717043518096,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 35
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 73
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 20
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Bathygobius lacertus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Bathygobius",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Bathygobius",
+    "rank": "genus",
+    "identity": 97.63,
+    "agrees": false
+   }
+  ]
+ }
+}

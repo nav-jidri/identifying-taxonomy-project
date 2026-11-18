@@ -1,6 +1,9 @@
 {
   "name": "Clariger cosmurus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Gobiidae",
   "order": "Perciformes",
@@ -13,31 +16,33 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 184,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 171
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 3
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 184,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2376072",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280205",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Clariger-cosmurus.html"
   },
-  "fetched_at": "2026-11-18T21:13:53+00:00",
+  "fetched_at": "2026-11-18T22:19:01+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

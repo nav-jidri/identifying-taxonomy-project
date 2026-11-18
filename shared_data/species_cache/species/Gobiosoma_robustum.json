@@ -1,0 +1,53 @@
+{
+  "name": "Gobiosoma robustum",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "code goby",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 16774
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 98
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 65
+    }
+  ],
+  "occurrence_count": 16961,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5208826",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276514",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Gobiosoma-robustum.html"
+  },
+  "fetched_at": "2026-11-18T22:28:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

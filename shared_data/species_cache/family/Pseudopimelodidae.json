@@ -1,0 +1,80 @@
+{
+  "name": "Pseudopimelodidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bumblebee Catfishes",
+  "common_names": [
+    "dwarf marbled catfishes"
+  ],
+  "family": "Pseudopimelodidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The Pseudopimelodidae are a small family of catfishes known as the bumblebee catfishes or dwarf marbled catfishes. Some of these fish are popular aquarium fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lophiosilurus_alexandri.jpg/330px-Lophiosilurus_alexandri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudopimelodidae",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 6973
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3590
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 827
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 708
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 232
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 209
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 180
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 121
+    }
+  ],
+  "occurrence_count": 13515,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5165",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudopimelodidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:49:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

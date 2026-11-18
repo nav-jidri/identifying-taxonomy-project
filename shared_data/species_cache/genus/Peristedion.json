@@ -1,0 +1,79 @@
+{
+  "name": "Peristedion",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Peristediidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Peristedion is a genus of marine ray-finned fish belonging to the subfamily Peristediinae, the armoured gurnards or armored sea robins. These fishes are found in Atlantic and Indo-West Pacific ocean waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Slender_searobin_%28_Peristedion_gracile_%29.jpg/330px-Slender_searobin_%28_Peristedion_gracile_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Peristedion",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2418
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 637
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 412
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 321
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 239
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 214
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 131
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 123
+    }
+  ],
+  "occurrence_count": 7129,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2334959",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126165",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peristedion",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:45:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

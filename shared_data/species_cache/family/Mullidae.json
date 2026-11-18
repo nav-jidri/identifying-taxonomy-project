@@ -1,0 +1,82 @@
+{
+  "name": "Mullidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Goat Fishes",
+  "common_names": [
+    "Red Mullets",
+    "Surmullets"
+  ],
+  "family": "Mullidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The goatfishes, or mullets, are ray-finned fish of the family Mullidae, the only family in the suborder Mulloidei of the order Syngnathiformes. The family is also sometimes referred to as the red mullets, which also refers more narrowly to the genus Mullus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mulloidichthys_vanicolensis%2C_Jemeluk_Wall%2C_Amed%2C_Bali%2C_Indonesia_imported_from_iNaturalist_photo_429994681.jpg/330px-Mulloidichthys_vanicolensis%2C_Jemeluk_Wall%2C_Amed%2C_Bali%2C_Indonesia_imported_from_iNaturalist_photo_429994681.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goatfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 136126
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 75083
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 17979
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 11181
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 10389
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7663
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 6893
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 6404
+    }
+  ],
+  "occurrence_count": 411391,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4287",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125547",
+    "wikipedia": "https://en.wikipedia.org/wiki/Goatfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

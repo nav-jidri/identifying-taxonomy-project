@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Bodianus bimaculatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Twospot hogfish",
+  "common_names": [
+   "Candy Hogfish",
+   "Two-spot Slender Hogfish",
+   "Two-spotted Hogfish",
+   "Yellow Hogfish",
+   "Yellow candy hogfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Labridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The twospot hogfish is a species of wrasse native to the Indo-Pacific from Madagascar to New Caledonia and from Japan to New Zealand. This species prefers areas of reefs with substrates of rubble or sand at depths from 30 to 60 m. This species can reach a length of 10 cm (3.9 in). It can be found in the aquarium trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bodianus_cf._bimaculatus.jpg/330px-Bodianus_cf._bimaculatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Twospot_hogfish",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 58
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 35
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 30
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 27
+   },
+   {
+    "country": "Papua New Guinea",
+    "code": "PG",
+    "records": 10
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 9
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 8
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 7
+   }
+  ],
+  "occurrence_count": 235,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5209657",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218935",
+   "wikipedia": "https://en.wikipedia.org/wiki/Twospot_hogfish",
+   "fishbase": "https://www.fishbase.se/summary/Bodianus-bimaculatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:15:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 146,
+  "confidence": 0.7598828077316284,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 146
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Bodianus bimaculatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Bodianus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Bodianus",
+    "rank": "genus",
+    "identity": 97.66,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Cteniloricaria",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 111
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 106
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 68
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 12
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 10
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 5
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 1
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 318,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340087",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

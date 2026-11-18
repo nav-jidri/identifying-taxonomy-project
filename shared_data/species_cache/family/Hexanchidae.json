@@ -1,10 +1,11 @@
 {
   "name": "Hexanchidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cow shark",
   "common_names": [
     "Sixgill and Sevengill Sharks",
-    "cow shark",
-    "cow sharks",
     "sevengill sharks",
     "sixgill sharks"
   ],
@@ -19,53 +20,64 @@
   "description": "Cow sharks are a shark family, the Hexanchidae, characterized by an additional pair or pairs of gill slits. Its species are placed within the 11 genera: Gladioserratus, Heptranchias, Hexanchus, Notidanodon, Notorynchus, Pachyhexanchus, Paraheptranchias, Pseudonotidanus, Welcommia, Weltonia, and Xampylodon.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Six-gill_shark.jpg/330px-Six-gill_shark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Cow_shark",
-  "occurrence_count": 182641,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cow_shark",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 165813
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 4858
     },
     {
-      "country": "ZA",
+      "country": "South Africa",
+      "code": "ZA",
       "records": 2951
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 1571
     },
     {
-      "country": "IE",
+      "country": "Ireland",
+      "code": "IE",
       "records": 1078
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 818
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 529
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 449
     }
   ],
+  "occurrence_count": 182641,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2204",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105699",
     "wikipedia": "https://en.wikipedia.org/wiki/Cow_shark",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:22:20+00:00",
+  "fetched_at": "2026-11-18T23:05:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

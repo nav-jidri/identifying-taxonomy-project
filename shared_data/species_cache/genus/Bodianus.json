@@ -1,0 +1,81 @@
+{
+  "name": "Bodianus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hogfishes",
+  "common_names": [
+    "Sheephead Wrasses"
+  ],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Bodianus is a genus of fishes in the family of wrasses, the Labridae, which are commonly known as hogfishes. They are found in the Atlantic, Indian, and Pacific Oceans. These species have many parasites.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bodianus_loxozonus_JNC1087.JPG/330px-Bodianus_loxozonus_JNC1087.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bodianus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 52836
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5082
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 4549
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3974
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 3536
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3223
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 1698
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1427
+    }
+  ],
+  "occurrence_count": 92438,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374818",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126017",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bodianus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:15:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

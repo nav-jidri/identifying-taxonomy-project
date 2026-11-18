@@ -1,11 +1,10 @@
 {
   "name": "Lactophrys",
   "rank": "genus",
-  "common_names": [
-    "Three-Angled Trunkfishes",
-    "Three-angled Trunkfishes",
-    "three-angled trunkfishes"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Three-Angled Trunkfishes",
+  "common_names": [],
   "family": "Ostraciidae",
   "order": "Tetraodontiformes",
   "class": "Teleostei",
@@ -14,55 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 74884,
+  "description": "Lactophrys is a genus of marine ray-finned fishes belonging to the family Ostraciidae, the boxfishes. The boxfishes in this genus are found in the western Atlantic Ocean and are known as trunkfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lactophrys_trigonus_319906204.jpg/330px-Lactophrys_trigonus_319906204.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lactophrys",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 57371
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 11223
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 843
     },
     {
-      "country": "BQ",
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
       "records": 809
     },
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 768
     },
     {
-      "country": "GP",
+      "country": "Guadeloupe",
+      "code": "GP",
       "records": 682
     },
     {
-      "country": "CW",
+      "country": "Curaçao",
+      "code": "CW",
       "records": 325
     },
     {
-      "country": "MQ",
+      "country": "Martinique",
+      "code": "MQ",
       "records": 319
     }
   ],
+  "occurrence_count": 74884,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2408092",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158929",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Lactophrys",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:40+00:00",
+  "fetched_at": "2026-11-18T22:32:00+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

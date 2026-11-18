@@ -1,0 +1,80 @@
+{
+  "name": "Percichthyidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "temperate basses",
+  "common_names": [
+    "temperate perches"
+  ],
+  "family": "Percichthyidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Percichthyidae, the temperate perches, are a family of freshwater ray-finned fish found in Australia and southern South America. Formerly placed in the order Perciformes, they are now placed in the order Centrarchiformes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Perca_trucha_%28Percichthys_trucha%29.JPG/330px-Perca_trucha_%28Percichthys_trucha%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Temperate_perch",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 163616
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 9029
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1072
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1019
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 614
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 486
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 97
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 177054,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8574",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Temperate_perch",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

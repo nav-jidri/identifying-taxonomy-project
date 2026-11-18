@@ -1,0 +1,81 @@
+{
+  "name": "Tridentiger",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Tripletooth goby",
+  "common_names": [
+    "Chameleon Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tridentiger is a genus of fish in the subfamily of gobies called the Gobionellinae, known commonly as the tripletooth gobies.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tridentiger_brevispinis%28Hamamatsu%2CShizuoka%2CJapan%2C2007%29.jpg/330px-Tridentiger_brevispinis%28Hamamatsu%2CShizuoka%2CJapan%2C2007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tripletooth_goby",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 15389
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 11600
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 545
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 407
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 353
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 191
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 160
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 67
+    }
+  ],
+  "occurrence_count": 31253,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376455",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271146",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tripletooth_goby",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

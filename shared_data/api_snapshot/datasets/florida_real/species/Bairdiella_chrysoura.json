@@ -1,0 +1,218 @@
+{
+ "info": {
+  "name": "Bairdiella chrysoura",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "American silver perch",
+  "common_names": [
+   "Goldtail Croaker",
+   "Silver croaker",
+   "silver perch"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sciaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Bairdiella chrysoura, the American silver perch, silver croaker or goldtail croaker, is a species of marine ray-finned fish belonging to the family Sciaenidae, the drums and croakers. This species is widespread along the eastern cost of North America and is commonly caught by inshore anglers in search of larger species. This fish is common up to 20 cm (7.9 in), but can be found uncommonly to 30 cm (12 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Silver_perch_%28_Bairdiella_chrysoura_%29.jpg/330px-Silver_perch_%28_Bairdiella_chrysoura_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bairdiella_chrysoura",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 74975
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 417
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 364
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 8
+   },
+   {
+    "country": "Martinique",
+    "code": "MQ",
+    "records": 5
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 2
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 2
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 2
+   }
+  ],
+  "occurrence_count": 75906,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400214",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159303",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bairdiella_chrysoura",
+   "fishbase": "https://www.fishbase.se/summary/Bairdiella-chrysoura.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:14:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2517,
+  "confidence": 0.9535689353942871,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 201
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 135
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 147
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 124
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 203
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 413
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 5
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 4
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 384
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 198
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 98
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 53
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 56
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 63
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 7
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 371
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 53
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Bairdiella chrysoura",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Bairdiella chrysoura",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Bairdiella chrysoura",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

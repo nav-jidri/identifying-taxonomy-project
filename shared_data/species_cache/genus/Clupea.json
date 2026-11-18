@@ -1,0 +1,79 @@
+{
+  "name": "Clupea",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Clupea is a genus of planktivorous bony fish belonging to the family Clupeidae, commonly known as herrings. They are found in the shallow, temperate waters of the North Pacific and the North Atlantic oceans, including the Baltic Sea. Two main species of Clupea are currently recognized: the Atlantic herring and the Pacific herring, which have each been divided into subspecies. Herrings are forage fish moving in vast schools, coming in spring to the shores of Europe and America, where they form important commercial fisheries.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Clupea_harengus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Clupea",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 2524588
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 309068
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 162386
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 152873
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 131568
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "records": 115668
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 112904
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 65759
+    }
+  ],
+  "occurrence_count": 3728883,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346676",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125716",
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupea",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:03:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

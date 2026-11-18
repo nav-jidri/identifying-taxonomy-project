@@ -1,0 +1,85 @@
+{
+  "name": "Dascyllus aruanus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Whitetail dascyllus",
+  "common_names": [
+    "Humbug",
+    "Humbug Dascyllus",
+    "Three-stripe Damselfish",
+    "White-tailed Damselfish",
+    "White-tailed Footballer"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Dascyllus aruanus, known commonly as the whitetail dascyllus or humbug damselfish among other vernacular names, is a species of marine fish in the family Pomacentridae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Humbug_dascyllus_%28Dascyllus_aruanus%29_%2848652156722%29.jpg/330px-Humbug_dascyllus_%28Dascyllus_aruanus%29_%2848652156722%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Whitetail_dascyllus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2771
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 745
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 542
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 464
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 459
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 454
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 373
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 310
+    }
+  ],
+  "occurrence_count": 8729,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212047",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212843",
+    "wikipedia": "https://en.wikipedia.org/wiki/Whitetail_dascyllus",
+    "fishbase": "https://www.fishbase.se/summary/Dascyllus-aruanus.html"
+  },
+  "fetched_at": "2026-11-18T22:21:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Cerdale",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Microdesmidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 70
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 58
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 19
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 16
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 7
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 7
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 7
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 211,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2392066",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268690",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

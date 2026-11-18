@@ -1,0 +1,85 @@
+{
+  "name": "Mugil curema",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "White mullet",
+  "common_names": [
+    "Blueback Mullet",
+    "Curema Mullet",
+    "Josea",
+    "Mollit",
+    "Mulet"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The white mullet or silver mullet is a tropical and subtropical marine fish of the family Mugilidae. It is commonly about 30 cm (12 in) long.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/White_mullet_%28Mugil_curema%29.jpg/330px-White_mullet_%28Mugil_curema%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/White_mullet",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 60486
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 11275
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1947
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1819
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 376
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 298
+    },
+    {
+      "country": "Senegal",
+      "code": "SN",
+      "records": 295
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 235
+    }
+  ],
+  "occurrence_count": 78231,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400641",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159416",
+    "wikipedia": "https://en.wikipedia.org/wiki/White_mullet",
+    "fishbase": "https://www.fishbase.se/summary/Mugil-curema.html"
+  },
+  "fetched_at": "2026-11-18T22:38:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

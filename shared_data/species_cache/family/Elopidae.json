@@ -1,12 +1,14 @@
 {
   "name": "Elopidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bigeyed Herrings",
   "common_names": [
-    "Bigeyed Herrings",
     "Ladyfishes and tenpounders",
-    "bigeyed herrings",
     "ladyfishes",
-    "tarpons"
+    "tarpons",
+    "tenpounders"
   ],
   "family": "Elopidae",
   "order": "Elopiformes",
@@ -16,55 +18,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 233574,
+  "description": "The Elopidae are an ancient family of ray-finned fish, one of two living members of the order Elopiformes. They containing a single living genus, Elops, and many extinct genera dating back to the Late Jurassic, when the earliest stem-group elopids are known. They appear to have diverged from their closest relatives, the Megalopidae, during the Jurassic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ladyfish_-_NO_Autoban_Aquarium.jpg/330px-Ladyfish_-_NO_Autoban_Aquarium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elopidae",
   "top_countries": [
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 152568
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 72936
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1213
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 652
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 603
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 453
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 354
     },
     {
-      "country": "SN",
+      "country": "Senegal",
+      "code": "SN",
       "records": 323
     }
   ],
+  "occurrence_count": 233574,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/3698",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=153689",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Elopidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:54+00:00",
+  "fetched_at": "2026-11-18T22:59:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

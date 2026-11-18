@@ -1,0 +1,82 @@
+{
+  "name": "Scomberomorus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Seerfishes",
+  "common_names": [
+    "Spanish Mackerels",
+    "Spanish and King Mackerels",
+    "Wahoos"
+  ],
+  "family": "Scombridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 61358
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 17326
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 10081
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2921
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 982
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 844
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 700
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 520
+    }
+  ],
+  "occurrence_count": 101843,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374232",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126064",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:09:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

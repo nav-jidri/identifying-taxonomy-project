@@ -1,10 +1,10 @@
 {
   "name": "Polypterus",
   "rank": "genus",
-  "common_names": [
-    "Bichirs",
-    "bichir"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bichirs",
+  "common_names": [],
   "family": "Polypteridae",
   "order": "Polypteriformes",
   "class": null,
@@ -13,54 +13,66 @@
     "brackish": null,
     "freshwater": null
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 3351,
+  "description": "Polypterus is a genus of freshwater fish in the bichir family (Polypteridae) of order Polypteriformes. The type species is the Nile bichir. Fish in this genus live in various areas in Africa. Polypterus is the only known vertebrate to have lungs, but no trachea.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Polypterus_map_cropped.jpg/330px-Polypterus_map_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Polypterus",
   "top_countries": [
     {
-      "country": "CD",
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
       "records": 913
     },
     {
-      "country": "GM",
+      "country": "Gambia",
+      "code": "GM",
       "records": 228
     },
     {
-      "country": "BJ",
+      "country": "Benin",
+      "code": "BJ",
       "records": 211
     },
     {
-      "country": "CG",
+      "country": "Congo",
+      "code": "CG",
       "records": 124
     },
     {
-      "country": "SD",
+      "country": "Sudan",
+      "code": "SD",
       "records": 121
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 82
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 72
     },
     {
-      "country": "CM",
+      "country": "Cameroon",
+      "code": "CM",
       "records": 69
     }
   ],
+  "occurrence_count": 3351,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2346574",
     "worms": null,
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Polypterus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:54+00:00",
+  "fetched_at": "2026-11-18T22:46:45+00:00",
   "sources_ok": [
-    "gbif"
-  ]
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

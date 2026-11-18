@@ -1,10 +1,11 @@
 {
   "name": "Ophichthidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Worm Eels",
   "common_names": [
-    "Worm Eels",
-    "snake eels",
-    "worm eels"
+    "snake eels"
   ],
   "family": "Ophichthidae",
   "order": "Anguilliformes",
@@ -14,56 +15,66 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": "Ophichthidae is a family of fish in the order Anguilliformes, commonly known as the snake eels. The term \"Ophichthidae\" comes from Greek ophis (\"serpent\") and ichthys (\"fish\"). Snake eels are also burrowing eels. They are named for their physical appearance, as they have long, cylindrical, snake-like bodies. This family is found worldwide in tropical to warm temperate waters. They inhabit a wide range of habitats, from coastal shallows and even rivers, to depths below 800 m (2,600 ft). Most species are bottom dwellers, hiding in mud or sand to capture their prey of crustaceans and small fish, but some are pelagic.",
-  "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aprognathodon_platyventris_-_pone.0010676.g015.png/330px-Aprognathodon_platyventris_-_pone.0010676.g015.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Ophichthidae",
-  "occurrence_count": 70896,
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 29442
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 6061
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 3285
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 2499
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 2096
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 1543
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 1262
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1201
     }
   ],
+  "occurrence_count": 70896,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2955",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125434",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ophichthidae",
+    "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:06+00:00",
+  "fetched_at": "2026-11-18T22:42:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms",
-    "wikipedia"
-  ]
+    "worms"
+  ],
+  "skipped_pages": []
 }

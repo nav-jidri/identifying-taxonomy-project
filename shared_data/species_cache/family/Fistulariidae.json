@@ -1,0 +1,79 @@
+{
+  "name": "Fistulariidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cornetfishes",
+  "common_names": [],
+  "family": "Fistulariidae",
+  "order": "Syngnathiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": "The cornetfishes or flutemouths are a small family, the Fistulariidae, of extremely elongated fish in the order Syngnathiformes. The family consists of a single genus, Fistularia, with four species, found worldwide in tropical and subtropical marine environments.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fistularia_commersonii.jpg/330px-Fistularia_commersonii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cornetfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 19759
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7273
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1575
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1275
+    },
+    {
+      "country": "Malta",
+      "code": "MT",
+      "records": 1222
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1045
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 1024
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 703
+    }
+  ],
+  "occurrence_count": 45317,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5902",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154577",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cornetfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:26:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

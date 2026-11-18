@@ -1,0 +1,82 @@
+{
+  "name": "Lampanyctus crocodilus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Jewel lanternfish",
+  "common_names": [
+    "Lantern Fish",
+    "crocodile lanternfish"
+  ],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Lampanyctus crocodilus, the jewel lanternfish, is a lanternfish of the family Myctophidae, found in the west Mediterranean Sea and the north Atlantic Ocean. Bathypelagic between 400 and 2000 m.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lampanyctus_crocodilus.jpg/330px-Lampanyctus_crocodilus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lampanyctus_crocodilus",
+  "top_countries": [
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1135
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 564
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 233
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 203
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 158
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 154
+    },
+    {
+      "country": "Iceland",
+      "code": "IS",
+      "records": 153
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 151
+    }
+  ],
+  "occurrence_count": 4035,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405972",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126612",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lampanyctus_crocodilus",
+    "fishbase": "https://www.fishbase.se/summary/Lampanyctus-crocodilus.html"
+  },
+  "fetched_at": "2026-11-18T22:32:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

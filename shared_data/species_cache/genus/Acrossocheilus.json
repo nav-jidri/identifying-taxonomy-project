@@ -1,0 +1,79 @@
+{
+  "name": "Acrossocheilus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Acrossocheilus is a genus of ray-finned fish in the family Cyprinidae, native to freshwater habitats in China, Taiwan, Laos, and Vietnam. Fishes in this genus are fairly small, with no species surpassing 30 cm (1 ft) in standard length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Taiwan_Torrent_Carp%2C_%E9%A3%9F%E6%B0%B4%E5%B5%99%E6%BA%AA%2C_%E7%9F%B3%E5%B2%A1%E5%8D%80%2C_TXG%2C_TW_imported_from_iNaturalist_photo_298360133_%28cropped%29.jpg/330px-Taiwan_Torrent_Carp%2C_%E9%A3%9F%E6%B0%B4%E5%B5%99%E6%BA%AA%2C_%E7%9F%B3%E5%B2%A1%E5%8D%80%2C_TXG%2C_TW_imported_from_iNaturalist_photo_298360133_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acrossocheilus",
+  "top_countries": [
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 9069
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1028
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 75
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 26
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 15
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 14
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 5
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 10610,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366376",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268218",
+    "wikipedia": "https://en.wikipedia.org/wiki/Acrossocheilus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

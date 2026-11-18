@@ -1,0 +1,83 @@
+{
+  "name": "Sparidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Porgies",
+  "common_names": [
+    "Sea Bream",
+    "Sea Breams and Porgies",
+    "picarels"
+  ],
+  "family": "Sparidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Sparidae, the seabreams and porgies, is a family of ray-finned fishes belonging to the order Acanthuriformes, although they were previously classified in the order Perciformes. The over 150 species are found in shallow and deep marine waters in temperate through tropical regions around the world. Most species are demersal carnivores.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Goldbrasse_-_9379.jpg/330px-Goldbrasse_-_9379.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sparidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 403664
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 100310
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 81604
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 65872
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 63988
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 27004
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 20255
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 17471
+    }
+  ],
+  "occurrence_count": 1597730,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5068",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125564",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sparidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

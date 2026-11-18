@@ -1,0 +1,43 @@
+{
+  "name": "Gymnocypris",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Schizopygopsis is a genus of cyprinid fish. Most species are endemic to river basins in the Himalayas and Qinghai–Tibet Plateau of China, but S. stoliczkai extends into the highlands of Afghanistan, Iran, northern India, Kyrgyzstan, Pakistan and Tajikistan.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schizopygopsis_stoliczkae_Achilles_124.jpg/330px-Schizopygopsis_stoliczkae_Achilles_124.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Schizopygopsis",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 431
+    }
+  ],
+  "occurrence_count": 566,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2361995",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Schizopygopsis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

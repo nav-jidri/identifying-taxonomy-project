@@ -1,0 +1,44 @@
+{
+  "name": "Milyeringa",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Milyeringa is a genus of blind cavefish from the Cape Range and Barrow Island, northwestern Australia. Although traditionally considered to belong to the family Eleotridae, studies show that they represent a distinct and far-separated lineage together with the Typhleotris cavefish from Madagascar, leading some to move them to their own family, Milyeringidae. The generic name is taken from Milyering which is 20 miles (32 km) southwest of Vlamingh Head in the North West Cape of Western Australia, the type locality for Milyeringa veritas.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Milyeringa",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 180
+    }
+  ],
+  "occurrence_count": 202,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386466",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269885",
+    "wikipedia": "https://en.wikipedia.org/wiki/Milyeringa",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:37:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

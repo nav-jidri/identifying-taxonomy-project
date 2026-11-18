@@ -1,0 +1,78 @@
+{
+  "name": "Lophius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Monkfishes",
+  "common_names": [],
+  "family": "Lophiidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 39982
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 38558
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 32739
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 16523
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 14164
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 11130
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 5756
+    },
+    {
+      "country": "Croatia",
+      "code": "HR",
+      "records": 849
+    }
+  ],
+  "occurrence_count": 167680,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350830",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125802",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:05:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Erimystax x-punctatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gravel chub",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The gravel chub, also known as the spotted chub, is a species of freshwater ray-finned fish belonging to the family Leuciscidae, the shiners, daces and minnows. This species of fish has a spotted distribution inhabiting various small rivers and streams in North America. The gravel chub requires a highly specific clean habitat making it vulnerable to various types of pollutants and in need of conservation efforts.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gravel_Chub1_Scioto_River_28JUL09_by_BZ.jpg/330px-Gravel_Chub1_Scioto_River_28JUL09_by_BZ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gravel_chub",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1227
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 1460,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362094",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Gravel_chub",
+    "fishbase": "https://www.fishbase.se/summary/Erimystax-x-punctatus.html"
+  },
+  "fetched_at": "2026-11-18T22:24:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

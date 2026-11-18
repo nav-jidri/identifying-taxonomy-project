@@ -1,0 +1,83 @@
+{
+  "name": "Diodontidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Balloonfishes",
+  "common_names": [
+    "Burrfishes",
+    "Poisonous Pincushions",
+    "Porcupine fishes"
+  ],
+  "family": "Diodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Porcupinefishes are medium-to-large fish belonging to the family Diodontidae from the order Tetraodontiformes which are also commonly called blowfishes and, sometimes, balloonfishes and globefishes. The family includes about 18 species. They are sometimes collectively called pufferfishes, not to be confused with the morphologically similar and closely related Tetraodontidae, which are more commonly given this name.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pez_erizo_moteado_%28Diodon_hystrix%29%2C_Cabo_Pulmo%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-19%2C_DD_23.jpg/330px-Pez_erizo_moteado_%28Diodon_hystrix%29%2C_Cabo_Pulmo%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-19%2C_DD_23.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Porcupinefish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 95256
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 19649
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 6555
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4118
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 3259
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1768
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1174
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1159
+    }
+  ],
+  "occurrence_count": 153041,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5898",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125608",
+    "wikipedia": "https://en.wikipedia.org/wiki/Porcupinefish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,235 @@
+{
+ "info": {
+  "name": "Leiostomus xanthurus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Spot",
+  "common_names": [
+   "Spot Croaker",
+   "lafayette"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sciaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The spot ,Norfolk spot and the Virginia spot, is a species of small short-lived saltwater fish in the family Sciaenidae. The species inhabits estuary and coastal waters from Massachusetts to Texas, and derives its name from the prominent dark spot behind each gill. It is the only species in the genus Leiostomus. Spot are frequently caught by recreational anglers and are good to eat.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Spot_%28_Leiostomus_xanthurus_%29.jpg/330px-Spot_%28_Leiostomus_xanthurus_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spot_(fish)",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 167077
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 879
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 194
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 5
+   },
+   {
+    "country": "Martinique",
+    "code": "MQ",
+    "records": 5
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 2
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 2
+   },
+   {
+    "country": "Benin",
+    "code": "BJ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 168428,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5212294",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159322",
+   "wikipedia": "https://en.wikipedia.org/wiki/Spot_(fish)",
+   "fishbase": "https://www.fishbase.se/summary/Leiostomus-xanthurus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:32:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 21546,
+  "confidence": 0.9698430299758911,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 2895
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 810
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 693
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 276
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 197
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1546
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 854
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 244
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 2731
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 128
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 126
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 262
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 614
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 879
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 504
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 1764
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 989
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 2077
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1486
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1703
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 768
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Leiostomus xanthurus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Leiostomus xanthurus",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Leiostomus xanthurus",
+    "rank": "species",
+    "identity": 99.41,
+    "agrees": true
+   }
+  ]
+ }
+}

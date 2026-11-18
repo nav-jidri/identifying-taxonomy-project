@@ -1,11 +1,11 @@
 {
   "name": "Erotelis smaragdus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Emerald Goby",
   "common_names": [
-    "Emerald Goby",
-    "Emerald Sleeper",
-    "Emerald sleeper",
-    "emerald sleeper"
+    "Emerald Sleeper"
   ],
   "family": "Eleotridae",
   "order": "Perciformes",
@@ -18,55 +18,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 372,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 124
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 42
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 37
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 24
     },
     {
-      "country": "CU",
+      "country": "Cuba",
+      "code": "CU",
       "records": 23
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 22
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 17
     },
     {
-      "country": "BS",
+      "country": "Bahamas",
+      "code": "BS",
       "records": 14
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 372,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2386437",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280710",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Erotelis-smaragdus.html"
   },
-  "fetched_at": "2026-11-18T21:10:40+00:00",
+  "fetched_at": "2026-11-18T22:24:03+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

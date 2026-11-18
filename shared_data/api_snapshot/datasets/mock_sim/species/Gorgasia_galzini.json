@@ -1,0 +1,104 @@
+{
+ "info": {
+  "name": "Gorgasia galzini",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Galzin's Garden Eel",
+  "common_names": [
+   "Speckled Garden Eel"
+  ],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Congridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Gorgasia galzini, the speckled garden eel or Galzin's garden eel, is a species of garden eel. This marine fish lives in the Pacific Ocean, where found at depths of 17–53 m (56–174 ft) from Guam and the Coral Sea to the Society Islands. It reaches 53 cm (21 in) in length. Like other garden eels, this species lives in groups in sandy areas. The eels peep outside and look like very thin stems emerging from the sand. When possible predators get close to them, they retreat and disappear in the sand.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gorgasia_galzini",
+  "top_countries": [
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 36
+   },
+   {
+    "country": "Marshall Islands",
+    "code": "MH",
+    "records": 12
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 4
+   },
+   {
+    "country": "Wallis and Futuna",
+    "code": "WF",
+    "records": 4
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 2
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 67,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2403051",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277876",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gorgasia_galzini",
+   "fishbase": "https://www.fishbase.se/summary/Gorgasia-galzini.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:28:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1392,
+  "confidence": 0.9943948234806116,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 1392
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Gorgasia galzini",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Gorgasia galzini",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Gorgasia galzini",
+    "rank": "species",
+    "identity": 98.82,
+    "agrees": true
+   }
+  ]
+ }
+}

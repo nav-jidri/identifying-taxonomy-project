@@ -1,0 +1,43 @@
+{
+  "name": "Typhlichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "southern cavefishes",
+  "common_names": [],
+  "family": "Amblyopsidae",
+  "order": "Percopsiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Typhlichthys is a small genus of troglomorphic cave fishes native to karst caves in eastern North America, with three recognized species:Typhlichthys eigenmanni Charlton, 1933 \nTyphlichthys subterraneus Girard, 1859 \nTyphlichthys styx Brownstein, Watkins-Colwell, Policarpo, Harrington, Hoffman, Casane, and Near 2026 ",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Typhlichthys",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1012
+    }
+  ],
+  "occurrence_count": 1056,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2401720",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Typhlichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Hephaestus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Terapontidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Hephaestus is the Greek god of artisans, blacksmiths, carpenters, craftsmen, fire, metallurgy, metalworking, sculpture, and volcanoes. In Greek mythology, Hephaestus was the son of Hera, either on her own or by her husband Zeus. He was cast off Mount Olympus by his mother Hera because of his lameness, the result of a congenital impairment, or in another account, by Zeus for protecting Hera from his advances.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg/330px-Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hephaestus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1884
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 169
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 28
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 7
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 2
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 2103,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374617",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hephaestus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

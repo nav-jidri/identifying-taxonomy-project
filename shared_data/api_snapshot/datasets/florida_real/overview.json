@@ -1,0 +1,245 @@
+{
+ "dataset": {
+  "id": "florida_real",
+  "name": "Mosquito Lagoon, Florida",
+  "location": "Atlantic coast of Florida, USA",
+  "description": "Real eDNA water samples, 12S MiFish-U marker.",
+  "is_simulated": false,
+  "citation": "Kumar et al. 2022, PLoS ONE, PRJNA767409",
+  "n_samples": 21,
+  "n_asvs": 104
+ },
+ "counts": {
+  "species": 46,
+  "genus_or_family": 25,
+  "unknown_groups": 12,
+  "samples": 21
+ },
+ "samples": [
+  {
+   "sample_id": "SRR16118952",
+   "site": "site5",
+   "lat": 28.944331,
+   "lon": -80.861731,
+   "date": "2018-06-18",
+   "reads": 25117
+  },
+  {
+   "sample_id": "SRR16118954",
+   "site": "site5",
+   "lat": 28.9039,
+   "lon": -80.824,
+   "date": "2018-06-18",
+   "reads": 14912
+  },
+  {
+   "sample_id": "SRR16118955",
+   "site": "site6",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "date": "2018-06-18",
+   "reads": 48528
+  },
+  {
+   "sample_id": "SRR16118957",
+   "site": "site6",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "date": "2018-06-18",
+   "reads": 15109
+  },
+  {
+   "sample_id": "SRR16118959",
+   "site": "site6",
+   "lat": 28.939697,
+   "lon": -80.861389,
+   "date": "2018-06-18",
+   "reads": 24894
+  },
+  {
+   "sample_id": "SRR16118960",
+   "site": "site5",
+   "lat": 28.944331,
+   "lon": -80.861731,
+   "date": "2018-06-18",
+   "reads": 15587
+  },
+  {
+   "sample_id": "SRR16118961",
+   "site": "site4",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "date": "2018-06-18",
+   "reads": 25206
+  },
+  {
+   "sample_id": "SRR16118962",
+   "site": "site4",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "date": "2018-06-18",
+   "reads": 7571
+  },
+  {
+   "sample_id": "SRR16118963",
+   "site": "site4",
+   "lat": 28.969799,
+   "lon": -80.88188,
+   "date": "2018-06-18",
+   "reads": 22955
+  },
+  {
+   "sample_id": "SRR16118965",
+   "site": "site3",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "date": "2018-06-18",
+   "reads": 30488
+  },
+  {
+   "sample_id": "SRR16118966",
+   "site": "site3",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "date": "2018-06-18",
+   "reads": 25732
+  },
+  {
+   "sample_id": "SRR16118967",
+   "site": "site3",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "date": "2018-06-18",
+   "reads": 20756
+  },
+  {
+   "sample_id": "SRR16118968",
+   "site": "site3",
+   "lat": 28.968022,
+   "lon": -80.879808,
+   "date": "2018-06-18",
+   "reads": 31676
+  },
+  {
+   "sample_id": "SRR16118970",
+   "site": "site2",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "date": "2018-06-18",
+   "reads": 28160
+  },
+  {
+   "sample_id": "SRR16118971",
+   "site": "site2",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "date": "2018-06-18",
+   "reads": 20267
+  },
+  {
+   "sample_id": "SRR16118972",
+   "site": "site2",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "date": "2018-06-18",
+   "reads": 37723
+  },
+  {
+   "sample_id": "SRR16118973",
+   "site": "site2",
+   "lat": 28.940124,
+   "lon": -80.867188,
+   "date": "2018-06-18",
+   "reads": 21486
+  },
+  {
+   "sample_id": "SRR16118974",
+   "site": "site1",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "date": "2018-06-18",
+   "reads": 24160
+  },
+  {
+   "sample_id": "SRR16118975",
+   "site": "site1",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "date": "2018-06-18",
+   "reads": 22317
+  },
+  {
+   "sample_id": "SRR16118976",
+   "site": "site1",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "date": "2018-06-18",
+   "reads": 23794
+  },
+  {
+   "sample_id": "SRR16118977",
+   "site": "site1",
+   "lat": 28.939454,
+   "lon": -80.866946,
+   "date": "2018-06-18",
+   "reads": 23623
+  }
+ ],
+ "top_species": [
+  {
+   "name": "Leiostomus xanthurus",
+   "common_name": "Spot",
+   "reads": 21546
+  },
+  {
+   "name": "Mugil cephalus",
+   "common_name": "Flathead grey mullet",
+   "reads": 20180
+  },
+  {
+   "name": "Eucinostomus gula",
+   "common_name": "Common mojarra",
+   "reads": 19116
+  },
+  {
+   "name": "Lagodon rhomboides",
+   "common_name": "Bream",
+   "reads": 16382
+  },
+  {
+   "name": "Ariopsis felis",
+   "common_name": "Hardhead catfish",
+   "reads": 9226
+  },
+  {
+   "name": "Lutjanus griseus",
+   "common_name": "Black Sarge Snapper",
+   "reads": 7245
+  },
+  {
+   "name": "Fundulus confluentus",
+   "common_name": "Killifish",
+   "reads": 6563
+  },
+  {
+   "name": "Diapterus auratus",
+   "common_name": "Irish mojarra",
+   "reads": 6365
+  },
+  {
+   "name": "Cynoscion nebulosus",
+   "common_name": "Seatrout",
+   "reads": 6046
+  },
+  {
+   "name": "Archosargus probatocephalus",
+   "common_name": "Convict Fish",
+   "reads": 4943
+  }
+ ],
+ "agreement": {
+  "compared_with": "MMseqs2",
+  "shared_species_calls": 59,
+  "agree": 59
+ }
+}

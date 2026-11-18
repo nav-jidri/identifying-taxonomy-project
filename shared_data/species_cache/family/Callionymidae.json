@@ -1,8 +1,10 @@
 {
   "name": "Callionymidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "dragonets",
   "common_names": [
-    "dragonets",
     "scotter blennies"
   ],
   "family": "Callionymidae",
@@ -13,55 +15,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 395832,
+  "description": "Dragonets are small percomorph marine fish of the diverse family Callionymidae found mainly in the tropical waters of the western Indo-Pacific. They are benthic organisms, spending most of their time near the sandy bottoms, at a depth of roughly two hundred meters. There exist 139 species of the fish, in nineteen genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ocellated_dragonet.jpg/330px-Ocellated_dragonet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dragonet",
   "top_countries": [
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 114757
     },
     {
-      "country": "IE",
+      "country": "Ireland",
+      "code": "IE",
       "records": 47216
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 44858
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 31932
     },
     {
-      "country": "DK",
+      "country": "Denmark",
+      "code": "DK",
       "records": 27697
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 21439
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 19917
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 16221
     }
   ],
+  "occurrence_count": 395832,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8511",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125522",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dragonet",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:21:31+00:00",
+  "fetched_at": "2026-11-18T23:04:56+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,81 @@
+{
+  "name": "Gazza",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ponyfish",
+  "common_names": [
+    "Toothponies"
+  ],
+  "family": "Leiognathidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Paul John Gascoigne, nicknamed Gazza, is an English former professional footballer who played as an attacking midfielder. Regarded as one of the best playmakers of his generation and one of the best English footballers of all time, Gascoigne is described by the National Football Museum as \"widely recognised as the most naturally talented English footballer of his generation\". Gascoigne was immensely popular during his playing career, with television broadcaster Terry Wogan calling him \"probably the most popular man in Britain today\" in September 1990, and public interest in and adoration for him came to be known as \"Gazzamania\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Paul_Gascoigne_2021.png/330px-Paul_Gascoigne_2021.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paul_Gascoigne",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3361
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 576
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 407
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 328
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 137
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 126
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 114
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 94
+    }
+  ],
+  "occurrence_count": 5959,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2396211",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205945",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paul_Gascoigne",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:27:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

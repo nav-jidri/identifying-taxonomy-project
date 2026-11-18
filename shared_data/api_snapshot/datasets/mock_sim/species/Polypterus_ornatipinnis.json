@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Polypterus ornatipinnis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Ornate Bichir",
+  "common_names": [],
+  "class": null,
+  "order": "Polypteriformes",
+  "family": "Polypteridae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Polypterus ornatipinnis, the ornate bichir, is a bony fish of the family Polypteridae found in Lake Tanganyika and the Congo River basin in Central and East Africa. It is known from the Central African Republic, the Democratic Republic of the Congo, and Tanzania.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Polypterus_ornatipinnis_VA_01.jpg/330px-Polypterus_ornatipinnis_VA_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Polypterus_ornatipinnis",
+  "top_countries": [
+   {
+    "country": "Congo, The Democratic Republic of the",
+    "code": "CD",
+    "records": 227
+   },
+   {
+    "country": "Central African Republic",
+    "code": "CF",
+    "records": 23
+   },
+   {
+    "country": "Congo",
+    "code": "CG",
+    "records": 17
+   },
+   {
+    "country": "Angola",
+    "code": "AO",
+    "records": 16
+   },
+   {
+    "country": "Tanzania",
+    "code": "TZ",
+    "records": 12
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 5
+   },
+   {
+    "country": "Cameroon",
+    "code": "CM",
+    "records": 4
+   },
+   {
+    "country": "Germany",
+    "code": "DE",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 389,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2346593",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Polypterus_ornatipinnis",
+   "fishbase": "https://www.fishbase.se/summary/Polypterus-ornatipinnis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:47:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1573,
+  "confidence": 0.9704953411242345,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 1573
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Polypterus ornatipinnis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Polypterus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Polypterus",
+    "rank": "genus",
+    "identity": 97.67,
+    "agrees": false
+   }
+  ]
+ }
+}

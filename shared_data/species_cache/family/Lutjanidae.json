@@ -1,12 +1,12 @@
 {
   "name": "Lutjanidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fusiliers",
   "common_names": [
-    "Fusiliers",
     "Sea Perches",
-    "Snappers",
-    "fusiliers",
-    "snappers"
+    "Snappers"
   ],
   "family": "Lutjanidae",
   "order": "Perciformes",
@@ -19,53 +19,64 @@
   "description": "Lutjanidae, the snappers and fusiliers, are a family of percomorph fishes, mainly marine but with some members inhabiting estuaries and, in some cases, fresh water. The family includes about 113 species. Most species are used for food and many are of high economic importance. Many species around the world are known in local languages as red snapper, including species from different genera",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lutjanus_lutjanus_333911225.jpg/330px-Lutjanus_lutjanus_333911225.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Lutjanidae",
-  "occurrence_count": 764582,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lutjanidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 355237
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 143134
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 89443
     },
     {
-      "country": "TC",
+      "country": "Turks and Caicos Islands",
+      "code": "TC",
       "records": 13820
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 13593
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 10906
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 10366
     },
     {
-      "country": "UM",
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
       "records": 9937
     }
   ],
+  "occurrence_count": 764582,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8542",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151453",
     "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:14+00:00",
+  "fetched_at": "2026-11-18T22:34:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

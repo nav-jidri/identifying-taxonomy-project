@@ -1,10 +1,11 @@
 {
   "name": "Uropterygius",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Finless Morays",
   "common_names": [
-    "Finless Morays",
-    "Snake Morays",
-    "finless morays"
+    "Snake Morays"
   ],
   "family": "Muraenidae",
   "order": "Anguilliformes",
@@ -17,53 +18,64 @@
   "description": "Uropterygius is a genus of moray eels in the family Muraenidae.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Uropterygius_xanthopterus_-_2.JPG/330px-Uropterygius_xanthopterus_-_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Uropterygius",
-  "occurrence_count": 3894,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Uropterygius",
   "top_countries": [
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 356
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 318
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 278
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 187
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 181
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 145
     },
     {
-      "country": "CR",
+      "country": "Costa Rica",
+      "code": "CR",
       "records": 129
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 125
     }
   ],
+  "occurrence_count": 3894,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2404132",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205119",
     "wikipedia": "https://en.wikipedia.org/wiki/Uropterygius",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:19:28+00:00",
+  "fetched_at": "2026-11-18T22:57:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

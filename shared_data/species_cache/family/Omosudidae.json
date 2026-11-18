@@ -1,8 +1,10 @@
 {
   "name": "Omosudidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "hammerjaws",
   "common_names": [
-    "hammerjaws",
     "omosudid"
   ],
   "family": "Omosudidae",
@@ -16,53 +18,64 @@
   "description": "The hammerjaw, Omosudis lowii, is a small deep-sea aulopiform fish, found worldwide in tropical and temperate waters to 4,000 m (13,000 ft) depth. It is the only representative of its family, Omosudidae.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Omosudis_noaa.jpg/330px-Omosudis_noaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Hammerjaw",
-  "occurrence_count": 1139,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hammerjaw",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 205
     },
     {
-      "country": "BM",
+      "country": "Bermuda",
+      "code": "BM",
       "records": 187
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 97
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 36
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 22
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 14
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 13
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 13
     }
   ],
+  "occurrence_count": 1139,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2963",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125446",
     "wikipedia": "https://en.wikipedia.org/wiki/Hammerjaw",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:19:13+00:00",
+  "fetched_at": "2026-11-18T23:06:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

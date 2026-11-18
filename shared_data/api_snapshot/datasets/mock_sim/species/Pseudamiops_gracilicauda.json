@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Pseudamiops gracilicauda",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Graceful-tailed cardinalfish",
+  "common_names": [
+   "Slendertail Cardinalfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Apogonidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 67
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 30
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 17
+   },
+   {
+    "country": "Solomon Islands",
+    "code": "SB",
+    "records": 16
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 15
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 14
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 13
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 253,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2397616",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209301",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Pseudamiops-gracilicauda.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:48:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 6,
+  "confidence": 0.9714475174744924,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 6
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pseudamiops gracilicauda",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pseudamiops gracilicauda",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pseudamiops gracilicauda",
+    "rank": "species",
+    "identity": 98.82,
+    "agrees": true
+   }
+  ]
+ }
+}

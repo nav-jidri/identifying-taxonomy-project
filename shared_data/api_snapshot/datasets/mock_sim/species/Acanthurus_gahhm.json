@@ -1,0 +1,120 @@
+{
+ "info": {
+  "name": "Acanthurus gahhm",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Black surgeonfish",
+  "common_names": [
+   "dusky surgeonfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Acanthuridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Acanthurus gahhm, the black surgeonfish, monk surgeonfish or lined surgeonfish, is a species of marine ray-finned fish belonging to the family Acanthuridae, the surgeonfishes, unicornfishes or tangs. This fish is found in the western Indian Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Black_surgeonfish%2C_Acanthurus_gahhm_at_Abu_Dabab_Reefs%2C_Red_Sea%2C_Egypt.jpeg/330px-Black_surgeonfish%2C_Acanthurus_gahhm_at_Abu_Dabab_Reefs%2C_Red_Sea%2C_Egypt.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acanthurus_gahhm",
+  "top_countries": [
+   {
+    "country": "Egypt",
+    "code": "EG",
+    "records": 117
+   },
+   {
+    "country": "Saudi Arabia",
+    "code": "SA",
+    "records": 69
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 64
+   },
+   {
+    "country": "Micronesia, Federated States of",
+    "code": "FM",
+    "records": 34
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 14
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 14
+   },
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 13
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 12
+   }
+  ],
+  "occurrence_count": 477,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5209159",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219636",
+   "wikipedia": "https://en.wikipedia.org/wiki/Acanthurus_gahhm",
+   "fishbase": "https://www.fishbase.se/summary/Acanthurus-gahhm.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:08+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1069,
+  "confidence": 0.8567372975893618,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 913
+   },
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 156
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Acanthurus gahhm",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Acanthurus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Acanthurus",
+    "rank": "genus",
+    "identity": 97.65,
+    "agrees": false
+   }
+  ]
+ }
+}

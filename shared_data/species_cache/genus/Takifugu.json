@@ -1,0 +1,79 @@
+{
+  "name": "Takifugu",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fugu",
+  "common_names": [],
+  "family": "Tetraodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Fugu in Japanese, bogeo or bok in Korean, and hétún in Standard Modern Chinese refers to pufferfish, normally of the genus Takifugu, Lagocephalus, or Sphoeroides, or a porcupinefish of the genus Diodon, or a dish prepared from these fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fugu_in_Tank.jpg/330px-Fugu_in_Tank.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Fugu",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 6029
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 1481
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 753
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 215
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 203
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 124
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 85
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 38
+    }
+  ],
+  "occurrence_count": 10375,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407533",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205726",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fugu",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:56:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

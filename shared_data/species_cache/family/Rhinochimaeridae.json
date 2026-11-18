@@ -1,0 +1,81 @@
+{
+  "name": "Rhinochimaeridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "longnose chimaeras",
+  "common_names": [
+    "ratfishes"
+  ],
+  "family": "Rhinochimaeridae",
+  "order": "Chimaeriformes",
+  "class": "Holocephali",
+  "habitat": {
+    "marine": true,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The Rhinochimaeridae, commonly known as long-nosed chimaeras, are a family of cartilaginous fish. They are similar in form and habits to other chimaeras, but have an exceptionally long conical or paddle-shaped snout. The snout has numerous sensory nerve endings, and is used to find food such as small fish. The first dorsal fin includes a mildly venomous spine, used in defense.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Expl8199_%289664173682%29_%28cropped%29.jpg/330px-Expl8199_%289664173682%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinochimaeridae",
+  "top_countries": [
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 10936
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 672
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 551
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 496
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 338
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 119
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 94
+    },
+    {
+      "country": "Ghana",
+      "code": "GH",
+      "records": 78
+    }
+  ],
+  "occurrence_count": 14762,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2180",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105697",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rhinochimaeridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:50:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

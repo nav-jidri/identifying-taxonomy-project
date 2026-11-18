@@ -1,0 +1,49 @@
+{
+  "name": "Ophthalmolepis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Ophthalmolepis lineolata, the southern Maori wrasse, is a species of wrasse endemic to the Indian Ocean coastal waters of Australia. This species has been found at a minimum depth of 60 m (200 ft). This species grows to 40 cm (16 in) in total length. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ophthalmolepis_lineolata_3.jpg/330px-Ophthalmolepis_lineolata_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ophthalmolepis",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 11625
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 11652,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2383926",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270104",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ophthalmolepis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:42:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

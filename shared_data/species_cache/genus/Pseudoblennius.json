@@ -1,6 +1,9 @@
 {
   "name": "Pseudoblennius",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Cottidae",
   "order": "Scorpaeniformes",
@@ -13,29 +16,34 @@
   "description": "Pseudoblennius is a genus of marine ray-finned fishes belonging to the family Cottidae, the typical sculpins. These fishes are found in the northwestern Pacific Ocean.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/YanagiAHad.jpg/330px-YanagiAHad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Pseudoblennius",
-  "occurrence_count": 3438,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudoblennius",
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 3106
     },
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 164
     }
   ],
+  "occurrence_count": 3438,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2333888",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270574",
     "wikipedia": "https://en.wikipedia.org/wiki/Pseudoblennius",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:23:04+00:00",
+  "fetched_at": "2026-11-18T22:48:54+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,238 @@
+{
+ "info": {
+  "name": "Lagodon rhomboides",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Bream",
+  "common_names": [
+   "Pinfish",
+   "Porgy",
+   "Red Porgy",
+   "Sailor's Choice",
+   "Salt-water Bream"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sparidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Lagodon is a monospecific genus of marine ray-finned fish belonging to the family Sparidae, which includes the seabreams and porgies. The only species in the genus is Lagodon rhomboides, the pinfish, red porgy, bream, pin perch, sand perch, butterfish or sailor's choice. This fish is found in the Western Atlantic Ocean and Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lagodon_rhomboides_220344931_%28cropped%29.jpg/330px-Lagodon_rhomboides_220344931_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lagodon",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 121908
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 868
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 609
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 443
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 37
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 10
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 6
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 5
+   }
+  ],
+  "occurrence_count": 124206,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2392516",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159249",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lagodon",
+   "fishbase": "https://www.fishbase.se/summary/Lagodon-rhomboides.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:32:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 16382,
+  "confidence": 0.8497125506401062,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 873
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 1791
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 1249
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 389
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 616
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 489
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 866
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 102
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 235
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1070
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 747
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 429
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 970
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 782
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 250
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 288
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 421
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 3202
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 390
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 792
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 431
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Lagodon rhomboides",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Lagodon rhomboides",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Lagodon rhomboides",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

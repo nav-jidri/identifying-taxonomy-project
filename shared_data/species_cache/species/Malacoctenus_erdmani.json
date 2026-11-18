@@ -1,0 +1,79 @@
+{
+  "name": "Malacoctenus erdmani",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Imitator blenny",
+  "common_names": [],
+  "family": "Labrisomidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Malacoctenus erdmani is a species of labrisomid blenny native to the western Atlantic Ocean and the Caribbean Sea from the Bahamas to Curaçao. This species is an inhabitant of reefs where it prefers areas that provide hiding places such as coral rubble and rock and patches of algae. It can reach a length of 3.8 centimetres (1.5 in) TL. The specific name honours the fishery biologist Donald S. Erdman.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Imitator_Blenny_-_Malacoctenus_erdmani.jpg/330px-Imitator_Blenny_-_Malacoctenus_erdmani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Malacoctenus_erdmani",
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 65
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 64
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 46
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 21
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 19
+    },
+    {
+      "country": "Cayman Islands",
+      "code": "KY",
+      "records": 15
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 14
+    },
+    {
+      "country": "Jamaica",
+      "code": "JM",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 318,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2389507",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281496",
+    "wikipedia": "https://en.wikipedia.org/wiki/Malacoctenus_erdmani",
+    "fishbase": "https://www.fishbase.se/summary/Malacoctenus-erdmani.html"
+  },
+  "fetched_at": "2026-11-18T23:06:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Sphoeroides",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Puffers",
+  "common_names": [
+    "Pufferfish",
+    "Swellfishes"
+  ],
+  "family": "Tetraodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Sphoeroides is a genus of pufferfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sphoeroides_dorsalis.jpg/330px-Sphoeroides_dorsalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sphoeroides",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 111456
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 7112
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4565
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3718
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2871
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1537
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 1536
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 837
+    }
+  ],
+  "occurrence_count": 142153,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407828",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126241",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sphoeroides",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:53:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

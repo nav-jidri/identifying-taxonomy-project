@@ -1,9 +1,10 @@
 {
   "name": "Philypnodon",
   "rank": "genus",
-  "common_names": [
-    "bullies"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "bullies",
+  "common_names": [],
   "family": "Eleotridae",
   "order": "Perciformes",
   "class": "Teleostei",
@@ -15,33 +16,39 @@
   "description": "Philypnodon is a genus of fishes in the family Eleotridae endemic to Australia and the coastal waters around it.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/FMIB_45730_Philypnodon_grandiceps.jpeg/330px-FMIB_45730_Philypnodon_grandiceps.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Philypnodon",
-  "occurrence_count": 25435,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Philypnodon",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 25401
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 7
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 1
     }
   ],
+  "occurrence_count": 25435,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2386043",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270378",
     "wikipedia": "https://en.wikipedia.org/wiki/Philypnodon",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:18:22+00:00",
+  "fetched_at": "2026-11-18T22:45:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,79 @@
+{
+  "name": "Phoxinus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Redbelly Daces",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Phoxinus is a genus of freshwater fish in the family Leuciscidae of order Cypriniformes, and the only members of the subfamily Phoxininae, or Eurasian minnows. The other species in this genus are also commonly known as minnows. The name \"minnow\" was what early English fisherman used to describe \"small and insignificant\". The genus Phoxinus is found throughout Eurasia, and includes 21 known species. Previously, members of the North American genus Chrosomus were also believed to form part of this genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Phoxinus_septimaniae_519471409_%28cropped%29.jpg/330px-Phoxinus_septimaniae_519471409_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Phoxinus",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 925489
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 72667
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 66954
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 18293
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 9951
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 7424
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7091
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 6783
+    }
+  ],
+  "occurrence_count": 1138240,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3241387",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154325",
+    "wikipedia": "https://en.wikipedia.org/wiki/Phoxinus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:45:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

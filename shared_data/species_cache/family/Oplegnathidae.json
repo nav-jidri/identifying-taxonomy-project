@@ -1,0 +1,81 @@
+{
+  "name": "Oplegnathidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "South African Parrot-fishes",
+  "common_names": [
+    "knifejaws"
+  ],
+  "family": "Oplegnathidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Oplegnathus is currently the sole recognized genus in the knifejaw family (Oplegnathidae) of marine centrarchiform ray-finned fishes. The largest, the Cape knifejaw, can reach a maximum length around 90 cm (35 in). Knifejaws have teeth fused into a parrot-like beak in adulthood. They feed on barnacles and mollusks, and are fished commercially. They are native to the Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Shimadai.jpg/330px-Shimadai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oplegnathus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3748
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1748
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 510
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 455
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 359
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 299
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 99
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 76
+    }
+  ],
+  "occurrence_count": 7827,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4289",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151474",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oplegnathus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:01:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,12 +1,11 @@
 {
   "name": "Ostorhinchus nigrofasciatus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Black-striped Cardinalfish",
   "common_names": [
-    "Black-striped Cardinalfish",
-    "Blackbanded Soldierfish",
-    "Blackstripe Cardinalfish",
-    "Blackstriped Cardinalfish",
-    "blackstripe cardinalfish"
+    "Blackbanded Soldierfish"
   ],
   "family": "Apogonidae",
   "order": "Perciformes",
@@ -16,58 +15,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 2543,
+  "description": "Ostorhinchus nigrofasciatus, the blackstripe cardinalfish, is a species of is a species of marine ray-finned fish belonging to the family Apogonidae, the cardinalfishes. This cardinalfish is found in the Indian and western Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Apog%C3%B3nido_%28Ostorhinchus_nigrofasciatus%29%2C_Mauricio%2C_2025-09-23%2C_DD_59.jpg/330px-Apog%C3%B3nido_%28Ostorhinchus_nigrofasciatus%29%2C_Mauricio%2C_2025-09-23%2C_DD_59.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostorhinchus_nigrofasciatus",
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 446
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 382
     },
     {
-      "country": "FJ",
+      "country": "Fiji",
+      "code": "FJ",
       "records": 299
     },
     {
-      "country": "PF",
+      "country": "French Polynesia",
+      "code": "PF",
       "records": 256
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 216
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 204
     },
     {
-      "country": "PG",
+      "country": "Papua New Guinea",
+      "code": "PG",
       "records": 103
     },
     {
-      "country": "SB",
+      "country": "Solomon Islands",
+      "code": "SB",
       "records": 72
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 2543,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/7193013",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712679",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostorhinchus_nigrofasciatus",
     "fishbase": "https://www.fishbase.se/summary/Ostorhinchus-nigrofasciatus.html"
   },
-  "fetched_at": "2026-11-18T21:17:52+00:00",
+  "fetched_at": "2026-11-18T22:43:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

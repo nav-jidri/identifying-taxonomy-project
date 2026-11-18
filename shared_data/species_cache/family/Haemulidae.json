@@ -1,0 +1,81 @@
+{
+  "name": "Haemulidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bonnetmouths",
+  "common_names": [
+    "Grunts"
+  ],
+  "family": "Haemulidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Haemulidae is a family of fishes in the order Acanthuriformes known commonly as grunts. It is made up of the two subfamilies Haemulinae (grunts) and Plectorhynchinae (sweetlips), which contain about 133 species in 19 genera around the world. These fishes are commonly found in tropical, subtropical, and warm temperate regions, inhabiting marine, brackish, and sometimes fresh waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Haemulon_album.jpg/330px-Haemulon_album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Haemulidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 787494
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 41556
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 38087
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 31261
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 14133
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 7836
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 5821
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 5745
+    }
+  ],
+  "occurrence_count": 998700,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4276",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125538",
+    "wikipedia": "https://en.wikipedia.org/wiki/Haemulidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:29:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

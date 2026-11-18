@@ -1,0 +1,81 @@
+{
+  "name": "Zoarcidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Eelpouts",
+  "common_names": [
+    "Viviparous Blennies"
+  ],
+  "family": "Zoarcidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The eelpouts are the ray-finned fish family Zoarcidae. As the common name suggests, they are somewhat eel-like in appearance. All of the 300 species are marine and mostly bottom-dwelling, some at great depths. Eelpouts are predominantly found in the Northern Hemisphere. The Arctic, north Pacific and north Atlantic oceans have the highest concentration of species; however, species are found around the globe.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Eelpout",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 85699
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 41188
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 22068
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 16144
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 11450
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 10825
+    },
+    {
+      "country": "Svalbard and Jan Mayen",
+      "code": "SJ",
+      "records": 9124
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 6974
+    }
+  ],
+  "occurrence_count": 233114,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5079",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125575",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eelpout",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:07+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Prionotus stearnsi",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Shortwing searobin",
+  "common_names": [],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 644
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 238
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 181
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 34
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 11
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 11
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 9
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "records": 8
+    }
+  ],
+  "occurrence_count": 1217,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5201569",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159576",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Prionotus-stearnsi.html"
+  },
+  "fetched_at": "2026-11-18T22:48:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Menticirrhus americanus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Carolina Whiting",
+  "common_names": [
+    "Kingfish",
+    "Sand Whiting",
+    "Sea Mullet",
+    "Sea Smelt",
+    "Southamerican Kingcroaker"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Menticirrhus americanus, the southern kingfish, southern kingcroaker, king whiting, Carolina whiting, sea mullet, roundhead, or whiting, is a species of marine fish in the family Sciaenidae. It lives in shallow coastal waters on the western fringes of the Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Menticirrhus_americanus.jpg/330px-Menticirrhus_americanus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Menticirrhus_americanus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 35205
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1461
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 237
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 217
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 27
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 16
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 15
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 15
+    }
+  ],
+  "occurrence_count": 37529,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400093",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159326",
+    "wikipedia": "https://en.wikipedia.org/wiki/Menticirrhus_americanus",
+    "fishbase": "https://www.fishbase.se/summary/Menticirrhus-americanus.html"
+  },
+  "fetched_at": "2026-11-18T22:36:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Neoglyphidodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Damselfishes",
+  "common_names": [],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 8158
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 979
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 780
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 718
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 557
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 484
+    },
+    {
+      "country": "Norfolk Island",
+      "code": "NF",
+      "records": 186
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 138
+    }
+  ],
+  "occurrence_count": 13025,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2398574",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206346",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

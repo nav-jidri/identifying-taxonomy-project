@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Etelis radiosus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Pale Ruby Snapper",
+  "common_names": [
+   "Pale snapper, Scarlet snapper",
+   "Scarlet Snapper",
+   "Silver-gilled Red Snapper",
+   "pale snapper"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Lutjanidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 35
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 19
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 12
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 9
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 8
+   },
+   {
+    "country": "Mayotte",
+    "code": "YT",
+    "records": 7
+   },
+   {
+    "country": "Saudi Arabia",
+    "code": "SA",
+    "records": 4
+   },
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 123,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2385139",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276518",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Etelis-radiosus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:25:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 39,
+  "confidence": 0.9495188593864441,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 39
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Etelis radiosus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Etelis",
+    "rank": "genus",
+    "identity": 97.0,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Etelis",
+    "rank": "genus",
+    "identity": 97.04,
+    "agrees": false
+   }
+  ]
+ }
+}

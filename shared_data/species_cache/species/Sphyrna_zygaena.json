@@ -1,0 +1,84 @@
+{
+  "name": "Sphyrna zygaena",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Hammerhead",
+  "common_names": [
+    "Common hammerhead shark",
+    "Common smooth hammerhead shark",
+    "Hammerhead shark",
+    "Round-headed hammerhead shark",
+    "Smalleye Hammerhead"
+  ],
+  "family": "Sphyrnidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1024
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 573
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 425
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 269
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 257
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 197
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 119
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 90
+    }
+  ],
+  "occurrence_count": 4068,
+  "iucn": "Vulnerable",
+  "iucn_code": "VU",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2418794",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105819",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Sphyrna-zygaena.html"
+  },
+  "fetched_at": "2026-11-18T22:54:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

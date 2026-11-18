@@ -1,0 +1,79 @@
+{
+  "name": "Ostracoberyx",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Ostracoberycidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Ostracoberyx is a genus of shellskin alfonsinos, the only recognized genus in the family Ostracoberycidae. This is a genus of deep-water fishes native to the Indian and western Pacific oceans.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostracoberyx",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 85
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 70
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 27
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 16
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "SB",
+      "records": 14
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 13
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 13
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 10
+    }
+  ],
+  "occurrence_count": 300,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394750",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206286",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostracoberyx",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:43:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

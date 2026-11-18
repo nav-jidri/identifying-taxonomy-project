@@ -1,8 +1,10 @@
 {
   "name": "Trimmatom pharus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lighthouse Atom Goby",
   "common_names": [
-    "Lighthouse Atom Goby",
     "Lighthouse Dwarfgoby"
   ],
   "family": "Gobiidae",
@@ -16,55 +18,63 @@
   "description": null,
   "description_source": null,
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 55,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 14
     },
     {
-      "country": "SC",
+      "country": "Seychelles",
+      "code": "SC",
       "records": 9
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 8
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 8
     },
     {
-      "country": "IO",
+      "country": "British Indian Ocean Territory",
+      "code": "IO",
       "records": 4
     },
     {
-      "country": "MU",
+      "country": "Mauritius",
+      "code": "MU",
       "records": 4
     },
     {
-      "country": "PG",
+      "country": "Papua New Guinea",
+      "code": "PG",
       "records": 3
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 2
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 55,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2377152",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278109",
     "wikipedia": null,
     "fishbase": "https://www.fishbase.se/summary/Trimmatom-pharus.html"
   },
-  "fetched_at": "2026-11-18T21:13:32+00:00",
+  "fetched_at": "2026-11-18T22:57:03+00:00",
   "sources_ok": [
     "gbif",
     "worms"
-  ]
+  ],
+  "skipped_pages": []
 }

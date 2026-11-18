@@ -1,0 +1,85 @@
+{
+  "name": "Trichiuridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cutlassfish",
+  "common_names": [
+    "Frostfishes",
+    "Scabbardfishes",
+    "hairtails",
+    "ribbonfishes",
+    "Cutlass fishes"
+  ],
+  "family": "Trichiuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The cutlassfishes are about 45 species of predatory ray-finned fish in the family Trichiuridae of the order Scombriformes found in seas throughout the world. Fish of this family are long, slender, and generally steely blue or silver in colour, giving rise to their name. They have reduced or absent pelvic and caudal fins, giving them an eel-like appearance, and large fang-like teeth.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Drawing_of_Lepidopus_caudatus_from_The_Royal_Natural_History_%281896%29.jpg/330px-Drawing_of_Lepidopus_caudatus_from_The_Royal_Natural_History_%281896%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cutlassfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 36443
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 11949
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6662
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 4115
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2612
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 2406
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 2146
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1666
+    }
+  ],
+  "occurrence_count": 84362,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8600",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125571",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cutlassfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

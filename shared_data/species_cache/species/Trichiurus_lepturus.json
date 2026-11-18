@@ -1,0 +1,84 @@
+{
+  "name": "Trichiurus lepturus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic cutlass fish",
+  "common_names": [
+    "Australian hairtail",
+    "Beltfish",
+    "Blade-fish",
+    "Common Hairtail",
+    "Cox's Hairtail"
+  ],
+  "family": "Trichiuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 35473
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 11910
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3284
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2587
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1114
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 708
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 545
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 503
+    }
+  ],
+  "occurrence_count": 60752,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2389407",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127089",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Trichiurus-lepturus.html"
+  },
+  "fetched_at": "2026-11-18T22:57:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

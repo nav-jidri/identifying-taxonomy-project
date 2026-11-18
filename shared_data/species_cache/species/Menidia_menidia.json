@@ -1,0 +1,85 @@
+{
+  "name": "Menidia menidia",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic silverside",
+  "common_names": [
+    "Green Smelt",
+    "Northern Silverside",
+    "Tidewater Silverside",
+    "silverside",
+    "sperling"
+  ],
+  "family": "Atherinopsidae",
+  "order": "Atheriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Atlantic silverside, also known as spearing in the northeastern United States, is a small species of fish that is one of the most abundant fish species present in estuarine habitats along the Atlantic coast of North America. It is a common subject of scientific research because of its sensitivity to environmental changes. According to the IUCN Red List, this species is stable and has no major threats to its populations, so it is marked Least Concern. Despite being an extremely common species, most individuals die after one year once they migrate offshore, but a few will make it to two years. The fish is mostly translucent, with white coloring on the anterior end of the body and brown speckling on the top of the head, the posterior scales on the back, and near the jaw. A distinctive silver band runs the length of the fish, next to the lateral line. Their mouths are large compared to other Menidia species, and their first dorsal fins are placed more posteriorly than other silversides.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/FMIB_33857_Menidia_menidia_%28Linnaeus%29.jpeg/330px-FMIB_33857_Menidia_menidia_%28Linnaeus%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_silverside",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 7361
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5667
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 6
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 2
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 2
+    },
+    {
+      "country": "Saint Pierre and Miquelon",
+      "code": "PM",
+      "records": 1
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 13096,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412304",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159228",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_silverside",
+    "fishbase": "https://www.fishbase.se/summary/Menidia-menidia.html"
+  },
+  "fetched_at": "2026-11-18T22:36:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

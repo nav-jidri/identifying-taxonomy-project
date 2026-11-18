@@ -1,0 +1,77 @@
+{
+ "info": {
+  "name": "Dasyloricaria tuyrensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Loricariidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Dasyloricaria latiura is a species of freshwater ray-finned fish belonging to the family Loricariidae, the armored suckermouth catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish is found in Panama from the Bayano River south to the Tuira River, and in the Atrato River basin in Colombia. This species grows to a standard length of 35.5 cm (14.0 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dasyloricaria_latiura",
+  "top_countries": [
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 14
+   }
+  ],
+  "occurrence_count": 14,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2339947",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dasyloricaria_latiura",
+   "fishbase": "https://www.fishbase.se/summary/Dasyloricaria-tuyrensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:22:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 607,
+  "confidence": 0.9311491575036842,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 607
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Dasyloricaria tuyrensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Dasyloricaria tuyrensis",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Dasyloricaria tuyrensis",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   }
+  ]
+ }
+}

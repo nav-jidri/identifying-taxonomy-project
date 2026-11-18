@@ -1,0 +1,80 @@
+{
+  "name": "Uranoscopidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Armorhead Stargazers",
+  "common_names": [
+    "Stargazers"
+  ],
+  "family": "Uranoscopidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 17747
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 13678
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 4613
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1824
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1177
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 892
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 435
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 367
+    }
+  ],
+  "occurrence_count": 47527,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8603",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125573",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:03:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

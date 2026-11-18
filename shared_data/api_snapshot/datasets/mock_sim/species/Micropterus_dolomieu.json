@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Micropterus dolomieu",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Smallmouth bass",
+  "common_names": [
+   "Bass",
+   "Black Bass",
+   "Bronzeback",
+   "Brown Bass",
+   "Brown Trout"
+  ],
+  "class": null,
+  "order": "Perciformes",
+  "family": "Centrarchidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The smallmouth bass is a species of freshwater fish in the sunfish family (Centrarchidae) of the order Centrarchiformes. It is the type species of its genus Micropterus, and is a popular game fish sought by anglers throughout the temperate zones of North America, and has been spread by stocking —as well as illegal introductions—to many cool-water tributaries and lakes in Canada and more so introduced in the United States. The maximum recorded size is approximately 27 inches (69 cm) and 12 pounds (5.4 kg).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Smallmouth_Bass_%2849561724026%29.jpg/330px-Smallmouth_Bass_%2849561724026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Smallmouth_bass",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 63902
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 28928
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 881
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 702
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 20
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 18
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 8
+   },
+   {
+    "country": "Belgium",
+    "code": "BE",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 95454,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5211250",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Smallmouth_bass",
+   "fishbase": "https://www.fishbase.se/summary/Micropterus-dolomieu.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:37:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2194,
+  "confidence": 0.9325672488051756,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 2194
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Micropterus dolomieu",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Micropterus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Micropterus",
+    "rank": "genus",
+    "identity": 97.61,
+    "agrees": false
+   }
+  ]
+ }
+}

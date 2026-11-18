@@ -1,8 +1,10 @@
 {
   "name": "Harengula",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "False herring",
   "common_names": [
-    "False herring",
     "scaly sardines"
   ],
   "family": "Clupeidae",
@@ -13,55 +15,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 75122,
+  "description": "Harengula is a genus of marine ray-finned fishes belonging to the family Dorosomatidae, the gizzard shads and sarinellas/ The fishes in this genus occur mostly in the western Atlantic, Gulf of Mexico and the Caribbean Sea, with one species in the eastern Pacific Ocean. There are currently four described species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Harengula_jaguana.jpg/330px-Harengula_jaguana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Harengula",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 67306
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1408
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 1396
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 1200
     },
     {
-      "country": "BZ",
+      "country": "Belize",
+      "code": "BZ",
       "records": 1178
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 669
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 151
     },
     {
-      "country": "LB",
+      "country": "Lebanon",
+      "code": "LB",
       "records": 142
     }
   ],
+  "occurrence_count": 75122,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2412944",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204605",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Harengula",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:20:56+00:00",
+  "fetched_at": "2026-11-18T22:29:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

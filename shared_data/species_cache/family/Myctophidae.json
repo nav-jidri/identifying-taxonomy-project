@@ -1,0 +1,81 @@
+{
+  "name": "Myctophidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lanternfish",
+  "common_names": [
+    "Lantern-fishes"
+  ],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Lanternfish are small mesopelagic fish of the large family Myctophidae. One of two families in the order Myctophiformes, the Myctophidae are represented by 246 species in 33 genera, and are found in oceans worldwide. They are named after their conspicuous use of bioluminescence. Their sister family, the Neoscopelidae, are much fewer in number but superficially very similar; at least one neoscopelid shares the common name \"lanternfish\": the large-scaled lantern fish, Neoscopelus macrolepidotus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Myctophum_punctatum1.jpg/330px-Myctophum_punctatum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lanternfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 105134
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 51346
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 35408
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 27380
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 25905
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 21542
+    },
+    {
+      "country": "Antarctica",
+      "code": "AQ",
+      "records": 17823
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 9495
+    }
+  ],
+  "occurrence_count": 505338,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4217",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125498",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lanternfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Lutjanus argentimaculatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mangrove red snapper",
+  "common_names": [
+    "Amarillo Snapper",
+    "Creek Red Bream",
+    "Dog Bream",
+    "Gray Snapper",
+    "Indo-Pacific Mangrove Red Snapper"
+  ],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The mangrove red snapper, also known as mangrove jack, grey snapper, creek red bream, Stuart evader, dog bream, purple sea perch, red bream, red perch, red reef bream, river roman, or rock barramundi, is a species of marine ray-finned fish, a snapper belonging to the family Lutjanidae. It has a wide Indo-Pacific range and has recently been recorded in the eastern Mediterranean Sea.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Lutjanus_argentimaculatus_Taiwan.png/330px-Lutjanus_argentimaculatus_Taiwan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mangrove_red_snapper",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 11975
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 522
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 266
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 234
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 183
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 138
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 104
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 102
+    }
+  ],
+  "occurrence_count": 14685,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2385069",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218498",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mangrove_red_snapper",
+    "fishbase": "https://www.fishbase.se/summary/Lutjanus-argentimaculatus.html"
+  },
+  "fetched_at": "2026-11-18T22:34:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

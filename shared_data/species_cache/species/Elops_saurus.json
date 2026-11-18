@@ -1,12 +1,14 @@
 {
   "name": "Elops saurus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ladyfish, Tenpounder",
   "common_names": [
-    "Ladyfish, Tenpounder",
     "Long john",
     "Northern Ladyfish",
     "Ten-pounder",
-    "Tenpounder"
+    "ladyfish"
   ],
   "family": "Elopidae",
   "order": "Elopiformes",
@@ -16,58 +18,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 74458,
+  "description": "The ladyfish or tenpounder is a species of fish in the genus Elops, the only genus in the monotypic family Elopidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Elops_saurus.jpg/330px-Elops_saurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elops_saurus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 72649
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 447
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 285
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 263
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 133
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 42
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 28
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 27
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 74458,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5203145",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157875",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Elops_saurus",
     "fishbase": "https://www.fishbase.se/summary/Elops-saurus.html"
   },
-  "fetched_at": "2026-11-18T21:12:47+00:00",
+  "fetched_at": "2026-11-18T22:23:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

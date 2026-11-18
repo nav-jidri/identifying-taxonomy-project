@@ -1,8 +1,10 @@
 {
   "name": "Terapontidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "grunters",
   "common_names": [
-    "grunters",
     "thornfishes",
     "tigerperches"
   ],
@@ -14,55 +16,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 68161,
+  "description": "Grunters or tigerperches are ray-finned fishes in the family Terapontidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Terapon_jarbua.jpg/330px-Terapon_jarbua.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Terapontidae",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 48709
     },
     {
-      "country": "MZ",
+      "country": "Mozambique",
+      "code": "MZ",
       "records": 4612
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 3288
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 1767
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 1472
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 958
     },
     {
-      "country": "IN",
+      "country": "India",
+      "code": "IN",
       "records": 791
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 625
     }
   ],
+  "occurrence_count": 68161,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5072",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125568",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Terapontidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:23:33+00:00",
+  "fetched_at": "2026-11-18T22:55:45+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

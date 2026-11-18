@@ -1,0 +1,83 @@
+{
+  "name": "Gobionellus oceanicus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Highfin Goby",
+  "common_names": [
+    "Ocean Goby",
+    "sharptail goby",
+    "slim goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The highfin goby is a species of fish belonging to the family Gobiidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fish4260_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4260_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gobionellus_oceanicus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 824
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 358
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 223
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 142
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 40
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 30
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 27
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 25
+    }
+  ],
+  "occurrence_count": 1895,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2375711",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159753",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gobionellus_oceanicus",
+    "fishbase": "https://www.fishbase.se/summary/Gobionellus-oceanicus.html"
+  },
+  "fetched_at": "2026-11-18T23:05:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Bairdiella",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mademoiselle",
+  "common_names": [
+    "striped croakers"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 75050
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 36304
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 845
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 693
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 430
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 86
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 78
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 29
+    }
+  ],
+  "occurrence_count": 113896,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400191",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159302",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Mademoiselle"
+  ]
+}

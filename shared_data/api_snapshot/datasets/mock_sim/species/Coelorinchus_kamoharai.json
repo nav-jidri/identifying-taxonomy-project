@@ -1,0 +1,97 @@
+{
+ "info": {
+  "name": "Coelorinchus kamoharai",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Gadiformes",
+  "family": "Macrouridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 183
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 21
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 5
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 3
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 223,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2416223",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280295",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Coelorinchus-kamoharai.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:19:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 332,
+  "confidence": 0.8105858047324491,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 332
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Coelorinchus kamoharai",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Coelorinchus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Coelorinchus",
+    "rank": "genus",
+    "identity": 97.62,
+    "agrees": false
+   }
+  ]
+ }
+}

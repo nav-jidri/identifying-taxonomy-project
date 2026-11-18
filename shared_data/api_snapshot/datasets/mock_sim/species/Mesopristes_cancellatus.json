@@ -1,0 +1,107 @@
+{
+ "info": {
+  "name": "Mesopristes cancellatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Tapiroid Grunter",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Terapontidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 49
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 24
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 18
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 17
+   },
+   {
+    "country": "Papua New Guinea",
+    "code": "PG",
+    "records": 8
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 3
+   },
+   {
+    "country": "Solomon Islands",
+    "code": "SB",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 128,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2374474",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279089",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Mesopristes-cancellatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:37:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 466,
+  "confidence": 0.8845413053496202,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 466
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Mesopristes cancellatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Mesopristes cancellatus",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Mesopristes cancellatus",
+    "rank": "species",
+    "identity": 98.23,
+    "agrees": true
+   }
+  ]
+ }
+}

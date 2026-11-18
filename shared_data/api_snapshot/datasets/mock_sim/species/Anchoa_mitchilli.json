@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Anchoa mitchilli",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Anchovy",
+  "common_names": [
+   "Bay Anchovy",
+   "Common Anchovy"
+  ],
+  "class": "Teleostei",
+  "order": "Clupeiformes",
+  "family": "Engraulidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Anchoa mitchilli is a species of ray-finned fish in the family Engraulidae, the anchovies. Its common names include bay anchovy and common anchovy. It is native to the western Atlantic Ocean and the Gulf of Mexico. It is one of the most common fish species along the coastlines of the western Atlantic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Anchoa_mitchilli_SERC_121520_0193.jpg/330px-Anchoa_mitchilli_SERC_121520_0193.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anchoa_mitchilli",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 215697
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 1631
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 738
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 3
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 2
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 2
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 1
+   },
+   {
+    "country": "Guinea-Bissau",
+    "code": "GW",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 218329,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2413931",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158699",
+   "wikipedia": "https://en.wikipedia.org/wiki/Anchoa_mitchilli",
+   "fishbase": "https://www.fishbase.se/summary/Anchoa-mitchilli.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:11+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 13,
+  "confidence": 0.7869660258293152,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 13
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Anchoa mitchilli",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Anchoa mitchilli",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Anchoa mitchilli",
+    "rank": "species",
+    "identity": 98.84,
+    "agrees": true
+   }
+  ]
+ }
+}

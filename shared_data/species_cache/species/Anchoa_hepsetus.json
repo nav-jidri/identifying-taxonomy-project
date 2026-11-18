@@ -1,11 +1,12 @@
 {
   "name": "Anchoa hepsetus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anchovy",
   "common_names": [
-    "Anchovy",
     "Anchovy Fry",
     "Broad-striped Anchovy",
-    "Broad-striped anchovy",
     "Striped Anchovy"
   ],
   "family": "Engraulidae",
@@ -16,58 +17,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 18959,
+  "description": "Anchoa hepsetus, commonly known as the broad-striped anchovy, is a species of ray-finned fish in the family Engraulidae. It grows to be about 15 cm (6 in) long. The broad-striped anchovy is found in the west Atlantic along the North American coast from Nova Scotia and the Maine coast scarcely, and abundantly from the Chesapeake bay to the West Indies and Uruguay. It is found most commonly in shoals along coastal waters, as deep as 73 m although mostly found in water shallower than this. The broad-striped anchovy spawns in spring. Their eggs are pelagic and hatch within 48 hours at regular spring temperatures. At young ages, it eats copepods, but as the fish ages, its diet begins to consist of other small crustaceans, molluscs, and worm larvae. It is an important food staple for large commercial fishes, such as the American seatrout. It is commonly eaten by birds. It is elongate with large eyes and protuberant snout, large mouth and underslung jaw. Its anal fin is quite short, and its front fin lies beneath the end of the dorsal fin. It is grey-green with black dots, but its notable feature is its silvery stripe from head to tail.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/AnchoaHepsetus.jpg/330px-AnchoaHepsetus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anchoa_hepsetus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 17380
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 710
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 480
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 22
     },
     {
-      "country": "VE",
+      "country": "Venezuela",
+      "code": "VE",
       "records": 22
     },
     {
-      "country": "VI",
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
       "records": 19
     },
     {
-      "country": "GT",
+      "country": "Guatemala",
+      "code": "GT",
       "records": 17
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 17
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 18959,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2413913",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158698",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Anchoa_hepsetus",
     "fishbase": "https://www.fishbase.se/summary/Anchoa-hepsetus.html"
   },
-  "fetched_at": "2026-11-18T21:19:48+00:00",
+  "fetched_at": "2026-11-18T22:12:11+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

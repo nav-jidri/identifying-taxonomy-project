@@ -1,0 +1,79 @@
+{
+  "name": "Melanostigma",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Zoarcidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Melanostigma is a cosmopolitan genus of marine ray-finned fishes belonging to the family Zoarcidae, the eelpouts. The fishes in this genus are found all round the world.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Melanostigma",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 3058
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1291
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 130
+    },
+    {
+      "country": "French Southern Territories",
+      "code": "TF",
+      "records": 123
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 113
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 80
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 59
+    },
+    {
+      "country": "South Georgia and the South Sandwich Islands",
+      "code": "GS",
+      "records": 32
+    }
+  ],
+  "occurrence_count": 5211,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2381027",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126106",
+    "wikipedia": "https://en.wikipedia.org/wiki/Melanostigma",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:35:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

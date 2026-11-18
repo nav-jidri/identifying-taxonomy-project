@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Synodus oculeus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Large-eye Lizardfish",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Aulopiformes",
+  "family": "Synodontidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Synodus oculeus is a species of lizardfish that lives mainly in the Western Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Synodus_oculeus",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 28
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 25
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 22
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 19
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 9
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 8
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 4
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 143,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5212665",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272135",
+   "wikipedia": "https://en.wikipedia.org/wiki/Synodus_oculeus",
+   "fishbase": "https://www.fishbase.se/summary/Synodus-oculeus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:55:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 293,
+  "confidence": 0.8001845348817089,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 183
+   },
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 110
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Synodus oculeus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Synodus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Synodus",
+    "rank": "genus",
+    "identity": 97.63,
+    "agrees": false
+   }
+  ]
+ }
+}

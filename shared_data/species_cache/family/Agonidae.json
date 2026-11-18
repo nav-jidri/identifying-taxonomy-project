@@ -1,12 +1,15 @@
 {
   "name": "Agonidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hooknoses",
   "common_names": [
-    "Hooknoses",
     "Rockheads",
     "Starsnouts",
     "alligatorfishes",
-    "bandidos"
+    "bandidos",
+    "poachers"
   ],
   "family": "Agonidae",
   "order": "Scorpaeniformes",
@@ -19,53 +22,64 @@
   "description": "Agonidae is a family of small, bottom-dwelling, cold-water marine fish. Common names for members of this family include poachers, Irish lords, sea ravens, alligatorfishes, starsnouts, hooknoses, and rockheads. They are notable for having elongated bodies covered by scales modified into bony plates, and for using their large pectoral fins to move in short bursts. The family includes about 59 species in some 25 genera, some of which are quite widespread.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aspidophoroides_monopterygius.jpg/330px-Aspidophoroides_monopterygius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Agonidae",
-  "occurrence_count": 229421,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Agonidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 97729
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 38459
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 24955
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 21686
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 13145
     },
     {
-      "country": "DK",
+      "country": "Denmark",
+      "code": "DK",
       "records": 9758
     },
     {
-      "country": "BE",
+      "country": "Belgium",
+      "code": "BE",
       "records": 4458
     },
     {
-      "country": "SJ",
+      "country": "Svalbard and Jan Mayen",
+      "code": "SJ",
       "records": 3823
     }
   ],
+  "occurrence_count": 229421,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8617",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125588",
     "wikipedia": "https://en.wikipedia.org/wiki/Agonidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:04+00:00",
+  "fetched_at": "2026-11-18T22:58:00+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

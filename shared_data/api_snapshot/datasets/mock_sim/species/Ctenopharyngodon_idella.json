@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Ctenopharyngodon idella",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Grass carp",
+  "common_names": [
+   "Chinese Grass Carp",
+   "White Amur",
+   "silver orfe",
+   "mud carp"
+  ],
+  "class": "Teleostei",
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The grass carp is a species of large herbivorous freshwater fish in the family Cyprinidae, native to the Pacific Far East, with a native range stretching from northern Vietnam to the Amur River on the Sino-Russian border. This Asian carp is the only species of the genus Ctenopharyngodon.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2x_amur_b%C3%ADl%C3%BD.jpg/330px-2x_amur_b%C3%ADl%C3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Grass_carp",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 7264
+   },
+   {
+    "country": "Netherlands",
+    "code": "NL",
+    "records": 3295
+   },
+   {
+    "country": "Germany",
+    "code": "DE",
+    "records": 602
+   },
+   {
+    "country": "Belgium",
+    "code": "BE",
+    "records": 420
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 374
+   },
+   {
+    "country": "Denmark",
+    "code": "DK",
+    "records": 368
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 301
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 265
+   }
+  ],
+  "occurrence_count": 15239,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2362030",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154314",
+   "wikipedia": "https://en.wikipedia.org/wiki/Grass_carp",
+   "fishbase": "https://www.fishbase.se/summary/Ctenopharyngodon-idella.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:20:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 449,
+  "confidence": 0.7606545686721802,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 449
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Ctenopharyngodon idella",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Ctenopharyngodon idella",
+    "rank": "species",
+    "identity": 98.3,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Ctenopharyngodon idella",
+    "rank": "species",
+    "identity": 98.31,
+    "agrees": true
+   }
+  ]
+ }
+}

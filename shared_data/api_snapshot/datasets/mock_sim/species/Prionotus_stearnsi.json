@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Prionotus stearnsi",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Shortwing searobin",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Scorpaeniformes",
+  "family": "Triglidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 644
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 238
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 181
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 34
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 11
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 11
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 9
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 8
+   }
+  ],
+  "occurrence_count": 1217,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5201569",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159576",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Prionotus-stearnsi.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:48:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 137,
+  "confidence": 0.8804968408424488,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 137
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Prionotus stearnsi",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Prionotus",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Prionotus",
+    "rank": "genus",
+    "identity": 97.65,
+    "agrees": false
+   }
+  ]
+ }
+}

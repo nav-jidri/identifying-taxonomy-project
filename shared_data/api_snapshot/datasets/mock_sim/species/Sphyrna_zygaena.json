@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Sphyrna zygaena",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Common Hammerhead",
+  "common_names": [
+   "Common hammerhead shark",
+   "Common smooth hammerhead shark",
+   "Hammerhead shark",
+   "Round-headed hammerhead shark",
+   "Smalleye Hammerhead"
+  ],
+  "class": "Elasmobranchii",
+  "order": "Carcharhiniformes",
+  "family": "Sphyrnidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Chile",
+    "code": "CL",
+    "records": 1024
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 573
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 425
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 269
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 257
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 197
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 119
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 90
+   }
+  ],
+  "occurrence_count": 4068,
+  "iucn": "Vulnerable",
+  "iucn_code": "VU",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2418794",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105819",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Sphyrna-zygaena.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:54:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 235,
+  "confidence": 0.8392890691757202,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 235
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Sphyrna zygaena",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Sphyrna",
+    "rank": "genus",
+    "identity": 97.8,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Sphyrna",
+    "rank": "genus",
+    "identity": 97.81,
+    "agrees": false
+   }
+  ]
+ }
+}

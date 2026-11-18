@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Pseudocoris yamashiroi",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Japanese Wrasse",
+  "common_names": [
+   "Pink Wrasse",
+   "Redspot wrasse",
+   "Yamashiro's Wrasse"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Labridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 150
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 56
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 49
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 40
+   },
+   {
+    "country": "Réunion",
+    "code": "RE",
+    "records": 20
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 18
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 17
+   },
+   {
+    "country": "Marshall Islands",
+    "code": "MH",
+    "records": 15
+   }
+  ],
+  "occurrence_count": 471,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2384310",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219045",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Pseudocoris-yamashiroi.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:49:04+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 222,
+  "confidence": 0.7875286340713501,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 222
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pseudocoris yamashiroi",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pseudocoris yamashiroi",
+    "rank": "species",
+    "identity": 98.1,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pseudocoris yamashiroi",
+    "rank": "species",
+    "identity": 98.18,
+    "agrees": true
+   }
+  ]
+ }
+}

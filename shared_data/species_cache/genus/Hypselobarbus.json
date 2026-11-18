@@ -1,0 +1,53 @@
+{
+  "name": "Hypselobarbus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Hypselobarbus is a genus of fish in the family Cyprinidae endemic to India.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Barbus_musullah_Sykes.jpg/330px-Barbus_musullah_Sykes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hypselobarbus",
+  "top_countries": [
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 461
+    },
+    {
+      "country": "Cameroon",
+      "code": "CM",
+      "records": 1
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 668,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366507",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Hypselobarbus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,10 +1,11 @@
 {
   "name": "Rhinobatos hynnicephalus",
   "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ringstreaked guitarfish",
   "common_names": [
-    "Ringed Guitarfish",
-    "Ringstraked Guitarfish",
-    "Ringstreaked Guitarfish"
+    "Ringed Guitarfish"
   ],
   "family": "Rhinobatidae",
   "order": "Rhinopristiformes",
@@ -17,48 +18,54 @@
   "description": "The ringstreaked guitarfish is a species of fish in the Rhinobatidae family found in China, Japan, South Korea, Taiwan and Vietnam. Its natural habitats are open seas, shallow seas, coral reefs, and estuarine waters.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rhinobatos_hynnicephalus.jpg/330px-Rhinobatos_hynnicephalus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Ringstreaked_guitarfish",
-  "occurrence_count": 153,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ringstreaked_guitarfish",
   "top_countries": [
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 119
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 12
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 11
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 2
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 1
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 1
     }
   ],
-  "iucn": {
-    "category": "ENDANGERED",
-    "code": "EN"
-  },
+  "occurrence_count": 153,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2419048",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271598",
     "wikipedia": "https://en.wikipedia.org/wiki/Ringstreaked_guitarfish",
     "fishbase": "https://www.fishbase.se/summary/Rhinobatos-hynnicephalus.html"
   },
-  "fetched_at": "2026-11-18T21:11:11+00:00",
+  "fetched_at": "2026-11-18T22:50:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

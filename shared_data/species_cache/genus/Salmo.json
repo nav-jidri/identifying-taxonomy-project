@@ -1,0 +1,82 @@
+{
+  "name": "Salmo",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic Salmon",
+  "common_names": [
+    "Atlantic Salmons and Trouts",
+    "salmon"
+  ],
+  "family": "Salmonidae",
+  "order": "Salmoniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Salmo is a genus of ray-finned fish from the subfamily Salmoninae of family Salmonidae, and is part of the tribe Salmonini along with the sister genera Salvelinus and Salvethymus. Almost all Salmo species are native only in the Old World, the only exception being the Atlantic salmon, which is also naturally found across the North Atlantic in eastern North America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Salmo_salar_flipped.jpg/330px-Salmo_salar_flipped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Salmo",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 2841803
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 1380039
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 309280
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 211368
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 163736
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 140696
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "records": 48685
+    },
+    {
+      "country": "French Southern Territories",
+      "code": "TF",
+      "records": 41884
+    }
+  ],
+  "occurrence_count": 5344228,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2347608",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126141",
+    "wikipedia": "https://en.wikipedia.org/wiki/Salmo",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:08:48+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

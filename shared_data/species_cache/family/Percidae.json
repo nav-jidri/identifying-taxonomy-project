@@ -1,12 +1,13 @@
 {
   "name": "Percidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Perch",
   "common_names": [
-    "Perch",
-    "Perches",
     "True Perches",
-    "perch",
-    "perches"
+    "wugara",
+    "Perches, Darters, And Allies"
   ],
   "family": "Percidae",
   "order": "Perciformes",
@@ -16,56 +17,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": "Perch is a common name for freshwater fish from the genus Perca, which belongs to the family Percidae of the large order Perciformes. The name comes from Greek: πέρκη, romanized: perke, meaning the type species of this genus, the European perch.",
+  "description": "The Percidae are a family of ray-finned fish, part of the order Perciformes, which are found in fresh and brackish waters of the Northern Hemisphere. The majority are Nearctic, but there are also Palearctic species. The family contains nearly 250 species in 12 genera. The perches and their relatives are in this family; well-known species include the walleye, sauger, ruffe, and three species of perch. However, small fish known as darters are also a part of this family.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/YellowPerch.jpg/330px-YellowPerch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Perch",
-  "occurrence_count": 1387594,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Percidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 476951
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 213150
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 204220
     },
     {
-      "country": "BE",
+      "country": "Belgium",
+      "code": "BE",
       "records": 148309
     },
     {
-      "country": "SE",
+      "country": "Sweden",
+      "code": "SE",
       "records": 116113
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 31083
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 27325
     },
     {
-      "country": "NO",
+      "country": "Norway",
+      "code": "NO",
       "records": 25874
     }
   ],
+  "occurrence_count": 1387594,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/4481",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151300",
-    "wikipedia": "https://en.wikipedia.org/wiki/Perch",
+    "wikipedia": "https://en.wikipedia.org/wiki/Percidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:22:29+00:00",
+  "fetched_at": "2026-11-18T22:45:01+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

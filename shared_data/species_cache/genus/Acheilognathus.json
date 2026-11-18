@@ -1,6 +1,9 @@
 {
   "name": "Acheilognathus",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Cyprinidae",
   "order": "Cypriniformes",
@@ -13,53 +16,64 @@
   "description": "Acheilognathus is a genus of freshwater ray-finned fishes belonging to the family Acheilognathidae, the bitterlings. The fishes in this genus are found in Asia. The name comes from the Ancient Greek ἀ- (á-), meaning \"without\", χεῖλος (kheîlos), meaning \"lip\", and γνάθος (gnáthos), meaning \"jaw\".",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Acheilognathus_rhombeus1.jpg/330px-Acheilognathus_rhombeus1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Acheilognathus",
-  "occurrence_count": 24119,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acheilognathus",
   "top_countries": [
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 16923
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 5955
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 568
     },
     {
-      "country": "RU",
+      "country": "Russian Federation",
+      "code": "RU",
       "records": 45
     },
     {
-      "country": "VN",
+      "country": "Vietnam",
+      "code": "VN",
       "records": 37
     },
     {
-      "country": "LA",
+      "country": "Laos",
+      "code": "LA",
       "records": 12
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 4
     },
     {
-      "country": "HK",
+      "country": "Hong Kong",
+      "code": "HK",
       "records": 2
     }
   ],
+  "occurrence_count": 24119,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2359376",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268208",
     "wikipedia": "https://en.wikipedia.org/wiki/Acheilognathus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:12:29+00:00",
+  "fetched_at": "2026-11-18T22:12:08+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

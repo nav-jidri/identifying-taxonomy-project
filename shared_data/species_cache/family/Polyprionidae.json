@@ -1,0 +1,79 @@
+{
+  "name": "Polyprionidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Wreckfish",
+  "common_names": [],
+  "family": "Polyprionidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The wreckfish are a small group of ray-finned fish in the genus Polyprion, belonging to the monotypic family Polyprionidae in the order Acropomatiformes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Polyprion_americanus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Wreckfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 176075
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 6006
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 984
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 227
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 185
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 153
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 136
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 124
+    }
+  ],
+  "occurrence_count": 184584,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4497",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125552",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wreckfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

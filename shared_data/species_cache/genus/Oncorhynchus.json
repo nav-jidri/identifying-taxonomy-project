@@ -1,7 +1,14 @@
 {
   "name": "Oncorhynchus",
   "rank": "genus",
-  "common_names": [],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pacific Salmon",
+  "common_names": [
+    "Pacific Salmons and Trouts",
+    "Salmon",
+    "Salmon and Trout"
+  ],
   "family": "Salmonidae",
   "order": "Salmoniformes",
   "class": "Teleostei",
@@ -10,21 +17,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": null,
-  "top_countries": [],
+  "description": "Oncorhynchus is a genus of ray-finned fish in the subfamily Salmoninae of the family Salmonidae, native to coldwater tributaries of the North Pacific basin. The genus contains sixteen extant species, namely six species of Pacific salmon and ten species of Pacific trout, all of which are migratory mid-level predatory fish that display natal homing and semelparity.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Oncorhynchus_nerka_2.jpg/330px-Oncorhynchus_nerka_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oncorhynchus",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 707047
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 422309
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 10643
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 9792
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 8065
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 5243
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 4457
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 4337
+    }
+  ],
+  "occurrence_count": 1210823,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
-    "gbif": null,
+    "gbif": "https://www.gbif.org/species/2351426",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126140",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Oncorhynchus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:44+00:00",
+  "fetched_at": "2026-11-18T22:41:02+00:00",
   "sources_ok": [
-    "worms"
-  ]
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

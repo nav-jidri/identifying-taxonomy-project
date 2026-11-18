@@ -1,0 +1,81 @@
+{
+  "name": "Amblygobius nocturnus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "False Sleeper Goby",
+  "common_names": [
+    "Nocturn goby",
+    "Pyjama Goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 213
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 58
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 57
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 32
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 23
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 21
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 18
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 16
+    }
+  ],
+  "occurrence_count": 564,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2378279",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219377",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Amblygobius-nocturnus.html"
+  },
+  "fetched_at": "2026-11-18T22:12:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

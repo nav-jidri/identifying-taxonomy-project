@@ -1,0 +1,160 @@
+{
+ "info": {
+  "name": "Strongylura marina",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Agujon",
+  "common_names": [
+   "Atlantic Needlefish",
+   "Billfish",
+   "Bluebone",
+   "Garfish",
+   "Green Gar"
+  ],
+  "class": "Teleostei",
+  "order": "Beloniformes",
+  "family": "Belonidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Atlantic needlefish is a common demersal needlefish species common in marinas and other areas with minimal currents. Body very elongated, rounded; extremely elongated jaws form a long beak, with numerous needle-like teeth; rear of the top jaw-bone by being exposed when the mouth is closed. It has no gill rakers, the fins without spines; low lobes at the front of the dorsal and anal fins. Its dorsal fin is composed of 14–17 rays, anal fins is composed of 16–20 rays, and pectorals 10–12. Atlantic needlefish are found from Maine to Brazil and have been known to venture into fresh water for short periods, water columns, estuary, and reef associated.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4485_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Strongylura_marina",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 21114
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 789
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 283
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 166
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 70
+   },
+   {
+    "country": "Costa Rica",
+    "code": "CR",
+    "records": 47
+   },
+   {
+    "country": "Guatemala",
+    "code": "GT",
+    "records": 33
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 23
+   }
+  ],
+  "occurrence_count": 22809,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5208028",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159256",
+   "wikipedia": "https://en.wikipedia.org/wiki/Strongylura_marina",
+   "fishbase": "https://www.fishbase.se/summary/Strongylura-marina.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:54:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1025,
+  "confidence": 0.9477872252464294,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 135
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 34
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 28
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 65
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 106
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 295
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 189
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 173
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Strongylura marina",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Strongylura marina",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Strongylura marina",
+    "rank": "species",
+    "identity": 99.41,
+    "agrees": true
+   }
+  ]
+ }
+}

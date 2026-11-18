@@ -1,0 +1,78 @@
+{
+  "name": "Muraenesox",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Muraenesocidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 742
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 257
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 195
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 132
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 130
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 93
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 86
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 62
+    }
+  ],
+  "occurrence_count": 2281,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405367",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125633",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:38:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

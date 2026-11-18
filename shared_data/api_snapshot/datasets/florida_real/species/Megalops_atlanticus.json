@@ -1,0 +1,139 @@
+{
+ "info": {
+  "name": "Megalops atlanticus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic tarpon",
+  "common_names": [
+   "Silverfish",
+   "Tarpon"
+  ],
+  "class": "Teleostei",
+  "order": "Elopiformes",
+  "family": "Megalopidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Atlantic tarpon is a ray-finned fish that inhabits coastal waters, estuaries, lagoons, and rivers. It is also known as the silver king. It is found in the Atlantic Ocean, typically in tropical and subtropical regions, though it has been reported as far north as Nova Scotia and the Atlantic coast of southern France, and as far south as Argentina. As with all elopiformes, it spawns at sea. Its diet includes small fish and crustaceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Megalops_atlanticus.jpg/330px-Megalops_atlanticus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_tarpon",
+  "top_countries": [
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 57749
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 26126
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 972
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 315
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 276
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 252
+   },
+   {
+    "country": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "records": 234
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 192
+   }
+  ],
+  "occurrence_count": 87162,
+  "iucn": "Vulnerable",
+  "iucn_code": "VU",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5203123",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126430",
+   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_tarpon",
+   "fishbase": "https://www.fishbase.se/summary/Megalops-atlanticus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:35:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 478,
+  "confidence": 0.9877235889434814,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 13
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 188
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 29
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 247
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Megalops atlanticus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Megalops atlanticus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Megalops atlanticus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

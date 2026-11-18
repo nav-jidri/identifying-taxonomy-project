@@ -1,0 +1,81 @@
+{
+  "name": "Rasbora",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rasboras",
+  "common_names": [
+    "True Rasboras"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Rasbora is a genus of fish in the family Danionidae. They are native to freshwater habitats in South and Southeast Asia, as well as southeast China. A single species, Rasbora gerlachi, is only known from an old specimen that reputedly originated from Africa (Cameroon), but this locality is considered doubtful. They are small, up to 17 cm (6.7 in) long, although most species do not surpass 10 cm (4 in) and many have a dark horizontal stripe.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rasbo_argyr_150318-49370_tdp.JPG/330px-Rasbo_argyr_150318-49370_tdp.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rasbora",
+  "top_countries": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 3756
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 1426
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 1367
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 1305
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 751
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 507
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "LK",
+      "records": 430
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 247
+    }
+  ],
+  "occurrence_count": 11440,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359495",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270697",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rasbora",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:49:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

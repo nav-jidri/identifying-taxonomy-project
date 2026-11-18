@@ -1,0 +1,226 @@
+{
+ "info": {
+  "name": "Archosargus probatocephalus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Convict Fish",
+  "common_names": [
+   "Sheephead",
+   "Sheepshead Porgy",
+   "Sheepshead Seabream",
+   "Sheepshead, Sheepshead seabream",
+   "Southern Sheeps Head"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sparidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 77334
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 462
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 443
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 284
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 188
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 16
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 7
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 78988,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2392542",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159238",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Archosargus-probatocephalus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:13:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 4943,
+  "confidence": 0.8467566967010498,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 623
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 103
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 25
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 44
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 208
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 856
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 90
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 314
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 151
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 333
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 197
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 414
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 193
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 252
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 128
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 371
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 148
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 174
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 319
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Archosargus probatocephalus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Archosargus probatocephalus",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Archosargus probatocephalus",
+    "rank": "species",
+    "identity": 99.41,
+    "agrees": true
+   }
+  ]
+ }
+}

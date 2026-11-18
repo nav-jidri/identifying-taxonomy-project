@@ -1,0 +1,81 @@
+{
+  "name": "Bathygobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mapos",
+  "common_names": [
+    "frillfin gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Bathygobius is a circumtropical genus of fish in the family Gobiidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg/330px-Cheekscaled_frill-goby%2C_Bathygobius_cotticeps_%28Steindachner%2C_1879%29_by_J._L._Nievera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bathygobius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3842
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3071
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2709
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2246
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1227
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 1040
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 888
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 691
+    }
+  ],
+  "occurrence_count": 23502,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377014",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204736",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bathygobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

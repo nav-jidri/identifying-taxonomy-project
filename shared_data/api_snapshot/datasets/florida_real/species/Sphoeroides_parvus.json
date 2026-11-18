@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Sphoeroides parvus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Least puffer",
+  "common_names": [
+   "Puffer"
+  ],
+  "class": "Teleostei",
+  "order": "Tetraodontiformes",
+  "family": "Tetraodontidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Least puffer is a species in the family Tetraodontidae, or pufferfishes. This species is the common bay and inshore puffer for the waters around Texas and Louisiana. It has also been found as far east as Apalachicola Bay and south to Yucatán. Mature least puffers are small, usually less than four inches (100 mm).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sphoeroides_parvus.jpg/330px-Sphoeroides_parvus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Least_puffer",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 61267
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 425
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 144
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 30
+   },
+   {
+    "country": "Costa Rica",
+    "code": "CR",
+    "records": 1
+   },
+   {
+    "country": "Guatemala",
+    "code": "GT",
+    "records": 1
+   },
+   {
+    "country": "Guyana",
+    "code": "GY",
+    "records": 1
+   },
+   {
+    "country": "Israel",
+    "code": "IL",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 61950,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2407855",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275282",
+   "wikipedia": "https://en.wikipedia.org/wiki/Least_puffer",
+   "fishbase": "https://www.fishbase.se/summary/Sphoeroides-parvus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:53:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 405,
+  "confidence": 0.9443039298057556,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 405
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Sphoeroides parvus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Sphoeroides parvus",
+    "rank": "species",
+    "identity": 99.4,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Sphoeroides parvus",
+    "rank": "species",
+    "identity": 99.42,
+    "agrees": true
+   }
+  ]
+ }
+}

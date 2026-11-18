@@ -1,10 +1,10 @@
 {
   "name": "Symphurus",
   "rank": "genus",
-  "common_names": [
-    "Straightmouth Tonguefishes",
-    "straightmouth tonguefishes"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Straightmouth Tonguefishes",
+  "common_names": [],
   "family": "Cynoglossidae",
   "order": "Pleuronectiformes",
   "class": "Teleostei",
@@ -16,53 +16,64 @@
   "description": "Symphurus is a genus of fish in the family Cynoglossidae found in the Atlantic, Indian and Pacific Ocean. Most species mainly occur in relatively shallow water, including estuaries. Some species are also found in deeper water, including S. thermophilus that lives at hydrothermal vents. These species are distinguished by merged dorsal, caudal and anal fins, the absence of a lateral line and pectoral fins, and the presence of only one pelvic fin. They are sinistral flatfishes, meaning that as adults, their crania are asymmetrical, with both eyes on the left side. The largest species grows to about 32 cm (1 ft) long.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Symphurus_arawak_-_pone.0010676.g189.png/330px-Symphurus_arawak_-_pone.0010676.g189.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Symphurus",
-  "occurrence_count": 49462,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Symphurus",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 38580
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 2904
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 1295
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 1093
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 676
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 514
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 479
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 417
     }
   ],
+  "occurrence_count": 49462,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2409433",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126113",
     "wikipedia": "https://en.wikipedia.org/wiki/Symphurus",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:15:33+00:00",
+  "fetched_at": "2026-11-18T22:54:03+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

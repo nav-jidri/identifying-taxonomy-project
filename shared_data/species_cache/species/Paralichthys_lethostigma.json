@@ -1,0 +1,81 @@
+{
+  "name": "Paralichthys lethostigma",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fluke",
+  "common_names": [
+    "Southern Flounder"
+  ],
+  "family": "Paralichthyidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Paralichthys lethostigma, the southern flounder, is a species of large-tooth flounder native to the East Coast of the United States and the northern Gulf of Mexico. It is a popular sport fish and is the largest and most commercially valuable flounder in the western North Atlantic Ocean and Gulf of Mexico. It is a \"left-eyed flounder\", meaning the left side is pigmented and is the \"up side\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paralichthys_lethostigma.jpg/330px-Paralichthys_lethostigma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paralichthys_lethostigma",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 58178
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 228
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 34
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 9
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 3
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 2
+    },
+    {
+      "country": "Saint Lucia",
+      "code": "LC",
+      "records": 1
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 58705,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408881",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158829",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paralichthys_lethostigma",
+    "fishbase": "https://www.fishbase.se/summary/Paralichthys-lethostigma.html"
+  },
+  "fetched_at": "2026-11-18T22:44:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

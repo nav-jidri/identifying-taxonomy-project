@@ -1,0 +1,80 @@
+{
+  "name": "Leiostomus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spots",
+  "common_names": [],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 167098
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 879
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 194
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5
+    },
+    {
+      "country": "Martinique",
+      "code": "MQ",
+      "records": 5
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 2
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 168457,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399431",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159321",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:33:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Spot"
+  ]
+}

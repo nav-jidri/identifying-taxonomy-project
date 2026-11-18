@@ -1,0 +1,78 @@
+{
+  "name": "Taenioides gracilis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Slender Eel Goby",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 124
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 6
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 5
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 4
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 3
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 3
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 166,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2378340",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219577",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Taenioides-gracilis.html"
+  },
+  "fetched_at": "2026-11-18T22:56:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

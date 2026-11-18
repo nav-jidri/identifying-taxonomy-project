@@ -1,0 +1,78 @@
+{
+  "name": "Leuciscidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "True Minnows",
+  "common_names": [],
+  "family": "Leuciscidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Leuciscidae is a family of pelagic, freshwater ray-finned fishes(formerly classified as a subfamily of the Cyprinidae), which consists of the true minnows, shiners, and daces.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Leuciscus_leuciscus_234393643_%28cropped%29.jpg/330px-Leuciscus_leuciscus_234393643_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Leuciscidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 522
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 236
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 109
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 69
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 13
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 12
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 10
+    },
+    {
+      "country": "Ukraine",
+      "code": "UA",
+      "records": 9
+    }
+  ],
+  "occurrence_count": 1021,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/10307246",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Leuciscidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:33:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

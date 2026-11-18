@@ -1,0 +1,79 @@
+{
+  "name": "Pisodonophis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Snake Eel",
+  "common_names": [],
+  "family": "Ophichthidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pisodonophis is a genus of eels in the snake eel family Ophichthidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pisodonophisboro.jpg/330px-Pisodonophisboro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pisodonophis",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 157
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 129
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 106
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 92
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 84
+    },
+    {
+      "country": "Senegal",
+      "code": "SN",
+      "records": 65
+    },
+    {
+      "country": "Gabon",
+      "code": "GA",
+      "records": 58
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 57
+    }
+  ],
+  "occurrence_count": 1617,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2404943",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125649",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pisodonophis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

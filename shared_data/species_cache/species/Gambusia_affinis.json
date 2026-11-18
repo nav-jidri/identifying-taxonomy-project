@@ -1,0 +1,83 @@
+{
+  "name": "Gambusia affinis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mosquitofish",
+  "common_names": [
+    "Spotted Gambusia",
+    "Western mosquitofish, Mosquito fish",
+    "western mosquitofish"
+  ],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The western mosquitofish is a North American freshwater poeciliid fish, also known commonly, if ambiguously, as simply mosquitofish or by its generic name, Gambusia, or by the common name gambezi. Its sister species, the eastern mosquitofish is also referred to by these names.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gambusia_affinis_male.jpg/330px-Gambusia_affinis_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mosquitofish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 70878
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 5785
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 5435
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 2172
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1977
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1664
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1645
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 360
+    }
+  ],
+  "occurrence_count": 95500,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350580",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159325",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mosquitofish",
+    "fishbase": "https://www.fishbase.se/summary/Gambusia-affinis.html"
+  },
+  "fetched_at": "2026-11-18T22:27:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

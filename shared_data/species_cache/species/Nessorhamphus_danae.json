@@ -1,0 +1,79 @@
+{
+  "name": "Nessorhamphus danae",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Dana duckbill eel",
+  "common_names": [],
+  "family": "Derichthyidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Nessorhamphus danae, the blackbelly spoonbill eel or Dana duckbill eel, is an eel in the family Derichthyidae. It was described by Johannes Schmidt in 1931. It is a marine, deep water-dwelling eel which is known from throughout the Atlantic, Pacific, and Indian Oceans, including Australia, Brazil, Benin, Bangladesh, Cameroon, Cambodia, China, Ghana, Pakistan, Côte d'Ivoire, Guinea, India, Mozambique, Guinea-Bissau, Indonesia, Liberia, Malaysia, Kenya, Mauritania, Myanmar, Nigeria, Papua New Guinea, Senegal, Sierra Leone, the Philippines, Somalia, South Africa, Tanzania, Sri Lanka, Thailand, Togo, the Hawaiian Islands, USA; Yemen, and Vietnam. Males can reach a maximum total length of 30 centimetres (12 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Nessorhamphus_danae",
+  "top_countries": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 29
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "Kiribati",
+      "code": "KI",
+      "records": 8
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 6
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 6
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "CV",
+      "records": 4
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 4
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 120,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405406",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271794",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nessorhamphus_danae",
+    "fishbase": "https://www.fishbase.se/summary/Nessorhamphus-danae.html"
+  },
+  "fetched_at": "2026-11-18T22:40:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

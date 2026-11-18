@@ -1,12 +1,14 @@
 {
   "name": "Syngnathidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pipe fish",
   "common_names": [
-    "Pipe fish",
     "Pipefishes",
     "Seahorses",
-    "pipefishes",
-    "pipefishes and seahorses"
+    "pipefishes and seahorses",
+    "seadragon"
   ],
   "family": "Syngnathidae",
   "order": "Syngnathiformes",
@@ -16,55 +18,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 439027,
+  "description": "The Syngnathidae is a family of fish which includes seahorses, pipefishes, sea muppets (Australyichthys) and seadragons. The family name comes from Ancient Greek σύν (sún), meaning \"together\", and γνάθος (gnáthos), meaning \"jaw\", referring to the fused jaw that the entire family have in common.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syngnathus_typhle_Genoa_aquarium.jpg/330px-Syngnathus_typhle_Genoa_aquarium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Syngnathidae",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 253334
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 29692
     },
     {
-      "country": "NL",
+      "country": "Netherlands",
+      "code": "NL",
       "records": 16244
     },
     {
-      "country": "DE",
+      "country": "Germany",
+      "code": "DE",
       "records": 14777
     },
     {
-      "country": "GB",
+      "country": "United Kingdom",
+      "code": "GB",
       "records": 13737
     },
     {
-      "country": "IE",
+      "country": "Ireland",
+      "code": "IE",
       "records": 10300
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 8784
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 7037
     }
   ],
+  "occurrence_count": 439027,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/5901",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125606",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Syngnathidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:55+00:00",
+  "fetched_at": "2026-11-18T23:02:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

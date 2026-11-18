@@ -1,8 +1,10 @@
 {
   "name": "Heptranchias",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "sevengill shark",
   "common_names": [
-    "sevengill shark",
     "sharpnose sevengill sharks"
   ],
   "family": "Hexanchidae",
@@ -16,53 +18,64 @@
   "description": "Heptranchias is a genus of sharks in the family Hexanchidae.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sharpnose_sevengill_shark_%28_Heptranchias_perlo_%29.jpg/330px-Sharpnose_sevengill_shark_%28_Heptranchias_perlo_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Heptranchias",
-  "occurrence_count": 2221,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Heptranchias",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 521
     },
     {
-      "country": "NZ",
+      "country": "New Zealand",
+      "code": "NZ",
       "records": 206
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 120
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 117
     },
     {
-      "country": "GA",
+      "country": "Gabon",
+      "code": "GA",
       "records": 81
     },
     {
-      "country": "GH",
+      "country": "Ghana",
+      "code": "GH",
       "records": 77
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 74
     },
     {
-      "country": "ES",
+      "country": "Spain",
+      "code": "ES",
       "records": 72
     }
   ],
+  "occurrence_count": 2221,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2420585",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105738",
     "wikipedia": "https://en.wikipedia.org/wiki/Heptranchias",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:22:16+00:00",
+  "fetched_at": "2026-11-18T22:29:45+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

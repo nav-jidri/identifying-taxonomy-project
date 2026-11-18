@@ -1,0 +1,62 @@
+{
+  "name": "Papyrocranus congoensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Congo Marble Knifefish",
+  "common_names": [],
+  "family": "Notopteridae",
+  "order": "Osteoglossiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 25
+    },
+    {
+      "country": "Congo",
+      "code": "CG",
+      "records": 16
+    },
+    {
+      "country": "Cameroon",
+      "code": "CM",
+      "records": 1
+    },
+    {
+      "country": "Guinea-Bissau",
+      "code": "GW",
+      "records": 1
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 45,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402288",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Papyrocranus-congoensis.html"
+  },
+  "fetched_at": "2026-11-18T22:44:03+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

@@ -1,11 +1,12 @@
 {
   "name": "Bagridae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longtail Catfishes",
   "common_names": [
-    "Longtail Catfishes",
     "bagrid catfishes",
-    "naked catfish",
-    "naked catfishes"
+    "naked catfish"
   ],
   "family": "Bagridae",
   "order": "Siluriformes",
@@ -15,55 +16,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 31038,
+  "description": "The Bagridae are a family of catfish that are native to Africa (Bagrus) and Asia from Japan to Borneo. It includes about 245 species. These fish are commonly known as naked catfishes or bagrid catfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mystu_plani_080519_9436_ckoep.jpg/330px-Mystu_plani_080519_9436_ckoep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bagridae",
   "top_countries": [
     {
-      "country": "KR",
+      "country": "South Korea",
+      "code": "KR",
       "records": 7355
     },
     {
-      "country": "MZ",
+      "country": "Mozambique",
+      "code": "MZ",
       "records": 3374
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 3239
     },
     {
-      "country": "IN",
+      "country": "India",
+      "code": "IN",
       "records": 2886
     },
     {
-      "country": "CN",
+      "country": "China",
+      "code": "CN",
       "records": 2265
     },
     {
-      "country": "TH",
+      "country": "Thailand",
+      "code": "TH",
       "records": 1499
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 1263
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 1238
     }
   ],
+  "occurrence_count": 31038,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/8974",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154645",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bagridae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:11:27+00:00",
+  "fetched_at": "2026-11-18T22:13:03+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

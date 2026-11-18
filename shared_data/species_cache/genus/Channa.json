@@ -1,0 +1,79 @@
+{
+  "name": "Channa",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Asian Snakeheads",
+  "common_names": [],
+  "family": "Channidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Channa is a genus of predatory fish in the family Channidae, commonly known as snakeheads, native to freshwater habitats in Asia. This genus contains about 50 scientifically described species. The genus has a wide natural distribution extending from Iraq in the west, to Indonesia and China in the east, and parts of Siberia in the Far East. A particularly high richness of species exists in Myanmar (Burma), Bangladesh and northeastern India, and many Channa species live nowhere else. In contrast, a few widespread species have been introduced to several regions outside their natural range, where they often become invasive. The large and medium-sized Channa species are among the most common staple food fish in several Asian countries, and they are extensively cultured. Apart from their importance as a food fish, snakeheads are consumed in some regions as a traditional medicine for wound healing and reducing postoperative pain and discomfort, and collected for the international aquarium pet trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Channa_micropeltes_2012_G1.jpg/330px-Channa_micropeltes_2012_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Channa",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 6583
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 3045
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1769
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1708
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 1697
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1005
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 967
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 962
+    }
+  ],
+  "occurrence_count": 24342,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387196",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268714",
+    "wikipedia": "https://en.wikipedia.org/wiki/Channa",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Neoplecostomus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Neoplecostomus is a genus of freshwater ray-finned fishes belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Hypoptopomatinae, the cascudinhos. The catfishes in this genus are found in South America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Neoplecostomus_sapucai_dorsal%2C_lateral_and_ventral_views_01.jpg/330px-Neoplecostomus_sapucai_dorsal%2C_lateral_and_ventral_views_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Neoplecostomus",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2049
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 1
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 2290,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339396",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Neoplecostomus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

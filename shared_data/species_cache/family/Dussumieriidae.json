@@ -1,9 +1,10 @@
 {
   "name": "Dussumieriidae",
   "rank": "family",
-  "common_names": [
-    "Rainbow Sardines and Red-eye Round Herrings"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rainbow Sardines and Red-eye Round Herrings",
+  "common_names": [],
   "family": "Dussumieriidae",
   "order": "Clupeiformes",
   "class": "Teleostei",
@@ -12,55 +13,67 @@
     "brackish": false,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
+  "description": "Dussumieriidae is a family of clupeiform fishes popularly called the \"round herrings\". It is now recognized by FishBase as a family in its own right; it had been considered to be a subfamily of Clupeidae. It contains two extant genera, and some potential fossil genera. Possibly the earliest record of the group is Nardoclupea from the Campanian of Italy.",
+  "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 9905,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dussumieriidae",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 2984
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 2708
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 933
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 710
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 334
     },
     {
-      "country": "ZA",
+      "country": "South Africa",
+      "code": "ZA",
       "records": 241
     },
     {
-      "country": "IN",
+      "country": "India",
+      "code": "IN",
       "records": 189
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 146
     }
   ],
+  "occurrence_count": 9905,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/4964272",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=714646",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dussumieriidae",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:18:43+00:00",
+  "fetched_at": "2026-11-18T22:59:01+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

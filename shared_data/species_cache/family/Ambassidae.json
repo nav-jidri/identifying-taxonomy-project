@@ -1,0 +1,82 @@
+{
+  "name": "Ambassidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Asian Glassfishes",
+  "common_names": [
+    "Asiatic glassfishes",
+    "glass perchlets"
+  ],
+  "family": "Ambassidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Asiatic glassfishes are a family, the Ambassidae, of freshwater and marine ray-finned fishes. Some species are known as perchlets.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Parambassis_ranga_2.jpg/330px-Parambassis_ranga_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ambassidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7814
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 2759
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 1221
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1097
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 829
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 826
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 706
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 699
+    }
+  ],
+  "occurrence_count": 20927,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4235",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151432",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ambassidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

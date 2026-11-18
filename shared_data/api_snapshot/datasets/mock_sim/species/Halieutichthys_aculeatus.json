@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Halieutichthys aculeatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Pancake batfish",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Lophiiformes",
+  "family": "Ogcocephalidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The pancake batfish, Atlantic pancake batfish, Louisiana pancake batfish or spiny batfish, is a species of marine ray-finned fish belonging to the family Ogcocephalidae, the deep sea batfishes or seabats. This species is found in the Western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Halieutichthys_aculeatus_SI.jpg/330px-Halieutichthys_aculeatus_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pancake_batfish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1036
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 265
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 209
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 21
+   },
+   {
+    "country": "Suriname",
+    "code": "SR",
+    "records": 18
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 15
+   },
+   {
+    "country": "Guyana",
+    "code": "GY",
+    "records": 15
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 1774,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2415008",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159190",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pancake_batfish",
+   "fishbase": "https://www.fishbase.se/summary/Halieutichthys-aculeatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:29:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 30,
+  "confidence": 0.8591219782829285,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 30
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Halieutichthys aculeatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Halieutichthys aculeatus",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Halieutichthys aculeatus",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   }
+  ]
+ }
+}

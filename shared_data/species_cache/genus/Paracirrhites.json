@@ -1,0 +1,79 @@
+{
+  "name": "Paracirrhites",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cirrhitidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Paracirrhites is a genus of marine ray-finned fish, hawkfishes belonging to the family Cirrhitidae. These fishes are found on tropical reefs of the Indian Ocean and Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Paracirrhites_forsteri_3.jpg/330px-Paracirrhites_forsteri_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paracirrhites",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 11860
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 6647
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 5589
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 5201
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2667
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 1818
+    },
+    {
+      "country": "Guam",
+      "code": "GU",
+      "records": 1528
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 1283
+    }
+  ],
+  "occurrence_count": 43234,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2375126",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204162",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paracirrhites",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:44:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

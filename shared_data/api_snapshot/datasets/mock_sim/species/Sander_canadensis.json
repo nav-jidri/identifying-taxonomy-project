@@ -1,0 +1,98 @@
+{
+ "info": {
+  "name": "Sander canadensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Sauger",
+  "common_names": [
+   "Jack Salmon",
+   "Jackfish",
+   "Pike perch",
+   "River Pike",
+   "Sand Pike"
+  ],
+  "class": null,
+  "order": "Perciformes",
+  "family": "Percidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The sauger is a freshwater perciform fish of the family Percidae that resembles its close relative, the walleye. The species is a member of the largest vertebrate order, the Perciformes. It is the most migratory percid species in North America. Saugers have two dorsal fins; the first is spiny and the posterior dorsal fin is soft-rayed. Their paired fins are in the thoracic position and their caudal fin is truncated, which means squared off at the corners, a characteristic of the family Percidae. Another physical characteristic of saugers is their ctenoid scales, which are common in advanced fishes. Saugers have a fusiform body structure, and as a result are well adapted predatory fishes and are capable of swimming into fast currents with minimal drag on their bodies. They may be distinguished from walleyes by the distinctly spotted dorsal fin, by the lack of a white splotch on the caudal fin, by the rough skin over their gills, and by their generally more brassy color, or darker color in some regions. The typical sauger is 300 to 400 g in weight.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Saugernctc.jpg/330px-Saugernctc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sauger",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 2340
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 885
+   },
+   {
+    "country": "Netherlands",
+    "code": "NL",
+    "records": 3
+   },
+   {
+    "country": "Belgium",
+    "code": "BE",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 3307,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2382152",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sauger",
+   "fishbase": "https://www.fishbase.se/summary/Sander-canadensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:51:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 355,
+  "confidence": 0.8431798219680786,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 355
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Sander canadensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Sander",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Sander",
+    "rank": "genus",
+    "identity": 97.65,
+    "agrees": false
+   }
+  ]
+ }
+}

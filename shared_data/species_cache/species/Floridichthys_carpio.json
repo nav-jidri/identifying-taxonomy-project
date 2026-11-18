@@ -1,0 +1,70 @@
+{
+  "name": "Floridichthys carpio",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "goldspotted killifish",
+  "common_names": [
+    "ocellated killifish"
+  ],
+  "family": "Cyprinodontidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5671
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 94
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 2
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 5817,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2348017",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280790",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Floridichthys-carpio.html"
+  },
+  "fetched_at": "2026-11-18T22:27:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

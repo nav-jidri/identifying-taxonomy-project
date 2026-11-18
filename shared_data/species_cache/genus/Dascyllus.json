@@ -1,0 +1,81 @@
+{
+  "name": "Dascyllus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Humbugs",
+  "common_names": [
+    "Humbugs and Dascylluses"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Dascyllus is a genus of fish in the family Pomacentridae. They are usually commensals with corals.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Humbug_dascyllus_%28Dascyllus_aruanus%29_%2848652156722%29.jpg/330px-Humbug_dascyllus_%28Dascyllus_aruanus%29_%2848652156722%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dascyllus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9124
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 4271
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 2603
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 2119
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 1857
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 1680
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 1546
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 1528
+    }
+  ],
+  "occurrence_count": 39663,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212030",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205736",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dascyllus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:21:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

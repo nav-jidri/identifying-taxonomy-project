@@ -1,0 +1,82 @@
+{
+  "name": "Coris",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rainbow Wrasses",
+  "common_names": [
+    "Wrasses"
+  ],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 25226
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 9936
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 8233
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 4986
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 2705
+    },
+    {
+      "country": "Greece",
+      "code": "GR",
+      "records": 1840
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 1753
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 1635
+    }
+  ],
+  "occurrence_count": 530988,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2384561",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126019",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:20:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Coris"
+  ]
+}

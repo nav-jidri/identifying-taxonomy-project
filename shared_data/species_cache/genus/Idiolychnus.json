@@ -1,0 +1,78 @@
+{
+  "name": "Idiolychnus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 39
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 19
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 6
+    },
+    {
+      "country": "Réunion",
+      "code": "RE",
+      "records": 3
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2
+    },
+    {
+      "country": "Kiribati",
+      "code": "KI",
+      "records": 1
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 95,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405925",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205194",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

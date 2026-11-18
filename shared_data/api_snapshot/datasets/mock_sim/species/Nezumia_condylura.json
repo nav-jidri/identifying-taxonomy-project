@@ -1,0 +1,99 @@
+{
+ "info": {
+  "name": "Nezumia condylura",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Japanese pugnose grenadier",
+  "common_names": [
+   "pugnose grenadier"
+  ],
+  "class": "Teleostei",
+  "order": "Gadiformes",
+  "family": "Macrouridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The Japanese pugnose grenadier is a species of rattail fish. It is found at depths of up to 720 m (2362 ft) in the waters around southern Japan, northern Taiwan and in the East China Sea.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FMIB_41164_Nezumia_condylura_Jordan_%26_Gilbert.jpeg/330px-FMIB_41164_Nezumia_condylura_Jordan_%26_Gilbert.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Japanese_pugnose_grenadier",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 52
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 29
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 3
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 2
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 107,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2416962",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272403",
+   "wikipedia": "https://en.wikipedia.org/wiki/Japanese_pugnose_grenadier",
+   "fishbase": "https://www.fishbase.se/summary/Nezumia-condylura.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:40:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 143,
+  "confidence": 0.8827077613010273,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 143
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Nezumia condylura",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Nezumia",
+    "rank": "genus",
+    "identity": 97.6,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Nezumia",
+    "rank": "genus",
+    "identity": 97.62,
+    "agrees": false
+   }
+  ]
+ }
+}

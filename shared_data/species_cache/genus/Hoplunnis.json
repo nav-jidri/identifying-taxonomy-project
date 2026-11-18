@@ -1,6 +1,9 @@
 {
   "name": "Hoplunnis",
   "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
   "common_names": [],
   "family": "Nettastomatidae",
   "order": "Anguilliformes",
@@ -13,53 +16,64 @@
   "description": "Hoplunnis is a genus of eels in the duckbill eel family Nettastomatidae. It currently contains the following species:Hoplunnis diomediana Goode & T. H. Bean, 1896 \nHoplunnis macrura Ginsburg, 1951 \nHoplunnis megista D. G. Smith & Kanazawa, 1989\nHoplunnis pacifica Lane & K. W. Stewart, 1968 \nHoplunnis punctata Regan, 1915 \nHoplunnis schmidti Kaup, 1860\nHoplunnis sicarius (Garman, 1899)\nHoplunnis similis D. G. Smith, 1989\nHoplunnis tenuis Ginsburg, 1951 ",
   "description_source": "Wikipedia",
   "image_url": null,
-  "image_page_url": "https://en.wikipedia.org/wiki/Hoplunnis",
-  "occurrence_count": 1522,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hoplunnis",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 579
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 280
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 113
     },
     {
-      "country": "BB",
+      "country": "Barbados",
+      "code": "BB",
       "records": 37
     },
     {
-      "country": "CO",
+      "country": "Colombia",
+      "code": "CO",
       "records": 31
     },
     {
-      "country": "PA",
+      "country": "Panama",
+      "code": "PA",
       "records": 22
     },
     {
-      "country": "AO",
+      "country": "Angola",
+      "code": "AO",
       "records": 19
     },
     {
-      "country": "NI",
+      "country": "Nicaragua",
+      "code": "NI",
       "records": 19
     }
   ],
+  "occurrence_count": 1522,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2402938",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158589",
     "wikipedia": "https://en.wikipedia.org/wiki/Hoplunnis",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:10:23+00:00",
+  "fetched_at": "2026-11-18T22:30:02+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

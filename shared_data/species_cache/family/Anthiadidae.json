@@ -1,0 +1,81 @@
+{
+  "name": "Anthiadidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anthiases",
+  "common_names": [
+    "Streamer basses"
+  ],
+  "family": "Anthiadidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Anthias are members of the family Anthiadidae in the order Perciformes. The group has also been called Anthiidae or Anthiinae, but these names are preoccupied by a subfamily of ground beetles in the family Carabidae erected by Bonelli in 1813.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Anthias_anthias_01.jpg/330px-Anthias_anthias_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anthiadidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2377
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 237
+    },
+    {
+      "country": "Seychelles",
+      "code": "SC",
+      "records": 82
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 42
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 33
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 33
+    },
+    {
+      "country": "Comoros",
+      "code": "KM",
+      "records": 18
+    },
+    {
+      "country": "French Southern Territories",
+      "code": "TF",
+      "records": 18
+    }
+  ],
+  "occurrence_count": 2943,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/11465769",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1758484",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anthiadidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

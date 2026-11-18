@@ -1,10 +1,10 @@
 {
   "name": "Rhinobatos",
   "rank": "genus",
-  "common_names": [
-    "Guitarfishes",
-    "guitarfishes"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Guitarfishes",
+  "common_names": [],
   "family": "Rhinobatidae",
   "order": "Rhinopristiformes",
   "class": "Elasmobranchii",
@@ -16,53 +16,64 @@
   "description": "Rhinobatos is a genus of fish in the Rhinobatidae family. Although previously used to encompass all guitarfishes, it was found to be polyphyletic, and recent authorities have transferred many species included in the genus to Acroteriobatus, Glaucostegus, and Pseudobatos.",
   "description_source": "Wikipedia",
   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Rhinobatos_rhinobatos.jpg/330px-Rhinobatos_rhinobatos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Rhinobatos",
-  "occurrence_count": 4608,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinobatos",
   "top_countries": [
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 390
     },
     {
-      "country": "NG",
+      "country": "Nigeria",
+      "code": "NG",
       "records": 358
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 298
     },
     {
-      "country": "CI",
+      "country": "Côte d'Ivoire",
+      "code": "CI",
       "records": 288
     },
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 259
     },
     {
-      "country": "GA",
+      "country": "Gabon",
+      "code": "GA",
       "records": 240
     },
     {
-      "country": "GH",
+      "country": "Ghana",
+      "code": "GH",
       "records": 239
     },
     {
-      "country": "LR",
+      "country": "Liberia",
+      "code": "LR",
       "records": 192
     }
   ],
+  "occurrence_count": 4608,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2418989",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105769",
     "wikipedia": "https://en.wikipedia.org/wiki/Rhinobatos",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:11:14+00:00",
+  "fetched_at": "2026-11-18T22:49:47+00:00",
   "sources_ok": [
     "gbif",
     "worms",
     "wikipedia"
-  ]
+  ],
+  "skipped_pages": []
 }

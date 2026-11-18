@@ -1,0 +1,82 @@
+{
+  "name": "Ambassis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Glassies",
+  "common_names": [
+    "common glassfishes",
+    "perchlets"
+  ],
+  "family": "Ambassidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Ambassis is a genus of ray-finned fish in the family Ambassidae, the Asiatic glassfishes. They are found widely in the Indo-Pacific region, with species in fresh, brackish and coastal marine waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ambassis_miops.jpg/330px-Ambassis_miops.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ambassis",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7364
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 914
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 815
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 695
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 616
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 525
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 463
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 422
+    }
+  ],
+  "occurrence_count": 14474,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387272",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204831",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ambassis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

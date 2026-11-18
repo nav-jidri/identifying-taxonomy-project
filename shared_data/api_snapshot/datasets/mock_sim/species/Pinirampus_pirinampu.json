@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Pinirampus pirinampu",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Flatwhiskered Catfish",
+  "common_names": [],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Pimelodidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 2358
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 664
+   },
+   {
+    "country": "Ecuador",
+    "code": "EC",
+    "records": 192
+   },
+   {
+    "country": "Bolivia",
+    "code": "BO",
+    "records": 132
+   },
+   {
+    "country": "Peru",
+    "code": "PE",
+    "records": 63
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 30
+   },
+   {
+    "country": "Paraguay",
+    "code": "PY",
+    "records": 8
+   },
+   {
+    "country": "Argentina",
+    "code": "AR",
+    "records": 5
+   }
+  ],
+  "occurrence_count": 3503,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2338952",
+   "worms": null,
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Pinirampus-pirinampu.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:46:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 269,
+  "confidence": 0.9953902959823608,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 269
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pinirampus pirinampu",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pinirampus pirinampu",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pinirampus pirinampu",
+    "rank": "species",
+    "identity": 98.28,
+    "agrees": true
+   }
+  ]
+ }
+}

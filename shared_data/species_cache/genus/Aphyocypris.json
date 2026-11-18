@@ -1,0 +1,74 @@
+{
+  "name": "Aphyocypris",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Aphyocypris is a genus of freshwater ray-finned fishes belonging to the family Xenocyprididae. This genus has eight valid species, all of which are restricted to East Asia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%E3%83%92%E3%83%8A%E3%83%A2%E3%83%AD%E3%82%B3%EF%BC%88%E9%9B%9B%E8%AB%B8%E5%AD%90%E3%80%81Chinese_bleak%EF%BC%89_Aphyocypris_chinensis.jpg/330px-%E3%83%92%E3%83%8A%E3%83%A2%E3%83%AD%E3%82%B3%EF%BC%88%E9%9B%9B%E8%AB%B8%E5%AD%90%E3%80%81Chinese_bleak%EF%BC%89_Aphyocypris_chinensis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Aphyocypris",
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 14531
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 352
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 176
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 151
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 116
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 29
+    },
+    {
+      "country": "North Korea",
+      "code": "KP",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 15498,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2366561",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268339",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aphyocypris",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

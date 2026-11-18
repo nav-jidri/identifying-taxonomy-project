@@ -1,0 +1,102 @@
+{
+ "info": {
+  "name": "Odontobutis obscura",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Perciformes",
+  "family": "Odontobutidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The dark sleeper, is a species of freshwater ray-finned fish belonging to the family Odontobutidae, the Asian freshwater sleepers. This fish is found in Eastern Asia. It is a commercially important species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Donko071007-2.jpg/330px-Donko071007-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dark_sleeper",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 4918
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 48
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 29
+   },
+   {
+    "country": "Vietnam",
+    "code": "VN",
+    "records": 4
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 1
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 5106,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2390043",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dark_sleeper",
+   "fishbase": "https://www.fishbase.se/summary/Odontobutis-obscura.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:41:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1,
+  "confidence": 0.8414816856384277,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Odontobutis obscura",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Odontobutis obscura",
+    "rank": "species",
+    "identity": 98.2,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Odontobutis obscura",
+    "rank": "species",
+    "identity": 99.39,
+    "agrees": true
+   }
+  ]
+ }
+}

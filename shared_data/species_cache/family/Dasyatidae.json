@@ -1,12 +1,12 @@
 {
   "name": "Dasyatidae",
   "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Whiptail stingray",
   "common_names": [
     "Stingrays",
-    "Whip-tail Stingrays",
-    "Whiprays",
-    "Whiptail Stingray",
-    "Whiptail Stingrays"
+    "Whiprays"
   ],
   "family": "Dasyatidae",
   "order": "Myliobatiformes",
@@ -16,55 +16,67 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 200296,
+  "description": "The whiptail stingrays are a family, the Dasyatidae, of rays in the order Myliobatiformes. They are found worldwide in tropical to temperate marine waters, and a number of species have also penetrated into fresh water in Africa, Asia, and Australia. Members of this family have flattened pectoral fin discs that range from oval to diamond-like in shape. Their common name comes from their whip-like tails, which are much longer than the disc and lack dorsal and caudal fins. All whiptail stingrays, except the porcupine ray, have one or more venomous stings near the base of the tail, which is used in defense. In order to sting their victims, they jerk their tails as the stinger falls off and stays in the wound that they have created. The stinger of a whiptail stingray is pointy, sharp with jagged edges. During mating season, males often hold onto females by using teeth which curve towards the corners of their mouths. They range in size from 0.18 to 2.0 m or more across in the case of the smalleye stingray and giant freshwater stingray. Species, being highly electroreceptive, can detect weak electric fields from prey. Electroreception is a product of electroreceptors dispersed across the skin. This network of pores is part of organs known as the ampullae of Lorenzini.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dasyatis_americana_bonaire.jpg/330px-Dasyatis_americana_bonaire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Whiptail_stingray",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 90524
     },
     {
-      "country": "AU",
+      "country": "Australia",
+      "code": "AU",
       "records": 51936
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 8720
     },
     {
-      "country": "TC",
+      "country": "Turks and Caicos Islands",
+      "code": "TC",
       "records": 3431
     },
     {
-      "country": "IT",
+      "country": "Italy",
+      "code": "IT",
       "records": 2491
     },
     {
-      "country": "FR",
+      "country": "France",
+      "code": "FR",
       "records": 2326
     },
     {
-      "country": "EG",
+      "country": "Egypt",
+      "code": "EG",
       "records": 2190
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 2172
     }
   ],
+  "occurrence_count": 200296,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2195",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105708",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Whiptail_stingray",
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:17:35+00:00",
+  "fetched_at": "2026-11-18T23:04:59+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

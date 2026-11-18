@@ -1,0 +1,82 @@
+{
+  "name": "Prionotus carolinus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Searobin",
+  "common_names": [
+    "Northern Searobin",
+    "Searobin"
+  ],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Prionotus carolinus, the northern sea robin, is a species of marine ray-finned fish belonging to the family Triglidae, the sea robins. This fish is found in the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Prionotus_carolinus_iNaturalist.jpg/330px-Prionotus_carolinus_iNaturalist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Prionotus_carolinus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 10370
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 45
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 38
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 30
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "records": 2
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 1
+    },
+    {
+      "country": "Georgia",
+      "code": "GE",
+      "records": 1
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 10546,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5201557",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159571",
+    "wikipedia": "https://en.wikipedia.org/wiki/Prionotus_carolinus",
+    "fishbase": "https://www.fishbase.se/summary/Prionotus-carolinus.html"
+  },
+  "fetched_at": "2026-11-18T22:47:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

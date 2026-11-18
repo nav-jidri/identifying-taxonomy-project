@@ -1,0 +1,77 @@
+{
+  "name": "Pinirampus pirinampu",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Flatwhiskered Catfish",
+  "common_names": [],
+  "family": "Pimelodidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2358
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 664
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 192
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 132
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 63
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 30
+    },
+    {
+      "country": "Paraguay",
+      "code": "PY",
+      "records": 8
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 3503,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2338952",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Pinirampus-pirinampu.html"
+  },
+  "fetched_at": "2026-11-18T22:46:02+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

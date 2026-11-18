@@ -1,10 +1,10 @@
 {
   "name": "Ophichthus",
   "rank": "genus",
-  "common_names": [
-    "Snake Eels",
-    "snake eels"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Snake Eels",
+  "common_names": [],
   "family": "Ophichthidae",
   "order": "Anguilliformes",
   "class": "Teleostei",
@@ -13,56 +13,66 @@
     "brackish": true,
     "freshwater": true
   },
-  "description": "Ophichthus is a genus of eels in the snake eel family Ophichthidae.",
-  "description_source": "Wikipedia",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ophichthus_urolophus.JPG/330px-Ophichthus_urolophus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "image_page_url": "https://en.wikipedia.org/wiki/Ophichthus",
-  "occurrence_count": 9798,
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 1782
     },
     {
-      "country": "CL",
+      "country": "Chile",
+      "code": "CL",
       "records": 1494
     },
     {
-      "country": "JP",
+      "country": "Japan",
+      "code": "JP",
       "records": 804
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 473
     },
     {
-      "country": "ID",
+      "country": "Indonesia",
+      "code": "ID",
       "records": 463
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 449
     },
     {
-      "country": "TW",
+      "country": "Taiwan",
+      "code": "TW",
       "records": 424
     },
     {
-      "country": "PH",
+      "country": "Philippines",
+      "code": "PH",
       "records": 347
     }
   ],
+  "occurrence_count": 9798,
   "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2404600",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125647",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ophichthus",
+    "wikipedia": null,
     "fishbase": null
   },
-  "fetched_at": "2026-11-18T21:14:03+00:00",
+  "fetched_at": "2026-11-18T22:42:02+00:00",
   "sources_ok": [
     "gbif",
-    "worms",
-    "wikipedia"
-  ]
+    "worms"
+  ],
+  "skipped_pages": []
 }

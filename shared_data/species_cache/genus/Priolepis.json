@@ -1,0 +1,79 @@
+{
+  "name": "Priolepis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Priolepis is a genus of fish in the family Gobiidae with a cosmopolitan distribution.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Priolepis_hipoliti_-_pone.0010676.g177.png/330px-Priolepis_hipoliti_-_pone.0010676.g177.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Priolepis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 15800
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1662
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 949
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 708
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 589
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 266
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 234
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 215
+    }
+  ],
+  "occurrence_count": 23331,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2378450",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=203905",
+    "wikipedia": "https://en.wikipedia.org/wiki/Priolepis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:47:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

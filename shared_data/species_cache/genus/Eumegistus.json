@@ -1,0 +1,78 @@
+{
+  "name": "Eumegistus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Bramidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 28
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 18
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 10
+    },
+    {
+      "country": "Réunion",
+      "code": "RE",
+      "records": 8
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 7
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 6
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 126,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369566",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269132",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:25:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

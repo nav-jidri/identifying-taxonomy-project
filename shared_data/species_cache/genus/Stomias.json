@@ -1,0 +1,81 @@
+{
+  "name": "Stomias",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bigmouth dragonfish",
+  "common_names": [
+    "Scaly Dragonfishes"
+  ],
+  "family": "Stomiidae",
+  "order": "Stomiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Stomias is a genus of barbeled dragonfishes. They live in the mesopelagic zone of all oceans and show diel vertical migration and sexual dimorphism (males are smaller, have larger eyes and larger postorbital photophores than females.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Stneb_u0.jpg/330px-Stneb_u0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Stomias",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 4850
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 3839
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2948
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1166
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 820
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 519
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 403
+    },
+    {
+      "country": "French Southern Territories",
+      "code": "TF",
+      "records": 399
+    }
+  ],
+  "occurrence_count": 23169,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346851",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126220",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stomias",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:54:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

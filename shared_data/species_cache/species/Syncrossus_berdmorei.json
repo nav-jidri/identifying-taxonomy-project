@@ -1,0 +1,64 @@
+{
+  "name": "Syncrossus berdmorei",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Berdmore's Loach",
+  "common_names": [
+    "Blyth's loach",
+    "Burmese Peppered Firetail Botia",
+    "Redfin tiger loach",
+    "Tiger Botia",
+    "Tiger loach"
+  ],
+  "family": "Cobitidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Syncrossus berdmorei is a freshwater fish in the loach family Botiidae. It is native to streams and rivers in Thailand, Burma, and nearby parts of northeastern India, where typically found over a soft bottom near boulders and submerged trees. Syncrossus berdmorei grows up to 10 in (25 cm) and can be kept in private aquariums.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Syncrossus_berdmorei.jpg/330px-Syncrossus_berdmorei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Syncrossus_berdmorei",
+  "top_countries": [
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 15
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 11
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 10
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 52,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2368159",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Syncrossus_berdmorei",
+    "fishbase": "https://www.fishbase.se/summary/Syncrossus-berdmorei.html"
+  },
+  "fetched_at": "2026-11-18T23:06:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Achirus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hogchokers",
+  "common_names": [
+    "lined soles"
+  ],
+  "family": "Achiridae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Achirus is a genus of American soles native to tropical and subtropical parts of the Americas. They are mainly found in coastal areas, including salt and brackish water, but some species are found in fresh water.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Achirus_lineatus_Orbigny.jpg/330px-Achirus_lineatus_Orbigny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Achirus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 9590
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2688
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1115
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1106
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 292
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 167
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 150
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 82
+    }
+  ],
+  "occurrence_count": 15958,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408208",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268211",
+    "wikipedia": "https://en.wikipedia.org/wiki/Achirus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Iriatherina werneri",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Papuan Threadfin Rainbowfish",
+  "common_names": [
+    "Threadfin Rainbow Fish"
+  ],
+  "family": "Melanotaeniidae",
+  "order": "Atheriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 169
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 17
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 15
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 5
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 227,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2411742",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Iriatherina-werneri.html"
+  },
+  "fetched_at": "2026-11-18T23:06:00+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

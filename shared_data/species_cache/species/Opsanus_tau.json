@@ -1,10 +1,10 @@
 {
   "name": "Opsanus tau",
   "rank": "species",
-  "common_names": [
-    "Oyster Toadfish",
-    "oyster toadfish"
-  ],
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Oyster toadfish",
+  "common_names": [],
   "family": "Batrachoididae",
   "order": "Batrachoidiformes",
   "class": "Teleostei",
@@ -13,58 +13,67 @@
     "brackish": true,
     "freshwater": false
   },
-  "description": null,
-  "description_source": null,
-  "image_url": null,
-  "image_page_url": null,
-  "occurrence_count": 3907,
+  "description": "The oyster toadfish, also known as the oyster toad, ugly toad, oyster cracker, oyster catcher, and bar dog, is a Northwest Atlantic species of fish of the family Batrachoididae. The maximum length of this toadfish is 43.2 cm (17 in), but they infrequently surpass 38 cm (15 in). The record size for this species is 19.2 inches (48.76 cm). They are generally yellowish with a pattern of brown oblique bars. The species can live in poor conditions and needs little food to live. They can be found near the shore from Maine to Florida.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/OysterToadfish.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oyster_toadfish",
   "top_countries": [
     {
-      "country": "US",
+      "country": "United States",
+      "code": "US",
       "records": 3284
     },
     {
-      "country": "PR",
+      "country": "Puerto Rico",
+      "code": "PR",
       "records": 443
     },
     {
-      "country": "MX",
+      "country": "Mexico",
+      "code": "MX",
       "records": 14
     },
     {
-      "country": "BR",
+      "country": "Brazil",
+      "code": "BR",
       "records": 7
     },
     {
       "country": "ZZ",
+      "code": "ZZ",
       "records": 7
     },
     {
-      "country": "GE",
+      "country": "Georgia",
+      "code": "GE",
       "records": 5
     },
     {
-      "country": "CA",
+      "country": "Canada",
+      "code": "CA",
       "records": 4
     },
     {
-      "country": "TT",
+      "country": "Trinidad and Tobago",
+      "code": "TT",
       "records": 3
     }
   ],
-  "iucn": {
-    "category": "LEAST_CONCERN",
-    "code": "LC"
-  },
+  "occurrence_count": 3907,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
   "links": {
     "gbif": "https://www.gbif.org/species/2350910",
     "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158782",
-    "wikipedia": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Oyster_toadfish",
     "fishbase": "https://www.fishbase.se/summary/Opsanus-tau.html"
   },
-  "fetched_at": "2026-11-18T21:18:57+00:00",
+  "fetched_at": "2026-11-18T22:42:03+00:00",
   "sources_ok": [
     "gbif",
-    "worms"
-  ]
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
 }

@@ -1,0 +1,50 @@
+{
+  "name": "Hybognathus amarus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rio Grande silvery minnow",
+  "common_names": [
+    "Rio Grande Minnow"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The Rio Grande silvery minnow or Rio Grande minnow, is a species of freshwater ray-finned fish belonging to the family Leuciscidae, the shiners, daces, and minnows. This is a small, herbivorous, North American fish, one of the seven North American members of the genus Hybognathus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rio_Grande_silvery_minnow_2.jpg/330px-Rio_Grande_silvery_minnow_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rio_Grande_silvery_minnow",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3326
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 45
+    }
+  ],
+  "occurrence_count": 3524,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2364398",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rio_Grande_silvery_minnow",
+    "fishbase": "https://www.fishbase.se/summary/Hybognathus-amarus.html"
+  },
+  "fetched_at": "2026-11-18T22:30:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

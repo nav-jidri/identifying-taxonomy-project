@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Tetraodon lineatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Coral Butterfly",
+  "common_names": [
+   "Freshwater Puffer Fish",
+   "Globe Or Puffer Fish",
+   "Nile puffer",
+   "Stripped Puffer"
+  ],
+  "class": "Teleostei",
+  "order": "Tetraodontiformes",
+  "family": "Tetraodontidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The fahaka pufferfish, also known as the Nile puffer, globe fish, lined puffer, is a tropical freshwater pufferfish found in the upper Nile, Chad, Senegal, Gambia, Geba, Volta and Turkana basins in West, Northeast and East Africa.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/TetraodonLineatus.JPG/330px-TetraodonLineatus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Fahaka_pufferfish",
+  "top_countries": [
+   {
+    "country": "Egypt",
+    "code": "EG",
+    "records": 98
+   },
+   {
+    "country": "Benin",
+    "code": "BJ",
+    "records": 30
+   },
+   {
+    "country": "Sudan",
+    "code": "SD",
+    "records": 26
+   },
+   {
+    "country": "Mali",
+    "code": "ML",
+    "records": 24
+   },
+   {
+    "country": "Nigeria",
+    "code": "NG",
+    "records": 24
+   },
+   {
+    "country": "Chad",
+    "code": "TD",
+    "records": 20
+   },
+   {
+    "country": "Senegal",
+    "code": "SN",
+    "records": 18
+   },
+   {
+    "country": "Cameroon",
+    "code": "CM",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 407,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5213591",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154805",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fahaka_pufferfish",
+   "fishbase": "https://www.fishbase.se/summary/Tetraodon-lineatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:56:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 103,
+  "confidence": 0.8020381713376462,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 103
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Tetraodon lineatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Tetraodon lineatus",
+    "rank": "species",
+    "identity": 98.8,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Tetraodon lineatus",
+    "rank": "species",
+    "identity": 98.81,
+    "agrees": true
+   }
+  ]
+ }
+}

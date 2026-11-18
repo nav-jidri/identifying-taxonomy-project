@@ -1,0 +1,81 @@
+{
+  "name": "Epigonus pectinifer",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Combgill Deepwater Cardinalfish",
+  "common_names": [
+    "Spiny-nosed Deepwater Cardinalfish",
+    "Yasemutsu"
+  ],
+  "family": "Epigonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 58
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 12
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9
+    },
+    {
+      "country": "Grenada",
+      "code": "GD",
+      "records": 6
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 6
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 4
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 114,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2395053",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159707",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Epigonus-pectinifer.html"
+  },
+  "fetched_at": "2026-11-18T22:24:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

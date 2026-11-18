@@ -1,0 +1,81 @@
+{
+  "name": "Centrarchidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Freshwater Sunfishes",
+  "common_names": [
+    "Sunfish"
+  ],
+  "family": "Centrarchidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Centrarchidae, better known as sunfishes or centrarchids, is a family of freshwater ray-finned fish belonging to the order Centrarchiformes, native only to North America. There are eight universally included genera within the centrarchid family: Lepomis, Micropterus, Pomoxis (crappies), Enneacanthus, Centrarchus, Archoplites, Ambloplites, and Acantharchus. Their closest relatives are the pygmy sunfishes of the family Elassomatidae, which are sometimes placed in the same family, although presently treated as distinct.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Centrarchus_macropterus_%281%29.jpg/330px-Centrarchus_macropterus_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Centrarchidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 968053
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 115865
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 48870
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 23198
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 13521
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 8559
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 5884
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 5222
+    }
+  ],
+  "occurrence_count": 1239368,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8513",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151288",
+    "wikipedia": "https://en.wikipedia.org/wiki/Centrarchidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

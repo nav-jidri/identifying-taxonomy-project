@@ -1,0 +1,82 @@
+{
+  "name": "Xenocyprididae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cultrine Cyprinids",
+  "common_names": [
+    "East Asian Minnows",
+    "Xenocyprins"
+  ],
+  "family": "Xenocyprididae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Xenocyprididae is a family of freshwater ray-finned fishes, commonly called the East Asian minnows or sharpbellies. They have a natural distribution in Asia. This taxon, sometimes spelt Xenocypridae, was previously regarded to be a subfamily, Xenocyprinae, of the family Cyprinidae. Cyprinidae sensu lato is now divided into a number of smaller families within the suborder Cyprinoidei, in the order Cypriniformes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hypophthalmichthys_molitrix_Hungary.jpg/330px-Hypophthalmichthys_molitrix_Hungary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Xenocyprididae",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 30
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 11
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 11
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 4
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 4
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 2
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 73,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/10538715",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1517457",
+    "wikipedia": "https://en.wikipedia.org/wiki/Xenocyprididae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

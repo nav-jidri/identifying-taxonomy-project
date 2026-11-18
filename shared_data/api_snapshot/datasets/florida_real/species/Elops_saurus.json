@@ -1,0 +1,201 @@
+{
+ "info": {
+  "name": "Elops saurus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Ladyfish, Tenpounder",
+  "common_names": [
+   "Long john",
+   "Northern Ladyfish",
+   "Ten-pounder",
+   "ladyfish"
+  ],
+  "class": "Teleostei",
+  "order": "Elopiformes",
+  "family": "Elopidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The ladyfish or tenpounder is a species of fish in the genus Elops, the only genus in the monotypic family Elopidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Elops_saurus.jpg/330px-Elops_saurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elops_saurus",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 72649
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 447
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 285
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 263
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 133
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 42
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 28
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 27
+   }
+  ],
+  "occurrence_count": 74458,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5203145",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157875",
+   "wikipedia": "https://en.wikipedia.org/wiki/Elops_saurus",
+   "fishbase": "https://www.fishbase.se/summary/Elops-saurus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:23:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 3493,
+  "confidence": 0.9660917278725815,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 371
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 21
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 414
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 519
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 357
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 569
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 41
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 37
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 91
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 175
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 741
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 154
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Elops saurus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Elops saurus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Elops saurus",
+    "rank": "species",
+    "identity": 100.0,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Malacoctenus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Labrisomidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Malacoctenus is a genus of labrisomid blennies native to the eastern Pacific Ocean and the Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Malacoctenus_boehlkei_%28Diamond_Blenny%29.jpg/330px-Malacoctenus_boehlkei_%28Diamond_Blenny%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Malacoctenus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 90265
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 8995
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 8763
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2327
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 748
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 665
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 638
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 495
+    }
+  ],
+  "occurrence_count": 116256,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2389490",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269781",
+    "wikipedia": "https://en.wikipedia.org/wiki/Malacoctenus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:35:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}
