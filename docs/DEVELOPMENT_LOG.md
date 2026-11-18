@@ -244,3 +244,8 @@
 - Completeness v2 (3 reps): CNN species 0.418 / 0.392 / 0.301 / 0.212 and genus 0.802 / 0.713 / 0.608 / 0.468 at 0 / 20 / 40 / 60% removed; soft Shannon error 0.23-0.26 (flat).
 - Real data (v2): 68 species / 29 genus / 2 family / 5 unresolved; hard CNN Shannon median 2.315 (v1 1.387; MMseqs2/BLAST 1.376) because asv_000001 (302,631 reads) is now a genus call; soft 1.595. One new species disagreement (asv_000032).
 - Figures: scripts/figures fixed (PR #27) and regenerated in data/runs/figures.
+
+## 2026-11-18 — cnn_verified (branch feat/verified-species, not merged)
+- src/models/verify.py: a CNN species call is kept only if the ASV aligns (BLASTn megablast against the train+val database, max_target_seqs 1000, coverage >= 0.9) to a reference sequence of that species with identity >= id_min; otherwise genus/family fallback with tau_genus / tau_family. `classify.py` now exposes `cnn_probabilities` (predictions unchanged, checked identical on mock_val). `cnn_verified` added to the allowed methods in AI_CONTEXT.md.
+- id_min chosen on data/mock_val from {0.97 ... 0.99} by 0.5 * (known correct at species + novel not named at species): 0.97 (score 0.637; 0.975 0.628, 0.98 0.595, 0.985 0.556, 0.99 0.514); saved as verify_identity in data/reference_v2/model/config.json (local; the copy in shared_data/models/v2 does not have it).
+- mock_val, all ASVs: cnn species 0.309, cnn_verified 0.293; novel named at species 12.2% -> 7.3% (10 -> 6 of 82); genus/family unchanged.
