@@ -1,0 +1,70 @@
+{
+  "name": "Dasyatidae",
+  "rank": "family",
+  "common_names": [
+    "Stingrays",
+    "Whip-tail Stingrays",
+    "Whiprays",
+    "Whiptail Stingray",
+    "Whiptail Stingrays"
+  ],
+  "family": "Dasyatidae",
+  "order": "Myliobatiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 200296,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 90524
+    },
+    {
+      "country": "AU",
+      "records": 51936
+    },
+    {
+      "country": "PR",
+      "records": 8720
+    },
+    {
+      "country": "TC",
+      "records": 3431
+    },
+    {
+      "country": "IT",
+      "records": 2491
+    },
+    {
+      "country": "FR",
+      "records": 2326
+    },
+    {
+      "country": "EG",
+      "records": 2190
+    },
+    {
+      "country": "ID",
+      "records": 2172
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2195",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105708",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:35+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

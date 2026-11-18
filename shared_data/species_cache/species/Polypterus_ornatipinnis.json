@@ -1,0 +1,68 @@
+{
+  "name": "Polypterus ornatipinnis",
+  "rank": "species",
+  "common_names": [
+    "Ornate Bichir"
+  ],
+  "family": "Polypteridae",
+  "order": "Polypteriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 389,
+  "top_countries": [
+    {
+      "country": "CD",
+      "records": 227
+    },
+    {
+      "country": "CF",
+      "records": 23
+    },
+    {
+      "country": "CG",
+      "records": 17
+    },
+    {
+      "country": "AO",
+      "records": 16
+    },
+    {
+      "country": "TZ",
+      "records": 12
+    },
+    {
+      "country": "BR",
+      "records": 5
+    },
+    {
+      "country": "CM",
+      "records": 4
+    },
+    {
+      "country": "DE",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346593",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Polypterus-ornatipinnis.html"
+  },
+  "fetched_at": "2026-11-18T21:15:51+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

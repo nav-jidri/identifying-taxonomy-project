@@ -1,0 +1,73 @@
+{
+  "name": "Notacanthus chemnitzii",
+  "rank": "species",
+  "common_names": [
+    "Cosmopolitan Spineback",
+    "Largescale Tapirfish",
+    "Snubnosed spiny eel, Spiny-eel",
+    "Spiny-eel",
+    "snubnosed spiny eel"
+  ],
+  "family": "Notacanthidae",
+  "order": "Notacanthiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2554,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 1014
+    },
+    {
+      "country": "JP",
+      "records": 563
+    },
+    {
+      "country": "GL",
+      "records": 155
+    },
+    {
+      "country": "IE",
+      "records": 97
+    },
+    {
+      "country": "US",
+      "records": 71
+    },
+    {
+      "country": "AU",
+      "records": 66
+    },
+    {
+      "country": "ZZ",
+      "records": 40
+    },
+    {
+      "country": "IS",
+      "records": 22
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405532",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126643",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Notacanthus-chemnitzii.html"
+  },
+  "fetched_at": "2026-11-18T21:11:51+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

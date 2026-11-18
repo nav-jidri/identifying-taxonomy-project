@@ -1,0 +1,67 @@
+{
+  "name": "Nemacheilidae",
+  "rank": "family",
+  "common_names": [
+    "Stone Loaches"
+  ],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Nemacheilidae, or stone loaches, are a family of cypriniform fishes that inhabit stream environments, mostly in Eurasia, with one genus, Afronemacheilus, found in Africa. The family includes 922 valid species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Triplophysa_ferganaensis_Shakhimardan_stream%2C_Fergana.jpg/330px-Triplophysa_ferganaensis_Shakhimardan_stream%2C_Fergana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Nemacheilidae",
+  "occurrence_count": 795558,
+  "top_countries": [
+    {
+      "country": "FR",
+      "records": 610709
+    },
+    {
+      "country": "BE",
+      "records": 52112
+    },
+    {
+      "country": "GB",
+      "records": 20051
+    },
+    {
+      "country": "NL",
+      "records": 18336
+    },
+    {
+      "country": "DE",
+      "records": 15949
+    },
+    {
+      "country": "KR",
+      "records": 13596
+    },
+    {
+      "country": "ES",
+      "records": 13433
+    },
+    {
+      "country": "JP",
+      "records": 7279
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/6759123",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=826577",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nemacheilidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:13+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

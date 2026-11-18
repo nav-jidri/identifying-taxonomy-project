@@ -1,0 +1,65 @@
+{
+  "name": "Cirrhinus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cirrhinus is a genus of fish in the family Cyprinidae, the carps and minnows. Members of this genus are native to freshwater in South Asia, Indochina and southern China.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cirrhinus_reba.jpg/330px-Cirrhinus_reba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Cirrhinus",
+  "occurrence_count": 2232,
+  "top_countries": [
+    {
+      "country": "IN",
+      "records": 790
+    },
+    {
+      "country": "CN",
+      "records": 425
+    },
+    {
+      "country": "PK",
+      "records": 250
+    },
+    {
+      "country": "TH",
+      "records": 155
+    },
+    {
+      "country": "VN",
+      "records": 113
+    },
+    {
+      "country": "KH",
+      "records": 78
+    },
+    {
+      "country": "LA",
+      "records": 61
+    },
+    {
+      "country": "MM",
+      "records": 46
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8140539",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268775",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cirrhinus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

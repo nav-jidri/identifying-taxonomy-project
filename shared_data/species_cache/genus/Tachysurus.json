@@ -1,0 +1,65 @@
+{
+  "name": "Tachysurus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Bagridae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tachysurus is a genus of bagrid catfishes found in eastern Asia and as a fossil in Africa. The currently recognized species in this genus are:Tachysurus adiposalis (Ōshima, 1919)\nTachysurus albomarginatus (Rendahl, 1928)\nTachysurus analis (Nichols, 1930)\nTachysurus argentivittatus (Regan, 1905)\nTachysurus aurantiacus (Temminck & Schlegel, 1846)\nTachysurus brachyrhabdion (Cheng, Ishihara & Zhang, 2008)\nTachysurus brashnikowi (Berg, 1907) - Brazhnikov's catfish\nTachysurus brevianalis (Regan, 1908)\nTachysurus brevicaudatus (Wu, 1930)\nTachysurus brevicorpus (Mori, 1936) - Korean stumpy bullhead\nTachysurus crassilabris (Günther, 1864)\nTachysurus emarginatus (Regan, 1913)\nTachysurus eupogon (Boulenger, 1892)\nTachysurus flumendraco Chen, Liu & Yeh, 2024\nTachysurus fui (Miao, 1934)\nTachysurus fulvidraco (J. Richardson, 1846) - yellow catfish\nTachysurus gracilis Jie Li, X. L. Chen & B. P. L. Chan, 2005\nTachysurus herzensteini (Berg, 1907) - Herzenstein's catfish\nTachysurus hoi (Pellegrin & Fang, 1940)\nTachysurus ichikawai (Okada & Kubota, 1957) - Neko-gigi\nTachysurus intermedius (Nichols & Pope, 1927)\nTachysurus kaifenensis (T. L. Tchang, 1934)\nTachysurus koreanus Uchida, 1990\n†Tachysurus landanensis Dartevelle and Casier, 1943 \nTachysurus lani Cheng, Shao, López & Zhang, 2021\nTachysurus latifrontalis Shao & Zhang, 2022\nTachysurus longibarbus (Cui, 1990)\nTachysurus medianalis (Regan, 1904)\nTachysurus mica (Gromov, 1970)\nTachysurus microcrassirostris (Xiao, 2010)\nTachysurus microps (Rendahl, 1932)\nTachysurus nitidus (Sauvage & Dabry de Thiersant, 1874)\nTachysurus nubilosus H. H. Ng & Freyhof, 2007\nTachysurus nudiceps (Sauvage, 1883)\nTachysurus omeihensis (Nichols, 1941)\nTachysurus pratti (Günther, 1892)\nTachysurus similis (Nichols, 1926)\nTachysurus sinensis Lacépède, 1803 - Korean bullhead\nTachysurus sinyanensis (Fu, 1935)\nTachysurus spilotus H. H. Ng, 2009\nTachysurus taeniatus (Günther, 1873)\nTachysurus taiwanensis (Oshima, 1919)\nTachysurus tenuifurcatus (Nichols, 1931)\nTachysurus tenuis (Günther, 1873)\nTachysurus tokiensis Döderlein, 1887\nTachysurus trilineatus (C. Y. Zheng, 1979)\nTachysurus truncatus (Regan, 1913)\nTachysurus vachelli (Richardson, 1846)\nTachysurus virgatus (Ōshima, 1926)\nTachysurus wuyueensis Zhou, Yuan & Shao, 2024",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Yellow_catfish_Pelteobagrus_fulvidraco_3.JPG/330px-Yellow_catfish_Pelteobagrus_fulvidraco_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Tachysurus",
+  "occurrence_count": 8692,
+  "top_countries": [
+    {
+      "country": "KR",
+      "records": 3594
+    },
+    {
+      "country": "JP",
+      "records": 2467
+    },
+    {
+      "country": "CN",
+      "records": 1247
+    },
+    {
+      "country": "TW",
+      "records": 348
+    },
+    {
+      "country": "VN",
+      "records": 160
+    },
+    {
+      "country": "RU",
+      "records": 53
+    },
+    {
+      "country": "HK",
+      "records": 21
+    },
+    {
+      "country": "BR",
+      "records": 13
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2338457",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205029",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tachysurus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:24+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

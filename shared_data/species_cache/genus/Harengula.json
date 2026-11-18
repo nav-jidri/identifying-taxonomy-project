@@ -1,0 +1,67 @@
+{
+  "name": "Harengula",
+  "rank": "genus",
+  "common_names": [
+    "False herring",
+    "scaly sardines"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 75122,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 67306
+    },
+    {
+      "country": "BR",
+      "records": 1408
+    },
+    {
+      "country": "MX",
+      "records": 1396
+    },
+    {
+      "country": "PR",
+      "records": 1200
+    },
+    {
+      "country": "BZ",
+      "records": 1178
+    },
+    {
+      "country": "ZZ",
+      "records": 669
+    },
+    {
+      "country": "PA",
+      "records": 151
+    },
+    {
+      "country": "LB",
+      "records": 142
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412944",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204605",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:56+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

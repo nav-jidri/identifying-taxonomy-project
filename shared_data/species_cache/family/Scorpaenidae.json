@@ -1,0 +1,71 @@
+{
+  "name": "Scorpaenidae",
+  "rank": "family",
+  "common_names": [
+    "Coral Crouchers",
+    "Firefishes",
+    "Goblinfishes",
+    "Orbicular Velvetfishes",
+    "Rockcods"
+  ],
+  "family": "Scorpaenidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Scorpaenidae are a family of mostly marine fishes that includes many of the world's most venomous species. As their name suggests, scorpionfish have a type of \"sting\" in the form of sharp spines coated with venomous mucus. They are widespread in tropical and temperate seas, especially in the Indo-Pacific region. They should not be confused with the cabezones, of the genus Scorpaenichthys, which belong to a separate, though related, family, Cottidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Scorpionfish_Nick_Hobgood.jpg/330px-Scorpionfish_Nick_Hobgood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Scorpaenidae",
+  "occurrence_count": 403710,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 247262
+    },
+    {
+      "country": "AU",
+      "records": 18233
+    },
+    {
+      "country": "PR",
+      "records": 13602
+    },
+    {
+      "country": "FR",
+      "records": 11365
+    },
+    {
+      "country": "ES",
+      "records": 11356
+    },
+    {
+      "country": "JP",
+      "records": 8967
+    },
+    {
+      "country": "ID",
+      "records": 5385
+    },
+    {
+      "country": "MX",
+      "records": 5226
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4508",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125595",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:16:18+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

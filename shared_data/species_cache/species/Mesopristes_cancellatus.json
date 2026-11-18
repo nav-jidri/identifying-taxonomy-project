@@ -1,0 +1,65 @@
+{
+  "name": "Mesopristes cancellatus",
+  "rank": "species",
+  "common_names": [
+    "Tapiroid Grunter"
+  ],
+  "family": "Terapontidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 128,
+  "top_countries": [
+    {
+      "country": "PH",
+      "records": 49
+    },
+    {
+      "country": "TW",
+      "records": 24
+    },
+    {
+      "country": "JP",
+      "records": 18
+    },
+    {
+      "country": "ID",
+      "records": 17
+    },
+    {
+      "country": "PG",
+      "records": 8
+    },
+    {
+      "country": "NC",
+      "records": 3
+    },
+    {
+      "country": "SB",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374474",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279089",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Mesopristes-cancellatus.html"
+  },
+  "fetched_at": "2026-11-18T21:23:09+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

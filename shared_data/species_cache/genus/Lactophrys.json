@@ -1,0 +1,68 @@
+{
+  "name": "Lactophrys",
+  "rank": "genus",
+  "common_names": [
+    "Three-Angled Trunkfishes",
+    "Three-angled Trunkfishes",
+    "three-angled trunkfishes"
+  ],
+  "family": "Ostraciidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 74884,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 57371
+    },
+    {
+      "country": "PR",
+      "records": 11223
+    },
+    {
+      "country": "MX",
+      "records": 843
+    },
+    {
+      "country": "BQ",
+      "records": 809
+    },
+    {
+      "country": "VI",
+      "records": 768
+    },
+    {
+      "country": "GP",
+      "records": 682
+    },
+    {
+      "country": "CW",
+      "records": 325
+    },
+    {
+      "country": "MQ",
+      "records": 319
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408092",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158929",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:40+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

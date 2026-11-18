@@ -1,0 +1,71 @@
+{
+  "name": "Antennariidae",
+  "rank": "family",
+  "common_names": [
+    "Anglerfishes",
+    "Frogfishes",
+    "Sea Mice",
+    "Toadfishes",
+    "anglerfishes"
+  ],
+  "family": "Antennariidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Frogfishes are any member of the anglerfish family Antennariidae, of the order Lophiiformes. Antennariids are known as anglerfish in Australia, where the term \"frogfish\" refers to members of the unrelated family Batrachoididae. Frogfishes are found in almost all tropical and subtropical oceans and seas around the world, the primary exception being the Mediterranean Sea.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Antennarius_striatus_%288492976355%29.jpg/330px-Antennarius_striatus_%288492976355%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Frogfish",
+  "occurrence_count": 78052,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 57968
+    },
+    {
+      "country": "AU",
+      "records": 4176
+    },
+    {
+      "country": "JP",
+      "records": 2181
+    },
+    {
+      "country": "ID",
+      "records": 1520
+    },
+    {
+      "country": "PH",
+      "records": 1454
+    },
+    {
+      "country": "MX",
+      "records": 744
+    },
+    {
+      "country": "ZZ",
+      "records": 722
+    },
+    {
+      "country": "PR",
+      "records": 493
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7677",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125484",
+    "wikipedia": "https://en.wikipedia.org/wiki/Frogfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:18+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Rhinobatidae",
+  "rank": "family",
+  "common_names": [
+    "Guitarfish",
+    "Guitarfishes",
+    "Panrays",
+    "Sand-sharks",
+    "Shovelnose Rays"
+  ],
+  "family": "Rhinobatidae",
+  "order": "Rhinopristiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": "The guitarfish, also referred to as shovelnose rays, are a family, Rhinobatidae, of rays. The guitarfish are known for an elongated body with a flattened head and trunk and small, ray-like wings. The combined range of the various species is tropical, subtropical, and warm temperate waters worldwide.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Shovelnose_guitarfish.JPG/330px-Shovelnose_guitarfish.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Guitarfish",
+  "occurrence_count": 386052,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 349906
+    },
+    {
+      "country": "AU",
+      "records": 24347
+    },
+    {
+      "country": "BR",
+      "records": 2541
+    },
+    {
+      "country": "MX",
+      "records": 1687
+    },
+    {
+      "country": "ZA",
+      "records": 621
+    },
+    {
+      "country": "NG",
+      "records": 521
+    },
+    {
+      "country": "PR",
+      "records": 444
+    },
+    {
+      "country": "CI",
+      "records": 389
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5876",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105712",
+    "wikipedia": "https://en.wikipedia.org/wiki/Guitarfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:17+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

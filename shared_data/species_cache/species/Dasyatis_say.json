@@ -1,0 +1,71 @@
+{
+  "name": "Dasyatis say",
+  "rank": "species",
+  "common_names": [
+    "Stingrays",
+    "fintail stingrays",
+    "parsnips",
+    "stingray",
+    "stingrays"
+  ],
+  "family": "Dasyatidae",
+  "order": "Myliobatiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The bluntnose stingray or Say's stingray is a species of stingray in the family Dasyatidae, native to the coastal waters of the western Atlantic Ocean from the U.S. state of Massachusetts to Venezuela. It is a bottom-dwelling species that prefers sandy or muddy habitats 1–10 m (3.3–32.8 ft) deep, and is migratory in the northern portion of its range. Typically growing to 78 cm (31 in) across, the bluntnose stingray is characterized by a rhomboid pectoral fin disc with broadly rounded outer corners and an obtuse-angled snout. It has a whip-like tail with both an upper keel and a lower fin fold, and a line of small tubercles along the middle of its back.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hypanus_say_Mandalay_Bay_Shark_Reef_Las_Vegas.jpg/330px-Hypanus_say_Mandalay_Bay_Shark_Reef_Las_Vegas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Bluntnose_stingray",
+  "occurrence_count": 14479,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 5637
+    },
+    {
+      "country": "FR",
+      "records": 1956
+    },
+    {
+      "country": "ES",
+      "records": 1036
+    },
+    {
+      "country": "NZ",
+      "records": 415
+    },
+    {
+      "country": "AU",
+      "records": 414
+    },
+    {
+      "country": "MX",
+      "records": 350
+    },
+    {
+      "country": "GB",
+      "records": 334
+    },
+    {
+      "country": "NL",
+      "records": 303
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2419449",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271451",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bluntnose_stingray",
+    "fishbase": "https://www.fishbase.se/summary/Dasyatis-say.html"
+  },
+  "fetched_at": "2026-11-18T21:17:28+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

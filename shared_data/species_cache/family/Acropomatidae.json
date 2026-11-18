@@ -1,0 +1,69 @@
+{
+  "name": "Acropomatidae",
+  "rank": "family",
+  "common_names": [
+    "Lanternbellies",
+    "lanternbellies",
+    "temperate ocean-basses"
+  ],
+  "family": "Acropomatidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Acropomatidae is a family of ray-finned fish in the order Acropomatiformes, commonly known as lanternbellies. Acropoma species are notable for having light-emitting organs along their undersides. They are found in all temperate and tropical oceans, usually at depths of several hundred meters. There are about 32 species in as many as 9 genera, although some authorities recognise fewer genera than Fishbase does.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Expl7061_%289737931758%29.jpg/330px-Expl7061_%289737931758%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Acropomatidae",
+  "occurrence_count": 16669,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 5972
+    },
+    {
+      "country": "JP",
+      "records": 2154
+    },
+    {
+      "country": "US",
+      "records": 1487
+    },
+    {
+      "country": "TW",
+      "records": 1122
+    },
+    {
+      "country": "KR",
+      "records": 690
+    },
+    {
+      "country": "PH",
+      "records": 379
+    },
+    {
+      "country": "NC",
+      "records": 270
+    },
+    {
+      "country": "ZZ",
+      "records": 242
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8486",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151434",
+    "wikipedia": "https://en.wikipedia.org/wiki/Acropomatidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:26+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

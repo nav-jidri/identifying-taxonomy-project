@@ -1,0 +1,67 @@
+{
+  "name": "Engraulidae",
+  "rank": "family",
+  "common_names": [
+    "Anchovies",
+    "anchovies"
+  ],
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 2591024,
+  "top_countries": [
+    {
+      "country": "CL",
+      "records": 1895706
+    },
+    {
+      "country": "US",
+      "records": 469351
+    },
+    {
+      "country": "CO",
+      "records": 80499
+    },
+    {
+      "country": "MX",
+      "records": 20343
+    },
+    {
+      "country": "FR",
+      "records": 10461
+    },
+    {
+      "country": "AU",
+      "records": 9757
+    },
+    {
+      "country": "BR",
+      "records": 8672
+    },
+    {
+      "country": "ES",
+      "records": 7659
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7334",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125465",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:55+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

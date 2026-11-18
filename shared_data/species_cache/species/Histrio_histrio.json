@@ -1,0 +1,31 @@
+{
+  "name": "Histrio histrio",
+  "rank": "species",
+  "common_names": [],
+  "family": "Antennariidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The sargassum fish, anglerfish, or frog fish is a species of marine ray-finned fish belonging to the family Antennariidae, the frogfishes, the only species in the genus Histrio. It lives among Sargassum seaweed which floats in subtropical oceans. The scientific name comes from the Latin histrio meaning a stage player or actor and refers to the fish's feeding behaviour.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Histrio_histrio.jpg/330px-Histrio_histrio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Sargassum_fish",
+  "occurrence_count": null,
+  "top_countries": [],
+  "iucn": null,
+  "links": {
+    "gbif": null,
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126533",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sargassum_fish",
+    "fishbase": "https://www.fishbase.se/summary/Histrio-histrio.html"
+  },
+  "fetched_at": "2026-11-18T21:20:14+00:00",
+  "sources_ok": [
+    "worms",
+    "wikipedia"
+  ]
+}

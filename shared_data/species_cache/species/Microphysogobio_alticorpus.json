@@ -1,0 +1,40 @@
+{
+  "name": "Microphysogobio alticorpus",
+  "rank": "species",
+  "common_names": [
+    "Highbody Longnose Gudgeon"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 1221,
+  "top_countries": [
+    {
+      "country": "TW",
+      "records": 1181
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2367313",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Microphysogobio-alticorpus.html"
+  },
+  "fetched_at": "2026-11-18T21:14:59+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

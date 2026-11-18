@@ -1,0 +1,69 @@
+{
+  "name": "Opisthonema",
+  "rank": "genus",
+  "common_names": [
+    "Animals",
+    "animals",
+    "Animal"
+  ],
+  "family": "Dorosomatidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Opisthonema is a genus of herrings, the thread herrings, found in tropical waters of the Western Hemisphere. They get their name from a filamentous nature of the last ray of the dorsal fin. Currently, five species are in this genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Opisthonema",
+  "occurrence_count": 3001310742,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1177047872
+    },
+    {
+      "country": "CA",
+      "records": 200403032
+    },
+    {
+      "country": "GB",
+      "records": 170762433
+    },
+    {
+      "country": "AU",
+      "records": 140898217
+    },
+    {
+      "country": "SE",
+      "records": 122882659
+    },
+    {
+      "country": "FR",
+      "records": 116324791
+    },
+    {
+      "country": "NL",
+      "records": 112987346
+    },
+    {
+      "country": "NO",
+      "records": 84386773
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/1",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158694",
+    "wikipedia": "https://en.wikipedia.org/wiki/Opisthonema",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:09:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

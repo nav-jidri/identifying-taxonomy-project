@@ -1,0 +1,46 @@
+{
+  "name": "Philypnodon grandiceps",
+  "rank": "species",
+  "common_names": [
+    "Big-headed Gudgeon",
+    "Bull Head",
+    "Bull-headed Gudgeon",
+    "Collundera",
+    "Flat-headed Gudgeon"
+  ],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The flathead gudgeon is a species of fish in the family Eleotridae endemic to eastern Australia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/PhilypnodGrandicepsMarkNorman.jpg/330px-PhilypnodGrandicepsMarkNorman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Philypnodon_grandiceps",
+  "occurrence_count": 21963,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 21948
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386044",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021044",
+    "wikipedia": "https://en.wikipedia.org/wiki/Philypnodon_grandiceps",
+    "fishbase": "https://www.fishbase.se/summary/Philypnodon-grandiceps.html"
+  },
+  "fetched_at": "2026-11-18T21:18:17+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

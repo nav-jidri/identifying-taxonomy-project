@@ -1,0 +1,64 @@
+{
+  "name": "Sprattus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 939627,
+  "top_countries": [
+    {
+      "country": "EE",
+      "records": 363676
+    },
+    {
+      "country": "CL",
+      "records": 136238
+    },
+    {
+      "country": "GB",
+      "records": 91295
+    },
+    {
+      "country": "DK",
+      "records": 78720
+    },
+    {
+      "country": "SE",
+      "records": 61640
+    },
+    {
+      "country": "NL",
+      "records": 51255
+    },
+    {
+      "country": "DE",
+      "records": 50771
+    },
+    {
+      "country": "PL",
+      "records": 44495
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413443",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125723",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:48+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

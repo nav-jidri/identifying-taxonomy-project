@@ -1,0 +1,71 @@
+{
+  "name": "Mugilogobius chulae",
+  "rank": "species",
+  "common_names": [
+    "Two-spot Mangrove Goby",
+    "Yellowstripe Goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Mugilogobius chulae, commonly known as the yellowstripe goby or Chulae's goby, is a species of freshwater, brackish goby, where it feeds on small crustaceans, aquatic insects and insect larvae. It is found in coastal eastern Asia from the Ryukyu Islands south to Sumatra.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Mugilogobius_chulae",
+  "occurrence_count": 512,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 206
+    },
+    {
+      "country": "SG",
+      "records": 124
+    },
+    {
+      "country": "MY",
+      "records": 41
+    },
+    {
+      "country": "ID",
+      "records": 30
+    },
+    {
+      "country": "HK",
+      "records": 27
+    },
+    {
+      "country": "PH",
+      "records": 21
+    },
+    {
+      "country": "TH",
+      "records": 14
+    },
+    {
+      "country": "CN",
+      "records": 12
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376867",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277348",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mugilogobius_chulae",
+    "fishbase": "https://www.fishbase.se/summary/Mugilogobius-chulae.html"
+  },
+  "fetched_at": "2026-11-18T21:18:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

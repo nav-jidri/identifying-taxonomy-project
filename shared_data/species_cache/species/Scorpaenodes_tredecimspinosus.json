@@ -1,0 +1,70 @@
+{
+  "name": "Scorpaenodes tredecimspinosus",
+  "rank": "species",
+  "common_names": [
+    "Deepreef Scorpionfish",
+    "deepreef scorpionfish"
+  ],
+  "family": "Scorpaenidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 227,
+  "top_countries": [
+    {
+      "country": "BZ",
+      "records": 64
+    },
+    {
+      "country": "CW",
+      "records": 36
+    },
+    {
+      "country": "US",
+      "records": 23
+    },
+    {
+      "country": "BS",
+      "records": 19
+    },
+    {
+      "country": "TT",
+      "records": 16
+    },
+    {
+      "country": "BR",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "records": 14
+    },
+    {
+      "country": "DM",
+      "records": 6
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2334371",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274754",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Scorpaenodes-tredecimspinosus.html"
+  },
+  "fetched_at": "2026-11-18T21:16:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

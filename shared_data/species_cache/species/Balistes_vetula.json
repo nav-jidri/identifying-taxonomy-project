@@ -1,0 +1,73 @@
+{
+  "name": "Balistes vetula",
+  "rank": "species",
+  "common_names": [
+    "Ol'wife",
+    "Old Wife",
+    "Queen Triggerfish",
+    "Queen triggerfish",
+    "Triggerfish"
+  ],
+  "family": "Balistidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 29197,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 17598
+    },
+    {
+      "country": "PR",
+      "records": 9028
+    },
+    {
+      "country": "BR",
+      "records": 770
+    },
+    {
+      "country": "VI",
+      "records": 404
+    },
+    {
+      "country": "GP",
+      "records": 222
+    },
+    {
+      "country": "MX",
+      "records": 184
+    },
+    {
+      "country": "BS",
+      "records": 176
+    },
+    {
+      "country": "BZ",
+      "records": 122
+    }
+  ],
+  "iucn": {
+    "category": "NEAR_THREATENED",
+    "code": "NT"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407103",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127397",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Balistes-vetula.html"
+  },
+  "fetched_at": "2026-11-18T21:13:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

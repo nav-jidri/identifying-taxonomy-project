@@ -1,0 +1,65 @@
+{
+  "name": "Liopropoma",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Liopropoma is a genus of marine ray-finned fish in the family Liopropomatidae. They are sometimes seen in the marine aquarium trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Liopropoma_aberrans.jpg/330px-Liopropoma_aberrans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Liopropoma",
+  "occurrence_count": 55712,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 47834
+    },
+    {
+      "country": "PR",
+      "records": 5094
+    },
+    {
+      "country": "JP",
+      "records": 338
+    },
+    {
+      "country": "CW",
+      "records": 228
+    },
+    {
+      "country": "PF",
+      "records": 158
+    },
+    {
+      "country": "BZ",
+      "records": 152
+    },
+    {
+      "country": "ID",
+      "records": 140
+    },
+    {
+      "country": "MX",
+      "records": 105
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387849",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159229",
+    "wikipedia": "https://en.wikipedia.org/wiki/Liopropoma",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:20+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

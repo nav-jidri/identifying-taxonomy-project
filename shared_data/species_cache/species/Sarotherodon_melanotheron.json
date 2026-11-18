@@ -1,0 +1,72 @@
+{
+  "name": "Sarotherodon melanotheron",
+  "rank": "species",
+  "common_names": [
+    "African blackchin tilapia",
+    "blackchin mouthbreeder",
+    "blackchin tilapia",
+    "Blackchin Tilapia"
+  ],
+  "family": "Cichlidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 3144,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 1154
+    },
+    {
+      "country": "SN",
+      "records": 452
+    },
+    {
+      "country": "MR",
+      "records": 347
+    },
+    {
+      "country": "CI",
+      "records": 193
+    },
+    {
+      "country": "TH",
+      "records": 151
+    },
+    {
+      "country": "NG",
+      "records": 121
+    },
+    {
+      "country": "GM",
+      "records": 120
+    },
+    {
+      "country": "BJ",
+      "records": 95
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/4285710",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293732",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Sarotherodon-melanotheron.html"
+  },
+  "fetched_at": "2026-11-18T21:21:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

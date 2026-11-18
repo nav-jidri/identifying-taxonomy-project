@@ -1,0 +1,65 @@
+{
+  "name": "Ctenolabrus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The goldsinny wrasse is a species of ray-finned fish, a wrasse from the family Labridae which is native to the eastern Atlantic Ocean and associated seas. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ctenolabrus_rupestris.jpg/330px-Ctenolabrus_rupestris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+  "occurrence_count": 38378,
+  "top_countries": [
+    {
+      "country": "SE",
+      "records": 13470
+    },
+    {
+      "country": "GB",
+      "records": 10297
+    },
+    {
+      "country": "NO",
+      "records": 4613
+    },
+    {
+      "country": "FR",
+      "records": 3649
+    },
+    {
+      "country": "PT",
+      "records": 1973
+    },
+    {
+      "country": "IE",
+      "records": 1537
+    },
+    {
+      "country": "JE",
+      "records": 1076
+    },
+    {
+      "country": "DK",
+      "records": 831
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2383162",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126020",
+    "wikipedia": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:15:08+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

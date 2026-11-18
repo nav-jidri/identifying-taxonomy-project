@@ -1,0 +1,66 @@
+{
+  "name": "Dussumieriidae",
+  "rank": "family",
+  "common_names": [
+    "Rainbow Sardines and Red-eye Round Herrings"
+  ],
+  "family": "Dussumieriidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 9905,
+  "top_countries": [
+    {
+      "country": "AU",
+      "records": 2984
+    },
+    {
+      "country": "US",
+      "records": 2708
+    },
+    {
+      "country": "JP",
+      "records": 933
+    },
+    {
+      "country": "MX",
+      "records": 710
+    },
+    {
+      "country": "ZZ",
+      "records": 334
+    },
+    {
+      "country": "ZA",
+      "records": 241
+    },
+    {
+      "country": "IN",
+      "records": 189
+    },
+    {
+      "country": "TW",
+      "records": 146
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4964272",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=714646",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:18:43+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

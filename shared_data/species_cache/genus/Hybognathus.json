@@ -1,0 +1,63 @@
+{
+  "name": "Hybognathus",
+  "rank": "genus",
+  "common_names": [
+    "silvery minnows"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Hybognathus is a genus of freshwater ray-finned fishes belonging to the family Leuciscidae, the shiners, daces and minnows. Its members are collectively known as the silvery minnows. Hybognathus are pelagophils that are native to North America. The populations of such pelagophils, including species of Hybognathus, continue to decrease in their natural habitats.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rio_Grande_silvery_minnow_2.jpg/330px-Rio_Grande_silvery_minnow_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Hybognathus",
+  "occurrence_count": 27091,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 24157
+    },
+    {
+      "country": "CA",
+      "records": 801
+    },
+    {
+      "country": "MX",
+      "records": 56
+    },
+    {
+      "country": "CN",
+      "records": 54
+    },
+    {
+      "country": "ZZ",
+      "records": 6
+    },
+    {
+      "country": "MN",
+      "records": 4
+    },
+    {
+      "country": "BS",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2364390",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269437",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hybognathus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:21:22+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

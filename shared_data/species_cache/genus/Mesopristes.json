@@ -1,0 +1,65 @@
+{
+  "name": "Mesopristes",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Terapontidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Mesopristes is a genus of ray-finned fish in the family Terapontidae, the grunters. They are found in fresh, brackish and marine waters near the coast in the Indo-Pacific region.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mesopristes_argenteus_syn_datnia_argentea.jpg/330px-Mesopristes_argenteus_syn_datnia_argentea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Mesopristes",
+  "occurrence_count": 471,
+  "top_countries": [
+    {
+      "country": "PH",
+      "records": 100
+    },
+    {
+      "country": "JP",
+      "records": 98
+    },
+    {
+      "country": "AU",
+      "records": 67
+    },
+    {
+      "country": "ID",
+      "records": 43
+    },
+    {
+      "country": "PG",
+      "records": 35
+    },
+    {
+      "country": "TW",
+      "records": 34
+    },
+    {
+      "country": "FJ",
+      "records": 17
+    },
+    {
+      "country": "MG",
+      "records": 14
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374464",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206677",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mesopristes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:23:12+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

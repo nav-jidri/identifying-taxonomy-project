@@ -1,0 +1,69 @@
+{
+  "name": "Balistes",
+  "rank": "genus",
+  "common_names": [
+    "Triggerfish",
+    "Triggerfishes",
+    "triggerfishes"
+  ],
+  "family": "Balistidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Balistes is a genus of marine ray-finned fishes belonging to the family Balistidae, the triggerfishes. The triggerfishes in this genus are found in the Atlantic and eastern Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Balistes_vetula_-_01.jpg/330px-Balistes_vetula_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Balistes",
+  "occurrence_count": 221634,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 200144
+    },
+    {
+      "country": "PR",
+      "records": 10163
+    },
+    {
+      "country": "MX",
+      "records": 1812
+    },
+    {
+      "country": "BR",
+      "records": 1077
+    },
+    {
+      "country": "PT",
+      "records": 888
+    },
+    {
+      "country": "ES",
+      "records": 463
+    },
+    {
+      "country": "VI",
+      "records": 420
+    },
+    {
+      "country": "GB",
+      "records": 392
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2333511",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126228",
+    "wikipedia": "https://en.wikipedia.org/wiki/Balistes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:14+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

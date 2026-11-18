@@ -1,0 +1,53 @@
+{
+  "name": "Callionymus valenciennei",
+  "rank": "species",
+  "common_names": [],
+  "family": "Callionymidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Callionymus valenciennei, Valenciennes’ dragonet, is a species of dragonet native to the Pacific waters around Japan and the Korean Peninsula where it occurs at depths of from 20 to 50 metres. This species grows to a length of 10 centimetres (3.9 in) SL. The specific name and the vernacular name honour the French zoologist Achille Valenciennes (1794-1865).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FMIB_41136_Callionymus_flagris_Jordan_%26_Fowler.jpeg/330px-FMIB_41136_Callionymus_flagris_Jordan_%26_Fowler.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Callionymus_valenciennei",
+  "occurrence_count": 1065,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 844
+    },
+    {
+      "country": "KR",
+      "records": 161
+    },
+    {
+      "country": "TW",
+      "records": 16
+    },
+    {
+      "country": "CN",
+      "records": 3
+    },
+    {
+      "country": "NZ",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386797",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273234",
+    "wikipedia": "https://en.wikipedia.org/wiki/Callionymus_valenciennei",
+    "fishbase": "https://www.fishbase.se/summary/Callionymus-valenciennei.html"
+  },
+  "fetched_at": "2026-11-18T21:21:25+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

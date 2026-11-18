@@ -1,0 +1,68 @@
+{
+  "name": "Ephippidae",
+  "rank": "family",
+  "common_names": [
+    "Spadefishes",
+    "spadefishes",
+    "spadefishes, batfishes and scats"
+  ],
+  "family": "Ephippidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 84867,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 60236
+    },
+    {
+      "country": "AU",
+      "records": 6464
+    },
+    {
+      "country": "PR",
+      "records": 2828
+    },
+    {
+      "country": "BR",
+      "records": 2034
+    },
+    {
+      "country": "ID",
+      "records": 1523
+    },
+    {
+      "country": "MX",
+      "records": 881
+    },
+    {
+      "country": "JP",
+      "records": 843
+    },
+    {
+      "country": "PH",
+      "records": 625
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4271",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151426",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:36+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

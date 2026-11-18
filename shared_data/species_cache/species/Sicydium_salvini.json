@@ -1,0 +1,66 @@
+{
+  "name": "Sicydium salvini",
+  "rank": "species",
+  "common_names": [
+    "Multispotted Goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 896,
+  "top_countries": [
+    {
+      "country": "PA",
+      "records": 531
+    },
+    {
+      "country": "CR",
+      "records": 117
+    },
+    {
+      "country": "MX",
+      "records": 113
+    },
+    {
+      "country": "NI",
+      "records": 49
+    },
+    {
+      "country": "CO",
+      "records": 43
+    },
+    {
+      "country": "SV",
+      "records": 31
+    },
+    {
+      "country": "GT",
+      "records": 5
+    },
+    {
+      "country": "EC",
+      "records": 4
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5208753",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282781",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Sicydium-salvini.html"
+  },
+  "fetched_at": "2026-11-18T21:12:58+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

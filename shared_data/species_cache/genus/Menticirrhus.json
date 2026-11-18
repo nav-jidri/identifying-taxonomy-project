@@ -1,0 +1,70 @@
+{
+  "name": "Menticirrhus",
+  "rank": "genus",
+  "common_names": [
+    "Kingcroakers",
+    "Kingfishes",
+    "Weakfishes",
+    "kingfishes",
+    "weakfishes"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 51702,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 45371
+    },
+    {
+      "country": "BR",
+      "records": 3195
+    },
+    {
+      "country": "MX",
+      "records": 1119
+    },
+    {
+      "country": "CL",
+      "records": 500
+    },
+    {
+      "country": "ZZ",
+      "records": 444
+    },
+    {
+      "country": "CO",
+      "records": 133
+    },
+    {
+      "country": "PE",
+      "records": 79
+    },
+    {
+      "country": "PA",
+      "records": 76
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400075",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159324",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:39+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

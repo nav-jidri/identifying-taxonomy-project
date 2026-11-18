@@ -1,0 +1,65 @@
+{
+  "name": "Hoplunnis",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Nettastomatidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Hoplunnis is a genus of eels in the duckbill eel family Nettastomatidae. It currently contains the following species:Hoplunnis diomediana Goode & T. H. Bean, 1896 \nHoplunnis macrura Ginsburg, 1951 \nHoplunnis megista D. G. Smith & Kanazawa, 1989\nHoplunnis pacifica Lane & K. W. Stewart, 1968 \nHoplunnis punctata Regan, 1915 \nHoplunnis schmidti Kaup, 1860\nHoplunnis sicarius (Garman, 1899)\nHoplunnis similis D. G. Smith, 1989\nHoplunnis tenuis Ginsburg, 1951 ",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Hoplunnis",
+  "occurrence_count": 1522,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 579
+    },
+    {
+      "country": "ZZ",
+      "records": 280
+    },
+    {
+      "country": "MX",
+      "records": 113
+    },
+    {
+      "country": "BB",
+      "records": 37
+    },
+    {
+      "country": "CO",
+      "records": 31
+    },
+    {
+      "country": "PA",
+      "records": 22
+    },
+    {
+      "country": "AO",
+      "records": 19
+    },
+    {
+      "country": "NI",
+      "records": 19
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402938",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158589",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hoplunnis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:23+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

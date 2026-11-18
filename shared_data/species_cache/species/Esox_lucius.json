@@ -1,0 +1,73 @@
+{
+  "name": "Esox lucius",
+  "rank": "species",
+  "common_names": [
+    "Northern pike",
+    "Northern pike, Pike",
+    "Pike",
+    "northern pike",
+    "pike"
+  ],
+  "family": "Esocidae",
+  "order": "Esociformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 356016,
+  "top_countries": [
+    {
+      "country": "NL",
+      "records": 115006
+    },
+    {
+      "country": "SE",
+      "records": 73379
+    },
+    {
+      "country": "FR",
+      "records": 49250
+    },
+    {
+      "country": "US",
+      "records": 37873
+    },
+    {
+      "country": "GB",
+      "records": 16872
+    },
+    {
+      "country": "DE",
+      "records": 14832
+    },
+    {
+      "country": "BE",
+      "records": 8272
+    },
+    {
+      "country": "NO",
+      "records": 6988
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346633",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154210",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Esox-lucius.html"
+  },
+  "fetched_at": "2026-11-18T21:22:40+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

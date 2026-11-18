@@ -1,0 +1,70 @@
+{
+  "name": "Triglidae",
+  "rank": "family",
+  "common_names": [
+    "Gurnard",
+    "Gurnards",
+    "Sea Robin",
+    "Searobins",
+    "gurnards"
+  ],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 814164,
+  "top_countries": [
+    {
+      "country": "GB",
+      "records": 275912
+    },
+    {
+      "country": "IE",
+      "records": 83914
+    },
+    {
+      "country": "US",
+      "records": 77449
+    },
+    {
+      "country": "DK",
+      "records": 54638
+    },
+    {
+      "country": "NL",
+      "records": 47859
+    },
+    {
+      "country": "FR",
+      "records": 45014
+    },
+    {
+      "country": "NO",
+      "records": 43668
+    },
+    {
+      "country": "ES",
+      "records": 37520
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8635",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125598",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

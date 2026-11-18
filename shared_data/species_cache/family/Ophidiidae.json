@@ -1,0 +1,70 @@
+{
+  "name": "Ophidiidae",
+  "rank": "family",
+  "common_names": [
+    "Brotulas",
+    "Cusk Eels",
+    "brotulas",
+    "cusk eel",
+    "cusk eels"
+  ],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 275379,
+  "top_countries": [
+    {
+      "country": "CL",
+      "records": 133352
+    },
+    {
+      "country": "JP",
+      "records": 49548
+    },
+    {
+      "country": "US",
+      "records": 30056
+    },
+    {
+      "country": "NZ",
+      "records": 18250
+    },
+    {
+      "country": "AR",
+      "records": 11989
+    },
+    {
+      "country": "AU",
+      "records": 7266
+    },
+    {
+      "country": "MX",
+      "records": 2679
+    },
+    {
+      "country": "ZZ",
+      "records": 2121
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8476",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125505",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

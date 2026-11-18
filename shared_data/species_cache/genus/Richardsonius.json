@@ -1,0 +1,51 @@
+{
+  "name": "Richardsonius",
+  "rank": "genus",
+  "common_names": [
+    "redside shiners"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": true
+  },
+  "description": "Richardsonius is a genus of freshwater ray-finned fishes belonging to the family Leuciscidae, the shiners, daces and minnows. The fishes in this genus are found in western North America. Commonly known as redside shiners, that term is also used to refer to Richardsonius balteatus specifically. \nThe genus is named after naturalist Sir John Richardson (1787–1865), who described R. balteatus in 1836.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Redside_shiner.jpg/330px-Redside_shiner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Richardsonius",
+  "occurrence_count": 5449,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 4306
+    },
+    {
+      "country": "CA",
+      "records": 1067
+    },
+    {
+      "country": "KP",
+      "records": 3
+    },
+    {
+      "country": "KR",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362393",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270757",
+    "wikipedia": "https://en.wikipedia.org/wiki/Richardsonius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:21:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

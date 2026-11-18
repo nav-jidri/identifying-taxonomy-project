@@ -1,0 +1,74 @@
+{
+  "name": "Oncorhynchus tshawytscha",
+  "rank": "species",
+  "common_names": [
+    "Chinook",
+    "Chinook salmon",
+    "King salmon",
+    "King salmon, Spring salmon",
+    "Pickled salmon"
+  ],
+  "family": "Salmonidae",
+  "order": "Salmoniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Chinook salmon is the largest and most valuable species of Pacific salmon. Its common name is derived from the Chinookan peoples. Other vernacular names for the species include king salmon, quinnat salmon, tsumen, spring salmon, blackmouth, and tyee salmon. The scientific species name is based on the Russian common name chavycha (чавыча).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chinook_Salmon_Adult_Male.jpg/330px-Chinook_Salmon_Adult_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Chinook_salmon",
+  "occurrence_count": 279784,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 172833
+    },
+    {
+      "country": "CA",
+      "records": 105203
+    },
+    {
+      "country": "NZ",
+      "records": 1029
+    },
+    {
+      "country": "CL",
+      "records": 194
+    },
+    {
+      "country": "AU",
+      "records": 167
+    },
+    {
+      "country": "JP",
+      "records": 16
+    },
+    {
+      "country": "AR",
+      "records": 9
+    },
+    {
+      "country": "RU",
+      "records": 9
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5204024",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158075",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chinook_salmon",
+    "fishbase": "https://www.fishbase.se/summary/Oncorhynchus-tshawytscha.html"
+  },
+  "fetched_at": "2026-11-18T21:15:42+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

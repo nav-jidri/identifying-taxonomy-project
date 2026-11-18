@@ -1,0 +1,72 @@
+{
+  "name": "Chaetodipterus faber",
+  "rank": "species",
+  "common_names": [
+    "Atlantic Spadefish",
+    "Atlantic spadefish",
+    "Ocena Cobbler"
+  ],
+  "family": "Ephippidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Atlantic spadefish is a species of marine ray-finned fish belonging to the family Ephippidae, the spadefishes. It is the symbol of the North Carolina Aquariums.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Atlantic_Spadefish_PLW_edit.jpg/330px-Atlantic_Spadefish_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+  "occurrence_count": 65596,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 59654
+    },
+    {
+      "country": "PR",
+      "records": 2376
+    },
+    {
+      "country": "BR",
+      "records": 1617
+    },
+    {
+      "country": "ZZ",
+      "records": 356
+    },
+    {
+      "country": "GF",
+      "records": 289
+    },
+    {
+      "country": "MX",
+      "records": 274
+    },
+    {
+      "country": "CO",
+      "records": 189
+    },
+    {
+      "country": "PA",
+      "records": 67
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394320",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159703",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+    "fishbase": "https://www.fishbase.se/summary/Chaetodipterus-faber.html"
+  },
+  "fetched_at": "2026-11-18T21:14:29+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

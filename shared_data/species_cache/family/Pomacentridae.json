@@ -1,0 +1,69 @@
+{
+  "name": "Pomacentridae",
+  "rank": "family",
+  "common_names": [
+    "Damselfishes",
+    "Damselfishes and Anemonefishes",
+    "Damselfishes and Clownfishes",
+    "damselfishes"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 5204676,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 905689
+    },
+    {
+      "country": "AU",
+      "records": 213312
+    },
+    {
+      "country": "BR",
+      "records": 58036
+    },
+    {
+      "country": "PR",
+      "records": 39993
+    },
+    {
+      "country": "AS",
+      "records": 38929
+    },
+    {
+      "country": "UM",
+      "records": 33548
+    },
+    {
+      "country": "MP",
+      "records": 25927
+    },
+    {
+      "country": "JP",
+      "records": 25746
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4499",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125553",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:37+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Fundulidae",
+  "rank": "family",
+  "common_names": [
+    "Fundulines",
+    "Killifishes",
+    "Topminnows",
+    "Topminnows and North American Killifishes",
+    "fundulines"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 310035,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 286134
+    },
+    {
+      "country": "CA",
+      "records": 10826
+    },
+    {
+      "country": "MX",
+      "records": 4172
+    },
+    {
+      "country": "ES",
+      "records": 1754
+    },
+    {
+      "country": "ZZ",
+      "records": 519
+    },
+    {
+      "country": "CN",
+      "records": 81
+    },
+    {
+      "country": "BM",
+      "records": 78
+    },
+    {
+      "country": "CU",
+      "records": 22
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3695",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154194",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

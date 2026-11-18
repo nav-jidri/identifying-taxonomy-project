@@ -1,0 +1,65 @@
+{
+  "name": "Pseudamiops",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Apogonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Pseudamiops is a genus of cardinalfishes native to the Pacific and Indian oceans.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Pseudamiops",
+  "occurrence_count": 540,
+  "top_countries": [
+    {
+      "country": "PF",
+      "records": 128
+    },
+    {
+      "country": "JP",
+      "records": 54
+    },
+    {
+      "country": "AU",
+      "records": 36
+    },
+    {
+      "country": "US",
+      "records": 32
+    },
+    {
+      "country": "FJ",
+      "records": 31
+    },
+    {
+      "country": "SB",
+      "records": 23
+    },
+    {
+      "country": "IO",
+      "records": 19
+    },
+    {
+      "country": "MU",
+      "records": 18
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2397615",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206303",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudamiops",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

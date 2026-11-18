@@ -1,0 +1,73 @@
+{
+  "name": "Megalops atlanticus",
+  "rank": "species",
+  "common_names": [
+    "Atlantic Tarpon",
+    "Atlantic tarpon",
+    "Silverfish",
+    "Tarpon",
+    "tarpon"
+  ],
+  "family": "Megalopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 87162,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 57749
+    },
+    {
+      "country": "US",
+      "records": 26126
+    },
+    {
+      "country": "PR",
+      "records": 972
+    },
+    {
+      "country": "MX",
+      "records": 315
+    },
+    {
+      "country": "GF",
+      "records": 276
+    },
+    {
+      "country": "ZZ",
+      "records": 252
+    },
+    {
+      "country": "BQ",
+      "records": 234
+    },
+    {
+      "country": "BZ",
+      "records": 192
+    }
+  ],
+  "iucn": {
+    "category": "VULNERABLE",
+    "code": "VU"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203123",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126430",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Megalops-atlanticus.html"
+  },
+  "fetched_at": "2026-11-18T21:16:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Pseudoblennius percoides",
+  "rank": "species",
+  "common_names": [
+    "Sunrise"
+  ],
+  "family": "Cottidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Sunrise is the moment when the upper rim of the Sun appears on the horizon in the morning, at the start of the Sun path. The term can also refer to the entire process of the solar disk crossing the horizon.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Spring_Lake%2C_New_Jersey_Beach_at_Sunrise.jpg/330px-Spring_Lake%2C_New_Jersey_Beach_at_Sunrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Sunrise",
+  "occurrence_count": 1143,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 1073
+    },
+    {
+      "country": "KR",
+      "records": 56
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2333897",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282410",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sunrise",
+    "fishbase": "https://www.fishbase.se/summary/Pseudoblennius-percoides.html"
+  },
+  "fetched_at": "2026-11-18T21:23:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

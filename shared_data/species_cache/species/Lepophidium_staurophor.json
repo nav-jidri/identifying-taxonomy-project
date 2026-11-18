@@ -1,0 +1,66 @@
+{
+  "name": "Lepophidium staurophor",
+  "rank": "species",
+  "common_names": [
+    "barred cusk-eel",
+    "Barred Cusk-Eel"
+  ],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 43,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 23
+    },
+    {
+      "country": "NI",
+      "records": 11
+    },
+    {
+      "country": "HN",
+      "records": 4
+    },
+    {
+      "country": "ZZ",
+      "records": 2
+    },
+    {
+      "country": "CO",
+      "records": 1
+    },
+    {
+      "country": "IN",
+      "records": 1
+    },
+    {
+      "country": "MX",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2345596",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275627",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Lepophidium-staurophor.html"
+  },
+  "fetched_at": "2026-11-18T21:10:50+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

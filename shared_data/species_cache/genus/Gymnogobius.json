@@ -1,0 +1,59 @@
+{
+  "name": "Gymnogobius",
+  "rank": "genus",
+  "common_names": [
+    "Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Gymnogobius is a genus of gobies found in marine, brackish and fresh waters of Asia and the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gymnogobius_petschiliensis_%28Shizuoka%2C_Japan%29.jpg/330px-Gymnogobius_petschiliensis_%28Shizuoka%2C_Japan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Gymnogobius",
+  "occurrence_count": 26789,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 17720
+    },
+    {
+      "country": "KR",
+      "records": 8277
+    },
+    {
+      "country": "RU",
+      "records": 187
+    },
+    {
+      "country": "CN",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "PH",
+      "records": 5
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376318",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269292",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gymnogobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:10+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Rhinogobio",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 292,
+  "top_countries": [
+    {
+      "country": "CN",
+      "records": 180
+    },
+    {
+      "country": "HK",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359771",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270735",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:43+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

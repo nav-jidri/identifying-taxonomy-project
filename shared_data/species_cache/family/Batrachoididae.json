@@ -1,0 +1,69 @@
+{
+  "name": "Batrachoididae",
+  "rank": "family",
+  "common_names": [
+    "Frogfishes",
+    "Toadfishes",
+    "toadfishes"
+  ],
+  "family": "Batrachoididae",
+  "order": "Batrachoidiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Batrachoididae is the only family in the ray-finned fish order Batrachoidiformes. Members of this family are usually called toadfish or frogfish: both the English common name and scientific name refer to their toad-like appearance.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Opsanus_beta_1.jpg/330px-Opsanus_beta_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Batrachoididae",
+  "occurrence_count": 205224,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 182106
+    },
+    {
+      "country": "CA",
+      "records": 7605
+    },
+    {
+      "country": "MX",
+      "records": 2067
+    },
+    {
+      "country": "AU",
+      "records": 1698
+    },
+    {
+      "country": "BR",
+      "records": 1459
+    },
+    {
+      "country": "PT",
+      "records": 1372
+    },
+    {
+      "country": "CL",
+      "records": 1227
+    },
+    {
+      "country": "PA",
+      "records": 643
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7187",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125450",
+    "wikipedia": "https://en.wikipedia.org/wiki/Batrachoididae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

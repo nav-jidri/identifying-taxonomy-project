@@ -1,0 +1,70 @@
+{
+  "name": "Elopidae",
+  "rank": "family",
+  "common_names": [
+    "Bigeyed Herrings",
+    "Ladyfishes and tenpounders",
+    "bigeyed herrings",
+    "ladyfishes",
+    "tarpons"
+  ],
+  "family": "Elopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 233574,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 152568
+    },
+    {
+      "country": "US",
+      "records": 72936
+    },
+    {
+      "country": "BR",
+      "records": 1213
+    },
+    {
+      "country": "MX",
+      "records": 652
+    },
+    {
+      "country": "CI",
+      "records": 603
+    },
+    {
+      "country": "PR",
+      "records": 453
+    },
+    {
+      "country": "AU",
+      "records": 354
+    },
+    {
+      "country": "SN",
+      "records": 323
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3698",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=153689",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

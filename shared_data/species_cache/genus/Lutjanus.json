@@ -1,0 +1,69 @@
+{
+  "name": "Lutjanus",
+  "rank": "genus",
+  "common_names": [
+    "Common Snappers",
+    "Snappers",
+    "common snappers"
+  ],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Lutjanus is a genus of marine ray-finned fish, snappers belonging to the family Lutjanidae. They are found in the Atlantic, Indian, and Pacific Oceans. They are predatory fish usually found in tropical and subtropical reefs and mangrove forests. This genus also includes two species that only occur in fresh and brackish waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lutjanus_lutjanus.JPG/330px-Lutjanus_lutjanus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Lutjanus",
+  "occurrence_count": 549314,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 224162
+    },
+    {
+      "country": "AU",
+      "records": 122051
+    },
+    {
+      "country": "PR",
+      "records": 74337
+    },
+    {
+      "country": "TC",
+      "records": 13723
+    },
+    {
+      "country": "CO",
+      "records": 12371
+    },
+    {
+      "country": "MX",
+      "records": 8255
+    },
+    {
+      "country": "UM",
+      "records": 7329
+    },
+    {
+      "country": "JP",
+      "records": 5195
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2356953",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159791",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

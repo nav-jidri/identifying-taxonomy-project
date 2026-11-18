@@ -1,0 +1,70 @@
+{
+  "name": "Syngnathidae",
+  "rank": "family",
+  "common_names": [
+    "Pipe fish",
+    "Pipefishes",
+    "Seahorses",
+    "pipefishes",
+    "pipefishes and seahorses"
+  ],
+  "family": "Syngnathidae",
+  "order": "Syngnathiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 439027,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 253334
+    },
+    {
+      "country": "AU",
+      "records": 29692
+    },
+    {
+      "country": "NL",
+      "records": 16244
+    },
+    {
+      "country": "DE",
+      "records": 14777
+    },
+    {
+      "country": "GB",
+      "records": 13737
+    },
+    {
+      "country": "IE",
+      "records": 10300
+    },
+    {
+      "country": "FR",
+      "records": 8784
+    },
+    {
+      "country": "JP",
+      "records": 7037
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5901",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125606",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:55+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

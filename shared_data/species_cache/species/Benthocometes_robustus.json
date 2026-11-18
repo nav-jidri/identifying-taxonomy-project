@@ -1,0 +1,70 @@
+{
+  "name": "Benthocometes robustus",
+  "rank": "species",
+  "common_names": [
+    "Robust Cusk-eel",
+    "Yellow cusk-eel"
+  ],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 163,
+  "top_countries": [
+    {
+      "country": "CU",
+      "records": 42
+    },
+    {
+      "country": "ES",
+      "records": 27
+    },
+    {
+      "country": "US",
+      "records": 24
+    },
+    {
+      "country": "CW",
+      "records": 12
+    },
+    {
+      "country": "PT",
+      "records": 11
+    },
+    {
+      "country": "BR",
+      "records": 9
+    },
+    {
+      "country": "FR",
+      "records": 8
+    },
+    {
+      "country": "HN",
+      "records": 5
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346002",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126667",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Benthocometes-robustus.html"
+  },
+  "fetched_at": "2026-11-18T21:20:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

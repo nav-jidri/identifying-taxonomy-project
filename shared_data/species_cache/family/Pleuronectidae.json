@@ -1,0 +1,71 @@
+{
+  "name": "Pleuronectidae",
+  "rank": "family",
+  "common_names": [
+    "Dabs",
+    "Halibuts",
+    "Right-eye flounders",
+    "Righteye Flounders",
+    "Righteyed Flounders"
+  ],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pleuronectidae, also known as righteye flounders, are a family of flounders. They are called \"righteye flounders\" because most species lie on the sea bottom on their left sides, with both eyes on their right sides. The Paralichthyidae are the opposite, with their eyes on the left side. A small number of species in Pleuronectidae can also have their eyes on the left side, notably the members of the genus Platichthys.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pleuronectes_platessa.jpg/330px-Pleuronectes_platessa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Pleuronectidae",
+  "occurrence_count": 5246249,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 1726569
+    },
+    {
+      "country": "GB",
+      "records": 815292
+    },
+    {
+      "country": "US",
+      "records": 602555
+    },
+    {
+      "country": "DK",
+      "records": 461094
+    },
+    {
+      "country": "NL",
+      "records": 422442
+    },
+    {
+      "country": "DE",
+      "records": 308097
+    },
+    {
+      "country": "SE",
+      "records": 197651
+    },
+    {
+      "country": "NO",
+      "records": 190877
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8611",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125579",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pleuronectidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:10:07+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

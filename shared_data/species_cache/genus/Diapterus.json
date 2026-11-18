@@ -1,0 +1,68 @@
+{
+  "name": "Diapterus",
+  "rank": "genus",
+  "common_names": [
+    "Longspine Mojarras",
+    "longspine mojarras"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Diapterus is a genus of ray-finned fish in the family Gerreidae, the mojarras. They are native to the Atlantic and Pacific coasts of the Americas.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Diapterus",
+  "occurrence_count": 46914,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 38711
+    },
+    {
+      "country": "US",
+      "records": 4212
+    },
+    {
+      "country": "MX",
+      "records": 1716
+    },
+    {
+      "country": "BR",
+      "records": 1270
+    },
+    {
+      "country": "PA",
+      "records": 205
+    },
+    {
+      "country": "CR",
+      "records": 94
+    },
+    {
+      "country": "VE",
+      "records": 72
+    },
+    {
+      "country": "EC",
+      "records": 62
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369322",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159725",
+    "wikipedia": "https://en.wikipedia.org/wiki/Diapterus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Micropogonias",
+  "rank": "genus",
+  "common_names": [
+    "Finebarbel Croakers",
+    "finebarbel croakers"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 239329,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 158746
+    },
+    {
+      "country": "CO",
+      "records": 73584
+    },
+    {
+      "country": "BR",
+      "records": 2550
+    },
+    {
+      "country": "ZZ",
+      "records": 1424
+    },
+    {
+      "country": "MX",
+      "records": 1297
+    },
+    {
+      "country": "AR",
+      "records": 194
+    },
+    {
+      "country": "GF",
+      "records": 84
+    },
+    {
+      "country": "UY",
+      "records": 62
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399854",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151157",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:20:37+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

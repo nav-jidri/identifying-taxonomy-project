@@ -1,0 +1,69 @@
+{
+  "name": "Esox",
+  "rank": "genus",
+  "common_names": [
+    "Pike",
+    "Pikes",
+    "pike",
+    "pikes"
+  ],
+  "family": "Esocidae",
+  "order": "Esociformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 401141,
+  "top_countries": [
+    {
+      "country": "NL",
+      "records": 115009
+    },
+    {
+      "country": "US",
+      "records": 78551
+    },
+    {
+      "country": "SE",
+      "records": 73386
+    },
+    {
+      "country": "FR",
+      "records": 49897
+    },
+    {
+      "country": "GB",
+      "records": 17002
+    },
+    {
+      "country": "DE",
+      "records": 14956
+    },
+    {
+      "country": "BE",
+      "records": 8273
+    },
+    {
+      "country": "NO",
+      "records": 6991
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346628",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154208",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

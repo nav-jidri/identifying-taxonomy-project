@@ -1,0 +1,74 @@
+{
+  "name": "Balistes capriscus",
+  "rank": "species",
+  "common_names": [
+    "Common Triggerfish",
+    "Cucuyo",
+    "Filefish",
+    "Gray Triggerfish",
+    "Grey Triggerfish"
+  ],
+  "family": "Balistidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The grey triggerfish, or gray triggerfish, is a species of ray-finned fish in the triggerfish family Balistidae. The species is native to shallow parts of the western Atlantic from Nova Scotia to Argentina and also the eastern Atlantic, the Mediterranean Sea, and waters off Angola on the west coast of Africa.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pez_ballesta_%28Balistes_capriscus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_24.jpg/330px-Pez_ballesta_%28Balistes_capriscus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Grey_triggerfish",
+  "occurrence_count": 27304,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 20841
+    },
+    {
+      "country": "PT",
+      "records": 882
+    },
+    {
+      "country": "PR",
+      "records": 692
+    },
+    {
+      "country": "ES",
+      "records": 463
+    },
+    {
+      "country": "GB",
+      "records": 375
+    },
+    {
+      "country": "FR",
+      "records": 369
+    },
+    {
+      "country": "BR",
+      "records": 286
+    },
+    {
+      "country": "MX",
+      "records": 207
+    }
+  ],
+  "iucn": {
+    "category": "VULNERABLE",
+    "code": "VU"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2407107",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154721",
+    "wikipedia": "https://en.wikipedia.org/wiki/Grey_triggerfish",
+    "fishbase": "https://www.fishbase.se/summary/Balistes-capriscus.html"
+  },
+  "fetched_at": "2026-11-18T21:10:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

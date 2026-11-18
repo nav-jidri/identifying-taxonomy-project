@@ -1,0 +1,65 @@
+{
+  "name": "Opsanus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Batrachoididae",
+  "order": "Batrachoidiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Opsanus is a genus of toadfishes found in the western Atlantic Ocean. It currently has six recognised species, with the latest one described in 2005.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Opsanus_beta_1.jpg/330px-Opsanus_beta_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Opsanus",
+  "occurrence_count": 33467,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 31998
+    },
+    {
+      "country": "PR",
+      "records": 443
+    },
+    {
+      "country": "MX",
+      "records": 385
+    },
+    {
+      "country": "ZZ",
+      "records": 217
+    },
+    {
+      "country": "BR",
+      "records": 79
+    },
+    {
+      "country": "BS",
+      "records": 18
+    },
+    {
+      "country": "CU",
+      "records": 15
+    },
+    {
+      "country": "BZ",
+      "records": 12
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2350904",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158781",
+    "wikipedia": "https://en.wikipedia.org/wiki/Opsanus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

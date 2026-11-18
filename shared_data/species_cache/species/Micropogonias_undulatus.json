@@ -1,0 +1,73 @@
+{
+  "name": "Micropogonias undulatus",
+  "rank": "species",
+  "common_names": [
+    "Atantic croaker",
+    "Atlantic croaker",
+    "Atlantic croaker, Hardhead",
+    "Croaker",
+    "Crocus"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 160923,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 158693
+    },
+    {
+      "country": "ZZ",
+      "records": 1408
+    },
+    {
+      "country": "MX",
+      "records": 387
+    },
+    {
+      "country": "NL",
+      "records": 27
+    },
+    {
+      "country": "BR",
+      "records": 18
+    },
+    {
+      "country": "CA",
+      "records": 15
+    },
+    {
+      "country": "AR",
+      "records": 12
+    },
+    {
+      "country": "UY",
+      "records": 12
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399874",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151158",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Micropogonias-undulatus.html"
+  },
+  "fetched_at": "2026-11-18T21:20:33+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

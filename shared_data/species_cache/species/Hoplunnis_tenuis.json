@@ -1,0 +1,74 @@
+{
+  "name": "Hoplunnis tenuis",
+  "rank": "species",
+  "common_names": [
+    "Conger Eel",
+    "Freckled Pike-Conger",
+    "Pike-conger Eel",
+    "spotted pike-conger",
+    "spotted pikeconger"
+  ],
+  "family": "Nettastomatidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The spotted pike-conger, also known as the conger eel in Cuba, is an eel in the family Nettastomatidae. It was described by Isaac Ginsburg in 1951. It is a marine, deep water-dwelling eel which is known from the western Atlantic Ocean, including the Gulf of Mexico and the Straits of Florida, USA. It dwells at a depth range of 130 to 420 meters, and inhabits benthic sediments of mud. Males can reach a maximum total length of 46 centimeters (18 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_page_url": "https://en.wikipedia.org/wiki/Spotted_pike-conger",
+  "occurrence_count": 494,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 215
+    },
+    {
+      "country": "ZZ",
+      "records": 92
+    },
+    {
+      "country": "MX",
+      "records": 30
+    },
+    {
+      "country": "CO",
+      "records": 8
+    },
+    {
+      "country": "CU",
+      "records": 7
+    },
+    {
+      "country": "PA",
+      "records": 7
+    },
+    {
+      "country": "SR",
+      "records": 7
+    },
+    {
+      "country": "VE",
+      "records": 7
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402939",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158591",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spotted_pike-conger",
+    "fishbase": "https://www.fishbase.se/summary/Hoplunnis-tenuis.html"
+  },
+  "fetched_at": "2026-11-18T21:10:20+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

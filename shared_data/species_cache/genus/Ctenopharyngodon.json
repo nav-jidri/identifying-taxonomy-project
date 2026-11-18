@@ -1,0 +1,67 @@
+{
+  "name": "Ctenopharyngodon",
+  "rank": "genus",
+  "common_names": [
+    "Grass Carps",
+    "grass carps"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The grass carp is a species of large herbivorous freshwater fish in the family Cyprinidae, native to the Pacific Far East, with a native range stretching from northern Vietnam to the Amur River on the Sino-Russian border. This Asian carp is the only species of the genus Ctenopharyngodon.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2x_amur_b%C3%ADl%C3%BD.jpg/330px-2x_amur_b%C3%ADl%C3%BD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Grass_carp",
+  "occurrence_count": 15261,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 7269
+    },
+    {
+      "country": "NL",
+      "records": 3295
+    },
+    {
+      "country": "DE",
+      "records": 602
+    },
+    {
+      "country": "BE",
+      "records": 420
+    },
+    {
+      "country": "CN",
+      "records": 383
+    },
+    {
+      "country": "DK",
+      "records": 368
+    },
+    {
+      "country": "GB",
+      "records": 301
+    },
+    {
+      "country": "FR",
+      "records": 265
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362029",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Grass_carp",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:13:19+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ]
+}

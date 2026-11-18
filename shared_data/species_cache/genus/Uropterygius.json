@@ -1,0 +1,69 @@
+{
+  "name": "Uropterygius",
+  "rank": "genus",
+  "common_names": [
+    "Finless Morays",
+    "Snake Morays",
+    "finless morays"
+  ],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Uropterygius is a genus of moray eels in the family Muraenidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Uropterygius_xanthopterus_-_2.JPG/330px-Uropterygius_xanthopterus_-_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Uropterygius",
+  "occurrence_count": 3894,
+  "top_countries": [
+    {
+      "country": "MX",
+      "records": 356
+    },
+    {
+      "country": "PF",
+      "records": 318
+    },
+    {
+      "country": "JP",
+      "records": 278
+    },
+    {
+      "country": "ID",
+      "records": 187
+    },
+    {
+      "country": "PH",
+      "records": 181
+    },
+    {
+      "country": "PA",
+      "records": 145
+    },
+    {
+      "country": "CR",
+      "records": 129
+    },
+    {
+      "country": "AU",
+      "records": 125
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2404132",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205119",
+    "wikipedia": "https://en.wikipedia.org/wiki/Uropterygius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:19:28+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

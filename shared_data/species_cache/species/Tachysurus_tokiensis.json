@@ -1,0 +1,41 @@
+{
+  "name": "Tachysurus tokiensis",
+  "rank": "species",
+  "common_names": [
+    "Cuttail Bagrid Catfish",
+    "Cuttailed Bullhead"
+  ],
+  "family": "Bagridae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 233,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 219
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/9856204",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Tachysurus-tokiensis.html"
+  },
+  "fetched_at": "2026-11-18T21:11:21+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

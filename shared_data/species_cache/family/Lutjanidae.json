@@ -1,0 +1,71 @@
+{
+  "name": "Lutjanidae",
+  "rank": "family",
+  "common_names": [
+    "Fusiliers",
+    "Sea Perches",
+    "Snappers",
+    "fusiliers",
+    "snappers"
+  ],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Lutjanidae, the snappers and fusiliers, are a family of percomorph fishes, mainly marine but with some members inhabiting estuaries and, in some cases, fresh water. The family includes about 113 species. Most species are used for food and many are of high economic importance. Many species around the world are known in local languages as red snapper, including species from different genera",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lutjanus_lutjanus_333911225.jpg/330px-Lutjanus_lutjanus_333911225.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Lutjanidae",
+  "occurrence_count": 764582,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 355237
+    },
+    {
+      "country": "AU",
+      "records": 143134
+    },
+    {
+      "country": "PR",
+      "records": 89443
+    },
+    {
+      "country": "TC",
+      "records": 13820
+    },
+    {
+      "country": "CO",
+      "records": 13593
+    },
+    {
+      "country": "BR",
+      "records": 10906
+    },
+    {
+      "country": "MX",
+      "records": 10366
+    },
+    {
+      "country": "UM",
+      "records": 9937
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8542",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151453",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:14+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

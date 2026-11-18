@@ -1,0 +1,74 @@
+{
+  "name": "Diapterus auratus",
+  "rank": "species",
+  "common_names": [
+    "Broad Shad",
+    "Broad shad",
+    "Irish Mojarra",
+    "Irish Pompano",
+    "Irish mojarra"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Diapterus auratus, the Irish mojarra or Irish pompano, is a species of ray-finned fish from the family Gerreidae, the mojarras. Other common names for this species are the broad shad, silver perch and muttonfish. It is found in the warmer waters of the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Irish_mojarra",
+  "occurrence_count": 5279,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 4172
+    },
+    {
+      "country": "MX",
+      "records": 496
+    },
+    {
+      "country": "BR",
+      "records": 352
+    },
+    {
+      "country": "PA",
+      "records": 54
+    },
+    {
+      "country": "ZZ",
+      "records": 24
+    },
+    {
+      "country": "CO",
+      "records": 18
+    },
+    {
+      "country": "CR",
+      "records": 17
+    },
+    {
+      "country": "HN",
+      "records": 16
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369330",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159726",
+    "wikipedia": "https://en.wikipedia.org/wiki/Irish_mojarra",
+    "fishbase": "https://www.fishbase.se/summary/Diapterus-auratus.html"
+  },
+  "fetched_at": "2026-11-18T21:12:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

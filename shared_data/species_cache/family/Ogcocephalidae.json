@@ -1,0 +1,68 @@
+{
+  "name": "Ogcocephalidae",
+  "rank": "family",
+  "common_names": [
+    "Batfishes",
+    "batfishes"
+  ],
+  "family": "Ogcocephalidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Ogcocephalidae is a family of anglerfish specifically adapted for a benthic lifestyle of crawling about on the seafloor. Ogcocephalid anglerfish are sometimes referred to as batfishes, deep-sea batfishes, handfishes, and seabats. They are found in tropical and subtropical oceans worldwide. They are mostly found at depths between 200 and 3,000 m, but have been recorded as deep as 4,000 m (13,000 ft). A few species live in much shallower coastal waters and, exceptionally, may enter river estuaries.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Halieutaea_stellata_by_DaijuAzuma.jpg/330px-Halieutaea_stellata_by_DaijuAzuma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Ogcocephalidae",
+  "occurrence_count": 34255,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 22396
+    },
+    {
+      "country": "AU",
+      "records": 1624
+    },
+    {
+      "country": "ZZ",
+      "records": 1043
+    },
+    {
+      "country": "PR",
+      "records": 940
+    },
+    {
+      "country": "MX",
+      "records": 713
+    },
+    {
+      "country": "BR",
+      "records": 640
+    },
+    {
+      "country": "JP",
+      "records": 628
+    },
+    {
+      "country": "PH",
+      "records": 413
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4215",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125495",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ogcocephalidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:15:26+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

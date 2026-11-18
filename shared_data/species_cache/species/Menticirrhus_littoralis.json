@@ -1,0 +1,73 @@
+{
+  "name": "Menticirrhus littoralis",
+  "rank": "species",
+  "common_names": [
+    "Gulf Kingfish",
+    "Gulf kingcroaker",
+    "Gulf kingfish",
+    "Gulf whiting",
+    "Kingfish"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 6363,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 4736
+    },
+    {
+      "country": "BR",
+      "records": 1242
+    },
+    {
+      "country": "ZZ",
+      "records": 182
+    },
+    {
+      "country": "MX",
+      "records": 115
+    },
+    {
+      "country": "VE",
+      "records": 7
+    },
+    {
+      "country": "CO",
+      "records": 5
+    },
+    {
+      "country": "BZ",
+      "records": 4
+    },
+    {
+      "country": "TT",
+      "records": 3
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400086",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159327",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Menticirrhus-littoralis.html"
+  },
+  "fetched_at": "2026-11-18T21:19:35+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Aulotrachichthys",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Trachichthyidae",
+  "order": "Beryciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Aulotrachichthys is a genus of slimeheads. Most species in this genus are known as luminous roughies.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HaridashiESside.jpg/330px-HaridashiESside.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Aulotrachichthys",
+  "occurrence_count": 962,
+  "top_countries": [
+    {
+      "country": "JP",
+      "records": 323
+    },
+    {
+      "country": "AU",
+      "records": 296
+    },
+    {
+      "country": "TW",
+      "records": 96
+    },
+    {
+      "country": "BR",
+      "records": 62
+    },
+    {
+      "country": "US",
+      "records": 35
+    },
+    {
+      "country": "NZ",
+      "records": 30
+    },
+    {
+      "country": "PH",
+      "records": 15
+    },
+    {
+      "country": "ID",
+      "records": 8
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2357099",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268459",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aulotrachichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:22+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

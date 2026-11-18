@@ -1,0 +1,70 @@
+{
+  "name": "Poeciliidae",
+  "rank": "family",
+  "common_names": [
+    "Live-bearers and Topminnows",
+    "Live-bearing Tooth Carps",
+    "Live-bearing Toothed Carps",
+    "Livebearers",
+    "Livebearers and Lampeyes"
+  ],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 336597,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 122275
+    },
+    {
+      "country": "MX",
+      "records": 44822
+    },
+    {
+      "country": "AU",
+      "records": 33081
+    },
+    {
+      "country": "BR",
+      "records": 17505
+    },
+    {
+      "country": "ES",
+      "records": 9378
+    },
+    {
+      "country": "CO",
+      "records": 8344
+    },
+    {
+      "country": "FR",
+      "records": 7839
+    },
+    {
+      "country": "CU",
+      "records": 7143
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7659",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154389",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:18:53+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

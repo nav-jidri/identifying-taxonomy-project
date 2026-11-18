@@ -1,0 +1,68 @@
+{
+  "name": "Megalopidae",
+  "rank": "family",
+  "common_names": [
+    "Oxeye",
+    "Tarpon",
+    "tarpons"
+  ],
+  "family": "Megalopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 90494,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 57749
+    },
+    {
+      "country": "US",
+      "records": 26873
+    },
+    {
+      "country": "PR",
+      "records": 972
+    },
+    {
+      "country": "AU",
+      "records": 693
+    },
+    {
+      "country": "ZZ",
+      "records": 391
+    },
+    {
+      "country": "MX",
+      "records": 346
+    },
+    {
+      "country": "GF",
+      "records": 276
+    },
+    {
+      "country": "TW",
+      "records": 237
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7661",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125467",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:16:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

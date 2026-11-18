@@ -1,0 +1,71 @@
+{
+  "name": "Perca",
+  "rank": "genus",
+  "common_names": [
+    "Perch",
+    "Perches",
+    "Yellow Perches",
+    "perch",
+    "yellow perches"
+  ],
+  "family": "Percidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Perch is a common name for freshwater fish from the genus Perca, which belongs to the family Percidae of the large order Perciformes. The name comes from Greek: πέρκη, romanized: perke, meaning the type species of this genus, the European perch.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/YellowPerch.jpg/330px-YellowPerch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Perch",
+  "occurrence_count": 706128,
+  "top_countries": [
+    {
+      "country": "FR",
+      "records": 177474
+    },
+    {
+      "country": "NL",
+      "records": 126242
+    },
+    {
+      "country": "BE",
+      "records": 105964
+    },
+    {
+      "country": "SE",
+      "records": 84910
+    },
+    {
+      "country": "US",
+      "records": 82170
+    },
+    {
+      "country": "DE",
+      "records": 20693
+    },
+    {
+      "country": "GB",
+      "records": 19991
+    },
+    {
+      "country": "NO",
+      "records": 18825
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2334781",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151313",
+    "wikipedia": "https://en.wikipedia.org/wiki/Perch",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:26+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

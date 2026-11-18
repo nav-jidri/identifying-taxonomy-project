@@ -1,0 +1,71 @@
+{
+  "name": "Hexanchidae",
+  "rank": "family",
+  "common_names": [
+    "Sixgill and Sevengill Sharks",
+    "cow shark",
+    "cow sharks",
+    "sevengill sharks",
+    "sixgill sharks"
+  ],
+  "family": "Hexanchidae",
+  "order": "Hexanchiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": "Cow sharks are a shark family, the Hexanchidae, characterized by an additional pair or pairs of gill slits. Its species are placed within the 11 genera: Gladioserratus, Heptranchias, Hexanchus, Notidanodon, Notorynchus, Pachyhexanchus, Paraheptranchias, Pseudonotidanus, Welcommia, Weltonia, and Xampylodon.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Six-gill_shark.jpg/330px-Six-gill_shark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Cow_shark",
+  "occurrence_count": 182641,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 165813
+    },
+    {
+      "country": "AU",
+      "records": 4858
+    },
+    {
+      "country": "ZA",
+      "records": 2951
+    },
+    {
+      "country": "CL",
+      "records": 1571
+    },
+    {
+      "country": "IE",
+      "records": 1078
+    },
+    {
+      "country": "CA",
+      "records": 818
+    },
+    {
+      "country": "NZ",
+      "records": 529
+    },
+    {
+      "country": "BR",
+      "records": 449
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2204",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105699",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cow_shark",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:22:20+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

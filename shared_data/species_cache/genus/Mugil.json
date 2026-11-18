@@ -1,0 +1,70 @@
+{
+  "name": "Mugil",
+  "rank": "genus",
+  "common_names": [
+    "Common Mullets",
+    "Gray Mullets",
+    "Mullet",
+    "gray mullets"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Mugil is a genus of mullets in the family Mugilidae. Members of Mugil are found worldwide in tropical, subtropical, and temperate coastal marine waters, but they may also enter estuaries and rivers.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mugil_cephalus_Minorca.jpg/330px-Mugil_cephalus_Minorca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Mugil",
+  "occurrence_count": 607439,
+  "top_countries": [
+    {
+      "country": "CO",
+      "records": 279295
+    },
+    {
+      "country": "US",
+      "records": 273728
+    },
+    {
+      "country": "AU",
+      "records": 11562
+    },
+    {
+      "country": "JP",
+      "records": 7593
+    },
+    {
+      "country": "BR",
+      "records": 4996
+    },
+    {
+      "country": "MX",
+      "records": 3778
+    },
+    {
+      "country": "MR",
+      "records": 2447
+    },
+    {
+      "country": "MZ",
+      "records": 2355
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7822511",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126032",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mugil",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:09:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

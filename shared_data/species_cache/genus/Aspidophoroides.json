@@ -1,0 +1,65 @@
+{
+  "name": "Aspidophoroides",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Agonidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Aspidophoroides is a genus of poachers native to the northern Pacific and Atlantic oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aspidophoroides_monopterygius.jpg/330px-Aspidophoroides_monopterygius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_page_url": "https://en.wikipedia.org/wiki/Aspidophoroides",
+  "occurrence_count": 21662,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 17746
+    },
+    {
+      "country": "US",
+      "records": 2971
+    },
+    {
+      "country": "GL",
+      "records": 584
+    },
+    {
+      "country": "RU",
+      "records": 141
+    },
+    {
+      "country": "ZZ",
+      "records": 25
+    },
+    {
+      "country": "JP",
+      "records": 20
+    },
+    {
+      "country": "KR",
+      "records": 6
+    },
+    {
+      "country": "PM",
+      "records": 5
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2337192",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159458",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aspidophoroides",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

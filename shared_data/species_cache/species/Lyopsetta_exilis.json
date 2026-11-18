@@ -1,0 +1,59 @@
+{
+  "name": "Lyopsetta exilis",
+  "rank": "species",
+  "common_names": [
+    "Slender Sole",
+    "slender sole"
+  ],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The slender sole is a species of flatfish in the family Pleuronectidae. It is a demersal fish that lives on bottoms near rocky areas at depths of between 25 and 800 metres. Its native habitat is the eastern Pacific coast, from the mouth of the Alsek River in Alaska in the north to Isla Cedros in Baja California, Mexico in the south. It can reach up to 35 centimetres (14 in) in length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Slenderdors_small.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_page_url": "https://en.wikipedia.org/wiki/Slender_sole",
+  "occurrence_count": 50290,
+  "top_countries": [
+    {
+      "country": "CA",
+      "records": 38931
+    },
+    {
+      "country": "US",
+      "records": 10894
+    },
+    {
+      "country": "MX",
+      "records": 380
+    },
+    {
+      "country": "ZZ",
+      "records": 3
+    },
+    {
+      "country": "CG",
+      "records": 1
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2409226",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281452",
+    "wikipedia": "https://en.wikipedia.org/wiki/Slender_sole",
+    "fishbase": "https://www.fishbase.se/summary/Lyopsetta-exilis.html"
+  },
+  "fetched_at": "2026-11-18T21:10:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ]
+}

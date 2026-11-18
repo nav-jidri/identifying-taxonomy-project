@@ -1,0 +1,70 @@
+{
+  "name": "Megalechis picta",
+  "rank": "species",
+  "common_names": [
+    "Bartail Hoplo",
+    "Hoplo catfish",
+    "Tail-bar Hoplo"
+  ],
+  "family": "Callichthyidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 259,
+  "top_countries": [
+    {
+      "country": "BR",
+      "records": 153
+    },
+    {
+      "country": "CO",
+      "records": 62
+    },
+    {
+      "country": "PE",
+      "records": 14
+    },
+    {
+      "country": "GY",
+      "records": 13
+    },
+    {
+      "country": "SR",
+      "records": 4
+    },
+    {
+      "country": "BO",
+      "records": 3
+    },
+    {
+      "country": "VE",
+      "records": 3
+    },
+    {
+      "country": "EC",
+      "records": 2
+    }
+  ],
+  "iucn": {
+    "category": "LEAST_CONCERN",
+    "code": "LC"
+  },
+  "links": {
+    "gbif": "https://www.gbif.org/species/2342535",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Megalechis-picta.html"
+  },
+  "fetched_at": "2026-11-18T21:16:31+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}

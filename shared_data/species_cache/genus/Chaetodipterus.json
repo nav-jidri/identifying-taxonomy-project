@@ -1,0 +1,67 @@
+{
+  "name": "Chaetodipterus",
+  "rank": "genus",
+  "common_names": [
+    "Spadefishes",
+    "spadefishes"
+  ],
+  "family": "Ephippidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 67647,
+  "top_countries": [
+    {
+      "country": "US",
+      "records": 59952
+    },
+    {
+      "country": "PR",
+      "records": 2376
+    },
+    {
+      "country": "BR",
+      "records": 1626
+    },
+    {
+      "country": "MX",
+      "records": 838
+    },
+    {
+      "country": "ZZ",
+      "records": 362
+    },
+    {
+      "country": "CO",
+      "records": 323
+    },
+    {
+      "country": "GF",
+      "records": 290
+    },
+    {
+      "country": "PA",
+      "records": 156
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394319",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159702",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:14:32+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Notacanthus",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Notacanthidae",
+  "order": "Notacanthiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 13320,
+  "top_countries": [
+    {
+      "country": "NZ",
+      "records": 5638
+    },
+    {
+      "country": "IE",
+      "records": 2642
+    },
+    {
+      "country": "CA",
+      "records": 1042
+    },
+    {
+      "country": "CL",
+      "records": 585
+    },
+    {
+      "country": "AU",
+      "records": 582
+    },
+    {
+      "country": "JP",
+      "records": 573
+    },
+    {
+      "country": "ES",
+      "records": 470
+    },
+    {
+      "country": "ZZ",
+      "records": 227
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405526",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125840",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:11:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ]
+}

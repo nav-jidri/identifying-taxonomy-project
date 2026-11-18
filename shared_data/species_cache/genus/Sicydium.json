@@ -1,0 +1,30 @@
+{
+  "name": "Sicydium",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Oxudercidae",
+  "order": "Gobiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": null,
+  "top_countries": [],
+  "iucn": null,
+  "links": {
+    "gbif": null,
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270886",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:12:59+00:00",
+  "sources_ok": [
+    "worms"
+  ]
+}

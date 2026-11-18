@@ -1,0 +1,51 @@
+{
+  "name": "Harttiella",
+  "rank": "genus",
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_page_url": null,
+  "occurrence_count": 178,
+  "top_countries": [
+    {
+      "country": "GF",
+      "records": 128
+    },
+    {
+      "country": "SR",
+      "records": 31
+    },
+    {
+      "country": "FR",
+      "records": 10
+    },
+    {
+      "country": "CO",
+      "records": 3
+    },
+    {
+      "country": "ZZ",
+      "records": 1
+    }
+  ],
+  "iucn": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340363",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T21:17:41+00:00",
+  "sources_ok": [
+    "gbif"
+  ]
+}
