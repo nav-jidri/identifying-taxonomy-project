@@ -122,7 +122,7 @@ Outputs:
 | `metrics.tsv` | `method, rank, subset, n, accuracy, precision, recall, f1, ece` |
 
 Allowed values:
-- `method` ∈ `cnn, mmseqs2, blast, truth`
+- `method` ∈ `cnn, cnn_verified, mmseqs2, blast, truth`
 - `rank` ∈ `species, genus, family, unresolved`
 - `status` ∈ `assigned, low_confidence, unresolved`. `assigned` = species-level call with confidence ≥ τ;
   `low_confidence` = assigned only at genus or family; `unresolved` = nothing ≥ τ (predicted_taxon empty,
@@ -131,6 +131,7 @@ Allowed values:
   identity / 100). Confidence for unresolved rows = best family-level probability (CNN) or best
   identity/100 (baselines); evaluation ignores it.
 - `cluster_id`: integer from novelty clustering, empty if not clustered, `-1` = HDBSCAN noise.
+- `cnn_verified` = the CNN call with each species call kept only if the ASV aligns to a reference sequence of that species (identity >= `verify_identity` in `model/config.json`, coverage >= 0.9); otherwise genus/family fallback as in `cnn`. Written by `src/models/verify.py`.
 - `mode` ∈ `hard, soft` (`soft` only for `cnn`; `truth` uses `hard`).
 - `subset` ∈ `known, novel, all` (`known` = species in reference, `novel` = not in reference).
 

@@ -103,6 +103,110 @@ asv_000101	cnn		unresolved	0.13850984672393402	unresolved	5
 asv_000102	cnn	Bagre marinus	species	0.9694299101829529	assigned	
 asv_000103	cnn	Leiostomus	genus	0.36673110723495483	low_confidence	2
 asv_000104	cnn	Mugil trichodon	species	0.8011146783828735	assigned	
+asv_000001	cnn_verified	Mugil	genus	0.9847164660604903	low_confidence	
+asv_000002	cnn_verified	Leiostomus xanthurus	species	0.9698430299758911	assigned	
+asv_000003	cnn_verified	Mugil cephalus	species	0.9003697633743286	assigned	
+asv_000004	cnn_verified	Eucinostomus gula	species	0.9935824275016785	assigned	
+asv_000005	cnn_verified	Lagodon rhomboides	species	0.8497125506401062	assigned	
+asv_000006	cnn_verified	Gobiosoma	genus	0.9606160037219524	low_confidence	
+asv_000007	cnn_verified		unresolved	0.18408154747135086	unresolved	
+asv_000008	cnn_verified	Conodon	genus	0.496644526720047	low_confidence	
+asv_000009	cnn_verified	Lutjanus griseus	species	0.8161159753799438	assigned	
+asv_000010	cnn_verified	Fundulus confluentus	species	0.8300987482070923	assigned	
+asv_000011	cnn_verified	Diapterus auratus	species	0.9853657484054565	assigned	
+asv_000012	cnn_verified	Ariopsis felis	species	0.9442566633224487	assigned	
+asv_000013	cnn_verified	Cynoscion nebulosus	species	0.8029806017875671	assigned	
+asv_000014	cnn_verified	Archosargus probatocephalus	species	0.8467566967010498	assigned	
+asv_000015	cnn_verified	Trachinotus	genus	0.976735926233232	low_confidence	
+asv_000016	cnn_verified	Centropomus undecimalis	species	0.9631590843200684	assigned	
+asv_000017	cnn_verified	Ulaema lefroyi	species	0.9966633915901184	assigned	
+asv_000018	cnn_verified	Elops saurus	species	0.9649098515510559	assigned	
+asv_000019	cnn_verified	Bairdiella chrysoura	species	0.9535689353942871	assigned	
+asv_000020	cnn_verified	Anchoa mitchilli	species	0.7883367538452148	assigned	
+asv_000021	cnn_verified	Pogonias	genus	0.6164264678955078	low_confidence	
+asv_000022	cnn_verified	Caranx	genus	0.9758307578849781	low_confidence	
+asv_000023	cnn_verified	Ariopsis felis	species	0.8510155081748962	assigned	
+asv_000024	cnn_verified	Mugil	genus	0.516317065412295	low_confidence	
+asv_000025	cnn_verified	Menidia	genus	0.6376685574650764	low_confidence	
+asv_000026	cnn_verified	Micropogonias undulatus	species	0.9648340940475464	assigned	
+asv_000027	cnn_verified	Anchoa	genus	0.6330951613635989	low_confidence	
+asv_000028	cnn_verified	Myrophis punctatus	species	0.9862871766090393	assigned	
+asv_000029	cnn_verified	Fundulus heteroclitus	species	0.850877046585083	assigned	
+asv_000030	cnn_verified	Ariopsis felis	species	0.8064299821853638	assigned	
+asv_000031	cnn_verified	Floridichthys carpio	species	0.965128481388092	assigned	
+asv_000032	cnn_verified	Gobiosoma	genus	0.9952605860307813	low_confidence	
+asv_000033	cnn_verified	Paralichthys albigutta	species	0.8769686222076416	assigned	
+asv_000034	cnn_verified	Mugil trichodon	species	0.9896684885025024	assigned	
+asv_000035	cnn_verified	Ctenogobius	genus	0.663364462685422	low_confidence	
+asv_000036	cnn_verified	Cyprinodon tularosa	species	0.7684265971183777	assigned	
+asv_000037	cnn_verified	Strongylura marina	species	0.9477872252464294	assigned	
+asv_000038	cnn_verified	Sciaenops ocellatus	species	0.9263333678245544	assigned	
+asv_000039	cnn_verified	Ulaema lefroyi	species	0.9956789612770081	assigned	
+asv_000040	cnn_verified	Strongylura notata	species	0.9861363172531128	assigned	
+asv_000041	cnn_verified	Strongylura notata	species	0.9957162737846375	assigned	
+asv_000042	cnn_verified	Opisthonema oglinum	species	0.9787750244140625	assigned	
+asv_000043	cnn_verified	Fundulus majalis	species	0.7501135468482971	assigned	
+asv_000044	cnn_verified	Fundulus heteroclitus	species	0.9534484148025513	assigned	
+asv_000045	cnn_verified	Gobiidae	family	0.3879422883136481	low_confidence	
+asv_000046	cnn_verified	Brevoortia	genus	0.5964837670326233	low_confidence	
+asv_000047	cnn_verified	Elops saurus	species	0.9730685353279114	assigned	
+asv_000048	cnn_verified	Poecilia formosa	species	0.8601863980293274	assigned	
+asv_000049	cnn_verified	Dormitator	genus	0.4535066783428192	low_confidence	
+asv_000050	cnn_verified	Megalops atlanticus	species	0.9877235889434814	assigned	
+asv_000051	cnn_verified	Brevoortia	genus	0.7206054925918579	low_confidence	
+asv_000052	cnn_verified	Bathygobius	genus	0.9964358266629461	low_confidence	
+asv_000053	cnn_verified	Opisthonema oglinum	species	0.9955207109451294	assigned	
+asv_000054	cnn_verified	Harengula jaguana	species	0.9447737336158752	assigned	
+asv_000055	cnn_verified	Sphoeroides parvus	species	0.9443039298057556	assigned	
+asv_000056	cnn_verified	Pomatomus saltator	species	0.9951484799385071	assigned	
+asv_000057	cnn_verified	Fundulus	genus	0.9585283798951423	low_confidence	
+asv_000058	cnn_verified	Gambusia affinis	species	0.9819627404212952	assigned	
+asv_000059	cnn_verified	Eucinostomus jonesii	species	0.9866008162498474	assigned	
+asv_000060	cnn_verified	Menticirrhus americanus	species	0.9693325757980347	assigned	
+asv_000061	cnn_verified	Bagre marinus	species	0.9924795627593994	assigned	
+asv_000062	cnn_verified	Opsanus tau	species	0.9626585841178894	assigned	
+asv_000063	cnn_verified	Paralichthys albigutta	species	0.8302233219146729	assigned	
+asv_000064	cnn_verified		unresolved	0.14705869260069449	unresolved	
+asv_000065	cnn_verified	Terapontidae	family	0.30593227277859114	low_confidence	
+asv_000066	cnn_verified	Mugil	genus	0.5392134924376251	low_confidence	
+asv_000067	cnn_verified	Erotelis smaragdus	species	0.9863508343696594	assigned	
+asv_000068	cnn_verified	Paralichthys lethostigma	species	0.9420718550682068	assigned	
+asv_000069	cnn_verified	Achirus lineatus	species	0.9815071821212769	assigned	
+asv_000070	cnn_verified	Chaetodipterus faber	species	0.9244287014007568	assigned	
+asv_000071	cnn_verified	Myrophis	genus	0.9279733787552686	low_confidence	
+asv_000072	cnn_verified	Diodon	genus	0.30687060952186584	low_confidence	
+asv_000073	cnn_verified	Gambusia affinis	species	0.9813634157180786	assigned	
+asv_000074	cnn_verified	Diapterus	genus	0.7156512141227722	low_confidence	
+asv_000075	cnn_verified	Ctenogobius boleosoma	species	0.9729893207550049	assigned	
+asv_000076	cnn_verified		unresolved	0.148441567936745	unresolved	
+asv_000077	cnn_verified	Anguilla rostrata	species	0.7593127489089966	assigned	
+asv_000078	cnn_verified	Achirus lineatus	species	0.9869052767753601	assigned	
+asv_000079	cnn_verified	Bathygobius lacertus	species	0.908955454826355	assigned	
+asv_000080	cnn_verified	Gobionellus	genus	0.8438523411750793	low_confidence	
+asv_000081	cnn_verified	Anchoa mitchilli	species	0.7836833596229553	assigned	
+asv_000082	cnn_verified	Hypanus sabinus	species	0.9426515698432922	assigned	
+asv_000083	cnn_verified	Dasyatis	genus	0.815128281712532	low_confidence	
+asv_000084	cnn_verified	Bathygobius	genus	0.9935852275921206	low_confidence	
+asv_000085	cnn_verified	Syngnathus	genus	0.900553213985404	low_confidence	
+asv_000086	cnn_verified	Ctenogobius boleosoma	species	0.9752458930015564	assigned	
+asv_000087	cnn_verified	Anchoa	genus	0.6995286550372839	low_confidence	
+asv_000088	cnn_verified	Lutjanus	genus	0.7883090872149054	low_confidence	
+asv_000089	cnn_verified	Gobionellus	genus	0.4101642668247223	low_confidence	
+asv_000090	cnn_verified	Cerdale	genus	0.3578604757785797	low_confidence	
+asv_000091	cnn_verified	Opsanus tau	species	0.8575566411018372	assigned	
+asv_000092	cnn_verified	Conodon	genus	0.5220361351966858	low_confidence	
+asv_000093	cnn_verified	Diodon	genus	0.3192964494228363	low_confidence	
+asv_000094	cnn_verified		unresolved	0.13525243564436096	unresolved	
+asv_000095	cnn_verified	Bathygobius lacertus	species	0.8196195960044861	assigned	
+asv_000096	cnn_verified	Anchoa mitchilli	species	0.8161460161209106	assigned	
+asv_000097	cnn_verified	Diapterus	genus	0.4494679272174835	low_confidence	
+asv_000098	cnn_verified	Henicorhynchus	genus	0.4325306487735361	low_confidence	
+asv_000099	cnn_verified	Achirus lineatus	species	0.9783046245574951	assigned	
+asv_000100	cnn_verified	Ophichthus gomesii	species	0.9166918992996216	assigned	
+asv_000101	cnn_verified		unresolved	0.13850984672393402	unresolved	
+asv_000102	cnn_verified	Bagre marinus	species	0.9694299101829529	assigned	
+asv_000103	cnn_verified	Leiostomus	genus	0.36673110723495483	low_confidence	
+asv_000104	cnn_verified	Mugil trichodon	species	0.8011146783828735	assigned	
 asv_000001	mmseqs2	Mugil curema	species	1.0	assigned	
 asv_000002	mmseqs2	Leiostomus xanthurus	species	0.9940000000000001	assigned	
 asv_000003	mmseqs2	Mugil cephalus	species	1.0	assigned	

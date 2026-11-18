@@ -1,6 +1,7 @@
 {
   "methods": [
     "cnn",
+    "cnn_verified",
     "mmseqs2",
     "blast"
   ],
@@ -13,6 +14,11 @@
     "cnn": {
       "assigned": 276,
       "low_confidence": 320,
+      "unresolved": 21
+    },
+    "cnn_verified": {
+      "assigned": 244,
+      "low_confidence": 352,
       "unresolved": 21
     },
     "mmseqs2": {
@@ -28,20 +34,22 @@
   },
   "n_clusters": 60,
   "timings_seconds": {
-    "validation": 0.005,
-    "novelty_clustering": 5.236,
-    "classify_cnn": 5.541,
-    "classify_mmseqs2": 10.43,
-    "classify_blast": 5.406,
-    "concatenate_predictions": 0.002,
-    "diversity": 0.166,
-    "evaluation": 0.426,
-    "total": 21.994
+    "validation": 0.004,
+    "novelty_clustering": 4.486,
+    "classify_cnn": 4.743,
+    "classify_cnn_verified": 6.748,
+    "classify_mmseqs2": 7.279,
+    "classify_blast": 3.213,
+    "concatenate_predictions": 0.004,
+    "diversity": 0.149,
+    "evaluation": 0.537,
+    "total": 22.692
   },
   "files_written": [
     "blast/predictions.tsv",
     "cnn/predictions.tsv",
     "cnn/probabilities.parquet",
+    "cnn_verified/predictions.tsv",
     "diversity.tsv",
     "diversity_truth.tsv",
     "metrics.tsv",

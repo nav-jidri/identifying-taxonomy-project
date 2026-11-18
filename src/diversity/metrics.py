@@ -48,7 +48,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 # Allowed values (mirrors AI_CONTEXT.md §5 / src/contracts.py)
 # ---------------------------------------------------------------------------
-_ALLOWED_METHODS: frozenset[str] = frozenset({"cnn", "mmseqs2", "blast", "truth"})
+_ALLOWED_METHODS: frozenset[str] = frozenset({"cnn", "cnn_verified", "mmseqs2", "blast", "truth"})
 _ALLOWED_MODES: frozenset[str] = frozenset({"hard", "soft"})
 _ALLOWED_RANKS: frozenset[str] = frozenset(
     {"species", "genus", "family", "order", "class", "phylum", "unresolved"}
