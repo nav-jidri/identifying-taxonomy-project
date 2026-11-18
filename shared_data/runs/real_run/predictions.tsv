@@ -1,0 +1,313 @@
+asv_id	method	predicted_taxon	rank	confidence	status	cluster_id
+asv_000001	cnn	Mugil	genus	0.9847164660604903	low_confidence	1
+asv_000002	cnn	Leiostomus xanthurus	species	0.9698430299758911	assigned	
+asv_000003	cnn	Mugil cephalus	species	0.9003697633743286	assigned	
+asv_000004	cnn	Eucinostomus gula	species	0.9935824275016785	assigned	
+asv_000005	cnn	Lagodon rhomboides	species	0.8497125506401062	assigned	
+asv_000006	cnn	Gobiosoma	genus	0.9606160037219524	low_confidence	3
+asv_000007	cnn		unresolved	0.18408154747135086	unresolved	3
+asv_000008	cnn	Conodon	genus	0.496644526720047	low_confidence	0
+asv_000009	cnn	Lutjanus griseus	species	0.8161159753799438	assigned	
+asv_000010	cnn	Fundulus confluentus	species	0.8300987482070923	assigned	
+asv_000011	cnn	Diapterus auratus	species	0.9853657484054565	assigned	
+asv_000012	cnn	Ariopsis felis	species	0.9442566633224487	assigned	
+asv_000013	cnn	Cynoscion nebulosus	species	0.8029806017875671	assigned	
+asv_000014	cnn	Archosargus probatocephalus	species	0.8467566967010498	assigned	
+asv_000015	cnn	Trachinotus	genus	0.976735926233232	low_confidence	4
+asv_000016	cnn	Centropomus undecimalis	species	0.9631590843200684	assigned	
+asv_000017	cnn	Ulaema lefroyi	species	0.9966633915901184	assigned	
+asv_000018	cnn	Elops saurus	species	0.9649098515510559	assigned	
+asv_000019	cnn	Bairdiella chrysoura	species	0.9535689353942871	assigned	
+asv_000020	cnn	Anchoa mitchilli	species	0.7883367538452148	assigned	
+asv_000021	cnn	Pogonias	genus	0.6164264678955078	low_confidence	2
+asv_000022	cnn	Caranx	genus	0.9758307578849781	low_confidence	4
+asv_000023	cnn	Ariopsis felis	species	0.8510155081748962	assigned	
+asv_000024	cnn	Mugil	genus	0.516317065412295	low_confidence	1
+asv_000025	cnn	Menidia	genus	0.6376685574650764	low_confidence	1
+asv_000026	cnn	Micropogonias undulatus	species	0.9648340940475464	assigned	
+asv_000027	cnn	Anchoa	genus	0.6330951613635989	low_confidence	3
+asv_000028	cnn	Myrophis punctatus	species	0.9862871766090393	assigned	
+asv_000029	cnn	Fundulus heteroclitus	species	0.850877046585083	assigned	
+asv_000030	cnn	Ariopsis felis	species	0.8064299821853638	assigned	
+asv_000031	cnn	Floridichthys carpio	species	0.965128481388092	assigned	
+asv_000032	cnn	Gobiosoma ginsburgi	species	0.9060094952583313	assigned	
+asv_000033	cnn	Paralichthys albigutta	species	0.8769686222076416	assigned	
+asv_000034	cnn	Mugil trichodon	species	0.9896684885025024	assigned	
+asv_000035	cnn	Ctenogobius	genus	0.663364462685422	low_confidence	5
+asv_000036	cnn	Cyprinodon tularosa	species	0.7684265971183777	assigned	
+asv_000037	cnn	Strongylura marina	species	0.9477872252464294	assigned	
+asv_000038	cnn	Sciaenops ocellatus	species	0.9263333678245544	assigned	
+asv_000039	cnn	Ulaema lefroyi	species	0.9956789612770081	assigned	
+asv_000040	cnn	Strongylura notata	species	0.9861363172531128	assigned	
+asv_000041	cnn	Strongylura notata	species	0.9957162737846375	assigned	
+asv_000042	cnn	Opisthonema oglinum	species	0.9787750244140625	assigned	
+asv_000043	cnn	Fundulus majalis	species	0.7501135468482971	assigned	
+asv_000044	cnn	Fundulus heteroclitus	species	0.9534484148025513	assigned	
+asv_000045	cnn	Gobiidae	family	0.3879422883136481	low_confidence	4
+asv_000046	cnn	Brevoortia	genus	0.5964837670326233	low_confidence	3
+asv_000047	cnn	Elops saurus	species	0.9730685353279114	assigned	
+asv_000048	cnn	Poecilia formosa	species	0.8601863980293274	assigned	
+asv_000049	cnn	Dormitator	genus	0.4535066783428192	low_confidence	-1
+asv_000050	cnn	Megalops atlanticus	species	0.9877235889434814	assigned	
+asv_000051	cnn	Brevoortia	genus	0.7206054925918579	low_confidence	-1
+asv_000052	cnn	Bathygobius lacertus	species	0.8914647102355957	assigned	
+asv_000053	cnn	Opisthonema oglinum	species	0.9955207109451294	assigned	
+asv_000054	cnn	Harengula jaguana	species	0.9447737336158752	assigned	
+asv_000055	cnn	Sphoeroides parvus	species	0.9443039298057556	assigned	
+asv_000056	cnn	Pomatomus saltator	species	0.9951484799385071	assigned	
+asv_000057	cnn	Fundulus	genus	0.9585283798951423	low_confidence	3
+asv_000058	cnn	Gambusia affinis	species	0.9819627404212952	assigned	
+asv_000059	cnn	Eucinostomus jonesii	species	0.9866008162498474	assigned	
+asv_000060	cnn	Menticirrhus americanus	species	0.9693325757980347	assigned	
+asv_000061	cnn	Bagre marinus	species	0.9924795627593994	assigned	
+asv_000062	cnn	Opsanus tau	species	0.9626585841178894	assigned	
+asv_000063	cnn	Paralichthys albigutta	species	0.8302233219146729	assigned	
+asv_000064	cnn		unresolved	0.14705869260069449	unresolved	5
+asv_000065	cnn	Terapontidae	family	0.30593227277859114	low_confidence	0
+asv_000066	cnn	Mugil	genus	0.5392134924376251	low_confidence	1
+asv_000067	cnn	Erotelis smaragdus	species	0.9863508343696594	assigned	
+asv_000068	cnn	Paralichthys lethostigma	species	0.9420718550682068	assigned	
+asv_000069	cnn	Achirus lineatus	species	0.9815071821212769	assigned	
+asv_000070	cnn	Chaetodipterus faber	species	0.9244287014007568	assigned	
+asv_000071	cnn	Myrophis punctatus	species	0.9278039932250977	assigned	
+asv_000072	cnn	Diodon	genus	0.30687060952186584	low_confidence	4
+asv_000073	cnn	Gambusia affinis	species	0.9813634157180786	assigned	
+asv_000074	cnn	Diapterus	genus	0.7156512141227722	low_confidence	1
+asv_000075	cnn	Ctenogobius boleosoma	species	0.9729893207550049	assigned	
+asv_000076	cnn		unresolved	0.148441567936745	unresolved	5
+asv_000077	cnn	Anguilla rostrata	species	0.7593127489089966	assigned	
+asv_000078	cnn	Achirus lineatus	species	0.9869052767753601	assigned	
+asv_000079	cnn	Bathygobius lacertus	species	0.908955454826355	assigned	
+asv_000080	cnn	Gobionellus oceanicus	species	0.8438523411750793	assigned	
+asv_000081	cnn	Anchoa mitchilli	species	0.7836833596229553	assigned	
+asv_000082	cnn	Hypanus sabinus	species	0.9426515698432922	assigned	
+asv_000083	cnn	Dasyatis	genus	0.815128281712532	low_confidence	5
+asv_000084	cnn	Bathygobius	genus	0.9935852275921206	low_confidence	0
+asv_000085	cnn	Syngnathus	genus	0.900553213985404	low_confidence	3
+asv_000086	cnn	Ctenogobius boleosoma	species	0.9752458930015564	assigned	
+asv_000087	cnn	Anchoa	genus	0.6995286550372839	low_confidence	3
+asv_000088	cnn	Lutjanus	genus	0.7883090872149054	low_confidence	2
+asv_000089	cnn	Gobionellus	genus	0.4101642668247223	low_confidence	3
+asv_000090	cnn	Cerdale	genus	0.3578604757785797	low_confidence	4
+asv_000091	cnn	Opsanus tau	species	0.8575566411018372	assigned	
+asv_000092	cnn	Conodon	genus	0.5220361351966858	low_confidence	0
+asv_000093	cnn	Diodon	genus	0.3192964494228363	low_confidence	4
+asv_000094	cnn		unresolved	0.13525243564436096	unresolved	0
+asv_000095	cnn	Bathygobius lacertus	species	0.8196195960044861	assigned	
+asv_000096	cnn	Anchoa mitchilli	species	0.8161460161209106	assigned	
+asv_000097	cnn	Diapterus	genus	0.4494679272174835	low_confidence	1
+asv_000098	cnn	Henicorhynchus	genus	0.4325306487735361	low_confidence	3
+asv_000099	cnn	Achirus lineatus	species	0.9783046245574951	assigned	
+asv_000100	cnn	Ophichthus gomesii	species	0.9166918992996216	assigned	
+asv_000101	cnn		unresolved	0.13850984672393402	unresolved	5
+asv_000102	cnn	Bagre marinus	species	0.9694299101829529	assigned	
+asv_000103	cnn	Leiostomus	genus	0.36673110723495483	low_confidence	2
+asv_000104	cnn	Mugil trichodon	species	0.8011146783828735	assigned	
+asv_000001	mmseqs2	Mugil curema	species	1.0	assigned	
+asv_000002	mmseqs2	Leiostomus xanthurus	species	0.9940000000000001	assigned	
+asv_000003	mmseqs2	Mugil cephalus	species	1.0	assigned	
+asv_000004	mmseqs2	Eucinostomus gula	species	1.0	assigned	
+asv_000005	mmseqs2	Lagodon rhomboides	species	1.0	assigned	
+asv_000006	mmseqs2	Gobiosoma	genus	0.976	low_confidence	
+asv_000007	mmseqs2		unresolved	0.892	unresolved	
+asv_000008	mmseqs2	Haemulidae	family	0.946	low_confidence	
+asv_000009	mmseqs2	Lutjanus griseus	species	1.0	assigned	
+asv_000010	mmseqs2	Fundulus confluentus	species	1.0	assigned	
+asv_000011	mmseqs2	Diapterus auratus	species	1.0	assigned	
+asv_000012	mmseqs2	Ariopsis felis	species	1.0	assigned	
+asv_000013	mmseqs2	Cynoscion nebulosus	species	1.0	assigned	
+asv_000014	mmseqs2	Archosargus probatocephalus	species	0.9940000000000001	assigned	
+asv_000015	mmseqs2	Trachinotus	genus	0.988	low_confidence	
+asv_000016	mmseqs2	Centropomus undecimalis	species	0.9940000000000001	assigned	
+asv_000017	mmseqs2	Ulaema lefroyi	species	1.0	assigned	
+asv_000018	mmseqs2	Elops saurus	species	1.0	assigned	
+asv_000019	mmseqs2	Bairdiella chrysoura	species	1.0	assigned	
+asv_000020	mmseqs2	Anchoa mitchilli	species	0.9940000000000001	assigned	
+asv_000021	mmseqs2	Pogonias cromis	species	1.0	assigned	
+asv_000022	mmseqs2	Caranx	genus	0.988	low_confidence	
+asv_000023	mmseqs2	Ariopsis felis	species	0.9940000000000001	assigned	
+asv_000024	mmseqs2	Mugilidae	family	0.941	low_confidence	
+asv_000025	mmseqs2	Menidia	genus	0.976	low_confidence	
+asv_000026	mmseqs2	Micropogonias undulatus	species	1.0	assigned	
+asv_000027	mmseqs2	Anchoa hepsetus	species	0.9940000000000001	assigned	
+asv_000028	mmseqs2	Myrophis punctatus	species	1.0	assigned	
+asv_000029	mmseqs2	Fundulus heteroclitus	species	0.9940000000000001	assigned	
+asv_000030	mmseqs2	Ariopsis felis	species	0.988	assigned	
+asv_000031	mmseqs2	Floridichthys carpio	species	1.0	assigned	
+asv_000032	mmseqs2	Gobiosoma robustum	species	0.988	assigned	
+asv_000033	mmseqs2	Paralichthys albigutta	species	1.0	assigned	
+asv_000034	mmseqs2	Mugil trichodon	species	1.0	assigned	
+asv_000035	mmseqs2	Gobiidae	family	0.946	low_confidence	
+asv_000036	mmseqs2	Cyprinodon	genus	0.988	low_confidence	
+asv_000037	mmseqs2	Strongylura marina	species	0.9940000000000001	assigned	
+asv_000038	mmseqs2	Sciaenops ocellatus	species	1.0	assigned	
+asv_000039	mmseqs2	Ulaema lefroyi	species	0.9940000000000001	assigned	
+asv_000040	mmseqs2	Strongylura notata	species	0.9940000000000001	assigned	
+asv_000041	mmseqs2	Strongylura notata	species	1.0	assigned	
+asv_000042	mmseqs2	Opisthonema	genus	0.971	low_confidence	
+asv_000043	mmseqs2	Fundulus majalis	species	0.988	assigned	
+asv_000044	mmseqs2	Fundulus heteroclitus	species	1.0	assigned	
+asv_000045	mmseqs2	Gobiidae	family	0.922	low_confidence	
+asv_000046	mmseqs2	Brevoortia	genus	0.976	low_confidence	
+asv_000047	mmseqs2	Elops saurus	species	1.0	assigned	
+asv_000048	mmseqs2	Poecilia formosa	species	0.988	assigned	
+asv_000049	mmseqs2	Dormitator	genus	0.9640000000000001	low_confidence	
+asv_000050	mmseqs2	Megalops atlanticus	species	1.0	assigned	
+asv_000051	mmseqs2	Brevoortia tyrannus	species	0.9940000000000001	assigned	
+asv_000052	mmseqs2	Bathygobius	genus	0.97	low_confidence	
+asv_000053	mmseqs2	Opisthonema oglinum	species	1.0	assigned	
+asv_000054	mmseqs2	Harengula	genus	1.0	low_confidence	
+asv_000055	mmseqs2	Sphoeroides parvus	species	0.9940000000000001	assigned	
+asv_000056	mmseqs2	Pomatomus saltator	species	0.9940000000000001	assigned	
+asv_000057	mmseqs2	Fundulus	genus	0.9640000000000001	low_confidence	
+asv_000058	mmseqs2	Gambusia affinis	species	0.988	assigned	
+asv_000059	mmseqs2	Eucinostomus jonesii	species	1.0	assigned	
+asv_000060	mmseqs2	Menticirrhus americanus	species	1.0	assigned	
+asv_000061	mmseqs2	Bagre marinus	species	1.0	assigned	
+asv_000062	mmseqs2	Opsanus tau	species	1.0	assigned	
+asv_000063	mmseqs2	Paralichthys albigutta	species	0.9940000000000001	assigned	
+asv_000064	mmseqs2		unresolved	0.726	unresolved	
+asv_000065	mmseqs2		unresolved	0.858	unresolved	
+asv_000066	mmseqs2	Mugil	genus	0.9640000000000001	low_confidence	
+asv_000067	mmseqs2	Erotelis smaragdus	species	1.0	assigned	
+asv_000068	mmseqs2	Paralichthys lethostigma	species	1.0	assigned	
+asv_000069	mmseqs2	Achirus lineatus	species	0.9940000000000001	assigned	
+asv_000070	mmseqs2	Chaetodipterus faber	species	1.0	assigned	
+asv_000071	mmseqs2	Ophichthidae	family	0.9470000000000001	low_confidence	
+asv_000072	mmseqs2	Diodontidae	family	0.988	low_confidence	
+asv_000073	mmseqs2	Gambusia affinis	species	0.9940000000000001	assigned	
+asv_000074	mmseqs2	Diapterus	genus	0.976	low_confidence	
+asv_000075	mmseqs2	Ctenogobius boleosoma	species	1.0	assigned	
+asv_000076	mmseqs2		unresolved	0.715	unresolved	
+asv_000077	mmseqs2	Anguilla rostrata	species	1.0	assigned	
+asv_000078	mmseqs2	Achirus lineatus	species	0.9940000000000001	assigned	
+asv_000079	mmseqs2	Bathygobius	genus	0.976	low_confidence	
+asv_000080	mmseqs2	Gobionellus	genus	0.963	low_confidence	
+asv_000081	mmseqs2	Anchoa mitchilli	species	0.982	assigned	
+asv_000082	mmseqs2	Hypanus sabinus	species	1.0	assigned	
+asv_000083	mmseqs2	Dasyatis say	species	1.0	assigned	
+asv_000084	mmseqs2	Bathygobius	genus	0.976	low_confidence	
+asv_000085	mmseqs2	Syngnathus	genus	0.976	low_confidence	
+asv_000086	mmseqs2	Ctenogobius boleosoma	species	0.9940000000000001	assigned	
+asv_000087	mmseqs2	Anchoa	genus	0.976	low_confidence	
+asv_000088	mmseqs2	Lutjanidae	family	0.982	low_confidence	
+asv_000089	mmseqs2	Gobiidae	family	0.9279999999999999	low_confidence	
+asv_000090	mmseqs2	Gobiidae	family	0.903	low_confidence	
+asv_000091	mmseqs2	Opsanus tau	species	0.993	assigned	
+asv_000092	mmseqs2	Haemulidae	family	0.9440000000000001	low_confidence	
+asv_000093	mmseqs2	Diodontidae	family	0.982	low_confidence	
+asv_000094	mmseqs2		unresolved	0.865	unresolved	
+asv_000095	mmseqs2	Bathygobius	genus	0.976	low_confidence	
+asv_000096	mmseqs2	Anchoa mitchilli	species	0.982	assigned	
+asv_000097	mmseqs2	Diapterus	genus	0.97	low_confidence	
+asv_000098	mmseqs2		unresolved	0.0	unresolved	
+asv_000099	mmseqs2	Achirus lineatus	species	0.988	assigned	
+asv_000100	mmseqs2	Ophichthus gomesii	species	1.0	assigned	
+asv_000101	mmseqs2		unresolved	0.705	unresolved	
+asv_000102	mmseqs2	Bagre marinus	species	0.988	assigned	
+asv_000103	mmseqs2	Sciaenidae	family	0.922	low_confidence	
+asv_000104	mmseqs2	Mugil trichodon	species	0.982	assigned	
+asv_000001	blast	Mugil curema	species	1.0	assigned	
+asv_000002	blast	Leiostomus xanthurus	species	0.99405	assigned	
+asv_000003	blast	Mugil cephalus	species	1.0	assigned	
+asv_000004	blast	Eucinostomus gula	species	1.0	assigned	
+asv_000005	blast	Lagodon rhomboides	species	1.0	assigned	
+asv_000006	blast	Gobiosoma	genus	0.97619	low_confidence	
+asv_000007	blast		unresolved	0.89286	unresolved	
+asv_000008	blast	Conodon	genus	0.95294	low_confidence	
+asv_000009	blast	Lutjanus griseus	species	1.0	assigned	
+asv_000010	blast	Fundulus confluentus	species	1.0	assigned	
+asv_000011	blast	Diapterus auratus	species	1.0	assigned	
+asv_000012	blast	Ariopsis felis	species	1.0	assigned	
+asv_000013	blast	Cynoscion nebulosus	species	1.0	assigned	
+asv_000014	blast	Archosargus probatocephalus	species	0.9941200000000001	assigned	
+asv_000015	blast	Trachinotus	genus	0.9881699999999999	low_confidence	
+asv_000016	blast	Centropomus undecimalis	species	0.99419	assigned	
+asv_000017	blast	Ulaema lefroyi	species	1.0	assigned	
+asv_000018	blast	Elops saurus	species	1.0	assigned	
+asv_000019	blast	Bairdiella chrysoura	species	1.0	assigned	
+asv_000020	blast	Anchoa mitchilli	species	0.99419	assigned	
+asv_000021	blast	Pogonias cromis	species	1.0	assigned	
+asv_000022	blast	Caranx	genus	0.9881699999999999	low_confidence	
+asv_000023	blast	Ariopsis felis	species	0.99429	assigned	
+asv_000024	blast	Mugilidae	family	0.94152	low_confidence	
+asv_000025	blast	Menidia	genus	0.97619	low_confidence	
+asv_000026	blast	Micropogonias undulatus	species	1.0	assigned	
+asv_000027	blast	Anchoa hepsetus	species	0.99419	assigned	
+asv_000028	blast	Myrophis punctatus	species	1.0	assigned	
+asv_000029	blast	Fundulus heteroclitus	species	0.99405	assigned	
+asv_000030	blast	Ariopsis felis	species	0.98857	assigned	
+asv_000031	blast	Floridichthys carpio	species	1.0	assigned	
+asv_000032	blast	Gobiosoma robustum	species	0.9881	assigned	
+asv_000033	blast	Paralichthys albigutta	species	1.0	assigned	
+asv_000034	blast	Mugil trichodon	species	1.0	assigned	
+asv_000035	blast	Gobiidae	family	0.94611	low_confidence	
+asv_000036	blast	Cyprinodon	genus	0.9881699999999999	low_confidence	
+asv_000037	blast	Strongylura marina	species	0.99408	assigned	
+asv_000038	blast	Sciaenops ocellatus	species	1.0	assigned	
+asv_000039	blast	Ulaema lefroyi	species	0.99422	assigned	
+asv_000040	blast	Strongylura notata	species	0.99408	assigned	
+asv_000041	blast	Strongylura notata	species	1.0	assigned	
+asv_000042	blast	Opisthonema	genus	0.9715900000000001	low_confidence	
+asv_000043	blast	Fundulus majalis	species	0.9881	assigned	
+asv_000044	blast	Fundulus heteroclitus	species	1.0	assigned	
+asv_000045	blast	Gobiidae	family	0.92683	low_confidence	
+asv_000046	blast	Brevoortia	genus	0.97688	low_confidence	
+asv_000047	blast	Elops saurus	species	1.0	assigned	
+asv_000048	blast	Poecilia formosa	species	0.9883	assigned	
+asv_000049	blast	Dormitator	genus	0.96407	low_confidence	
+asv_000050	blast	Megalops atlanticus	species	1.0	assigned	
+asv_000051	blast	Brevoortia tyrannus	species	0.99422	assigned	
+asv_000052	blast	Bathygobius	genus	0.97006	low_confidence	
+asv_000053	blast	Opisthonema oglinum	species	1.0	assigned	
+asv_000054	blast	Harengula	genus	1.0	low_confidence	
+asv_000055	blast	Sphoeroides parvus	species	0.99419	assigned	
+asv_000056	blast	Pomatomus saltator	species	0.99408	assigned	
+asv_000057	blast	Fundulus	genus	0.96429	low_confidence	
+asv_000058	blast	Gambusia affinis	species	0.9883700000000001	assigned	
+asv_000059	blast	Eucinostomus jonesii	species	1.0	assigned	
+asv_000060	blast	Menticirrhus americanus	species	1.0	assigned	
+asv_000061	blast	Bagre marinus	species	1.0	assigned	
+asv_000062	blast	Opsanus tau	species	1.0	assigned	
+asv_000063	blast	Paralichthys albigutta	species	0.99408	assigned	
+asv_000064	blast		unresolved	0.0	unresolved	
+asv_000065	blast		unresolved	0.88485	unresolved	
+asv_000066	blast	Mugil	genus	0.9647100000000001	low_confidence	
+asv_000067	blast	Erotelis smaragdus	species	1.0	assigned	
+asv_000068	blast	Paralichthys lethostigma	species	1.0	assigned	
+asv_000069	blast	Achirus lineatus	species	0.99419	assigned	
+asv_000070	blast	Chaetodipterus faber	species	1.0	assigned	
+asv_000071	blast	Myrophis	genus	0.9593	low_confidence	
+asv_000072	blast	Diodontidae	family	0.9881	low_confidence	
+asv_000073	blast	Gambusia affinis	species	0.99419	assigned	
+asv_000074	blast	Diapterus	genus	0.97619	low_confidence	
+asv_000075	blast	Ctenogobius boleosoma	species	1.0	assigned	
+asv_000076	blast		unresolved	0.0	unresolved	
+asv_000077	blast	Anguilla rostrata	species	1.0	assigned	
+asv_000078	blast	Achirus lineatus	species	0.99419	assigned	
+asv_000079	blast	Bathygobius	genus	0.9763299999999999	low_confidence	
+asv_000080	blast	Gobionellus	genus	0.9638599999999999	low_confidence	
+asv_000081	blast	Anchoa mitchilli	species	0.98256	assigned	
+asv_000082	blast	Hypanus sabinus	species	1.0	assigned	
+asv_000083	blast	Dasyatis say	species	1.0	assigned	
+asv_000084	blast	Bathygobius	genus	0.9760500000000001	low_confidence	
+asv_000085	blast	Syngnathus	genus	0.9760500000000001	low_confidence	
+asv_000086	blast	Ctenogobius boleosoma	species	0.99401	assigned	
+asv_000087	blast	Anchoa mitchilli	species	0.98235	assigned	
+asv_000088	blast	Lutjanidae	family	0.98235	low_confidence	
+asv_000089	blast	Gobiidae	family	0.93293	low_confidence	
+asv_000090	blast	Gobiidae	family	0.90303	low_confidence	
+asv_000091	blast	Opsanus tau	species	0.9939	assigned	
+asv_000092	blast	Conodon	genus	0.95122	low_confidence	
+asv_000093	blast	Diodontidae	family	0.98214	low_confidence	
+asv_000094	blast		unresolved	0.8719499999999999	unresolved	
+asv_000095	blast	Bathygobius	genus	0.9763299999999999	low_confidence	
+asv_000096	blast	Anchoa mitchilli	species	0.98246	assigned	
+asv_000097	blast	Diapterus	genus	0.97024	low_confidence	
+asv_000098	blast		unresolved	0.0	unresolved	
+asv_000099	blast	Achirus lineatus	species	0.9883700000000001	assigned	
+asv_000100	blast	Ophichthus gomesii	species	1.0	assigned	
+asv_000101	blast		unresolved	0.0	unresolved	
+asv_000102	blast	Bagre marinus	species	0.98857	assigned	
+asv_000103	blast	Sciaenidae	family	0.92216	low_confidence	
+asv_000104	blast	Mugil trichodon	species	0.9826600000000001	assigned	

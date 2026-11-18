@@ -1,0 +1,7 @@
+method_a	method_b	rank	both_assign	same_taxon	only_a	only_b	neither
+cnn	mmseqs2	species	60	59	8	5	31
+cnn	mmseqs2	genus	85	85	12	0	7
+cnn	blast	species	60	59	8	6	30
+cnn	blast	genus	88	88	9	0	7
+mmseqs2	blast	species	65	65	0	1	38
+mmseqs2	blast	genus	85	85	0	3	16
