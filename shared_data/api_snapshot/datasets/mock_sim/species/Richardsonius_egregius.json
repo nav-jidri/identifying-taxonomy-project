@@ -65,14 +65,14 @@
     "method": "MMseqs2",
     "call": "Richardsonius",
     "rank": "genus",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Richardsonius",
     "rank": "genus",
-    "identity": 99.43,
+    "identity": 0.99429,
     "agrees": false
    }
   ]

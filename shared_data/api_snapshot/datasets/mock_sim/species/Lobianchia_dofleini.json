@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Lobianchia dofleini",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Lobianchia dofleini",
     "rank": "species",
-    "identity": 98.26,
+    "identity": 0.98256,
     "agrees": true
    }
   ]

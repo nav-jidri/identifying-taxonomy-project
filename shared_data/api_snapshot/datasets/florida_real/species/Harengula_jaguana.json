@@ -127,14 +127,14 @@
     "method": "MMseqs2",
     "call": "Harengula",
     "rank": "genus",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Harengula",
     "rank": "genus",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": false
    }
   ]

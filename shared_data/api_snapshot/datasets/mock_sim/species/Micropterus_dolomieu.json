@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Micropterus",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Micropterus",
     "rank": "genus",
-    "identity": 97.61,
+    "identity": 0.9760500000000001,
     "agrees": false
    }
   ]

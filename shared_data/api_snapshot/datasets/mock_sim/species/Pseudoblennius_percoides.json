@@ -67,14 +67,14 @@
     "method": "MMseqs2",
     "call": "Pseudoblennius percoides",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pseudoblennius percoides",
     "rank": "species",
-    "identity": 99.41,
+    "identity": 0.9941200000000001,
     "agrees": true
    }
   ]

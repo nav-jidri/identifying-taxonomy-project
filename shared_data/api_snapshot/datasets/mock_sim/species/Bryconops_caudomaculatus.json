@@ -97,14 +97,14 @@
     "method": "MMseqs2",
     "call": "Bryconops",
     "rank": "genus",
-    "identity": 97.1,
+    "identity": 0.971,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Bryconops",
     "rank": "genus",
-    "identity": 97.66,
+    "identity": 0.97661,
     "agrees": false
    }
   ]

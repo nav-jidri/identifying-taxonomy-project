@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Scomberomorus commerson",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Scomberomorus commerson",
     "rank": "species",
-    "identity": 98.23,
+    "identity": 0.98235,
     "agrees": true
    }
   ]

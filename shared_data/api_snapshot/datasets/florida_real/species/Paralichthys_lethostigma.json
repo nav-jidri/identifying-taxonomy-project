@@ -105,14 +105,14 @@
     "method": "MMseqs2",
     "call": "Paralichthys lethostigma",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Paralichthys lethostigma",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

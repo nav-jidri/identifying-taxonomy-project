@@ -190,14 +190,14 @@
     "method": "MMseqs2",
     "call": "Ulaema lefroyi",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Ulaema lefroyi",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

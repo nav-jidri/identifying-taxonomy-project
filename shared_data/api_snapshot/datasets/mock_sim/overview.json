@@ -149,6 +149,38 @@
    "reads": 1573
   }
  ],
+ "top_dna": [
+  {
+   "taxon": "Lutjanus",
+   "rank": "genus",
+   "common_name": "Common Snappers",
+   "reads": 6131
+  },
+  {
+   "taxon": "Leptobotia",
+   "rank": "genus",
+   "common_name": null,
+   "reads": 4130
+  },
+  {
+   "taxon": "Halichoeres",
+   "rank": "genus",
+   "common_name": "Wrasses",
+   "reads": 3928
+  },
+  {
+   "taxon": "Hoplunnis tenuis",
+   "rank": "species",
+   "common_name": "Spotted pike-conger",
+   "reads": 3783
+  },
+  {
+   "taxon": "Acanthurus",
+   "rank": "genus",
+   "common_name": "Common Surgeonfishes",
+   "reads": 3332
+  }
+ ],
  "agreement": {
   "compared_with": "MMseqs2",
   "shared_species_calls": 153,

@@ -89,14 +89,14 @@
     "method": "MMseqs2",
     "call": "Rhinobatos hynnicephalus",
     "rank": "species",
-    "identity": 98.3,
+    "identity": 0.983,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Rhinobatos hynnicephalus",
     "rank": "species",
-    "identity": 98.34,
+    "identity": 0.98343,
     "agrees": true
    }
   ]

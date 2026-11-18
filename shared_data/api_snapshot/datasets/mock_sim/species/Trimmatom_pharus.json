@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Trimmatom pharus",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Trimmatom pharus",
     "rank": "species",
-    "identity": 98.84,
+    "identity": 0.98844,
     "agrees": true
    }
   ]

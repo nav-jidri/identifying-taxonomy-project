@@ -82,14 +82,14 @@
     "method": "MMseqs2",
     "call": "Symphurus orientalis",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Symphurus orientalis",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.9820399999999999,
     "agrees": true
    }
   ]

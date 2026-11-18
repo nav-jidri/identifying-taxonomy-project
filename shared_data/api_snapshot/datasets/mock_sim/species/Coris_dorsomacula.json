@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Coris dorsomacula",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Coris dorsomacula",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.9880200000000001,
     "agrees": true
    }
   ]

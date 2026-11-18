@@ -131,14 +131,14 @@
     "method": "MMseqs2",
     "call": "Floridichthys carpio",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Floridichthys carpio",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

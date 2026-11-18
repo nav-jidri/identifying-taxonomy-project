@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Anguilla rostrata",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Anguilla rostrata",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

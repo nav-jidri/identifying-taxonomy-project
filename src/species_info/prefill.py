@@ -8,13 +8,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.species_info.lookup import CACHE_DIR, get_info
+from src.species_info.lookup import CACHE_DIR, cache_path, get_info
 
 log = logging.getLogger(__name__)
 
 
 def prefill(predictions: list[Path], methods: list[str] | None = None, cache_dir: Path = CACHE_DIR,
-            workers: int = 8) -> dict:
+            workers: int = 8, only_missing: bool = False) -> dict:
     t0 = time.time()
     df = pd.concat([pd.read_csv(p, sep="\t", dtype=str, keep_default_na=False) for p in predictions])
     if methods:
@@ -22,6 +22,8 @@ def prefill(predictions: list[Path], methods: list[str] | None = None, cache_dir
     df = df[df["predicted_taxon"] != ""]
     taxa = set(zip(df["predicted_taxon"], df["rank"]))
     taxa |= {(n.split()[0], "genus") for n, r in taxa if r == "species"}
+    if only_missing:  # skip taxa already cached
+        taxa = {t for t in taxa if not cache_path(*t, cache_dir).exists()}
     results: dict = {}
 
     def run(batch):
@@ -31,6 +33,8 @@ def prefill(predictions: list[Path], methods: list[str] | None = None, cache_dir
 
     run(sorted(taxa))
     fams = {(i["family"], "family") for (n, r), i in results.items() if r == "species" and i.get("family")} - set(results)
+    if only_missing:
+        fams = {t for t in fams if not cache_path(*t, cache_dir).exists()}
     run(sorted(fams))
     status = {"found": 0, "partial": 0, "failed": 0}
     for (n, r), info in results.items():

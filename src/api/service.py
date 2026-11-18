@@ -78,7 +78,7 @@ class _Data:
         self.site = dict(zip(sm["sample_id"], sm["site"])) if len(sm) else {}
         self.samples = s.set_index("sample_id")
         self.diversity = _tsv(run / "diversity.tsv")
-        self.umap = _tsv(run / "novelty_umap.tsv")
+        self.umap = _tsv(run / "novelty_umap.tsv" if (run / "novelty_umap.tsv").exists() else run / "novelty" / "novelty_umap.tsv")
         self.truth_div = _tsv(inp / "diversity_truth.tsv")
         self.reads_by_asv = t.groupby("asv_id")["read_count"].sum()
         self.samples_by_asv = t.groupby("asv_id")["sample_id"].agg(lambda x: sorted(set(x)))
@@ -87,8 +87,14 @@ class _Data:
 _cache: dict[str, _Data] = {}
 
 
+class NotReady(RuntimeError):
+    pass
+
+
 def _data(dataset_id: str) -> _Data:
     if dataset_id not in _cache:
+        if status(dataset_id)["state"] != "done":
+            raise NotReady(f"dataset {dataset_id} is not ready yet")
         _cache[dataset_id] = _Data(_meta(dataset_id))
     return _cache[dataset_id]
 
@@ -110,7 +116,7 @@ def _verify_identity() -> float:
 
 # ---------- species info ----------
 
-def _info(name: str, rank: str, mode: str = "cache_only") -> dict:
+def _info(name: str, rank: str, mode: str | None = "cache_only") -> dict:
     i = get_info(name, rank, mode=mode, cache_dir=CACHE_DIR)
     return {k: i.get(k) for k in INFO_KEYS}
 
@@ -128,11 +134,15 @@ def _singular(common: str) -> str:
     return c[:-1] if c.endswith("s") and not c.endswith("ss") else c
 
 
-def _label(info: dict | None, family: str | None) -> str:
-    if info and info["common_name"]:
-        c = _singular(info["common_name"])
-        return f"Likely {'an' if c[0] in 'aeiou' else 'a'} {c}"
-    return f"Likely from family {family}" if family else "Unidentified fish DNA"
+def _label(rank: str, taxon: str | None, family: str | None) -> str:
+    """Genus: the family's common name + genus; family: its own common name. Never a species' common name."""
+    if not taxon:
+        return "Unidentified fish DNA"
+    fam_common = _common(family, "family") if family else None
+    c = _singular(fam_common) if fam_common else None
+    if rank == "genus":
+        return f"Likely {'an' if c[0] in 'aeiou' else 'a'} {c} (genus {taxon})" if c else f"Likely genus {taxon}"
+    return f"Likely from the {c} family ({taxon})" if c else f"Likely family {taxon}"
 
 
 # ---------- helpers on calls ----------
@@ -150,7 +160,13 @@ def _species_rows(d: _Data) -> pd.DataFrame:
 
 
 def _dataset(dataset_id: str) -> dict:
-    m, d = _meta(dataset_id), _data(dataset_id)
+    m = _meta(dataset_id)
+    if status(dataset_id)["state"] != "done":  # unfinished upload: count from its inputs
+        t = _tsv(m["input_dir"] / "asv_table.tsv")
+        return {"id": dataset_id, "name": m["name"], "location": m["location"], "description": m["description"],
+                "is_simulated": bool(m["is_simulated"]), "citation": m["citation"],
+                "n_samples": int(t["sample_id"].nunique()) if len(t) else 0, "n_asvs": int(t["asv_id"].nunique()) if len(t) else 0}
+    d = _data(dataset_id)
     return {"id": dataset_id, "name": m["name"], "location": m["location"], "description": m["description"],
             "is_simulated": bool(m["is_simulated"]), "citation": m["citation"],
             "n_samples": int(d.table["sample_id"].nunique()), "n_asvs": int(len(d.pred.get("cnn_verified", [])))}
@@ -215,6 +231,12 @@ def _sample_points(d: _Data) -> list[dict]:
     return out
 
 
+def _top_dna(p: pd.DataFrame, n: int = 5) -> list[dict]:
+    """Most abundant taxa at any rank (species, genus or family calls)."""
+    g = p[p["predicted_taxon"] != ""].groupby(["predicted_taxon", "rank"])["reads"].sum().sort_values(ascending=False).head(n)
+    return [{"taxon": t, "rank": r, "common_name": _common(t, r), "reads": int(x)} for (t, r), x in g.items()]
+
+
 def overview(dataset_id: str) -> dict:
     d = _data(dataset_id)
     p, sp = _calls(d), _species_rows(d)
@@ -233,10 +255,11 @@ def overview(dataset_id: str) -> dict:
                        "samples": int(d.table["sample_id"].nunique())},
             "samples": _sample_points(d),
             "top_species": [{"name": n, "common_name": _common(n), "reads": int(r)} for n, r in top.items()],
+            "top_dna": _top_dna(p),
             "agreement": agreement}
 
 
-def species_detail(dataset_id: str, name: str, mode: str = "live_first") -> dict:
+def species_detail(dataset_id: str, name: str, mode: str | None = None) -> dict:
     name = name.replace("_", " ")
     d = _data(dataset_id)
     sp = _species_rows(d)
@@ -256,7 +279,7 @@ def species_detail(dataset_id: str, name: str, mode: str = "live_first") -> dict
         row = r.loc[top_asv]
         called = row["predicted_taxon"] or None
         others.append({"method": METHOD_NAMES[m], "call": called, "rank": row["rank"],
-                       "identity": round(100 * float(row["confidence"]), 2) if m != "cnn" and called else None,
+                       "identity": float(row["confidence"]) if m != "cnn" and called else None,
                        "agrees": row["rank"] == "species" and called == name})
     return {"info": _info(name, "species", mode=mode),
             "in_dataset": {"total_reads": reads, "confidence": float((g["confidence"] * w).sum() / w.sum()),
@@ -273,7 +296,7 @@ def unknowns(dataset_id: str) -> dict:
     cl = d.umap.set_index("asv_id")["cluster_id"].astype(int) if len(d.umap) else pd.Series(dtype=int)
     u["cluster"] = cl.reindex(u.index)
     blast = d.pred.get("blast", pd.DataFrame())
-    thr = 100 * _verify_identity()
+    thr = _verify_identity()
     keyed = {}
     for a, r in u.iterrows():
         c = r["cluster"]
@@ -289,11 +312,11 @@ def unknowns(dataset_id: str) -> dict:
             rank = called.loc[called["predicted_taxon"] == taxon, "rank"].iat[0]
         else:
             taxon, rank = None, "unresolved"
-        family = taxon if rank == "family" else _genus_family(taxon) if rank == "genus" else None
         info = _info(taxon, rank) if taxon else None
+        family = taxon if rank == "family" else (_genus_family(taxon) or info["family"]) if rank == "genus" else None
         ids = [a for a in asvs if a in blast.index]
-        best = round(100 * float(blast.loc[ids, "confidence"].max()), 2) if ids else None
-        groups.append({"group_id": key, "label": _label(info, family), "rank": rank, "taxon": taxon, "family": family,
+        best = float(blast.loc[ids, "confidence"].max()) if ids else None
+        groups.append({"group_id": key, "label": _label(rank, taxon, family), "rank": rank, "taxon": taxon, "family": family,
                        "info": info, "confidence": float(g["confidence"].mean()), "best_identity": best,
                        "possibly_novel": best is None or best < thr, "n_asvs": len(asvs), "reads": int(g["reads"].sum()),
                        "samples": sorted({s for a in asvs for s in d.samples_by_asv.get(a, [])})})
@@ -345,6 +368,7 @@ def performance() -> dict:
     a0, a6 = acc[(acc["method"] == "cnn") & (acc["completeness"] == 1.0)]["species"].iat[0], \
         acc[(acc["method"] == "cnn") & (acc["completeness"] == acc["completeness"].min())]["species"].iat[0]
     return {"comparison": comparison,
+            "completeness_note": "Completeness experiment run with the CNN; our model's verification step was not part of it.",
             "completeness": [{"completeness": float(r.completeness), "method": METHOD_NAMES.get(r.method, r.method),
                               "species": float(r.species), "genus": float(r.genus)} for r in acc.itertuples()],
             "diversity_error": [{"completeness": float(r.completeness), "estimate": est[(r.method, r.mode)],
@@ -371,3 +395,20 @@ def report_summary(dataset_id: str) -> dict:
                                for g in unknowns(dataset_id)["groups"]],
             "diversity": [{"sample_id": s["sample_id"], "our_model": s["values"]["our_model"],
                            "probabilistic": s["values"]["probabilistic"]} for s in biodiversity(dataset_id)["samples"]]}
+
+
+def report_rows(dataset_id: str) -> pd.DataFrame:
+    """Taxa called by our model (species, genus or family) with samples, reads, confidence."""
+    d = _data(dataset_id)
+    p = _calls(d)
+    p = p[p["predicted_taxon"] != ""]
+    rows = []
+    for (taxon, rank), g in p.groupby(["predicted_taxon", "rank"]):
+        reads = int(g["reads"].sum())
+        w = g["reads"] if reads else pd.Series(1, index=g.index)
+        rows.append({"scientific_name": taxon, "common_name": _common(taxon, rank) or "", "rank": rank,
+                     "samples": len({x for a in g.index for x in d.samples_by_asv.get(a, [])}), "reads": reads,
+                     "confidence": round(float((g["confidence"] * w).sum() / w.sum()), 4),
+                     "verified": bool((g["status"] == "assigned").all() and rank == "species")})
+    return pd.DataFrame(rows, columns=["scientific_name", "common_name", "rank", "samples", "reads", "confidence", "verified"]
+                        ).sort_values("reads", ascending=False)

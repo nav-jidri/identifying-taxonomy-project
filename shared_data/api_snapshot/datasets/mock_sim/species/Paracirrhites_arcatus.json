@@ -102,14 +102,14 @@
     "method": "MMseqs2",
     "call": "Paracirrhites",
     "rank": "genus",
-    "identity": 97.7,
+    "identity": 0.977,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Paracirrhites",
     "rank": "genus",
-    "identity": 97.74,
+    "identity": 0.9773999999999999,
     "agrees": false
    }
   ]

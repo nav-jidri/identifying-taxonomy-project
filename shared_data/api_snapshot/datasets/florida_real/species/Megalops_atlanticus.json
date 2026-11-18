@@ -124,14 +124,14 @@
     "method": "MMseqs2",
     "call": "Megalops atlanticus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Megalops atlanticus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

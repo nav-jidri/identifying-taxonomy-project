@@ -65,14 +65,14 @@
     "method": "MMseqs2",
     "call": "Nannatherina balstoni",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Nannatherina balstoni",
     "rank": "species",
-    "identity": 98.22,
+    "identity": 0.98225,
     "agrees": true
    }
   ]

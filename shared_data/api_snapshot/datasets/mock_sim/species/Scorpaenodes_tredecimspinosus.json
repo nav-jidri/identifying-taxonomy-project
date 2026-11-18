@@ -97,14 +97,14 @@
     "method": "MMseqs2",
     "call": "Scorpaenodes tredecimspinosus",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Scorpaenodes tredecimspinosus",
     "rank": "species",
-    "identity": 98.82,
+    "identity": 0.9881699999999999,
     "agrees": true
    }
   ]

@@ -220,14 +220,14 @@
     "method": "MMseqs2",
     "call": "Ariopsis felis",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Ariopsis felis",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

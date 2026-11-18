@@ -29,6 +29,7 @@
    "unknown_named_as_known": 0.07777777777777778
   }
  ],
+ "completeness_note": "Completeness experiment run with the CNN; our model's verification step was not part of it.",
  "completeness": [
   {
    "completeness": 0.4,

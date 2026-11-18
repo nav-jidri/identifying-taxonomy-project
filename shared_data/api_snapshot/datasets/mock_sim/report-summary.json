@@ -79,102 +79,102 @@
  ],
  "unknown_groups": [
   {
-   "label": "Likely a chromis fish",
+   "label": "Likely a damselfish (genus Chromis)",
    "n_asvs": 22,
    "reads": 7075
   },
   {
-   "label": "Likely a bullhead",
+   "label": "Likely a baikal sculpin (genus Cottus)",
    "n_asvs": 11,
    "reads": 6873
   },
   {
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Leptobotia)",
    "n_asvs": 7,
    "reads": 6242
   },
   {
-   "label": "Likely a common snapper",
+   "label": "Likely a fusilier (genus Lutjanus)",
    "n_asvs": 7,
    "reads": 6177
   },
   {
-   "label": "Likely from family Cynoglossidae",
+   "label": "Likely a tonguefish (genus Cynoglossus)",
    "n_asvs": 8,
    "reads": 4513
   },
   {
-   "label": "Likely from family Triacanthodidae",
+   "label": "Likely genus Hollardia",
    "n_asvs": 6,
    "reads": 4013
   },
   {
-   "label": "Likely a wrass",
+   "label": "Likely a wrasse (genus Halichoeres)",
    "n_asvs": 1,
    "reads": 3928
   },
   {
-   "label": "Likely a common surgeonfish",
+   "label": "Likely a sawtail surgeonfish (genus Acanthurus)",
    "n_asvs": 5,
    "reads": 3332
   },
   {
-   "label": "Likely a southern cavefish",
+   "label": "Likely genus Typhlichthys",
    "n_asvs": 7,
    "reads": 3283
   },
   {
-   "label": "Likely from family Gobionidae",
+   "label": "Likely a gudgeon (genus Rhinogobio)",
    "n_asvs": 8,
    "reads": 2944
   },
   {
-   "label": "Likely from family Triglidae",
+   "label": "Likely a gurnard (genus Lepidotrigla)",
    "n_asvs": 6,
    "reads": 2932
   },
   {
-   "label": "Likely a dab",
+   "label": "Likely from the dab family (Pleuronectidae)",
    "n_asvs": 8,
    "reads": 2868
   },
   {
-   "label": "Likely a rasbora",
+   "label": "Likely a danio (genus Rasbora)",
    "n_asvs": 3,
    "reads": 2774
   },
   {
-   "label": "Likely a smoothbelly darter",
+   "label": "Likely a perch (genus Etheostoma)",
    "n_asvs": 5,
    "reads": 2621
   },
   {
-   "label": "Likely a ruby snapper",
+   "label": "Likely a fusilier (genus Etelis)",
    "n_asvs": 2,
    "reads": 2617
   },
   {
-   "label": "Likely from family Emmelichthyidae",
+   "label": "Likely a bonnetmouth (genus Plagiogeneion)",
    "n_asvs": 1,
    "reads": 2218
   },
   {
-   "label": "Likely from family Nemacheilidae",
+   "label": "Likely a stone loach (genus Barbatula)",
    "n_asvs": 7,
    "reads": 2208
   },
   {
-   "label": "Likely from family Sisoridae",
+   "label": "Likely genus Pseudecheneis",
    "n_asvs": 4,
    "reads": 2181
   },
   {
-   "label": "Likely a fatsnout rockclimbing goby",
+   "label": "Likely a goby (genus Sicyopterus)",
    "n_asvs": 5,
    "reads": 2164
   },
   {
-   "label": "Likely from family Agonidae",
+   "label": "Likely a hooknose (genus Aspidophoroides)",
    "n_asvs": 5,
    "reads": 2108
   },
@@ -184,407 +184,407 @@
    "reads": 2070
   },
   {
-   "label": "Likely a grass carp",
+   "label": "Likely a cultrine cyprinid (genus Ctenopharyngodon)",
    "n_asvs": 8,
    "reads": 2047
   },
   {
-   "label": "Likely a mudskipper",
+   "label": "Likely a goby (genus Periophthalmus)",
    "n_asvs": 3,
    "reads": 2023
   },
   {
-   "label": "Likely a spined loach",
+   "label": "Likely a botiid loach (genus Cobitis)",
    "n_asvs": 3,
    "reads": 1969
   },
   {
-   "label": "Likely from family Bramidae",
+   "label": "Likely a bream (genus Taractes)",
    "n_asvs": 7,
    "reads": 1925
   },
   {
-   "label": "Likely a redbelly dace",
+   "label": "Likely a true minnow (genus Phoxinus)",
    "n_asvs": 3,
    "reads": 1818
   },
   {
-   "label": "Likely from family Gempylidae",
+   "label": "Likely genus Promethichthys",
    "n_asvs": 2,
    "reads": 1803
   },
   {
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Hypselobarbus)",
    "n_asvs": 2,
    "reads": 1654
   },
   {
-   "label": "Likely a longnose gudgeon",
+   "label": "Likely a gudgeon (genus Microphysogobio)",
    "n_asvs": 2,
    "reads": 1626
   },
   {
-   "label": "Likely a botia",
+   "label": "Likely from the botia family (Botiidae)",
    "n_asvs": 5,
    "reads": 1556
   },
   {
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Gymnocypris)",
    "n_asvs": 3,
    "reads": 1504
   },
   {
-   "label": "Likely a halfbeak",
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
    "n_asvs": 3,
    "reads": 1467
   },
   {
-   "label": "Likely a goby",
+   "label": "Likely from the goby family (Gobiidae)",
    "n_asvs": 8,
    "reads": 1461
   },
   {
-   "label": "Likely a common sucker",
+   "label": "Likely a sucker (genus Pantosteus)",
    "n_asvs": 5,
    "reads": 1442
   },
   {
-   "label": "Likely a lantern shark",
+   "label": "Likely a lantern shark (genus Etmopterus)",
    "n_asvs": 6,
    "reads": 1390
   },
   {
-   "label": "Likely from family Cobitidae",
+   "label": "Likely a botiid loach (genus Kichulchoia)",
    "n_asvs": 3,
    "reads": 1382
   },
   {
-   "label": "Likely from family Callionymidae",
+   "label": "Likely a dragonet (genus Dactylopus)",
    "n_asvs": 4,
    "reads": 1272
   },
   {
-   "label": "Likely from family Chaunacidae",
+   "label": "Likely a sea toad (genus Chaunax)",
    "n_asvs": 1,
    "reads": 1222
   },
   {
-   "label": "Likely a desert topminnow",
+   "label": "Likely a live-bearers and topminnow (genus Poeciliopsis)",
    "n_asvs": 2,
    "reads": 1120
   },
   {
-   "label": "Likely a large gar",
+   "label": "Likely a gar pike (genus Atractosteus)",
    "n_asvs": 4,
    "reads": 1088
   },
   {
-   "label": "Likely a monkfish",
+   "label": "Likely an anglerfish (genus Lophius)",
    "n_asvs": 3,
    "reads": 1075
   },
   {
-   "label": "Likely a tusked goby",
+   "label": "Likely a goby (genus Risor)",
    "n_asvs": 3,
    "reads": 1061
   },
   {
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Oligolepis)",
    "n_asvs": 3,
    "reads": 1041
   },
   {
-   "label": "Likely an atlantic salmon",
+   "label": "Likely a salmonid (genus Salmo)",
    "n_asvs": 6,
    "reads": 858
   },
   {
-   "label": "Likely a brotula",
+   "label": "Likely a brotula (genus Brotula)",
    "n_asvs": 3,
    "reads": 835
   },
   {
-   "label": "Likely an eastern shiner",
+   "label": "Likely a true minnow (genus Notropis)",
    "n_asvs": 3,
    "reads": 835
   },
   {
-   "label": "Likely from family Serrivomeridae",
+   "label": "Likely genus Serrivomer",
    "n_asvs": 1,
    "reads": 741
   },
   {
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Neoplecostomus)",
    "n_asvs": 3,
    "reads": 700
   },
   {
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Syncrossus)",
    "n_asvs": 1,
    "reads": 690
   },
   {
-   "label": "Likely from family Myctophidae",
+   "label": "Likely a lanternfish (genus Lampanyctus)",
    "n_asvs": 7,
    "reads": 663
   },
   {
-   "label": "Likely a halfbeak",
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
    "n_asvs": 1,
    "reads": 652
   },
   {
-   "label": "Likely from family Terapontidae",
+   "label": "Likely a grunter (genus Hephaestus)",
    "n_asvs": 7,
    "reads": 617
   },
   {
-   "label": "Likely from family Zoarcidae",
+   "label": "Likely an eelpout (genus Lycodes)",
    "n_asvs": 4,
    "reads": 609
   },
   {
-   "label": "Likely a cornetfish",
+   "label": "Likely a cornetfish (genus Fistularia)",
    "n_asvs": 4,
    "reads": 591
   },
   {
-   "label": "Likely from family Callionymidae",
+   "label": "Likely a dragonet (genus Callionymus)",
    "n_asvs": 1,
    "reads": 565
   },
   {
-   "label": "Likely from family Belonidae",
+   "label": "Likely genus Tylosurus",
    "n_asvs": 4,
    "reads": 561
   },
   {
-   "label": "Likely from family Labridae",
+   "label": "Likely a wrasse (genus Acantholabrus)",
    "n_asvs": 1,
    "reads": 561
   },
   {
-   "label": "Likely a silvery minnow",
+   "label": "Likely a true minnow (genus Hybognathus)",
    "n_asvs": 3,
    "reads": 542
   },
   {
-   "label": "Likely a madtom",
+   "label": "Likely a blindcat (genus Noturus)",
    "n_asvs": 1,
    "reads": 533
   },
   {
-   "label": "Likely an eviota",
+   "label": "Likely a goby (genus Eviota)",
    "n_asvs": 3,
    "reads": 532
   },
   {
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Folifer)",
    "n_asvs": 3,
    "reads": 522
   },
   {
-   "label": "Likely a mackerel barb",
+   "label": "Likely a danio (genus Opsarius)",
    "n_asvs": 3,
    "reads": 516
   },
   {
-   "label": "Likely a common moray",
+   "label": "Likely a moray eel (genus Gymnothorax)",
    "n_asvs": 5,
    "reads": 512
   },
   {
-   "label": "Likely a goby",
+   "label": "Likely from the goby family (Gobiidae)",
    "n_asvs": 6,
    "reads": 481
   },
   {
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Cteniloricaria)",
    "n_asvs": 4,
    "reads": 438
   },
   {
-   "label": "Likely a snake eel",
+   "label": "Likely a worm eel (genus Ophichthus)",
    "n_asvs": 1,
    "reads": 425
   },
   {
-   "label": "Likely from family Centropomidae",
+   "label": "Likely a snook (genus Lates)",
    "n_asvs": 3,
    "reads": 403
   },
   {
-   "label": "Likely from family Stevardiidae",
+   "label": "Likely genus Xenurobrycon",
    "n_asvs": 3,
    "reads": 385
   },
   {
-   "label": "Likely a rhinogoby",
+   "label": "Likely a goby (genus Rhinogobius)",
    "n_asvs": 3,
    "reads": 379
   },
   {
-   "label": "Likely from family Platycephalidae",
+   "label": "Likely a flathead (genus Inegocia)",
    "n_asvs": 1,
    "reads": 365
   },
   {
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Gymnogobius)",
    "n_asvs": 4,
    "reads": 356
   },
   {
-   "label": "Likely a soapfish",
+   "label": "Likely a grouper (genus Rypticus)",
    "n_asvs": 3,
    "reads": 349
   },
   {
-   "label": "Likely from family Lophotidae",
+   "label": "Likely a crestfish (genus Eumecichthys)",
    "n_asvs": 1,
    "reads": 343
   },
   {
-   "label": "Likely from family Gobionidae",
+   "label": "Likely a gudgeon (genus Saurogobio)",
    "n_asvs": 3,
    "reads": 320
   },
   {
-   "label": "Likely a true minnow",
+   "label": "Likely from the true minnow family (Leuciscidae)",
    "n_asvs": 1,
    "reads": 248
   },
   {
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Loricariichthys)",
    "n_asvs": 4,
    "reads": 224
   },
   {
-   "label": "Likely a dwarf angelfish",
+   "label": "Likely genus Centropyge",
    "n_asvs": 4,
    "reads": 209
   },
   {
-   "label": "Likely a logperch",
+   "label": "Likely a perch (genus Percina)",
    "n_asvs": 3,
    "reads": 203
   },
   {
-   "label": "Likely a slender chub",
+   "label": "Likely a true minnow (genus Erimystax)",
    "n_asvs": 1,
    "reads": 184
   },
   {
-   "label": "Likely from family Labrisomidae",
+   "label": "Likely genus Malacoctenus",
    "n_asvs": 1,
    "reads": 176
   },
   {
-   "label": "Likely from family Mugilidae",
+   "label": "Likely a grey mullet (genus Chelon)",
    "n_asvs": 2,
    "reads": 169
   },
   {
-   "label": "Likely a bigeye chub",
+   "label": "Likely a true minnow (genus Hybopsis)",
    "n_asvs": 4,
    "reads": 152
   },
   {
-   "label": "Likely a gray shark",
+   "label": "Likely a requiem shark (genus Carcharhinus)",
    "n_asvs": 5,
    "reads": 142
   },
   {
-   "label": "Likely a silvery minnow",
+   "label": "Likely a true minnow (genus Hybognathus)",
    "n_asvs": 2,
    "reads": 135
   },
   {
-   "label": "Likely a hogfish",
+   "label": "Likely a wrasse (genus Bodianus)",
    "n_asvs": 2,
    "reads": 129
   },
   {
-   "label": "Likely from family Melanotaeniidae",
+   "label": "Likely a blue eye (genus Iriatherina)",
    "n_asvs": 5,
    "reads": 128
   },
   {
-   "label": "Likely from family Muraenesocidae",
+   "label": "Likely a false conger eel (genus Muraenesox)",
    "n_asvs": 2,
    "reads": 105
   },
   {
-   "label": "Likely a glassy",
+   "label": "Likely an asian glassfish (genus Ambassis)",
    "n_asvs": 5,
    "reads": 80
   },
   {
-   "label": "Likely a common anchovy",
+   "label": "Likely an anchovy (genus Anchoa)",
    "n_asvs": 1,
    "reads": 74
   },
   {
-   "label": "Likely from family Epigonidae",
+   "label": "Likely a deep-water cardinalfish (genus Epigonus)",
    "n_asvs": 1,
    "reads": 46
   },
   {
-   "label": "Likely a true minnow",
+   "label": "Likely from the true minnow family (Leuciscidae)",
    "n_asvs": 4,
    "reads": 42
   },
   {
-   "label": "Likely a golden-line fish",
+   "label": "Likely a carp (genus Sinocyclocheilus)",
    "n_asvs": 1,
    "reads": 42
   },
   {
-   "label": "Likely from family Ostracoberycidae",
+   "label": "Likely genus Ostracoberyx",
    "n_asvs": 1,
    "reads": 31
   },
   {
-   "label": "Likely a bully",
+   "label": "Likely a sleeper goby (genus Philypnodon)",
    "n_asvs": 1,
    "reads": 16
   },
   {
-   "label": "Likely a spotted sucker",
+   "label": "Likely a sucker (genus Minytrema)",
    "n_asvs": 3,
    "reads": 13
   },
   {
-   "label": "Likely a dualspot goby",
+   "label": "Likely a goby (genus Redigobius)",
    "n_asvs": 1,
    "reads": 5
   },
   {
-   "label": "Likely a soapfish",
+   "label": "Likely a grouper (genus Rypticus)",
    "n_asvs": 1,
    "reads": 5
   },
   {
-   "label": "Likely from family Clupeidae",
+   "label": "Likely a clupeid (genus Clupea)",
    "n_asvs": 2,
    "reads": 3
   },
   {
-   "label": "Likely from family Zoarcidae",
+   "label": "Likely an eelpout (genus Melanostigma)",
    "n_asvs": 1,
    "reads": 3
   },
   {
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Leptobotia)",
    "n_asvs": 1,
    "reads": 2
   },
   {
-   "label": "Likely a jowled swamp eel",
+   "label": "Likely genus Monopterus",
    "n_asvs": 2,
    "reads": 2
   },
   {
-   "label": "Likely from family Labridae",
+   "label": "Likely a wrasse (genus Ophthalmolepis)",
    "n_asvs": 1,
    "reads": 1
   }

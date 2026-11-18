@@ -62,14 +62,14 @@
     "method": "MMseqs2",
     "call": "Dasyloricaria tuyrensis",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Dasyloricaria tuyrensis",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.99401,
     "agrees": true
    }
   ]

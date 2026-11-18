@@ -97,14 +97,14 @@
     "method": "MMseqs2",
     "call": "Taenioides",
     "rank": "genus",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Taenioides",
     "rank": "genus",
-    "identity": 98.23,
+    "identity": 0.98235,
     "agrees": false
    }
   ]

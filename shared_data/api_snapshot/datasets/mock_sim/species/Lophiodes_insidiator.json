@@ -95,14 +95,14 @@
     "method": "MMseqs2",
     "call": "Lophiodes",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Lophiodes",
     "rank": "genus",
-    "identity": 97.65,
+    "identity": 0.9764700000000001,
     "agrees": false
    }
   ]

@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Kaupichthys nuchalis",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Kaupichthys nuchalis",
     "rank": "species",
-    "identity": 98.25,
+    "identity": 0.98246,
     "agrees": true
    }
   ]

@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Sphyrna",
     "rank": "genus",
-    "identity": 97.8,
+    "identity": 0.978,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Sphyrna",
     "rank": "genus",
-    "identity": 97.81,
+    "identity": 0.9781399999999999,
     "agrees": false
    }
   ]

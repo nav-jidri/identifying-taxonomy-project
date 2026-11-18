@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Echidna",
     "rank": "genus",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Echidna",
     "rank": "genus",
-    "identity": 98.81,
+    "identity": 0.9881,
     "agrees": false
    }
   ]

@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Menidia menidia",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Menidia menidia",
     "rank": "species",
-    "identity": 98.81,
+    "identity": 0.9881,
     "agrees": true
    }
   ]

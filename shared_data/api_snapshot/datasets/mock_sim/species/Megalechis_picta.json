@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Megalechis picta",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Megalechis picta",
     "rank": "species",
-    "identity": 99.43,
+    "identity": 0.99432,
     "agrees": true
    }
   ]

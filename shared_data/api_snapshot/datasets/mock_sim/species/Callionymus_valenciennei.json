@@ -82,14 +82,14 @@
     "method": "MMseqs2",
     "call": "Callionymus",
     "rank": "genus",
-    "identity": 97.5,
+    "identity": 0.975,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Callionymus",
     "rank": "genus",
-    "identity": 97.58,
+    "identity": 0.97576,
     "agrees": false
    }
   ]

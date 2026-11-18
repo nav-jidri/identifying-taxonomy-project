@@ -56,14 +56,14 @@
     "method": "MMseqs2",
     "call": "Inu",
     "rank": "genus",
-    "identity": 97.5,
+    "identity": 0.975,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Inu",
     "rank": "genus",
-    "identity": 97.59,
+    "identity": 0.9759,
     "agrees": false
    }
   ]

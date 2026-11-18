@@ -72,14 +72,14 @@
     "method": "MMseqs2",
     "call": "Chaunax",
     "rank": "genus",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Chaunax",
     "rank": "genus",
-    "identity": 99.38,
+    "identity": 0.99383,
     "agrees": false
    }
   ]

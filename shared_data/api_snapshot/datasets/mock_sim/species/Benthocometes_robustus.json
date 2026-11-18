@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Benthocometes robustus",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Benthocometes robustus",
     "rank": "species",
-    "identity": 98.83,
+    "identity": 0.9883,
     "agrees": true
    }
   ]

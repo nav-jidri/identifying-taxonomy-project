@@ -101,14 +101,14 @@
     "method": "MMseqs2",
     "call": "Pseudocoris yamashiroi",
     "rank": "species",
-    "identity": 98.1,
+    "identity": 0.981,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pseudocoris yamashiroi",
     "rank": "species",
-    "identity": 98.18,
+    "identity": 0.98182,
     "agrees": true
    }
   ]

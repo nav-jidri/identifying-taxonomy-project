@@ -131,14 +131,14 @@
     "method": "MMseqs2",
     "call": "Gambusia affinis",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Gambusia affinis",
     "rank": "species",
-    "identity": 98.84,
+    "identity": 0.9883700000000001,
     "agrees": true
    }
   ]
