@@ -85,14 +85,14 @@
     "method": "MMseqs2",
     "call": "Chelon",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Chelon",
     "rank": "genus",
-    "identity": 97.67,
+    "identity": 0.97674,
     "agrees": false
    }
   ]

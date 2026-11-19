@@ -98,14 +98,14 @@
     "method": "MMseqs2",
     "call": "Leuciscidae",
     "rank": "family",
-    "identity": 97.1,
+    "identity": 0.971,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Leuciscidae",
     "rank": "family",
-    "identity": 97.16,
+    "identity": 0.9715900000000001,
     "agrees": false
    }
   ]

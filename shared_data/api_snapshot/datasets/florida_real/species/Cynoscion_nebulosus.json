@@ -193,14 +193,14 @@
     "method": "MMseqs2",
     "call": "Cynoscion nebulosus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Cynoscion nebulosus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

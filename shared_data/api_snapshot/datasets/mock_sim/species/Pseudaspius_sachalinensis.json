@@ -88,14 +88,14 @@
     "method": "MMseqs2",
     "call": "Pseudaspius sachalinensis",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pseudaspius sachalinensis",
     "rank": "species",
-    "identity": 98.86,
+    "identity": 0.9886400000000001,
     "agrees": true
    }
   ]

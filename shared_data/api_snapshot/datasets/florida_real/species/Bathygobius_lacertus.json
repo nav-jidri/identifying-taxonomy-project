@@ -117,14 +117,14 @@
     "method": "MMseqs2",
     "call": "Bathygobius",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Bathygobius",
     "rank": "genus",
-    "identity": 97.63,
+    "identity": 0.9763299999999999,
     "agrees": false
    }
   ]

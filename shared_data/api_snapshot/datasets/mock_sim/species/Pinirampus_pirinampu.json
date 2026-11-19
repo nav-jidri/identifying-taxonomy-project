@@ -97,14 +97,14 @@
     "method": "MMseqs2",
     "call": "Pinirampus pirinampu",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pinirampus pirinampu",
     "rank": "species",
-    "identity": 98.28,
+    "identity": 0.98276,
     "agrees": true
    }
   ]

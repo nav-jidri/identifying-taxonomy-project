@@ -217,14 +217,14 @@
     "method": "MMseqs2",
     "call": "Mugil cephalus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Mugil cephalus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

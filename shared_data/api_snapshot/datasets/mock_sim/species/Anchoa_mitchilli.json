@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Anchoa mitchilli",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Anchoa mitchilli",
     "rank": "species",
-    "identity": 98.84,
+    "identity": 0.9883700000000001,
     "agrees": true
    }
   ]

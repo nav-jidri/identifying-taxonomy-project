@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Metavelifer",
     "rank": "genus",
-    "identity": 97.0,
+    "identity": 0.97,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Metavelifer",
     "rank": "genus",
-    "identity": 97.02,
+    "identity": 0.97024,
     "agrees": false
    }
   ]

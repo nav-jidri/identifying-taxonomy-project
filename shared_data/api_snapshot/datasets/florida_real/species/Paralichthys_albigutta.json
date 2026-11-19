@@ -139,14 +139,14 @@
     "method": "MMseqs2",
     "call": "Paralichthys albigutta",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Paralichthys albigutta",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

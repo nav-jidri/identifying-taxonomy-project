@@ -87,14 +87,14 @@
     "method": "MMseqs2",
     "call": "Odontobutis obscura",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Odontobutis obscura",
     "rank": "species",
-    "identity": 99.39,
+    "identity": 0.99387,
     "agrees": true
    }
   ]

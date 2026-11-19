@@ -237,6 +237,38 @@
    "reads": 4943
   }
  ],
+ "top_dna": [
+  {
+   "taxon": "Mugil",
+   "rank": "genus",
+   "common_name": "Common Mullets",
+   "reads": 305133
+  },
+  {
+   "taxon": "Leiostomus xanthurus",
+   "rank": "species",
+   "common_name": "Spot",
+   "reads": 21546
+  },
+  {
+   "taxon": "Mugil cephalus",
+   "rank": "species",
+   "common_name": "Flathead grey mullet",
+   "reads": 20180
+  },
+  {
+   "taxon": "Eucinostomus gula",
+   "rank": "species",
+   "common_name": "Common mojarra",
+   "reads": 19116
+  },
+  {
+   "taxon": "Lagodon rhomboides",
+   "rank": "species",
+   "common_name": "Bream",
+   "reads": 16382
+  }
+ ],
  "agreement": {
   "compared_with": "MMseqs2",
   "shared_species_calls": 59,

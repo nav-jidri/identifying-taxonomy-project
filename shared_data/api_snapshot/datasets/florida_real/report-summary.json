@@ -79,62 +79,62 @@
  ],
  "unknown_groups": [
   {
-   "label": "Likely a common mullet",
+   "label": "Likely a grey mullet (genus Mugil)",
    "n_asvs": 6,
    "reads": 307122
   },
   {
-   "label": "Likely a common anchovy",
+   "label": "Likely an anchovy (genus Anchoa)",
    "n_asvs": 9,
    "reads": 24126
   },
   {
-   "label": "Likely from family Haemulidae",
+   "label": "Likely a bonnetmouth (genus Conodon)",
    "n_asvs": 5,
    "reads": 8351
   },
   {
-   "label": "Likely a porcupinefish",
+   "label": "Likely a balloonfish (genus Diodon)",
    "n_asvs": 6,
    "reads": 7648
   },
   {
-   "label": "Likely a spot",
+   "label": "Likely a coaker (genus Leiostomus)",
    "n_asvs": 3,
    "reads": 2379
   },
   {
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Gobiosoma)",
    "n_asvs": 1,
    "reads": 1588
   },
   {
-   "label": "Likely a shrimp goby",
+   "label": "Likely a goby (genus Ctenogobius)",
    "n_asvs": 5,
    "reads": 1484
   },
   {
-   "label": "Likely a menhaden",
+   "label": "Likely a clupeid (genus Brevoortia)",
    "n_asvs": 1,
    "reads": 476
   },
   {
-   "label": "Likely a sleeper",
+   "label": "Likely a sleeper goby (genus Dormitator)",
    "n_asvs": 1,
    "reads": 438
   },
   {
-   "label": "Likely a mapo",
+   "label": "Likely a goby (genus Bathygobius)",
    "n_asvs": 1,
    "reads": 403
   },
   {
-   "label": "Likely a worm eel",
+   "label": "Likely a worm eel (genus Myrophis)",
    "n_asvs": 1,
    "reads": 128
   },
   {
-   "label": "Likely a darter goby",
+   "label": "Likely a goby (genus Gobionellus)",
    "n_asvs": 1,
    "reads": 57
   }

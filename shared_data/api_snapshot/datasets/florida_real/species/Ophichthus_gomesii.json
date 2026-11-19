@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Ophichthus gomesii",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Ophichthus gomesii",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

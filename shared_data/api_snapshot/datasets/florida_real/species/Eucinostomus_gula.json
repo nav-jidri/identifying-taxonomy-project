@@ -204,14 +204,14 @@
     "method": "MMseqs2",
     "call": "Eucinostomus gula",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Eucinostomus gula",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Chromis",
     "rank": "genus",
-    "identity": 97.7,
+    "identity": 0.977,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Chromis analis",
     "rank": "species",
-    "identity": 98.27,
+    "identity": 0.9826600000000001,
     "agrees": true
    }
   ]

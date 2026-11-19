@@ -102,14 +102,14 @@
     "method": "MMseqs2",
     "call": "Tetraodon lineatus",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Tetraodon lineatus",
     "rank": "species",
-    "identity": 98.81,
+    "identity": 0.9881,
     "agrees": true
    }
   ]

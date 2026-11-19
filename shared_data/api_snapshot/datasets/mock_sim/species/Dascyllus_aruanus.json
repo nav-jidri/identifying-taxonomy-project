@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Dascyllus aruanus",
     "rank": "species",
-    "identity": 98.8,
+    "identity": 0.988,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Dascyllus aruanus",
     "rank": "species",
-    "identity": 98.82,
+    "identity": 0.98824,
     "agrees": true
    }
   ]

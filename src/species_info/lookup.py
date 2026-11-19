@@ -112,14 +112,18 @@ def get_info(name: str, rank: str, mode: str | None = None, cache_dir: Path = CA
     path = cache_path(name, rank, cache_dir)
     if mode == "live_first":
         info = _fetch(name, rank)
-        if "gbif" in info["sources_ok"]:
+        ok = info["sources_ok"]
+        cached = json.loads(path.read_text()) if path.exists() else {}
+        # GBIF is preferred; WoRMS-only data (taxon missing from GBIF's backbone) is kept unless it would replace a GBIF copy
+        if "gbif" in ok or ("worms" in ok and "gbif" not in cached.get("sources_ok", [])):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(info, indent=2, ensure_ascii=False) + "\n")
             return info | {"data_source": "live", "cached_at": None}
-        log.warning("GBIF match failed for %s (%s); falling back to cache", name, rank)
+        log.warning("no usable live data for %s (%s); falling back to cache", name, rank)
     if path.exists():
         info = copy_empty(name, rank) | json.loads(path.read_text())
         info["image_credit_url"] = info.pop("image_page_url", None) or info["image_credit_url"]  # pre-fix cache files
+        info["top_countries"] = sources.known_countries(info["top_countries"])  # cache files saved before "ZZ" was dropped
         return info | {"data_source": "cache", "cached_at": info.get("fetched_at")}
     return copy_empty(name, rank) | {"data_source": "unavailable", "cached_at": None}
 

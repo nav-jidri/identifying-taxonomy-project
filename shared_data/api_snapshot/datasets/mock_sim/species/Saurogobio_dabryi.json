@@ -74,14 +74,14 @@
     "method": "MMseqs2",
     "call": "Saurogobio dabryi",
     "rank": "species",
-    "identity": 98.3,
+    "identity": 0.983,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Saurogobio dabryi",
     "rank": "species",
-    "identity": 98.31,
+    "identity": 0.9830500000000001,
     "agrees": true
    }
   ]

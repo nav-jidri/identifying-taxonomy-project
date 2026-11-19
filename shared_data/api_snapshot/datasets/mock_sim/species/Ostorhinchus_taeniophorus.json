@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Ostorhinchus taeniophorus",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Ostorhinchus taeniophorus",
     "rank": "species",
-    "identity": 98.21,
+    "identity": 0.98214,
     "agrees": true
    }
   ]

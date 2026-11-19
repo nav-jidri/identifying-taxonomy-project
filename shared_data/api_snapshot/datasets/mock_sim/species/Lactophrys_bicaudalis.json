@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Lactophrys bicaudalis",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Lactophrys bicaudalis",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.99401,
     "agrees": true
    }
   ]

@@ -172,14 +172,14 @@
     "method": "MMseqs2",
     "call": "Centropomus undecimalis",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Centropomus undecimalis",
     "rank": "species",
-    "identity": 99.42,
+    "identity": 0.99419,
     "agrees": true
    }
   ]

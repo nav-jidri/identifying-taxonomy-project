@@ -102,14 +102,14 @@
     "method": "MMseqs2",
     "call": "Chromis",
     "rank": "genus",
-    "identity": 97.1,
+    "identity": 0.971,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Chromis",
     "rank": "genus",
-    "identity": 97.13,
+    "identity": 0.97126,
     "agrees": false
    }
   ]

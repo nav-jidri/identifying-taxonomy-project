@@ -2,7 +2,7 @@
  "groups": [
   {
    "group_id": "cluster_1",
-   "label": "Likely a common mullet",
+   "label": "Likely a grey mullet (genus Mugil)",
    "rank": "genus",
    "taxon": "Mugil",
    "family": "Mugilidae",
@@ -84,7 +84,7 @@
     "cached_at": "2026-11-18T22:38:01+00:00"
    },
    "confidence": 0.6405057871192904,
-   "best_identity": 100.0,
+   "best_identity": 1.0,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 307122,
@@ -114,7 +114,7 @@
   },
   {
    "group_id": "cluster_3",
-   "label": "Likely a common anchovy",
+   "label": "Likely an anchovy (genus Anchoa)",
    "rank": "genus",
    "taxon": "Anchoa",
    "family": "Engraulidae",
@@ -193,7 +193,7 @@
     "cached_at": "2026-11-18T22:12:11+00:00"
    },
    "confidence": 0.6417312937895127,
-   "best_identity": 99.42,
+   "best_identity": 0.99419,
    "possibly_novel": false,
    "n_asvs": 9,
    "reads": 24126,
@@ -223,7 +223,7 @@
   },
   {
    "group_id": "cluster_0",
-   "label": "Likely from family Haemulidae",
+   "label": "Likely a bonnetmouth (genus Conodon)",
    "rank": "genus",
    "taxon": "Conodon",
    "family": "Haemulidae",
@@ -302,7 +302,7 @@
     "cached_at": "2026-11-18T22:19:02+00:00"
    },
    "confidence": 0.4906901195863611,
-   "best_identity": 97.61,
+   "best_identity": 0.9760500000000001,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 8351,
@@ -328,7 +328,7 @@
   },
   {
    "group_id": "cluster_4",
-   "label": "Likely a porcupinefish",
+   "label": "Likely a balloonfish (genus Diodon)",
    "rank": "genus",
    "taxon": "Diodon",
    "family": "Diodontidae",
@@ -409,7 +409,7 @@
     "cached_at": "2026-11-18T23:05:00+00:00"
    },
    "confidence": 0.5540894178591901,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 7648,
@@ -435,7 +435,7 @@
   },
   {
    "group_id": "cluster_2",
-   "label": "Likely a spot",
+   "label": "Likely a coaker (genus Leiostomus)",
    "rank": "genus",
    "taxon": "Leiostomus",
    "family": "Sciaenidae",
@@ -514,7 +514,7 @@
     "cached_at": "2026-11-18T22:33:02+00:00"
    },
    "confidence": 0.5904888874484561,
-   "best_identity": 100.0,
+   "best_identity": 1.0,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 2379,
@@ -541,7 +541,7 @@
   },
   {
    "group_id": "genus_Gobiosoma",
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Gobiosoma)",
    "rank": "genus",
    "taxon": "Gobiosoma",
    "family": "Gobiidae",
@@ -622,7 +622,7 @@
     "cached_at": "2026-11-18T22:28:01+00:00"
    },
    "confidence": 0.9952605860307813,
-   "best_identity": 98.81,
+   "best_identity": 0.9881,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 1588,
@@ -644,7 +644,7 @@
   },
   {
    "group_id": "cluster_5",
-   "label": "Likely a shrimp goby",
+   "label": "Likely a goby (genus Ctenogobius)",
    "rank": "genus",
    "taxon": "Ctenogobius",
    "family": "Gobiidae",
@@ -723,7 +723,7 @@
     "cached_at": "2026-11-18T22:20:00+00:00"
    },
    "confidence": 0.3825005703318655,
-   "best_identity": 100.0,
+   "best_identity": 1.0,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 1484,
@@ -749,7 +749,7 @@
   },
   {
    "group_id": "genus_Brevoortia",
-   "label": "Likely a menhaden",
+   "label": "Likely a clupeid (genus Brevoortia)",
    "rank": "genus",
    "taxon": "Brevoortia",
    "family": "Clupeidae",
@@ -830,7 +830,7 @@
     "cached_at": "2026-11-18T22:15:03+00:00"
    },
    "confidence": 0.7206054925918579,
-   "best_identity": 99.42,
+   "best_identity": 0.99422,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 476,
@@ -843,7 +843,7 @@
   },
   {
    "group_id": "genus_Dormitator",
-   "label": "Likely a sleeper",
+   "label": "Likely a sleeper goby (genus Dormitator)",
    "rank": "genus",
    "taxon": "Dormitator",
    "family": "Eleotridae",
@@ -924,7 +924,7 @@
     "cached_at": "2026-11-18T22:22:02+00:00"
    },
    "confidence": 0.4535066783428192,
-   "best_identity": 96.41,
+   "best_identity": 0.96407,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 438,
@@ -935,7 +935,7 @@
   },
   {
    "group_id": "genus_Bathygobius",
-   "label": "Likely a mapo",
+   "label": "Likely a goby (genus Bathygobius)",
    "rank": "genus",
    "taxon": "Bathygobius",
    "family": "Gobiidae",
@@ -1016,7 +1016,7 @@
     "cached_at": "2026-11-18T22:14:02+00:00"
    },
    "confidence": 0.9964358266629461,
-   "best_identity": 97.01,
+   "best_identity": 0.97006,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 403,
@@ -1027,7 +1027,7 @@
   },
   {
    "group_id": "genus_Myrophis",
-   "label": "Likely a worm eel",
+   "label": "Likely a worm eel (genus Myrophis)",
    "rank": "genus",
    "taxon": "Myrophis",
    "family": "Ophichthidae",
@@ -1106,7 +1106,7 @@
     "cached_at": "2026-11-18T22:39:02+00:00"
    },
    "confidence": 0.9279733787552686,
-   "best_identity": 95.93,
+   "best_identity": 0.9593,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 128,
@@ -1116,7 +1116,7 @@
   },
   {
    "group_id": "genus_Gobionellus",
-   "label": "Likely a darter goby",
+   "label": "Likely a goby (genus Gobionellus)",
    "rank": "genus",
    "taxon": "Gobionellus",
    "family": "Gobiidae",
@@ -1197,7 +1197,7 @@
     "cached_at": "2026-11-18T22:28:02+00:00"
    },
    "confidence": 0.8438523411750793,
-   "best_identity": 96.39,
+   "best_identity": 0.9638599999999999,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 57,

@@ -262,3 +262,10 @@
 - Species info: deduped common names, ISO country names, readable IUCN text, accepted-name/also_known_as, disambiguation skip, monotypic_of, live_first/cache_only modes (env SPECIES_INFO_MODE), parallel prefill (8 threads). Wikipedia needs a 2-slot limit (429s otherwise); full prefill 632 taxa took 51 min. 423 taxa have all three sources.
 - Link check of the first cache (before the fixes): 116 of 244 links were missing or differed from a fresh lookup (e.g. Cyprinidae pointed to "Animal" via a common-name fallback; now rejected unless the page mentions the taxon). Acropomatidae itself was correct in the file; the earlier F1 report quoted it wrongly.
 - Tests: full suite 170 passed. Open issues: monotypic genera are only detected when the page text names a species of that genus (Leiostomus still shows "spot"); 3 taxa not in GBIF backbone (Alpinocottus, Alpinocottus poecilopus, Inu saikaiensis) have no data.
+
+## 2026-11-19 — API fixes found while connecting the frontend
+- Branch: feat/api-server (not committed). Changed: src/species_info/{sources,lookup}.py, tests/test_species_info.py, tests/test_api_server.py, pyproject.toml/uv.lock (dev: httpx).
+- GBIF's "ZZ" (records with no known country) no longer appears in top_countries: dropped in sources.gbif (facetLimit 9, keeps 8) and when reading cache files saved before the fix, so the 204 cached files that contain it need no rewrite.
+- tests/test_api_server.py could not be collected (starlette TestClient needs httpx); httpx added as a dev dependency. Its expected Mugil genus reads were stale (302,631 = asv_000001 alone); with cnn_verified a second Mugil ASV is also a genus call, giving 305,133 from shared_data/runs/real_run.
+- End-to-end check with the React frontend (VITE_API_URL=http://localhost:8000, port 3000): uploading the Florida FASTA + counts + samples ran the full pipeline in ~26 s and reproduced florida_real exactly (46 species, 25 genus/family, 12 unknown groups, 21 samples, MMseqs2 agreement 59/59); species pages fetched live (spot: 168,428 GBIF records).
+- Tests: full suite 188 passed. Open issue: CORS allows only localhost:3000 and :5173.

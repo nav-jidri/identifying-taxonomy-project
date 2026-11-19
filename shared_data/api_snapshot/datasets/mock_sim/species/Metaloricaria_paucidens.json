@@ -83,14 +83,14 @@
     "method": "MMseqs2",
     "call": "Metaloricaria",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Metaloricaria paucidens",
     "rank": "species",
-    "identity": 98.23,
+    "identity": 0.98235,
     "agrees": true
    }
   ]

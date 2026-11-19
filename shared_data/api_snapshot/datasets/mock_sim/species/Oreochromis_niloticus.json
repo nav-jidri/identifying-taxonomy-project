@@ -99,14 +99,14 @@
     "method": "MMseqs2",
     "call": "Oreochromis niloticus",
     "rank": "species",
-    "identity": 99.3,
+    "identity": 0.993,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Oreochromis niloticus",
     "rank": "species",
-    "identity": 100.0,
+    "identity": 1.0,
     "agrees": true
    }
   ]

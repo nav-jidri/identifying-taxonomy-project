@@ -62,14 +62,14 @@
     "method": "MMseqs2",
     "call": "Pseudancistrus pectegenitor",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pseudancistrus pectegenitor",
     "rank": "species",
-    "identity": 98.82,
+    "identity": 0.9881699999999999,
     "agrees": true
    }
   ]

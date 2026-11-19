@@ -220,6 +220,7 @@ def run_pipeline(
                 shutil.copy2(cnn_prob_src, cnn_prob_file)
 
             # 3. Novelty clustering
+            log.info("Clustering unresolved ASVs...")
             t_nov = time.time()
             novelty_out = out / "novelty"
             novelty_pred_file = cluster_unresolved(
@@ -269,6 +270,7 @@ def run_pipeline(
     timings["concatenate_predictions"] = round(time.time() - t_cat, 3)
 
     # 5. Diversity
+    log.info("Computing diversity...")
     t_div = time.time()
     out_diversity_path = out / "diversity.tsv"
     compute_diversity(

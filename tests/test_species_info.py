@@ -36,9 +36,10 @@ def test_schema_names_iucn_and_cache_fallback(monkeypatch, tmp_path):
     assert a["iucn"] == "Least Concern" and a["iucn_code"] == "LC" and a["top_countries"][0]["code"] == "US"
     assert a["class"] == "Teleostei" and a["habitat"]["brackish"] is None and a["image_credit_url"] == "p"
     assert a["links"]["fishbase"].endswith("Mugil-curema.html")
-    fake(monkeypatch, gbif=False)  # GBIF down: cached copy
+    fake(monkeypatch, gbif=False)  # GBIF down: the GBIF cached copy is kept, WoRMS-only data must not replace it
     b = lookup.get_info("Mugil curema", "species", "live_first", tmp_path)
     assert b["data_source"] == "cache" and b["cached_at"] == a["fetched_at"]
+    fake(monkeypatch, gbif=False, worms=False, wiki={"skipped": "x"})
     c = lookup.get_info("Nothing here", "species", "live_first", tmp_path)
     assert c["data_source"] == "unavailable" and set(c) == KEYS and not (tmp_path / "species" / "Nothing_here.json").exists()
 
@@ -94,3 +95,23 @@ def test_prefill_adds_genus_and_family(monkeypatch, tmp_path):
     s = prefill([p], ["cnn"], tmp_path)
     assert (s["found"], s["partial"], s["failed"], s["taxa"]) == (3, 0, 0, 3) and "seconds" in s
     assert (tmp_path / "genus" / "Mugil.json").exists() and (tmp_path / "family" / "Fam.json").exists()
+
+
+def test_taxon_missing_from_gbif_uses_worms_and_wikipedia(monkeypatch, tmp_path):
+    fake(monkeypatch, gbif=False)
+    a = lookup.get_info("Alpinocottus", "genus", "live_first", tmp_path)
+    assert a["data_source"] == "live" and a["sources_ok"] == ["worms", "wikipedia"] and a["class"] == "Teleostei"
+    assert a["habitat"]["marine"] is True and a["description"] and (tmp_path / "genus" / "Alpinocottus.json").exists()
+
+
+def test_unknown_country_zz_dropped_live_and_from_old_cache(monkeypatch, tmp_path):
+    counts = [{"name": "US", "count": 9}, {"name": "ZZ", "count": 7}, {"name": "MX", "count": 3}]
+    monkeypatch.setattr(sources, "_get", lambda url, t, **kw: (
+        {"usageKey": 1, "kingdom": "Animalia", "rank": "SPECIES", "matchType": "EXACT"} if url.endswith("/match")
+        else {"count": 19, "facets": [{"counts": counts}]} if "occurrence" in url else {}))
+    assert [c["code"] for c in sources.gbif("Mugil curema", "species")["top_countries"]] == ["US", "MX"]
+    old = lookup.cache_path("Mugil curema", "species", tmp_path)
+    old.parent.mkdir(parents=True)
+    old.write_text(json.dumps({"top_countries": [{"country": "ZZ", "code": "ZZ", "records": 7},
+                                                 {"country": "Mexico", "code": "MX", "records": 3}]}))
+    assert [c["code"] for c in lookup.get_info("Mugil curema", "species", "cache_only", tmp_path)["top_countries"]] == ["MX"]

@@ -97,14 +97,14 @@
     "method": "MMseqs2",
     "call": "Elacatinus",
     "rank": "genus",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Elacatinus",
     "rank": "genus",
-    "identity": 98.22,
+    "identity": 0.98225,
     "agrees": false
    }
   ]

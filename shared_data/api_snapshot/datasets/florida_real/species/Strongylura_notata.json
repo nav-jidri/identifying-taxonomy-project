@@ -117,14 +117,14 @@
     "method": "MMseqs2",
     "call": "Strongylura notata",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Strongylura notata",
     "rank": "species",
-    "identity": 99.41,
+    "identity": 0.99408,
     "agrees": true
    }
   ]

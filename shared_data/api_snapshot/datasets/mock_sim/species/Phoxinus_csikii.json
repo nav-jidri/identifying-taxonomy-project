@@ -100,14 +100,14 @@
     "method": "MMseqs2",
     "call": "Phoxinus csikii",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Phoxinus csikii",
     "rank": "species",
-    "identity": 98.29,
+    "identity": 0.9828600000000001,
     "agrees": true
    }
   ]

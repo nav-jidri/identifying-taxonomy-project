@@ -2,7 +2,7 @@
  "groups": [
   {
    "group_id": "cluster_1",
-   "label": "Likely a chromis fish",
+   "label": "Likely a damselfish (genus Chromis)",
    "rank": "genus",
    "taxon": "Chromis",
    "family": "Pomacentridae",
@@ -83,7 +83,7 @@
     "cached_at": "2026-11-18T22:18:01+00:00"
    },
    "confidence": 0.6667498300634421,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 22,
    "reads": 7075,
@@ -100,7 +100,7 @@
   },
   {
    "group_id": "cluster_0",
-   "label": "Likely a bullhead",
+   "label": "Likely a baikal sculpin (genus Cottus)",
    "rank": "genus",
    "taxon": "Cottus",
    "family": "Cottidae",
@@ -183,7 +183,7 @@
     "cached_at": "2026-11-18T22:20:02+00:00"
    },
    "confidence": 0.6324907077305483,
-   "best_identity": 99.41,
+   "best_identity": 0.99408,
    "possibly_novel": false,
    "n_asvs": 11,
    "reads": 6873,
@@ -196,7 +196,7 @@
   },
   {
    "group_id": "cluster_44",
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Leptobotia)",
    "rank": "genus",
    "taxon": "Leptobotia",
    "family": "Botiidae",
@@ -240,7 +240,7 @@
     "cached_at": "2026-11-18T22:33:01+00:00"
    },
    "confidence": 0.7883293607500832,
-   "best_identity": 98.84,
+   "best_identity": 0.98844,
    "possibly_novel": false,
    "n_asvs": 7,
    "reads": 6242,
@@ -253,7 +253,7 @@
   },
   {
    "group_id": "cluster_20",
-   "label": "Likely a common snapper",
+   "label": "Likely a fusilier (genus Lutjanus)",
    "rank": "genus",
    "taxon": "Lutjanus",
    "family": "Lutjanidae",
@@ -334,7 +334,7 @@
     "cached_at": "2026-11-18T22:34:02+00:00"
    },
    "confidence": 0.7627309569245851,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 7,
    "reads": 6177,
@@ -345,7 +345,7 @@
   },
   {
    "group_id": "cluster_7",
-   "label": "Likely from family Cynoglossidae",
+   "label": "Likely a tonguefish (genus Cynoglossus)",
    "rank": "genus",
    "taxon": "Cynoglossus",
    "family": "Cynoglossidae",
@@ -424,7 +424,7 @@
     "cached_at": "2026-11-18T22:20:45+00:00"
    },
    "confidence": 0.6207100506942744,
-   "best_identity": 98.29,
+   "best_identity": 0.9828600000000001,
    "possibly_novel": false,
    "n_asvs": 8,
    "reads": 4513,
@@ -437,7 +437,7 @@
   },
   {
    "group_id": "cluster_48",
-   "label": "Likely from family Triacanthodidae",
+   "label": "Likely genus Hollardia",
    "rank": "genus",
    "taxon": "Hollardia",
    "family": "Triacanthodidae",
@@ -516,7 +516,7 @@
     "cached_at": "2026-11-18T22:30:02+00:00"
    },
    "confidence": 0.4942350168945211,
-   "best_identity": 98.23,
+   "best_identity": 0.98235,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 4013,
@@ -529,7 +529,7 @@
   },
   {
    "group_id": "genus_Halichoeres",
-   "label": "Likely a wrass",
+   "label": "Likely a wrasse (genus Halichoeres)",
    "rank": "genus",
    "taxon": "Halichoeres",
    "family": "Labridae",
@@ -608,7 +608,7 @@
     "cached_at": "2026-11-18T22:29:01+00:00"
    },
    "confidence": 0.8931605947414027,
-   "best_identity": 96.45,
+   "best_identity": 0.9645,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 3928,
@@ -618,7 +618,7 @@
   },
   {
    "group_id": "cluster_8",
-   "label": "Likely a common surgeonfish",
+   "label": "Likely a sawtail surgeonfish (genus Acanthurus)",
    "rank": "genus",
    "taxon": "Acanthurus",
    "family": "Acanthuridae",
@@ -702,7 +702,7 @@
     "cached_at": "2026-11-18T22:12:09+00:00"
    },
    "confidence": 0.8571001243224601,
-   "best_identity": 99.41,
+   "best_identity": 0.99408,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 3332,
@@ -714,7 +714,7 @@
   },
   {
    "group_id": "cluster_3",
-   "label": "Likely a southern cavefish",
+   "label": "Likely genus Typhlichthys",
    "rank": "genus",
    "taxon": "Typhlichthys",
    "family": "Amblyopsidae",
@@ -758,7 +758,7 @@
     "cached_at": "2026-11-18T22:57:02+00:00"
    },
    "confidence": 0.6510828566970304,
-   "best_identity": 96.39,
+   "best_identity": 0.9638599999999999,
    "possibly_novel": true,
    "n_asvs": 7,
    "reads": 3283,
@@ -770,7 +770,7 @@
   },
   {
    "group_id": "cluster_51",
-   "label": "Likely from family Gobionidae",
+   "label": "Likely a gudgeon (genus Rhinogobio)",
    "rank": "genus",
    "taxon": "Rhinogobio",
    "family": "Gobionidae",
@@ -819,7 +819,7 @@
     "cached_at": "2026-11-18T22:50:01+00:00"
    },
    "confidence": 0.6288015705872567,
-   "best_identity": 98.87,
+   "best_identity": 0.9887,
    "possibly_novel": false,
    "n_asvs": 8,
    "reads": 2944,
@@ -831,7 +831,7 @@
   },
   {
    "group_id": "cluster_43",
-   "label": "Likely from family Triglidae",
+   "label": "Likely a gurnard (genus Lepidotrigla)",
    "rank": "genus",
    "taxon": "Lepidotrigla",
    "family": "Triglidae",
@@ -910,7 +910,7 @@
     "cached_at": "2026-11-18T22:32:45+00:00"
    },
    "confidence": 0.6089101569183791,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 2932,
@@ -921,7 +921,7 @@
   },
   {
    "group_id": "cluster_14",
-   "label": "Likely a dab",
+   "label": "Likely from the dab family (Pleuronectidae)",
    "rank": "family",
    "taxon": "Pleuronectidae",
    "family": "Pleuronectidae",
@@ -1003,7 +1003,7 @@
     "cached_at": "2026-11-18T22:46:02+00:00"
    },
    "confidence": 0.621019073398525,
-   "best_identity": 99.41,
+   "best_identity": 0.99408,
    "possibly_novel": false,
    "n_asvs": 8,
    "reads": 2868,
@@ -1016,7 +1016,7 @@
   },
   {
    "group_id": "cluster_13",
-   "label": "Likely a rasbora",
+   "label": "Likely a danio (genus Rasbora)",
    "rank": "genus",
    "taxon": "Rasbora",
    "family": "Danionidae",
@@ -1097,7 +1097,7 @@
     "cached_at": "2026-11-18T22:49:03+00:00"
    },
    "confidence": 0.6579189120557847,
-   "best_identity": 96.32,
+   "best_identity": 0.96319,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 2774,
@@ -1107,7 +1107,7 @@
   },
   {
    "group_id": "cluster_50",
-   "label": "Likely a smoothbelly darter",
+   "label": "Likely a perch (genus Etheostoma)",
    "rank": "genus",
    "taxon": "Etheostoma",
    "family": "Percidae",
@@ -1188,7 +1188,7 @@
     "cached_at": "2026-11-18T22:25:00+00:00"
    },
    "confidence": 0.673017959721929,
-   "best_identity": 98.26,
+   "best_identity": 0.98256,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 2621,
@@ -1200,7 +1200,7 @@
   },
   {
    "group_id": "genus_Etelis",
-   "label": "Likely a ruby snapper",
+   "label": "Likely a fusilier (genus Etelis)",
    "rank": "genus",
    "taxon": "Etelis",
    "family": "Lutjanidae",
@@ -1279,7 +1279,7 @@
     "cached_at": "2026-11-18T22:25:03+00:00"
    },
    "confidence": 0.6611910611391068,
-   "best_identity": 96.45,
+   "best_identity": 0.9645,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 2617,
@@ -1289,7 +1289,7 @@
   },
   {
    "group_id": "genus_Plagiogeneion",
-   "label": "Likely from family Emmelichthyidae",
+   "label": "Likely a bonnetmouth (genus Plagiogeneion)",
    "rank": "genus",
    "taxon": "Plagiogeneion",
    "family": "Emmelichthyidae",
@@ -1368,7 +1368,7 @@
     "cached_at": "2026-11-18T22:46:01+00:00"
    },
    "confidence": 0.5760872238315642,
-   "best_identity": 97.04,
+   "best_identity": 0.97041,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 2218,
@@ -1378,7 +1378,7 @@
   },
   {
    "group_id": "cluster_30",
-   "label": "Likely from family Nemacheilidae",
+   "label": "Likely a stone loach (genus Barbatula)",
    "rank": "genus",
    "taxon": "Barbatula",
    "family": "Nemacheilidae",
@@ -1457,7 +1457,7 @@
     "cached_at": "2026-11-18T22:14:01+00:00"
    },
    "confidence": 0.7480201886645871,
-   "best_identity": 98.27,
+   "best_identity": 0.9826600000000001,
    "possibly_novel": false,
    "n_asvs": 7,
    "reads": 2208,
@@ -1469,7 +1469,7 @@
   },
   {
    "group_id": "cluster_38",
-   "label": "Likely from family Sisoridae",
+   "label": "Likely genus Pseudecheneis",
    "rank": "genus",
    "taxon": "Pseudecheneis",
    "family": "Sisoridae",
@@ -1548,7 +1548,7 @@
     "cached_at": "2026-11-18T22:48:45+00:00"
    },
    "confidence": 0.6261600689436388,
-   "best_identity": 97.14,
+   "best_identity": 0.97143,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 2181,
@@ -1560,7 +1560,7 @@
   },
   {
    "group_id": "cluster_11",
-   "label": "Likely a fatsnout rockclimbing goby",
+   "label": "Likely a goby (genus Sicyopterus)",
    "rank": "genus",
    "taxon": "Sicyopterus",
    "family": "Gobiidae",
@@ -1639,7 +1639,7 @@
     "cached_at": "2026-11-18T22:53:00+00:00"
    },
    "confidence": 0.7722442043595947,
-   "best_identity": 98.78,
+   "best_identity": 0.9878,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 2164,
@@ -1650,7 +1650,7 @@
   },
   {
    "group_id": "cluster_24",
-   "label": "Likely from family Agonidae",
+   "label": "Likely a hooknose (genus Aspidophoroides)",
    "rank": "genus",
    "taxon": "Aspidophoroides",
    "family": "Agonidae",
@@ -1729,7 +1729,7 @@
     "cached_at": "2026-11-18T22:13:01+00:00"
    },
    "confidence": 0.6466087418462848,
-   "best_identity": 98.81,
+   "best_identity": 0.9881,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 2108,
@@ -1746,7 +1746,7 @@
    "family": null,
    "info": null,
    "confidence": 0.18572735917401106,
-   "best_identity": 94.22,
+   "best_identity": 0.9422,
    "possibly_novel": true,
    "n_asvs": 4,
    "reads": 2070,
@@ -1757,7 +1757,7 @@
   },
   {
    "group_id": "cluster_42",
-   "label": "Likely a grass carp",
+   "label": "Likely a cultrine cyprinid (genus Ctenopharyngodon)",
    "rank": "genus",
    "taxon": "Ctenopharyngodon",
    "family": "Xenocyprididae",
@@ -1836,7 +1836,7 @@
     "cached_at": "2026-11-18T22:20:03+00:00"
    },
    "confidence": 0.6390024626756297,
-   "best_identity": 98.31,
+   "best_identity": 0.9830500000000001,
    "possibly_novel": false,
    "n_asvs": 8,
    "reads": 2047,
@@ -1849,7 +1849,7 @@
   },
   {
    "group_id": "cluster_9",
-   "label": "Likely a mudskipper",
+   "label": "Likely a goby (genus Periophthalmus)",
    "rank": "genus",
    "taxon": "Periophthalmus",
    "family": "Gobiidae",
@@ -1928,7 +1928,7 @@
     "cached_at": "2026-11-18T22:45:01+00:00"
    },
    "confidence": 0.7864529721487088,
-   "best_identity": 92.26,
+   "best_identity": 0.92262,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 2023,
@@ -1938,7 +1938,7 @@
   },
   {
    "group_id": "cluster_18",
-   "label": "Likely a spined loach",
+   "label": "Likely a botiid loach (genus Cobitis)",
    "rank": "genus",
    "taxon": "Cobitis",
    "family": "Cobitidae",
@@ -2019,7 +2019,7 @@
     "cached_at": "2026-11-18T22:19:02+00:00"
    },
    "confidence": 0.5772961697110319,
-   "best_identity": 97.78,
+   "best_identity": 0.9777800000000001,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1969,
@@ -2030,7 +2030,7 @@
   },
   {
    "group_id": "cluster_59",
-   "label": "Likely from family Bramidae",
+   "label": "Likely a bream (genus Taractes)",
    "rank": "genus",
    "taxon": "Taractes",
    "family": "Bramidae",
@@ -2109,7 +2109,7 @@
     "cached_at": "2026-11-18T22:56:01+00:00"
    },
    "confidence": 0.6143799631437209,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 7,
    "reads": 1925,
@@ -2121,7 +2121,7 @@
   },
   {
    "group_id": "cluster_17",
-   "label": "Likely a redbelly dace",
+   "label": "Likely a true minnow (genus Phoxinus)",
    "rank": "genus",
    "taxon": "Phoxinus",
    "family": "Leuciscidae",
@@ -2200,7 +2200,7 @@
     "cached_at": "2026-11-18T22:45:02+00:00"
    },
    "confidence": 0.8702586428726894,
-   "best_identity": 98.86,
+   "best_identity": 0.98857,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1818,
@@ -2210,7 +2210,7 @@
   },
   {
    "group_id": "genus_Promethichthys",
-   "label": "Likely from family Gempylidae",
+   "label": "Likely genus Promethichthys",
    "rank": "genus",
    "taxon": "Promethichthys",
    "family": "Gempylidae",
@@ -2289,7 +2289,7 @@
     "cached_at": "2026-11-18T22:48:03+00:00"
    },
    "confidence": 0.8912026584148407,
-   "best_identity": 96.53,
+   "best_identity": 0.96532,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 1803,
@@ -2299,7 +2299,7 @@
   },
   {
    "group_id": "genus_Hypselobarbus",
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Hypselobarbus)",
    "rank": "genus",
    "taxon": "Hypselobarbus",
    "family": "Cyprinidae",
@@ -2353,7 +2353,7 @@
     "cached_at": "2026-11-18T22:30:03+00:00"
    },
    "confidence": 0.546567500801757,
-   "best_identity": 97.7,
+   "best_identity": 0.9770099999999999,
    "possibly_novel": false,
    "n_asvs": 2,
    "reads": 1654,
@@ -2363,7 +2363,7 @@
   },
   {
    "group_id": "genus_Microphysogobio",
-   "label": "Likely a longnose gudgeon",
+   "label": "Likely a gudgeon (genus Microphysogobio)",
    "rank": "genus",
    "taxon": "Microphysogobio",
    "family": "Gobionidae",
@@ -2442,7 +2442,7 @@
     "cached_at": "2026-11-18T22:37:02+00:00"
    },
    "confidence": 0.6362765362240737,
-   "best_identity": 96.63,
+   "best_identity": 0.9662900000000001,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 1626,
@@ -2452,7 +2452,7 @@
   },
   {
    "group_id": "cluster_53",
-   "label": "Likely a botia",
+   "label": "Likely from the botia family (Botiidae)",
    "rank": "family",
    "taxon": "Botiidae",
    "family": "Botiidae",
@@ -2518,7 +2518,7 @@
     "cached_at": "2026-11-18T22:15:02+00:00"
    },
    "confidence": 0.29647452450456585,
-   "best_identity": 98.84,
+   "best_identity": 0.98844,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 1556,
@@ -2529,7 +2529,7 @@
   },
   {
    "group_id": "cluster_19",
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Gymnocypris)",
    "rank": "genus",
    "taxon": "Gymnocypris",
    "family": "Cyprinidae",
@@ -2573,7 +2573,7 @@
     "cached_at": "2026-11-18T22:28:01+00:00"
    },
    "confidence": 0.6660366250522808,
-   "best_identity": 97.71,
+   "best_identity": 0.97714,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1504,
@@ -2584,7 +2584,7 @@
   },
   {
    "group_id": "cluster_55",
-   "label": "Likely a halfbeak",
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
    "rank": "genus",
    "taxon": "Hyporhamphus",
    "family": "Hemiramphidae",
@@ -2663,7 +2663,7 @@
     "cached_at": "2026-11-18T22:31:02+00:00"
    },
    "confidence": 0.4846857058561606,
-   "best_identity": 97.02,
+   "best_identity": 0.97024,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1467,
@@ -2674,7 +2674,7 @@
   },
   {
    "group_id": "cluster_26",
-   "label": "Likely a goby",
+   "label": "Likely from the goby family (Gobiidae)",
    "rank": "family",
    "taxon": "Gobiidae",
    "family": "Gobiidae",
@@ -2756,7 +2756,7 @@
     "cached_at": "2026-11-18T22:27:02+00:00"
    },
    "confidence": 0.6117931908840462,
-   "best_identity": 96.43,
+   "best_identity": 0.96429,
    "possibly_novel": true,
    "n_asvs": 8,
    "reads": 1461,
@@ -2769,7 +2769,7 @@
   },
   {
    "group_id": "cluster_23",
-   "label": "Likely a common sucker",
+   "label": "Likely a sucker (genus Pantosteus)",
    "rank": "genus",
    "taxon": "Pantosteus",
    "family": "Catostomidae",
@@ -2848,7 +2848,7 @@
     "cached_at": "2026-11-18T22:44:02+00:00"
    },
    "confidence": 0.7626926144046593,
-   "best_identity": 99.42,
+   "best_identity": 0.99419,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 1442,
@@ -2860,7 +2860,7 @@
   },
   {
    "group_id": "cluster_12",
-   "label": "Likely a lantern shark",
+   "label": "Likely a lantern shark (genus Etmopterus)",
    "rank": "genus",
    "taxon": "Etmopterus",
    "family": "Etmopteridae",
@@ -2941,7 +2941,7 @@
     "cached_at": "2026-11-18T22:25:01+00:00"
    },
    "confidence": 0.9586844721727535,
-   "best_identity": 98.39,
+   "best_identity": 0.98387,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 1390,
@@ -2953,7 +2953,7 @@
   },
   {
    "group_id": "cluster_31",
-   "label": "Likely from family Cobitidae",
+   "label": "Likely a botiid loach (genus Kichulchoia)",
    "rank": "genus",
    "taxon": "Kichulchoia",
    "family": "Cobitidae",
@@ -2997,7 +2997,7 @@
     "cached_at": "2026-11-18T22:31:45+00:00"
    },
    "confidence": 0.4859799419509727,
-   "best_identity": 96.53,
+   "best_identity": 0.96532,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 1382,
@@ -3007,7 +3007,7 @@
   },
   {
    "group_id": "cluster_37",
-   "label": "Likely from family Callionymidae",
+   "label": "Likely a dragonet (genus Dactylopus)",
    "rank": "genus",
    "taxon": "Dactylopus",
    "family": "Callionymidae",
@@ -3086,7 +3086,7 @@
     "cached_at": "2026-11-18T22:21:01+00:00"
    },
    "confidence": 0.4432472823798211,
-   "best_identity": 98.8,
+   "best_identity": 0.98795,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 1272,
@@ -3097,7 +3097,7 @@
   },
   {
    "group_id": "genus_Chaunax",
-   "label": "Likely from family Chaunacidae",
+   "label": "Likely a sea toad (genus Chaunax)",
    "rank": "genus",
    "taxon": "Chaunax",
    "family": "Chaunacidae",
@@ -3176,7 +3176,7 @@
     "cached_at": "2026-11-18T22:18:00+00:00"
    },
    "confidence": 0.954304676502943,
-   "best_identity": 97.02,
+   "best_identity": 0.97024,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 1222,
@@ -3186,7 +3186,7 @@
   },
   {
    "group_id": "genus_Poeciliopsis",
-   "label": "Likely a desert topminnow",
+   "label": "Likely a live-bearers and topminnow (genus Poeciliopsis)",
    "rank": "genus",
    "taxon": "Poeciliopsis",
    "family": "Poeciliidae",
@@ -3265,7 +3265,7 @@
     "cached_at": "2026-11-18T22:46:02+00:00"
    },
    "confidence": 0.5844343155622482,
-   "best_identity": 97.63,
+   "best_identity": 0.9763299999999999,
    "possibly_novel": false,
    "n_asvs": 2,
    "reads": 1120,
@@ -3276,7 +3276,7 @@
   },
   {
    "group_id": "cluster_36",
-   "label": "Likely a large gar",
+   "label": "Likely a gar pike (genus Atractosteus)",
    "rank": "genus",
    "taxon": "Atractosteus",
    "family": "Lepisosteidae",
@@ -3357,7 +3357,7 @@
     "cached_at": "2026-11-18T22:13:01+00:00"
    },
    "confidence": 0.7574411667883396,
-   "best_identity": 98.89,
+   "best_identity": 0.9888899999999999,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 1088,
@@ -3367,7 +3367,7 @@
   },
   {
    "group_id": "cluster_25",
-   "label": "Likely a monkfish",
+   "label": "Likely an anglerfish (genus Lophius)",
    "rank": "genus",
    "taxon": "Lophius",
    "family": "Lophiidae",
@@ -3446,7 +3446,7 @@
     "cached_at": "2026-11-18T22:05:50+00:00"
    },
    "confidence": 0.5433673427905887,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1075,
@@ -3456,7 +3456,7 @@
   },
   {
    "group_id": "cluster_58",
-   "label": "Likely a tusked goby",
+   "label": "Likely a goby (genus Risor)",
    "rank": "genus",
    "taxon": "Risor",
    "family": "Gobiidae",
@@ -3535,7 +3535,7 @@
     "cached_at": "2026-11-18T22:51:03+00:00"
    },
    "confidence": 0.4468129575252533,
-   "best_identity": 95.83,
+   "best_identity": 0.95833,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 1061,
@@ -3545,7 +3545,7 @@
   },
   {
    "group_id": "cluster_10",
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Oligolepis)",
    "rank": "genus",
    "taxon": "Oligolepis",
    "family": "Gobiidae",
@@ -3626,7 +3626,7 @@
     "cached_at": "2026-11-18T22:41:01+00:00"
    },
    "confidence": 0.5832606521984094,
-   "best_identity": 98.2,
+   "best_identity": 0.9820399999999999,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 1041,
@@ -3637,7 +3637,7 @@
   },
   {
    "group_id": "cluster_29",
-   "label": "Likely an atlantic salmon",
+   "label": "Likely a salmonid (genus Salmo)",
    "rank": "genus",
    "taxon": "Salmo",
    "family": "Salmonidae",
@@ -3719,7 +3719,7 @@
     "cached_at": "2026-11-18T22:08:48+00:00"
    },
    "confidence": 0.7444282589713112,
-   "best_identity": 98.82,
+   "best_identity": 0.98824,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 858,
@@ -3731,7 +3731,7 @@
   },
   {
    "group_id": "cluster_27",
-   "label": "Likely a brotula",
+   "label": "Likely a brotula (genus Brotula)",
    "rank": "genus",
    "taxon": "Brotula",
    "family": "Ophidiidae",
@@ -3810,7 +3810,7 @@
     "cached_at": "2026-11-18T22:16:03+00:00"
    },
    "confidence": 0.30871897150567257,
-   "best_identity": 96.43,
+   "best_identity": 0.96429,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 835,
@@ -3820,7 +3820,7 @@
   },
   {
    "group_id": "cluster_33",
-   "label": "Likely an eastern shiner",
+   "label": "Likely a true minnow (genus Notropis)",
    "rank": "genus",
    "taxon": "Notropis",
    "family": "Leuciscidae",
@@ -3899,7 +3899,7 @@
     "cached_at": "2026-11-18T22:41:02+00:00"
    },
    "confidence": 0.3735546283981724,
-   "best_identity": 97.16,
+   "best_identity": 0.9715900000000001,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 835,
@@ -3909,7 +3909,7 @@
   },
   {
    "group_id": "genus_Serrivomer",
-   "label": "Likely from family Serrivomeridae",
+   "label": "Likely genus Serrivomer",
    "rank": "genus",
    "taxon": "Serrivomer",
    "family": "Serrivomeridae",
@@ -3988,7 +3988,7 @@
     "cached_at": "2026-11-18T22:52:45+00:00"
    },
    "confidence": 0.8818406090140343,
-   "best_identity": 95.86,
+   "best_identity": 0.95858,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 741,
@@ -3998,7 +3998,7 @@
   },
   {
    "group_id": "genus_Neoplecostomus",
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Neoplecostomus)",
    "rank": "genus",
    "taxon": "Neoplecostomus",
    "family": "Loricariidae",
@@ -4057,7 +4057,7 @@
     "cached_at": "2026-11-18T22:40:00+00:00"
    },
    "confidence": 0.8932749074592721,
-   "best_identity": 94.77,
+   "best_identity": 0.94767,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 700,
@@ -4067,7 +4067,7 @@
   },
   {
    "group_id": "genus_Syncrossus",
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Syncrossus)",
    "rank": "genus",
    "taxon": "Syncrossus",
    "family": "Botiidae",
@@ -4146,7 +4146,7 @@
     "cached_at": "2026-11-18T22:55:01+00:00"
    },
    "confidence": 0.9582320018689643,
-   "best_identity": 97.65,
+   "best_identity": 0.9764700000000001,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 690,
@@ -4156,7 +4156,7 @@
   },
   {
    "group_id": "cluster_34",
-   "label": "Likely from family Myctophidae",
+   "label": "Likely a lanternfish (genus Lampanyctus)",
    "rank": "genus",
    "taxon": "Lampanyctus",
    "family": "Myctophidae",
@@ -4235,7 +4235,7 @@
     "cached_at": "2026-11-18T22:32:01+00:00"
    },
    "confidence": 0.630583983798309,
-   "best_identity": 99.42,
+   "best_identity": 0.99419,
    "possibly_novel": false,
    "n_asvs": 7,
    "reads": 663,
@@ -4249,7 +4249,7 @@
   },
   {
    "group_id": "genus_Hyporhamphus",
-   "label": "Likely a halfbeak",
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
    "rank": "genus",
    "taxon": "Hyporhamphus",
    "family": "Hemiramphidae",
@@ -4328,7 +4328,7 @@
     "cached_at": "2026-11-18T22:31:02+00:00"
    },
    "confidence": 0.8378767990645883,
-   "best_identity": 95.81,
+   "best_identity": 0.95808,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 652,
@@ -4338,7 +4338,7 @@
   },
   {
    "group_id": "cluster_22",
-   "label": "Likely from family Terapontidae",
+   "label": "Likely a grunter (genus Hephaestus)",
    "rank": "genus",
    "taxon": "Hephaestus",
    "family": "Terapontidae",
@@ -4407,7 +4407,7 @@
     "cached_at": "2026-11-18T22:30:01+00:00"
    },
    "confidence": 0.3921389991106126,
-   "best_identity": 95.86,
+   "best_identity": 0.95858,
    "possibly_novel": true,
    "n_asvs": 7,
    "reads": 617,
@@ -4420,7 +4420,7 @@
   },
   {
    "group_id": "cluster_49",
-   "label": "Likely from family Zoarcidae",
+   "label": "Likely an eelpout (genus Lycodes)",
    "rank": "genus",
    "taxon": "Lycodes",
    "family": "Zoarcidae",
@@ -4499,7 +4499,7 @@
     "cached_at": "2026-11-18T22:35:01+00:00"
    },
    "confidence": 0.5766066469931275,
-   "best_identity": 98.22,
+   "best_identity": 0.98225,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 609,
@@ -4510,7 +4510,7 @@
   },
   {
    "group_id": "genus_Fistularia",
-   "label": "Likely a cornetfish",
+   "label": "Likely a cornetfish (genus Fistularia)",
    "rank": "genus",
    "taxon": "Fistularia",
    "family": "Fistulariidae",
@@ -4589,7 +4589,7 @@
     "cached_at": "2026-11-18T22:26:02+00:00"
    },
    "confidence": 0.6722345054149628,
-   "best_identity": 95.21,
+   "best_identity": 0.9521,
    "possibly_novel": true,
    "n_asvs": 4,
    "reads": 591,
@@ -4600,7 +4600,7 @@
   },
   {
    "group_id": "genus_Callionymus",
-   "label": "Likely from family Callionymidae",
+   "label": "Likely a dragonet (genus Callionymus)",
    "rank": "genus",
    "taxon": "Callionymus",
    "family": "Callionymidae",
@@ -4679,7 +4679,7 @@
     "cached_at": "2026-11-18T22:16:01+00:00"
    },
    "confidence": 0.9214571654438259,
-   "best_identity": 96.36,
+   "best_identity": 0.96364,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 565,
@@ -4689,7 +4689,7 @@
   },
   {
    "group_id": "cluster_54",
-   "label": "Likely from family Belonidae",
+   "label": "Likely genus Tylosurus",
    "rank": "genus",
    "taxon": "Tylosurus",
    "family": "Belonidae",
@@ -4768,7 +4768,7 @@
     "cached_at": "2026-11-18T22:57:02+00:00"
    },
    "confidence": 0.494623622694193,
-   "best_identity": 99.4,
+   "best_identity": 0.99398,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 561,
@@ -4779,7 +4779,7 @@
   },
   {
    "group_id": "genus_Acantholabrus",
-   "label": "Likely from family Labridae",
+   "label": "Likely a wrasse (genus Acantholabrus)",
    "rank": "genus",
    "taxon": "Acantholabrus",
    "family": "Labridae",
@@ -4858,7 +4858,7 @@
     "cached_at": "2026-11-18T22:12:09+00:00"
    },
    "confidence": 0.6164242625236511,
-   "best_identity": 97.65,
+   "best_identity": 0.9764700000000001,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 561,
@@ -4868,7 +4868,7 @@
   },
   {
    "group_id": "cluster_47",
-   "label": "Likely a silvery minnow",
+   "label": "Likely a true minnow (genus Hybognathus)",
    "rank": "genus",
    "taxon": "Hybognathus",
    "family": "Leuciscidae",
@@ -4942,7 +4942,7 @@
     "cached_at": "2026-11-18T22:30:02+00:00"
    },
    "confidence": 0.6082081374091407,
-   "best_identity": 98.86,
+   "best_identity": 0.9886400000000001,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 542,
@@ -4953,7 +4953,7 @@
   },
   {
    "group_id": "genus_Noturus",
-   "label": "Likely a madtom",
+   "label": "Likely a blindcat (genus Noturus)",
    "rank": "genus",
    "taxon": "Noturus",
    "family": "Ictaluridae",
@@ -5027,7 +5027,7 @@
     "cached_at": "2026-11-18T22:41:00+00:00"
    },
    "confidence": 0.8399750347598456,
-   "best_identity": 98.82,
+   "best_identity": 0.98824,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 533,
@@ -5037,7 +5037,7 @@
   },
   {
    "group_id": "genus_Eviota",
-   "label": "Likely an eviota",
+   "label": "Likely a goby (genus Eviota)",
    "rank": "genus",
    "taxon": "Eviota",
    "family": "Gobiidae",
@@ -5119,7 +5119,7 @@
     "cached_at": "2026-11-18T22:26:01+00:00"
    },
    "confidence": 0.9797625208217369,
-   "best_identity": 96.41,
+   "best_identity": 0.96407,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 532,
@@ -5129,7 +5129,7 @@
   },
   {
    "group_id": "cluster_41",
-   "label": "Likely from family Cyprinidae",
+   "label": "Likely a carp (genus Folifer)",
    "rank": "genus",
    "taxon": "Folifer",
    "family": "Cyprinidae",
@@ -5193,7 +5193,7 @@
     "cached_at": "2026-11-18T22:26:03+00:00"
    },
    "confidence": 0.45680641134579975,
-   "best_identity": 95.38,
+   "best_identity": 0.95376,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 522,
@@ -5203,7 +5203,7 @@
   },
   {
    "group_id": "cluster_45",
-   "label": "Likely a mackerel barb",
+   "label": "Likely a danio (genus Opsarius)",
    "rank": "genus",
    "taxon": "Opsarius",
    "family": "Danionidae",
@@ -5282,7 +5282,7 @@
     "cached_at": "2026-11-18T22:43:02+00:00"
    },
    "confidence": 0.6575311323006948,
-   "best_identity": 97.73,
+   "best_identity": 0.9772700000000001,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 516,
@@ -5293,7 +5293,7 @@
   },
   {
    "group_id": "cluster_35",
-   "label": "Likely a common moray",
+   "label": "Likely a moray eel (genus Gymnothorax)",
    "rank": "genus",
    "taxon": "Gymnothorax",
    "family": "Muraenidae",
@@ -5372,7 +5372,7 @@
     "cached_at": "2026-11-18T22:29:02+00:00"
    },
    "confidence": 0.7995054347181707,
-   "best_identity": 98.22,
+   "best_identity": 0.98225,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 512,
@@ -5384,7 +5384,7 @@
   },
   {
    "group_id": "cluster_5",
-   "label": "Likely a goby",
+   "label": "Likely from the goby family (Gobiidae)",
    "rank": "family",
    "taxon": "Gobiidae",
    "family": "Gobiidae",
@@ -5466,7 +5466,7 @@
     "cached_at": "2026-11-18T22:27:02+00:00"
    },
    "confidence": 0.4703546312635485,
-   "best_identity": 98.82,
+   "best_identity": 0.98824,
    "possibly_novel": false,
    "n_asvs": 6,
    "reads": 481,
@@ -5478,7 +5478,7 @@
   },
   {
    "group_id": "cluster_39",
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Cteniloricaria)",
    "rank": "genus",
    "taxon": "Cteniloricaria",
    "family": "Loricariidae",
@@ -5557,7 +5557,7 @@
     "cached_at": "2026-11-18T22:19:45+00:00"
    },
    "confidence": 0.6970438722141115,
-   "best_identity": 98.84,
+   "best_identity": 0.9883700000000001,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 438,
@@ -5568,7 +5568,7 @@
   },
   {
    "group_id": "genus_Ophichthus",
-   "label": "Likely a snake eel",
+   "label": "Likely a worm eel (genus Ophichthus)",
    "rank": "genus",
    "taxon": "Ophichthus",
    "family": "Ophichthidae",
@@ -5647,7 +5647,7 @@
     "cached_at": "2026-11-18T22:42:02+00:00"
    },
    "confidence": 0.9563470302408632,
-   "best_identity": 97.67,
+   "best_identity": 0.97674,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 425,
@@ -5657,7 +5657,7 @@
   },
   {
    "group_id": "cluster_2",
-   "label": "Likely from family Centropomidae",
+   "label": "Likely a snook (genus Lates)",
    "rank": "genus",
    "taxon": "Lates",
    "family": "Centropomidae",
@@ -5736,7 +5736,7 @@
     "cached_at": "2026-11-18T22:32:02+00:00"
    },
    "confidence": 0.3153340957917627,
-   "best_identity": 98.23,
+   "best_identity": 0.98235,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 403,
@@ -5747,7 +5747,7 @@
   },
   {
    "group_id": "genus_Xenurobrycon",
-   "label": "Likely from family Stevardiidae",
+   "label": "Likely genus Xenurobrycon",
    "rank": "genus",
    "taxon": "Xenurobrycon",
    "family": "Stevardiidae",
@@ -5816,7 +5816,7 @@
     "cached_at": "2026-11-18T22:57:46+00:00"
    },
    "confidence": 0.8449154496192932,
-   "best_identity": 96.51,
+   "best_identity": 0.96512,
    "possibly_novel": true,
    "n_asvs": 3,
    "reads": 385,
@@ -5826,7 +5826,7 @@
   },
   {
    "group_id": "cluster_6",
-   "label": "Likely a rhinogoby",
+   "label": "Likely a goby (genus Rhinogobius)",
    "rank": "genus",
    "taxon": "Rhinogobius",
    "family": "Gobiidae",
@@ -5905,7 +5905,7 @@
     "cached_at": "2026-11-18T22:50:02+00:00"
    },
    "confidence": 0.787157338256795,
-   "best_identity": 98.82,
+   "best_identity": 0.9881699999999999,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 379,
@@ -5917,7 +5917,7 @@
   },
   {
    "group_id": "genus_Inegocia",
-   "label": "Likely from family Platycephalidae",
+   "label": "Likely a flathead (genus Inegocia)",
    "rank": "genus",
    "taxon": "Inegocia",
    "family": "Platycephalidae",
@@ -5996,7 +5996,7 @@
     "cached_at": "2026-11-18T22:30:04+00:00"
    },
    "confidence": 0.8699720335425809,
-   "best_identity": 93.45,
+   "best_identity": 0.93452,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 365,
@@ -6006,7 +6006,7 @@
   },
   {
    "group_id": "cluster_4",
-   "label": "Likely a goby",
+   "label": "Likely a goby (genus Gymnogobius)",
    "rank": "genus",
    "taxon": "Gymnogobius",
    "family": "Gobiidae",
@@ -6075,7 +6075,7 @@
     "cached_at": "2026-11-18T22:28:02+00:00"
    },
    "confidence": 0.858120369950484,
-   "best_identity": 98.2,
+   "best_identity": 0.9820399999999999,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 356,
@@ -6086,7 +6086,7 @@
   },
   {
    "group_id": "cluster_56",
-   "label": "Likely a soapfish",
+   "label": "Likely a grouper (genus Rypticus)",
    "rank": "genus",
    "taxon": "Rypticus",
    "family": "Serranidae",
@@ -6165,7 +6165,7 @@
     "cached_at": "2026-11-18T22:51:01+00:00"
    },
    "confidence": 0.8969823981945714,
-   "best_identity": 99.39,
+   "best_identity": 0.9939,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 349,
@@ -6177,7 +6177,7 @@
   },
   {
    "group_id": "genus_Eumecichthys",
-   "label": "Likely from family Lophotidae",
+   "label": "Likely a crestfish (genus Eumecichthys)",
    "rank": "genus",
    "taxon": "Eumecichthys",
    "family": "Lophotidae",
@@ -6256,7 +6256,7 @@
     "cached_at": "2026-11-18T22:25:04+00:00"
    },
    "confidence": 0.677081286907196,
-   "best_identity": 97.63,
+   "best_identity": 0.9763299999999999,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 343,
@@ -6266,7 +6266,7 @@
   },
   {
    "group_id": "cluster_52",
-   "label": "Likely from family Gobionidae",
+   "label": "Likely a gudgeon (genus Saurogobio)",
    "rank": "genus",
    "taxon": "Saurogobio",
    "family": "Gobionidae",
@@ -6345,7 +6345,7 @@
     "cached_at": "2026-11-18T22:51:45+00:00"
    },
    "confidence": 0.5926491650922784,
-   "best_identity": 98.87,
+   "best_identity": 0.9887,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 320,
@@ -6356,7 +6356,7 @@
   },
   {
    "group_id": "family_Leuciscidae",
-   "label": "Likely a true minnow",
+   "label": "Likely from the true minnow family (Leuciscidae)",
    "rank": "family",
    "taxon": "Leuciscidae",
    "family": "Leuciscidae",
@@ -6435,7 +6435,7 @@
     "cached_at": "2026-11-18T22:33:03+00:00"
    },
    "confidence": 0.949602570965137,
-   "best_identity": 95.38,
+   "best_identity": 0.95376,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 248,
@@ -6445,7 +6445,7 @@
   },
   {
    "group_id": "cluster_32",
-   "label": "Likely from family Loricariidae",
+   "label": "Likely an armored catfish (genus Loricariichthys)",
    "rank": "genus",
    "taxon": "Loricariichthys",
    "family": "Loricariidae",
@@ -6524,7 +6524,7 @@
     "cached_at": "2026-11-18T22:34:01+00:00"
    },
    "confidence": 0.42679895617766306,
-   "best_identity": 97.13,
+   "best_identity": 0.97126,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 224,
@@ -6535,7 +6535,7 @@
   },
   {
    "group_id": "cluster_57",
-   "label": "Likely a dwarf angelfish",
+   "label": "Likely genus Centropyge",
    "rank": "genus",
    "taxon": "Centropyge",
    "family": "Pomacanthidae",
@@ -6614,7 +6614,7 @@
     "cached_at": "2026-11-18T22:17:02+00:00"
    },
    "confidence": 0.5859293673556749,
-   "best_identity": 99.39,
+   "best_identity": 0.9939,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 209,
@@ -6625,7 +6625,7 @@
   },
   {
    "group_id": "cluster_21",
-   "label": "Likely a logperch",
+   "label": "Likely a perch (genus Percina)",
    "rank": "genus",
    "taxon": "Percina",
    "family": "Percidae",
@@ -6701,7 +6701,7 @@
     "cached_at": "2026-11-18T22:45:01+00:00"
    },
    "confidence": 0.9131895554504202,
-   "best_identity": 98.21,
+   "best_identity": 0.98214,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 203,
@@ -6711,7 +6711,7 @@
   },
   {
    "group_id": "genus_Erimystax",
-   "label": "Likely a slender chub",
+   "label": "Likely a true minnow (genus Erimystax)",
    "rank": "genus",
    "taxon": "Erimystax",
    "family": "Leuciscidae",
@@ -6760,7 +6760,7 @@
     "cached_at": "2026-11-18T22:24:01+00:00"
    },
    "confidence": 0.747827127808705,
-   "best_identity": 98.88,
+   "best_identity": 0.9887600000000001,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 184,
@@ -6770,7 +6770,7 @@
   },
   {
    "group_id": "genus_Malacoctenus",
-   "label": "Likely from family Labrisomidae",
+   "label": "Likely genus Malacoctenus",
    "rank": "genus",
    "taxon": "Malacoctenus",
    "family": "Labrisomidae",
@@ -6849,7 +6849,7 @@
     "cached_at": "2026-11-18T22:35:02+00:00"
    },
    "confidence": 0.9810883682512213,
-   "best_identity": 95.86,
+   "best_identity": 0.95858,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 176,
@@ -6859,7 +6859,7 @@
   },
   {
    "group_id": "genus_Chelon",
-   "label": "Likely from family Mugilidae",
+   "label": "Likely a grey mullet (genus Chelon)",
    "rank": "genus",
    "taxon": "Chelon",
    "family": "Mugilidae",
@@ -6938,7 +6938,7 @@
     "cached_at": "2026-11-18T22:18:01+00:00"
    },
    "confidence": 0.8474814843418699,
-   "best_identity": 96.51,
+   "best_identity": 0.96512,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 169,
@@ -6948,7 +6948,7 @@
   },
   {
    "group_id": "cluster_46",
-   "label": "Likely a bigeye chub",
+   "label": "Likely a true minnow (genus Hybopsis)",
    "rank": "genus",
    "taxon": "Hybopsis",
    "family": "Leuciscidae",
@@ -7012,7 +7012,7 @@
     "cached_at": "2026-11-18T22:30:03+00:00"
    },
    "confidence": 0.46418031116604175,
-   "best_identity": 98.3,
+   "best_identity": 0.98295,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 152,
@@ -7023,7 +7023,7 @@
   },
   {
    "group_id": "cluster_28",
-   "label": "Likely a gray shark",
+   "label": "Likely a requiem shark (genus Carcharhinus)",
    "rank": "genus",
    "taxon": "Carcharhinus",
    "family": "Carcharhinidae",
@@ -7104,7 +7104,7 @@
     "cached_at": "2026-11-18T22:02:33+00:00"
    },
    "confidence": 0.5753687510965392,
-   "best_identity": 97.81,
+   "best_identity": 0.9781399999999999,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 142,
@@ -7115,7 +7115,7 @@
   },
   {
    "group_id": "genus_Hybognathus",
-   "label": "Likely a silvery minnow",
+   "label": "Likely a true minnow (genus Hybognathus)",
    "rank": "genus",
    "taxon": "Hybognathus",
    "family": "Leuciscidae",
@@ -7189,7 +7189,7 @@
     "cached_at": "2026-11-18T22:30:02+00:00"
    },
    "confidence": 0.4767784494906664,
-   "best_identity": 98.86,
+   "best_identity": 0.9886400000000001,
    "possibly_novel": false,
    "n_asvs": 2,
    "reads": 135,
@@ -7199,7 +7199,7 @@
   },
   {
    "group_id": "genus_Bodianus",
-   "label": "Likely a hogfish",
+   "label": "Likely a wrasse (genus Bodianus)",
    "rank": "genus",
    "taxon": "Bodianus",
    "family": "Labridae",
@@ -7280,7 +7280,7 @@
     "cached_at": "2026-11-18T22:15:01+00:00"
    },
    "confidence": 0.8719163186474361,
-   "best_identity": 98.83,
+   "best_identity": 0.9883,
    "possibly_novel": false,
    "n_asvs": 2,
    "reads": 129,
@@ -7290,7 +7290,7 @@
   },
   {
    "group_id": "genus_Iriatherina",
-   "label": "Likely from family Melanotaeniidae",
+   "label": "Likely a blue eye (genus Iriatherina)",
    "rank": "genus",
    "taxon": "Iriatherina",
    "family": "Melanotaeniidae",
@@ -7354,7 +7354,7 @@
     "cached_at": "2026-11-18T22:31:01+00:00"
    },
    "confidence": 0.7357917666435242,
-   "best_identity": 95.21,
+   "best_identity": 0.9521,
    "possibly_novel": true,
    "n_asvs": 5,
    "reads": 128,
@@ -7365,7 +7365,7 @@
   },
   {
    "group_id": "genus_Muraenesox",
-   "label": "Likely from family Muraenesocidae",
+   "label": "Likely a false conger eel (genus Muraenesox)",
    "rank": "genus",
    "taxon": "Muraenesox",
    "family": "Muraenesocidae",
@@ -7444,7 +7444,7 @@
     "cached_at": "2026-11-18T22:38:45+00:00"
    },
    "confidence": 0.9347779024392366,
-   "best_identity": 94.19,
+   "best_identity": 0.94186,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 105,
@@ -7454,7 +7454,7 @@
   },
   {
    "group_id": "cluster_16",
-   "label": "Likely a glassy",
+   "label": "Likely an asian glassfish (genus Ambassis)",
    "rank": "genus",
    "taxon": "Ambassis",
    "family": "Ambassidae",
@@ -7536,7 +7536,7 @@
     "cached_at": "2026-11-18T22:12:11+00:00"
    },
    "confidence": 0.46352920646991536,
-   "best_identity": 98.2,
+   "best_identity": 0.9820399999999999,
    "possibly_novel": false,
    "n_asvs": 5,
    "reads": 80,
@@ -7548,7 +7548,7 @@
   },
   {
    "group_id": "genus_Anchoa",
-   "label": "Likely a common anchovy",
+   "label": "Likely an anchovy (genus Anchoa)",
    "rank": "genus",
    "taxon": "Anchoa",
    "family": "Engraulidae",
@@ -7627,7 +7627,7 @@
     "cached_at": "2026-11-18T22:12:11+00:00"
    },
    "confidence": 0.7329191616736352,
-   "best_identity": 98.26,
+   "best_identity": 0.98256,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 74,
@@ -7637,7 +7637,7 @@
   },
   {
    "group_id": "genus_Epigonus",
-   "label": "Likely from family Epigonidae",
+   "label": "Likely a deep-water cardinalfish (genus Epigonus)",
    "rank": "genus",
    "taxon": "Epigonus",
    "family": "Epigonidae",
@@ -7716,7 +7716,7 @@
     "cached_at": "2026-11-18T22:23:44+00:00"
    },
    "confidence": 0.45624058902223097,
-   "best_identity": 97.63,
+   "best_identity": 0.9763299999999999,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 46,
@@ -7726,7 +7726,7 @@
   },
   {
    "group_id": "cluster_15",
-   "label": "Likely a true minnow",
+   "label": "Likely from the true minnow family (Leuciscidae)",
    "rank": "family",
    "taxon": "Leuciscidae",
    "family": "Leuciscidae",
@@ -7805,7 +7805,7 @@
     "cached_at": "2026-11-18T22:33:03+00:00"
    },
    "confidence": 0.8219753802860978,
-   "best_identity": 97.73,
+   "best_identity": 0.9772700000000001,
    "possibly_novel": false,
    "n_asvs": 4,
    "reads": 42,
@@ -7816,7 +7816,7 @@
   },
   {
    "group_id": "genus_Sinocyclocheilus",
-   "label": "Likely a golden-line fish",
+   "label": "Likely a carp (genus Sinocyclocheilus)",
    "rank": "genus",
    "taxon": "Sinocyclocheilus",
    "family": "Cyprinidae",
@@ -7865,7 +7865,7 @@
     "cached_at": "2026-11-18T22:53:01+00:00"
    },
    "confidence": 0.5939088100540175,
-   "best_identity": 94.8,
+   "best_identity": 0.94798,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 42,
@@ -7875,7 +7875,7 @@
   },
   {
    "group_id": "genus_Ostracoberyx",
-   "label": "Likely from family Ostracoberycidae",
+   "label": "Likely genus Ostracoberyx",
    "rank": "genus",
    "taxon": "Ostracoberyx",
    "family": "Ostracoberycidae",
@@ -7954,7 +7954,7 @@
     "cached_at": "2026-11-18T22:43:02+00:00"
    },
    "confidence": 0.4910852313041687,
-   "best_identity": 96.49,
+   "best_identity": 0.96491,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 31,
@@ -7964,7 +7964,7 @@
   },
   {
    "group_id": "genus_Philypnodon",
-   "label": "Likely a bully",
+   "label": "Likely a sleeper goby (genus Philypnodon)",
    "rank": "genus",
    "taxon": "Philypnodon",
    "family": "Eleotridae",
@@ -8018,7 +8018,7 @@
     "cached_at": "2026-11-18T22:45:01+00:00"
    },
    "confidence": 0.9645050573162735,
-   "best_identity": 96.47,
+   "best_identity": 0.9647100000000001,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 16,
@@ -8028,7 +8028,7 @@
   },
   {
    "group_id": "cluster_40",
-   "label": "Likely a spotted sucker",
+   "label": "Likely a sucker (genus Minytrema)",
    "rank": "genus",
    "taxon": "Minytrema",
    "family": "Catostomidae",
@@ -8087,7 +8087,7 @@
     "cached_at": "2026-11-18T22:37:03+00:00"
    },
    "confidence": 0.3123268225521643,
-   "best_identity": 97.65,
+   "best_identity": 0.9764700000000001,
    "possibly_novel": false,
    "n_asvs": 3,
    "reads": 13,
@@ -8097,7 +8097,7 @@
   },
   {
    "group_id": "genus_Redigobius",
-   "label": "Likely a dualspot goby",
+   "label": "Likely a goby (genus Redigobius)",
    "rank": "genus",
    "taxon": "Redigobius",
    "family": "Gobiidae",
@@ -8178,7 +8178,7 @@
     "cached_at": "2026-11-18T22:50:02+00:00"
    },
    "confidence": 0.988105058670044,
-   "best_identity": 92.98,
+   "best_identity": 0.92982,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 5,
@@ -8188,7 +8188,7 @@
   },
   {
    "group_id": "genus_Rypticus",
-   "label": "Likely a soapfish",
+   "label": "Likely a grouper (genus Rypticus)",
    "rank": "genus",
    "taxon": "Rypticus",
    "family": "Serranidae",
@@ -8267,7 +8267,7 @@
     "cached_at": "2026-11-18T22:51:01+00:00"
    },
    "confidence": 0.8764173439703882,
-   "best_identity": 95.95,
+   "best_identity": 0.95954,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 5,
@@ -8277,7 +8277,7 @@
   },
   {
    "group_id": "genus_Clupea",
-   "label": "Likely from family Clupeidae",
+   "label": "Likely a clupeid (genus Clupea)",
    "rank": "genus",
    "taxon": "Clupea",
    "family": "Clupeidae",
@@ -8356,7 +8356,7 @@
     "cached_at": "2026-11-18T22:03:00+00:00"
    },
    "confidence": 0.5971256494522095,
-   "best_identity": 98.84,
+   "best_identity": 0.9883700000000001,
    "possibly_novel": false,
    "n_asvs": 2,
    "reads": 3,
@@ -8366,7 +8366,7 @@
   },
   {
    "group_id": "genus_Melanostigma",
-   "label": "Likely from family Zoarcidae",
+   "label": "Likely an eelpout (genus Melanostigma)",
    "rank": "genus",
    "taxon": "Melanostigma",
    "family": "Zoarcidae",
@@ -8445,7 +8445,7 @@
     "cached_at": "2026-11-18T22:35:03+00:00"
    },
    "confidence": 0.4078389285132289,
-   "best_identity": 97.61,
+   "best_identity": 0.9760500000000001,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 3,
@@ -8455,7 +8455,7 @@
   },
   {
    "group_id": "genus_Leptobotia",
-   "label": "Likely from family Botiidae",
+   "label": "Likely a botia (genus Leptobotia)",
    "rank": "genus",
    "taxon": "Leptobotia",
    "family": "Botiidae",
@@ -8499,7 +8499,7 @@
     "cached_at": "2026-11-18T22:33:01+00:00"
    },
    "confidence": 0.8297405939611053,
-   "best_identity": 96.53,
+   "best_identity": 0.96532,
    "possibly_novel": true,
    "n_asvs": 1,
    "reads": 2,
@@ -8509,7 +8509,7 @@
   },
   {
    "group_id": "genus_Monopterus",
-   "label": "Likely a jowled swamp eel",
+   "label": "Likely genus Monopterus",
    "rank": "genus",
    "taxon": "Monopterus",
    "family": "Synbranchidae",
@@ -8588,7 +8588,7 @@
     "cached_at": "2026-11-18T22:38:01+00:00"
    },
    "confidence": 0.7584782838821411,
-   "best_identity": 96.45,
+   "best_identity": 0.9645,
    "possibly_novel": true,
    "n_asvs": 2,
    "reads": 2,
@@ -8598,7 +8598,7 @@
   },
   {
    "group_id": "genus_Ophthalmolepis",
-   "label": "Likely from family Labridae",
+   "label": "Likely a wrasse (genus Ophthalmolepis)",
    "rank": "genus",
    "taxon": "Ophthalmolepis",
    "family": "Labridae",
@@ -8647,7 +8647,7 @@
     "cached_at": "2026-11-18T22:42:01+00:00"
    },
    "confidence": 0.6401045918464661,
-   "best_identity": 98.21,
+   "best_identity": 0.98214,
    "possibly_novel": false,
    "n_asvs": 1,
    "reads": 1,

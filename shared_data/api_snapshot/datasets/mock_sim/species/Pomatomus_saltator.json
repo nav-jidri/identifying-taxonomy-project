@@ -109,14 +109,14 @@
     "method": "MMseqs2",
     "call": "Pomatomus saltator",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Pomatomus saltator",
     "rank": "species",
-    "identity": 98.22,
+    "identity": 0.98225,
     "agrees": true
    }
   ]

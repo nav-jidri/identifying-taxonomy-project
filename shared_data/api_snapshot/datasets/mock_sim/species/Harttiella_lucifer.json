@@ -67,14 +67,14 @@
     "method": "MMseqs2",
     "call": "Harttiella lucifer",
     "rank": "species",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Harttiella lucifer",
     "rank": "species",
-    "identity": 98.27,
+    "identity": 0.9826600000000001,
     "agrees": true
    }
   ]

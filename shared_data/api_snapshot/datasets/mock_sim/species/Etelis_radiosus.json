@@ -102,14 +102,14 @@
     "method": "MMseqs2",
     "call": "Etelis",
     "rank": "genus",
-    "identity": 97.0,
+    "identity": 0.97,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Etelis",
     "rank": "genus",
-    "identity": 97.04,
+    "identity": 0.97041,
     "agrees": false
    }
   ]

@@ -82,14 +82,14 @@
     "method": "MMseqs2",
     "call": "Coelorinchus",
     "rank": "genus",
-    "identity": 97.6,
+    "identity": 0.976,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Coelorinchus",
     "rank": "genus",
-    "identity": 97.62,
+    "identity": 0.97619,
     "agrees": false
    }
   ]

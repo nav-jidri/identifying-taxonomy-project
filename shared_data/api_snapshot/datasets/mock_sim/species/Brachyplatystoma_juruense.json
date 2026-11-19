@@ -94,14 +94,14 @@
     "method": "MMseqs2",
     "call": "Brachyplatystoma juruense",
     "rank": "species",
-    "identity": 99.4,
+    "identity": 0.9940000000000001,
     "agrees": true
    },
    {
     "method": "BLAST",
     "call": "Brachyplatystoma juruense",
     "rank": "species",
-    "identity": 99.43,
+    "identity": 0.99429,
     "agrees": true
    }
   ]

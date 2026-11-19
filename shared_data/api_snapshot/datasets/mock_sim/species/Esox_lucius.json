@@ -103,14 +103,14 @@
     "method": "MMseqs2",
     "call": "Esox",
     "rank": "genus",
-    "identity": 98.2,
+    "identity": 0.982,
     "agrees": false
    },
    {
     "method": "BLAST",
     "call": "Esox",
     "rank": "genus",
-    "identity": 98.21,
+    "identity": 0.98214,
     "agrees": false
    }
   ]
