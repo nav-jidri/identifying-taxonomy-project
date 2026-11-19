@@ -327,7 +327,6 @@ export default function Biodiversity() {
                     }}
                     ariaLabel={`Map of samples coloured by ${selected.label}`}
                     height={360}
-                    emptyMessage="This dataset has no location data"
                     legend={
                       <div className="flex items-center gap-2">
                         <span className="tabular">{formatMetric(min, metric)}</span>

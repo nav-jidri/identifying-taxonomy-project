@@ -274,3 +274,9 @@
 - Branch: chore/repo-layout (after PR #35, feat/api-server, was merged into develop). New: frontend/ (React + TypeScript, Vite; redesigned UI, ocean landing and underwater pages, reads everything from the API), scripts/dev.sh (API :8000 + frontend :3000). Removed the empty placeholders app/ and notebooks/. .gitignore: *.log, .gemini/. README: run instructions and layout. AI_CONTEXT.md: web app is FastAPI + React; src/api, src/species_info and frontend/ added to the layout (Dev A).
 - Checked: frontend typecheck + build, uv run pytest 188 passed, scripts/dev.sh starts both; uploaded Florida run renders from the API (0 snapshot requests).
 - Open issues: src/ kept as is (renaming it would break every import and Dev B's open branch). frontend/public/snapshot is empty on purpose; the frontend silently falls back to it if the API is down.
+
+## 2026-11-19 — Upload location checks, clearer method names
+- Branch: fix/upload-locations. Changed: src/api/upload.py, tests/test_api_server.py, frontend/src/{screens/Datasets,Overview,Biodiversity,Performance,components/SampleMap}.tsx.
+- Upload: a sample-locations sheet whose sample IDs match no sample of the upload is now rejected with a message (no counts table: "needs the read-counts table too"; otherwise "None of the sample IDs ..."), instead of the locations being dropped silently. The upload page disables Run analysis and explains when a locations sheet is chosen without counts; the counts hint now gives the real columns (asv_id, sample_id, read_count).
+- Performance table labels: "Our model (CNN + DNA check)" and "CNN alone (no DNA check)" (display only; API method names unchanged). Empty map: says locations were not uploaded and how to add them.
+- Tests: uv run pytest, 190 passed (2 new rejection cases). FASTA-only uploads behave as before (one sample "uploaded", no map).

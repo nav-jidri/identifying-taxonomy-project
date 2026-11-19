@@ -16,6 +16,12 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 | T30 | Novelty clustering | Sun AM | T13 | done | PR #10 | benchmark in docs/DEVELOPMENT_LOG.md |
 | T40-run | Run completeness experiment | Sun PM | T13, T23, T24, T40 | done | no PR (run) | 12 runs (4 fractions x 3 reps), results in data/runs/completeness |
 | T24 | Evaluation metrics | Sat PM | T20 | done | PR #18 | taken over from Dev B, agreed |
+| V | cnn_verified (species calls checked by alignment) | 18 Nov | T13 | done | PR #32 | id_min 0.97; novel named as species 28.9% -> 18.9% on mock |
+| F1 | Species info lookup (GBIF, WoRMS, Wikipedia) | 19 Nov | — | done | PR #33 | cache in shared_data/species_cache |
+| F2 | API service layer + offline snapshot | 19 Nov | F1 | done | PR #34 | contract in docs/API_CONTRACT.md |
+| F3 | API server, upload pipeline, reports | 19 Nov | F2 | done | PR #35 | Florida upload reproduces florida_real in ~26 s |
+| F4 | React frontend in frontend/, scripts/dev.sh, layout docs | 19 Nov | F3 | done | PR #36 | every page reads from the API |
+| F5 | Upload location checks, clearer method names | 19 Nov | F4 | done | PR #38 | |
 
 ## Dev B — baselines and analysis (MacBook Air M2)
 
@@ -29,12 +35,12 @@ Each dev edits only their own section. Status: `todo` · `doing` · `review` · 
 
 ## Sunday-night freeze checklist
 
-- [ ] `uv run pytest` passes on both Macs
-- [ ] `run_pipeline` on mocks (real reference) → predictions, diversity, metrics, novelty
-- [ ] `run_pipeline` on the real dataset → predictions, diversity (no truth)
-- [ ] completeness `results.tsv` with 0/20/40/60% × 3 reps
-- [ ] all figures generated from scripts
-- [ ] `develop` merged to `main`, tag `backend-v1`
+- [ ] `uv run pytest` passes on both Macs (Dev A Mac: 190 passed; Dev B to confirm)
+- [x] `run_pipeline` on mocks (real reference) → predictions, diversity, metrics, novelty
+- [x] `run_pipeline` on the real dataset → predictions, diversity (no truth)
+- [x] completeness `results.tsv` with 0/20/40/60% × 3 reps
+- [x] all figures generated from scripts
+- [x] `develop` merged to `main`, tag `backend-v1`
 
 ## Fallbacks if time runs out (in this order)
 
