@@ -1,0 +1,85 @@
+{
+  "name": "Micropogonias undulatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic croaker",
+  "common_names": [
+    "Atlantic croaker, Hardhead",
+    "Croaker",
+    "Crocus",
+    "golden croaker",
+    "hardhead"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Atlantic croaker is a species of marine ray-finned fish belonging to the family Sciaenidae and is closely related to the black drum, the silver perch, the spot croaker, the red drum, the spotted seatrout, and the weakfish. It is commonly found in sounds and estuaries from Massachusetts to the Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg/330px-Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_croaker",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 158693
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1408
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 387
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 27
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 18
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 15
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 12
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 12
+    }
+  ],
+  "occurrence_count": 160923,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399874",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151158",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_croaker",
+    "fishbase": "https://www.fishbase.se/summary/Micropogonias-undulatus.html"
+  },
+  "fetched_at": "2026-11-18T22:37:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Menticirrhus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Kingcroakers",
+  "common_names": [
+    "Kingfishes",
+    "Weakfishes"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Menticirrhus is a genus of marine ray-finned fish belonging to the family Sciaenidae, the drums or croakers. They are commonly known as kingcroakers or kingfish. These fish are found in the Western Atlantic and Eastern Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Menticirrhus_americanus2.jpg/330px-Menticirrhus_americanus2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Menticirrhus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 45371
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3195
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1119
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 500
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 444
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 133
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 79
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 76
+    }
+  ],
+  "occurrence_count": 51702,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400075",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159324",
+    "wikipedia": "https://en.wikipedia.org/wiki/Menticirrhus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:36:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

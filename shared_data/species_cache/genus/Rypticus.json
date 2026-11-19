@@ -1,0 +1,79 @@
+{
+  "name": "Rypticus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Soapfishes",
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Rypticus is a genus of marine ray-finned fish, related to the groupers and classified within the family Grammistidae. It is one of several genera of soapfishes. These fish live in the Atlantic and eastern Pacific Oceans in tropical and warmer temperate zones.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Rypticus_bistrispinus.jpg/330px-Rypticus_bistrispinus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rypticus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 36301
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 3323
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1751
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 953
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 483
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 434
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 259
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 224
+    }
+  ],
+  "occurrence_count": 46693,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387699",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159234",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rypticus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:51:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

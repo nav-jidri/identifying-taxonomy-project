@@ -1,0 +1,79 @@
+{
+  "name": "Dussumieria",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rainbow Sardines",
+  "common_names": [],
+  "family": "Dussumieriidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Dussumieria is the genus of rainbow sardines, a group within the round herring family Dussumieriidae. They are found in Indo-Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dussumieria",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1707
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 182
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 113
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 108
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 99
+    },
+    {
+      "country": "Tanzania",
+      "code": "TZ",
+      "records": 98
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 82
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 52
+    }
+  ],
+  "occurrence_count": 2981,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412965",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125718",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dussumieria",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

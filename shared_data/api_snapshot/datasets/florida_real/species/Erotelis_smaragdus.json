@@ -1,0 +1,126 @@
+{
+ "info": {
+  "name": "Erotelis smaragdus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Emerald Goby",
+  "common_names": [
+   "Emerald Sleeper"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Eleotridae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 124
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 42
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 37
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 24
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 23
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 22
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 17
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 14
+   }
+  ],
+  "occurrence_count": 372,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2386437",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280710",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Erotelis-smaragdus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:24:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 184,
+  "confidence": 0.9863508343696594,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 181
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Erotelis smaragdus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Erotelis smaragdus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Erotelis smaragdus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

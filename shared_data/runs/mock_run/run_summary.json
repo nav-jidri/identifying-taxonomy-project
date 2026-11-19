@@ -1,0 +1,66 @@
+{
+  "methods": [
+    "cnn",
+    "cnn_verified",
+    "mmseqs2",
+    "blast"
+  ],
+  "tau": 0.75,
+  "seed": 0,
+  "truth_provided": true,
+  "n_asvs": 617,
+  "n_samples": 10,
+  "status_counts": {
+    "cnn": {
+      "assigned": 276,
+      "low_confidence": 320,
+      "unresolved": 21
+    },
+    "cnn_verified": {
+      "assigned": 244,
+      "low_confidence": 352,
+      "unresolved": 21
+    },
+    "mmseqs2": {
+      "assigned": 217,
+      "low_confidence": 377,
+      "unresolved": 23
+    },
+    "blast": {
+      "assigned": 225,
+      "low_confidence": 368,
+      "unresolved": 24
+    }
+  },
+  "n_clusters": 60,
+  "timings_seconds": {
+    "validation": 0.004,
+    "novelty_clustering": 4.486,
+    "classify_cnn": 4.743,
+    "classify_cnn_verified": 6.748,
+    "classify_mmseqs2": 7.279,
+    "classify_blast": 3.213,
+    "concatenate_predictions": 0.004,
+    "diversity": 0.149,
+    "evaluation": 0.537,
+    "total": 22.692
+  },
+  "files_written": [
+    "blast/predictions.tsv",
+    "cnn/predictions.tsv",
+    "cnn/probabilities.parquet",
+    "cnn_verified/predictions.tsv",
+    "diversity.tsv",
+    "diversity_truth.tsv",
+    "metrics.tsv",
+    "mmseqs2/predictions.tsv",
+    "novelty/novelty_umap.tsv",
+    "novelty/predictions.tsv",
+    "novelty_metrics.json",
+    "predictions.tsv",
+    "probabilities.parquet",
+    "run_summary.json",
+    "samples.tsv",
+    "truth.tsv"
+  ]
+}

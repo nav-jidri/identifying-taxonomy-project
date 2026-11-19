@@ -1,0 +1,82 @@
+{
+  "name": "Inegocia japonica",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Japanese Flathead",
+  "common_names": [
+    "Rusty Flathead",
+    "Smooth Flathead"
+  ],
+  "family": "Platycephalidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Inegocia japonica, the Japanese flathead, rusty flathead or smooth flathead, is a species of marine ray-finned fish belonging to the family Platycephalidae, the flatheads. It is found in the Indo-West Pacific region.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Inegocia_japonica",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5270
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 281
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 83
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 70
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 65
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 61
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 55
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 48
+    }
+  ],
+  "occurrence_count": 6026,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2335722",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281179",
+    "wikipedia": "https://en.wikipedia.org/wiki/Inegocia_japonica",
+    "fishbase": "https://www.fishbase.se/summary/Inegocia-japonica.html"
+  },
+  "fetched_at": "2026-11-18T23:05:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

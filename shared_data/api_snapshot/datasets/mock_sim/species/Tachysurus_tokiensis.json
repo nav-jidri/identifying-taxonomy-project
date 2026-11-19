@@ -1,0 +1,79 @@
+{
+ "info": {
+  "name": "Tachysurus tokiensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Cuttail Bagrid Catfish",
+  "common_names": [
+   "Cuttailed Bullhead"
+  ],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Bagridae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 219
+   }
+  ],
+  "occurrence_count": 233,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/9856204",
+   "worms": null,
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Tachysurus-tokiensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:56:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 43,
+  "confidence": 0.8966013193130493,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 43
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Tachysurus tokiensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Tachysurus tokiensis",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Tachysurus tokiensis",
+    "rank": "species",
+    "identity": 0.9826600000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

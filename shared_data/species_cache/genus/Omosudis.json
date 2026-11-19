@@ -1,0 +1,79 @@
+{
+  "name": "Omosudis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Omosudidae",
+  "order": "Aulopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The hammerjaw, Omosudis lowii, is a small deep-sea aulopiform fish, found worldwide in tropical and temperate waters to 4,000 m (13,000 ft) depth. It is the only representative of its family, Omosudidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Omosudis_noaa.jpg/330px-Omosudis_noaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hammerjaw",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 202
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 187
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 97
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 36
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 20
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 13
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 13
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 13
+    }
+  ],
+  "occurrence_count": 1127,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": "Omosudis lowii",
+  "links": {
+    "gbif": "https://www.gbif.org/species/2401038",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125673",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hammerjaw",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:41:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

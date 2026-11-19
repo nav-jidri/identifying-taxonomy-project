@@ -1,0 +1,79 @@
+{
+  "name": "Balistes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Triggerfish",
+  "common_names": [],
+  "family": "Balistidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Balistes is a genus of marine ray-finned fishes belonging to the family Balistidae, the triggerfishes. The triggerfishes in this genus are found in the Atlantic and eastern Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Balistes_vetula_-_01.jpg/330px-Balistes_vetula_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Balistes",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 200144
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 10163
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1812
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1077
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 888
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 463
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 420
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 392
+    }
+  ],
+  "occurrence_count": 221634,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2333511",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126228",
+    "wikipedia": "https://en.wikipedia.org/wiki/Balistes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

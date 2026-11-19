@@ -1,0 +1,83 @@
+{
+  "name": "Barbatula oreas",
+  "rank": "species",
+  "accepted_name": "Barbatula barbatula",
+  "also_known_as": "Barbatula oreas",
+  "common_name": "Stone loach",
+  "common_names": [
+    "Bearded stone loach",
+    "European Stone Loach",
+    "Siberian stone loach",
+    "groundling"
+  ],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The stone loach is a European species of fresh water ray-finned fish in the family Nemacheilidae. It is one of 33 species in the genus Barbatula. Stone loaches live amongst the gravel and stones of fast flowing water where they can search for food. The most distinctive feature of this small fish is the presence of barbels around the bottom jaw, which they use to detect their invertebrate prey. The body is a mixture of brown, green and yellow.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Barbatula_barbatula.jpg/330px-Barbatula_barbatula.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Stone_loach",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 609306
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 52100
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 20033
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 18336
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 15338
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "records": 4302
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4194
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "records": 2956
+    }
+  ],
+  "occurrence_count": 735581,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5204862",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Stone_loach",
+    "fishbase": "https://www.fishbase.se/summary/Barbatula-oreas.html"
+  },
+  "fetched_at": "2026-11-18T22:15:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

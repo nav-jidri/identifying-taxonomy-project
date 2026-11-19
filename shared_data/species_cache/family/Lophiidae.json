@@ -1,0 +1,82 @@
+{
+  "name": "Lophiidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anglerfishes",
+  "common_names": [
+    "Goosefishes",
+    "Monkfishes"
+  ],
+  "family": "Lophiidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Goosefishes, sometimes called anglers or monkfishes, form the family Lophiidae of marine ray-finned fishes belonging to the order Lophiiformes, the anglerfishes. The family includes 30 recognized species. These fishes are found in all the world's oceans except for the Antarctic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lophius_americanus.jpg/330px-Lophius_americanus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goosefish",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 39985
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 38558
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 33005
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 16837
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 14168
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 11132
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 5764
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1070
+    }
+  ],
+  "occurrence_count": 172935,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3876",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125493",
+    "wikipedia": "https://en.wikipedia.org/wiki/Goosefish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:21+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Redigobius bikolanus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bigmouth goby",
+  "common_names": [
+    "Bug-eyed Goby",
+    "Speckled Goby",
+    "checkered dualspot goby"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Redigobius bikolanus, the speckled goby or bigmouth goby, is a species of goby native to marine, fresh and brackish waters along the coasts of Asia from Japan to Australia out to the Pacific islands of New Caledonia and Vanuatu and along the coast of South Africa and the Seychelles. This species inhabits streams, creeks and estuaries, often being found upstream beyond the tidal zones of rivers. This fish can reach a length of 4.2 centimetres (1.7 in) SL.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/330px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Redigobius_bikolanus",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1332
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 335
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 51
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 50
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 39
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 29
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 28
+    },
+    {
+      "country": "Seychelles",
+      "code": "SC",
+      "records": 28
+    }
+  ],
+  "occurrence_count": 2051,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377402",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219558",
+    "wikipedia": "https://en.wikipedia.org/wiki/Redigobius_bikolanus",
+    "fishbase": "https://www.fishbase.se/summary/Redigobius-bikolanus.html"
+  },
+  "fetched_at": "2026-11-18T23:06:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

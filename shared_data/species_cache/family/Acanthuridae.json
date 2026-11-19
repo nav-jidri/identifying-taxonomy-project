@@ -1,0 +1,84 @@
+{
+  "name": "Acanthuridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sawtail Surgeonfishes",
+  "common_names": [
+    "Surgeonfishes",
+    "Surgeonfishes and Tangs",
+    "Tangs",
+    "unicornfishes"
+  ],
+  "family": "Acanthuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Acanthuridae are a family of ray-finned fishes, which includes surgeonfishes, tangs, and unicornfishes. The family includes about 86 extant species of marine fishes living in tropical seas, usually around coral reefs. Many of the species are brightly colored and popular in aquaria.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Acanthurussohal-ArabischerDoktor.jpg/330px-Acanthurussohal-ArabischerDoktor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acanthuridae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 267418
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 57310
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 39025
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 34280
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 30600
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 27632
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 25730
+    },
+    {
+      "country": "Micronesia, Federated States of",
+      "code": "FM",
+      "records": 17331
+    }
+  ],
+  "occurrence_count": 693373,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4233",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125515",
+    "wikipedia": "https://en.wikipedia.org/wiki/Acanthuridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+ "info": {
+  "name": "Gymnogobius scrobiculatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 331
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 6
+   }
+  ],
+  "occurrence_count": 338,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2376358",
+   "worms": null,
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Gymnogobius-scrobiculatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:28:45+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2,
+  "confidence": 0.9951649904251099,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 2
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Gymnogobius scrobiculatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Gymnogobius",
+    "rank": "genus",
+    "identity": 0.975,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Gymnogobius",
+    "rank": "genus",
+    "identity": 0.9759,
+    "agrees": false
+   }
+  ]
+ }
+}

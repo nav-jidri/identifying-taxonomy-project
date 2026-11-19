@@ -1,0 +1,79 @@
+{
+  "name": "Engraulidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anchovies",
+  "common_names": [],
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Anchovies are small, common forage fish of the family Engraulidae. Most species are found in marine waters, but several will enter brackish water, and some in South America are restricted to fresh water.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Anchovy_closeup.jpg/330px-Anchovy_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anchovy",
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1895706
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 469351
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 80499
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 20343
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 10461
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9757
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 8672
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 7659
+    }
+  ],
+  "occurrence_count": 2591024,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7334",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125465",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anchovy",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Ctenolabrus rupestris",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Goldsinny wrasse",
+  "common_names": [
+   "Gold-sinny",
+   "Goldsinny wrasse, Goldsinny",
+   "Rock Cook"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Labridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The goldsinny wrasse is a species of ray-finned fish, a wrasse from the family Labridae which is native to the eastern Atlantic Ocean and associated seas. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ctenolabrus_rupestris.jpg/330px-Ctenolabrus_rupestris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+  "top_countries": [
+   {
+    "country": "Sweden",
+    "code": "SE",
+    "records": 13470
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 10294
+   },
+   {
+    "country": "Norway",
+    "code": "NO",
+    "records": 4613
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 3646
+   },
+   {
+    "country": "Portugal",
+    "code": "PT",
+    "records": 1973
+   },
+   {
+    "country": "Ireland",
+    "code": "IE",
+    "records": 1537
+   },
+   {
+    "country": "Jersey",
+    "code": "JE",
+    "records": 1076
+   },
+   {
+    "country": "Denmark",
+    "code": "DK",
+    "records": 830
+   }
+  ],
+  "occurrence_count": 38339,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2383163",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126964",
+   "wikipedia": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+   "fishbase": "https://www.fishbase.se/summary/Ctenolabrus-rupestris.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:20:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1868,
+  "confidence": 0.8517955170836643,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 1868
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Ctenolabrus rupestris",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Ctenolabrus",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Ctenolabrus",
+    "rank": "genus",
+    "identity": 0.9764700000000001,
+    "agrees": false
+   }
+  ]
+ }
+}

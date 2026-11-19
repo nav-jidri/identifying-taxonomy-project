@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Caraibops trispinosus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Threespined bass",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Acropomatidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The three-spine bass is a species of ray-finned fish from the family Synagropidae. It is a deep water species which is found in the western Atlantic from the northeastern Gulf of Mexico to Surinam. This fish was first formally described in 1984 as Synagrops trispinosus but in 2017 was placed in the monotypic genus Caraibops.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Three-spine_bass",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 35
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 17
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 13
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 10
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 10
+   },
+   {
+    "country": "Nicaragua",
+    "code": "NI",
+    "records": 5
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 5
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 121,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/9238134",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1486847",
+   "wikipedia": "https://en.wikipedia.org/wiki/Three-spine_bass",
+   "fishbase": "https://www.fishbase.se/summary/Caraibops-trispinosus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:16:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2190,
+  "confidence": 0.9375589489936829,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 2190
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Caraibops trispinosus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Caraibops trispinosus",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Caraibops trispinosus",
+    "rank": "species",
+    "identity": 0.9881699999999999,
+    "agrees": true
+   }
+  ]
+ }
+}

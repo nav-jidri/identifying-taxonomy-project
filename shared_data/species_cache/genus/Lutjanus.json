@@ -1,0 +1,81 @@
+{
+  "name": "Lutjanus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Snappers",
+  "common_names": [
+    "Snappers"
+  ],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Lutjanus is a genus of marine ray-finned fish, snappers belonging to the family Lutjanidae. They are found in the Atlantic, Indian, and Pacific Oceans. They are predatory fish usually found in tropical and subtropical reefs and mangrove forests. This genus also includes two species that only occur in fresh and brackish waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lutjanus_lutjanus.JPG/330px-Lutjanus_lutjanus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lutjanus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 224162
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 122051
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 74337
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "code": "TC",
+      "records": 13723
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 12371
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 8255
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 7329
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 5195
+    }
+  ],
+  "occurrence_count": 549314,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2356953",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159791",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:34:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

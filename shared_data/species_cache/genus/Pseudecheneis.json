@@ -1,0 +1,77 @@
+{
+  "name": "Pseudecheneis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Sisoridae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Nepal",
+      "code": "NP",
+      "records": 138
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 112
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 74
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 16
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 16
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 6
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 3
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 397,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2341450",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:48:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

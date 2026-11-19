@@ -1,0 +1,81 @@
+{
+  "name": "Chlopsidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "False Morays",
+  "common_names": [
+    "False moray eels"
+  ],
+  "family": "Chlopsidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The Chlopsidae, or false morays, are a family of marine ray-finned fishes belonging to the order Anguilliformes, the eels. The eels in this family are found in coral reefs worldwide. As their name suggests, they somewhat resemble moray eels in appearance. However, they are smaller than true morays, ranging from 11 to 42 cm in length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Chlopsis_bicolor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chlopsidae",
+  "top_countries": [
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 448
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 291
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 251
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 225
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 183
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 154
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 148
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 146
+    }
+  ],
+  "occurrence_count": 4387,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2950",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125426",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chlopsidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

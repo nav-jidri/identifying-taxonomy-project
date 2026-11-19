@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Bryconops caudomaculatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Tailspot tetra",
+  "common_names": [],
+  "class": null,
+  "order": "Characiformes",
+  "family": "Iguanodectidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The tailspot tetra is a small species of freshwater ray-finned fish belonging to the family Iguanodectidae. This fish is found in the coastal river regions of upper South America. Both its common and scientific names reference the distinct spot of color present on the tail fin, which is one of its defining characteristics. It is a small fish, reaching 4.8 in (12.4 cm) at its longest. Despite its small size, it is an active swimmer, with a preference for fast-flowing waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bryconops_cf_caudomaculatus.jpg/330px-Bryconops_cf_caudomaculatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tailspot_tetra",
+  "top_countries": [
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 961
+   },
+   {
+    "country": "Guyana",
+    "code": "GY",
+    "records": 215
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 205
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 203
+   },
+   {
+    "country": "Suriname",
+    "code": "SR",
+    "records": 116
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 112
+   },
+   {
+    "country": "Peru",
+    "code": "PE",
+    "records": 18
+   },
+   {
+    "country": "Ecuador",
+    "code": "EC",
+    "records": 15
+   }
+  ],
+  "occurrence_count": 1873,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2354277",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Tailspot_tetra",
+   "fishbase": "https://www.fishbase.se/summary/Bryconops-caudomaculatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:16:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 342,
+  "confidence": 0.9260810920369555,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 342
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Bryconops caudomaculatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Bryconops",
+    "rank": "genus",
+    "identity": 0.971,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Bryconops",
+    "rank": "genus",
+    "identity": 0.97661,
+    "agrees": false
+   }
+  ]
+ }
+}

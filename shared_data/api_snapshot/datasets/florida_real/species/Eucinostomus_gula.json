@@ -1,0 +1,219 @@
+{
+ "info": {
+  "name": "Eucinostomus gula",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Common mojarra",
+  "common_names": [
+   "Jenny mojarra",
+   "Silver mojarra",
+   "shad",
+   "silver jenny"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gerreidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 55698
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 554
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 473
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 400
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 110
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 93
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 67
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 49
+   }
+  ],
+  "occurrence_count": 57792,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2369471",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159733",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Eucinostomus-gula.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:26:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 19116,
+  "confidence": 0.9935824275016785,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118954",
+    "lat": 28.9039,
+    "lon": -80.824,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 1654
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 307
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 259
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 532
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 219
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 840
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 5384
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1666
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1425
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1533
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 43
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 517
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 3925
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 163
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 645
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Eucinostomus gula",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Eucinostomus gula",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Eucinostomus gula",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

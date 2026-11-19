@@ -1,0 +1,79 @@
+{
+  "name": "Eumecichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Lophotidae",
+  "order": "Lampriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Eumecichthys fiski, the unicorn crestfish or unicornfish, is a very rare, little-known species of crestfish in the family Lophotidae, and the only member of the genus Eumecichthys. It likely has a worldwide distribution, having been first discovered offshore of Kalk Bay, South Africa, and subsequently reported from the Sea of Japan, southwest Florida, Clarion Island off Mexico, Hawaii, and India. Reports from the Bering Sea are likely erroneous. It is found in the bathypelagic zone, at depths around 1,000 m (3,300 ft).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Eumecichthys_fiski_SI.jpg/330px-Eumecichthys_fiski_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Eumecichthys",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 9
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2
+    },
+    {
+      "country": "Kiribati",
+      "code": "KI",
+      "records": 2
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 2
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "CV",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 40,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400560",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204107",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eumecichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:25:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

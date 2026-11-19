@@ -1,0 +1,81 @@
+{
+  "name": "Leiognathus equula",
+  "rank": "species",
+  "accepted_name": "Leiognathus equulus",
+  "also_known_as": "Leiognathus equula",
+  "common_name": "Common ponyfish",
+  "common_names": [
+    "greater ponyfish"
+  ],
+  "family": "Leiognathidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Leiognathus equula, the common ponyfish is a species of marine ray-finned fish, a ponyfish from the family Leiognathidae. It may also sometimes be referred to as Leiognathus argenteus, which is a junior synonym to L. equula.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/L._equulus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Common_ponyfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1567
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 666
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 414
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 272
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 200
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 188
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 167
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 129
+    }
+  ],
+  "occurrence_count": 4442,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5211415",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=303762",
+    "wikipedia": "https://en.wikipedia.org/wiki/Common_ponyfish",
+    "fishbase": "https://www.fishbase.se/summary/Leiognathus-equula.html"
+  },
+  "fetched_at": "2026-11-18T22:33:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

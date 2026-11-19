@@ -1,0 +1,187 @@
+{
+ "info": {
+  "name": "Centropomus undecimalis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Common snook",
+  "common_names": [
+   "Sergeant Fish",
+   "snook"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Centropomidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The common snook is a species of marine fish in the family Centropomidae of the order Carangiformes. The common snook is also known as the sergeant fish or robalo. It was originally assigned to the sciaenid genus Sciaena; Sciaena undecimradiatus and Centropomus undecimradiatus are obsolete synonyms for the species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Centropomus.jpg/330px-Centropomus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Common_snook",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 34443
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 27039
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 906
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 508
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 435
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 126
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 75
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 61
+   }
+  ],
+  "occurrence_count": 64271,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2369643",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280068",
+   "wikipedia": "https://en.wikipedia.org/wiki/Common_snook",
+   "fishbase": "https://www.fishbase.se/summary/Centropomus-undecimalis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:17:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 4184,
+  "confidence": 0.9631590843200684,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 321
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 234
+   },
+   {
+    "sample_id": "SRR16118959",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 208
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 760
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 131
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 31
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 453
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 231
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 257
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 531
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 146
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 192
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 689
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Centropomus undecimalis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Centropomus undecimalis",
+    "rank": "species",
+    "identity": 0.9940000000000001,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Centropomus undecimalis",
+    "rank": "species",
+    "identity": 0.99419,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Microphysogobio alticorpus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Highbody Longnose Gudgeon",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Microphysogobio alticorpus, the highbody longnose gudgeon, is a species of freshwater ray-finned fish belonging to the family Gobionidae, the gudgeons. This small demersal fish, the maximum published standard length is 6.3 cm (2.5 in), is endemic to Taiwan. It is found in the western part of the island where it occurs in well oxygentated, fast flowing parts of the lower and middle reaches of rivers, from the Taan River to Kaoping River. It forms schools and feeds on insects and benthic diatoms.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Microphysogobio_alticorpus.jpg/330px-Microphysogobio_alticorpus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Microphysogobio_alticorpus",
+  "top_countries": [
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1181
+    }
+  ],
+  "occurrence_count": 1221,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2367313",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Microphysogobio_alticorpus",
+    "fishbase": "https://www.fishbase.se/summary/Microphysogobio-alticorpus.html"
+  },
+  "fetched_at": "2026-11-18T22:37:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

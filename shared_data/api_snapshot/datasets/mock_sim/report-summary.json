@@ -1,0 +1,724 @@
+{
+ "dataset": {
+  "id": "mock_sim",
+  "name": "Simulated community",
+  "location": "Simulated sampling sites (no real location)",
+  "description": "Simulated eDNA communities with known composition, including species missing from the reference.",
+  "is_simulated": true,
+  "citation": null,
+  "n_samples": 10,
+  "n_asvs": 617
+ },
+ "counts": {
+  "species": 126,
+  "genus_or_family": 169,
+  "unknown_groups": 102,
+  "samples": 10
+ },
+ "top_species": [
+  {
+   "name": "Hoplunnis tenuis",
+   "common_name": "Spotted pike-conger",
+   "n_samples": 1,
+   "reads": 3783
+  },
+  {
+   "name": "Echidna leucotaenia",
+   "common_name": "White-banded Moray Eel",
+   "n_samples": 1,
+   "reads": 2600
+  },
+  {
+   "name": "Menidia menidia",
+   "common_name": "Atlantic silverside",
+   "n_samples": 1,
+   "reads": 2530
+  },
+  {
+   "name": "Micropterus dolomieu",
+   "common_name": "Smallmouth bass",
+   "n_samples": 1,
+   "reads": 2194
+  },
+  {
+   "name": "Caraibops trispinosus",
+   "common_name": "Threespined bass",
+   "n_samples": 1,
+   "reads": 2190
+  },
+  {
+   "name": "Brachyplatystoma juruense",
+   "common_name": "Dourade zebra",
+   "n_samples": 1,
+   "reads": 2143
+  },
+  {
+   "name": "Ctenolabrus rupestris",
+   "common_name": "Goldsinny wrasse",
+   "n_samples": 1,
+   "reads": 1868
+  },
+  {
+   "name": "Eumecichthys fiski",
+   "common_name": "Unicorn crestfish",
+   "n_samples": 2,
+   "reads": 1763
+  },
+  {
+   "name": "Lophiodes insidiator",
+   "common_name": "Natal Monkfish",
+   "n_samples": 1,
+   "reads": 1756
+  },
+  {
+   "name": "Polypterus ornatipinnis",
+   "common_name": "Ornate Bichir",
+   "n_samples": 1,
+   "reads": 1573
+  }
+ ],
+ "unknown_groups": [
+  {
+   "label": "Likely a damselfish (genus Chromis)",
+   "n_asvs": 22,
+   "reads": 7075
+  },
+  {
+   "label": "Likely a baikal sculpin (genus Cottus)",
+   "n_asvs": 11,
+   "reads": 6873
+  },
+  {
+   "label": "Likely a botia (genus Leptobotia)",
+   "n_asvs": 7,
+   "reads": 6242
+  },
+  {
+   "label": "Likely a fusilier (genus Lutjanus)",
+   "n_asvs": 7,
+   "reads": 6177
+  },
+  {
+   "label": "Likely a tonguefish (genus Cynoglossus)",
+   "n_asvs": 8,
+   "reads": 4513
+  },
+  {
+   "label": "Likely genus Hollardia",
+   "n_asvs": 6,
+   "reads": 4013
+  },
+  {
+   "label": "Likely a wrasse (genus Halichoeres)",
+   "n_asvs": 1,
+   "reads": 3928
+  },
+  {
+   "label": "Likely a sawtail surgeonfish (genus Acanthurus)",
+   "n_asvs": 5,
+   "reads": 3332
+  },
+  {
+   "label": "Likely genus Typhlichthys",
+   "n_asvs": 7,
+   "reads": 3283
+  },
+  {
+   "label": "Likely a gudgeon (genus Rhinogobio)",
+   "n_asvs": 8,
+   "reads": 2944
+  },
+  {
+   "label": "Likely a gurnard (genus Lepidotrigla)",
+   "n_asvs": 6,
+   "reads": 2932
+  },
+  {
+   "label": "Likely from the dab family (Pleuronectidae)",
+   "n_asvs": 8,
+   "reads": 2868
+  },
+  {
+   "label": "Likely a danio (genus Rasbora)",
+   "n_asvs": 3,
+   "reads": 2774
+  },
+  {
+   "label": "Likely a perch (genus Etheostoma)",
+   "n_asvs": 5,
+   "reads": 2621
+  },
+  {
+   "label": "Likely a fusilier (genus Etelis)",
+   "n_asvs": 2,
+   "reads": 2617
+  },
+  {
+   "label": "Likely a bonnetmouth (genus Plagiogeneion)",
+   "n_asvs": 1,
+   "reads": 2218
+  },
+  {
+   "label": "Likely a stone loach (genus Barbatula)",
+   "n_asvs": 7,
+   "reads": 2208
+  },
+  {
+   "label": "Likely genus Pseudecheneis",
+   "n_asvs": 4,
+   "reads": 2181
+  },
+  {
+   "label": "Likely a goby (genus Sicyopterus)",
+   "n_asvs": 5,
+   "reads": 2164
+  },
+  {
+   "label": "Likely a hooknose (genus Aspidophoroides)",
+   "n_asvs": 5,
+   "reads": 2108
+  },
+  {
+   "label": "Unidentified fish DNA",
+   "n_asvs": 4,
+   "reads": 2070
+  },
+  {
+   "label": "Likely a cultrine cyprinid (genus Ctenopharyngodon)",
+   "n_asvs": 8,
+   "reads": 2047
+  },
+  {
+   "label": "Likely a goby (genus Periophthalmus)",
+   "n_asvs": 3,
+   "reads": 2023
+  },
+  {
+   "label": "Likely a botiid loach (genus Cobitis)",
+   "n_asvs": 3,
+   "reads": 1969
+  },
+  {
+   "label": "Likely a bream (genus Taractes)",
+   "n_asvs": 7,
+   "reads": 1925
+  },
+  {
+   "label": "Likely a true minnow (genus Phoxinus)",
+   "n_asvs": 3,
+   "reads": 1818
+  },
+  {
+   "label": "Likely genus Promethichthys",
+   "n_asvs": 2,
+   "reads": 1803
+  },
+  {
+   "label": "Likely a carp (genus Hypselobarbus)",
+   "n_asvs": 2,
+   "reads": 1654
+  },
+  {
+   "label": "Likely a gudgeon (genus Microphysogobio)",
+   "n_asvs": 2,
+   "reads": 1626
+  },
+  {
+   "label": "Likely from the botia family (Botiidae)",
+   "n_asvs": 5,
+   "reads": 1556
+  },
+  {
+   "label": "Likely a carp (genus Gymnocypris)",
+   "n_asvs": 3,
+   "reads": 1504
+  },
+  {
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
+   "n_asvs": 3,
+   "reads": 1467
+  },
+  {
+   "label": "Likely from the goby family (Gobiidae)",
+   "n_asvs": 8,
+   "reads": 1461
+  },
+  {
+   "label": "Likely a sucker (genus Pantosteus)",
+   "n_asvs": 5,
+   "reads": 1442
+  },
+  {
+   "label": "Likely a lantern shark (genus Etmopterus)",
+   "n_asvs": 6,
+   "reads": 1390
+  },
+  {
+   "label": "Likely a botiid loach (genus Kichulchoia)",
+   "n_asvs": 3,
+   "reads": 1382
+  },
+  {
+   "label": "Likely a dragonet (genus Dactylopus)",
+   "n_asvs": 4,
+   "reads": 1272
+  },
+  {
+   "label": "Likely a sea toad (genus Chaunax)",
+   "n_asvs": 1,
+   "reads": 1222
+  },
+  {
+   "label": "Likely a live-bearers and topminnow (genus Poeciliopsis)",
+   "n_asvs": 2,
+   "reads": 1120
+  },
+  {
+   "label": "Likely a gar pike (genus Atractosteus)",
+   "n_asvs": 4,
+   "reads": 1088
+  },
+  {
+   "label": "Likely an anglerfish (genus Lophius)",
+   "n_asvs": 3,
+   "reads": 1075
+  },
+  {
+   "label": "Likely a goby (genus Risor)",
+   "n_asvs": 3,
+   "reads": 1061
+  },
+  {
+   "label": "Likely a goby (genus Oligolepis)",
+   "n_asvs": 3,
+   "reads": 1041
+  },
+  {
+   "label": "Likely a salmonid (genus Salmo)",
+   "n_asvs": 6,
+   "reads": 858
+  },
+  {
+   "label": "Likely a brotula (genus Brotula)",
+   "n_asvs": 3,
+   "reads": 835
+  },
+  {
+   "label": "Likely a true minnow (genus Notropis)",
+   "n_asvs": 3,
+   "reads": 835
+  },
+  {
+   "label": "Likely genus Serrivomer",
+   "n_asvs": 1,
+   "reads": 741
+  },
+  {
+   "label": "Likely an armored catfish (genus Neoplecostomus)",
+   "n_asvs": 3,
+   "reads": 700
+  },
+  {
+   "label": "Likely a botia (genus Syncrossus)",
+   "n_asvs": 1,
+   "reads": 690
+  },
+  {
+   "label": "Likely a lanternfish (genus Lampanyctus)",
+   "n_asvs": 7,
+   "reads": 663
+  },
+  {
+   "label": "Likely a ballyhoo (genus Hyporhamphus)",
+   "n_asvs": 1,
+   "reads": 652
+  },
+  {
+   "label": "Likely a grunter (genus Hephaestus)",
+   "n_asvs": 7,
+   "reads": 617
+  },
+  {
+   "label": "Likely an eelpout (genus Lycodes)",
+   "n_asvs": 4,
+   "reads": 609
+  },
+  {
+   "label": "Likely a cornetfish (genus Fistularia)",
+   "n_asvs": 4,
+   "reads": 591
+  },
+  {
+   "label": "Likely a dragonet (genus Callionymus)",
+   "n_asvs": 1,
+   "reads": 565
+  },
+  {
+   "label": "Likely genus Tylosurus",
+   "n_asvs": 4,
+   "reads": 561
+  },
+  {
+   "label": "Likely a wrasse (genus Acantholabrus)",
+   "n_asvs": 1,
+   "reads": 561
+  },
+  {
+   "label": "Likely a true minnow (genus Hybognathus)",
+   "n_asvs": 3,
+   "reads": 542
+  },
+  {
+   "label": "Likely a blindcat (genus Noturus)",
+   "n_asvs": 1,
+   "reads": 533
+  },
+  {
+   "label": "Likely a goby (genus Eviota)",
+   "n_asvs": 3,
+   "reads": 532
+  },
+  {
+   "label": "Likely a carp (genus Folifer)",
+   "n_asvs": 3,
+   "reads": 522
+  },
+  {
+   "label": "Likely a danio (genus Opsarius)",
+   "n_asvs": 3,
+   "reads": 516
+  },
+  {
+   "label": "Likely a moray eel (genus Gymnothorax)",
+   "n_asvs": 5,
+   "reads": 512
+  },
+  {
+   "label": "Likely from the goby family (Gobiidae)",
+   "n_asvs": 6,
+   "reads": 481
+  },
+  {
+   "label": "Likely an armored catfish (genus Cteniloricaria)",
+   "n_asvs": 4,
+   "reads": 438
+  },
+  {
+   "label": "Likely a worm eel (genus Ophichthus)",
+   "n_asvs": 1,
+   "reads": 425
+  },
+  {
+   "label": "Likely a snook (genus Lates)",
+   "n_asvs": 3,
+   "reads": 403
+  },
+  {
+   "label": "Likely genus Xenurobrycon",
+   "n_asvs": 3,
+   "reads": 385
+  },
+  {
+   "label": "Likely a goby (genus Rhinogobius)",
+   "n_asvs": 3,
+   "reads": 379
+  },
+  {
+   "label": "Likely a flathead (genus Inegocia)",
+   "n_asvs": 1,
+   "reads": 365
+  },
+  {
+   "label": "Likely a goby (genus Gymnogobius)",
+   "n_asvs": 4,
+   "reads": 356
+  },
+  {
+   "label": "Likely a grouper (genus Rypticus)",
+   "n_asvs": 3,
+   "reads": 349
+  },
+  {
+   "label": "Likely a crestfish (genus Eumecichthys)",
+   "n_asvs": 1,
+   "reads": 343
+  },
+  {
+   "label": "Likely a gudgeon (genus Saurogobio)",
+   "n_asvs": 3,
+   "reads": 320
+  },
+  {
+   "label": "Likely from the true minnow family (Leuciscidae)",
+   "n_asvs": 1,
+   "reads": 248
+  },
+  {
+   "label": "Likely an armored catfish (genus Loricariichthys)",
+   "n_asvs": 4,
+   "reads": 224
+  },
+  {
+   "label": "Likely genus Centropyge",
+   "n_asvs": 4,
+   "reads": 209
+  },
+  {
+   "label": "Likely a perch (genus Percina)",
+   "n_asvs": 3,
+   "reads": 203
+  },
+  {
+   "label": "Likely a true minnow (genus Erimystax)",
+   "n_asvs": 1,
+   "reads": 184
+  },
+  {
+   "label": "Likely genus Malacoctenus",
+   "n_asvs": 1,
+   "reads": 176
+  },
+  {
+   "label": "Likely a grey mullet (genus Chelon)",
+   "n_asvs": 2,
+   "reads": 169
+  },
+  {
+   "label": "Likely a true minnow (genus Hybopsis)",
+   "n_asvs": 4,
+   "reads": 152
+  },
+  {
+   "label": "Likely a requiem shark (genus Carcharhinus)",
+   "n_asvs": 5,
+   "reads": 142
+  },
+  {
+   "label": "Likely a true minnow (genus Hybognathus)",
+   "n_asvs": 2,
+   "reads": 135
+  },
+  {
+   "label": "Likely a wrasse (genus Bodianus)",
+   "n_asvs": 2,
+   "reads": 129
+  },
+  {
+   "label": "Likely a blue eye (genus Iriatherina)",
+   "n_asvs": 5,
+   "reads": 128
+  },
+  {
+   "label": "Likely a false conger eel (genus Muraenesox)",
+   "n_asvs": 2,
+   "reads": 105
+  },
+  {
+   "label": "Likely an asian glassfish (genus Ambassis)",
+   "n_asvs": 5,
+   "reads": 80
+  },
+  {
+   "label": "Likely an anchovy (genus Anchoa)",
+   "n_asvs": 1,
+   "reads": 74
+  },
+  {
+   "label": "Likely a deep-water cardinalfish (genus Epigonus)",
+   "n_asvs": 1,
+   "reads": 46
+  },
+  {
+   "label": "Likely from the true minnow family (Leuciscidae)",
+   "n_asvs": 4,
+   "reads": 42
+  },
+  {
+   "label": "Likely a carp (genus Sinocyclocheilus)",
+   "n_asvs": 1,
+   "reads": 42
+  },
+  {
+   "label": "Likely genus Ostracoberyx",
+   "n_asvs": 1,
+   "reads": 31
+  },
+  {
+   "label": "Likely a sleeper goby (genus Philypnodon)",
+   "n_asvs": 1,
+   "reads": 16
+  },
+  {
+   "label": "Likely a sucker (genus Minytrema)",
+   "n_asvs": 3,
+   "reads": 13
+  },
+  {
+   "label": "Likely a goby (genus Redigobius)",
+   "n_asvs": 1,
+   "reads": 5
+  },
+  {
+   "label": "Likely a grouper (genus Rypticus)",
+   "n_asvs": 1,
+   "reads": 5
+  },
+  {
+   "label": "Likely a clupeid (genus Clupea)",
+   "n_asvs": 2,
+   "reads": 3
+  },
+  {
+   "label": "Likely an eelpout (genus Melanostigma)",
+   "n_asvs": 1,
+   "reads": 3
+  },
+  {
+   "label": "Likely a botia (genus Leptobotia)",
+   "n_asvs": 1,
+   "reads": 2
+  },
+  {
+   "label": "Likely genus Monopterus",
+   "n_asvs": 2,
+   "reads": 2
+  },
+  {
+   "label": "Likely a wrasse (genus Ophthalmolepis)",
+   "n_asvs": 1,
+   "reads": 1
+  }
+ ],
+ "diversity": [
+  {
+   "sample_id": "mock_S01",
+   "our_model": {
+    "richness": 20.0,
+    "shannon": 2.2490338117631885,
+    "simpson": 0.8630075212657756
+   },
+   "probabilistic": {
+    "richness": 52.26172245012177,
+    "shannon": 3.1826358600531215,
+    "simpson": 0.945728649962721
+   }
+  },
+  {
+   "sample_id": "mock_S02",
+   "our_model": {
+    "richness": 12.0,
+    "shannon": 1.9207792032135573,
+    "simpson": 0.8111185071946306
+   },
+   "probabilistic": {
+    "richness": 38.84013056803224,
+    "shannon": 2.784469833742768,
+    "simpson": 0.9061781610934453
+   }
+  },
+  {
+   "sample_id": "mock_S03",
+   "our_model": {
+    "richness": 17.0,
+    "shannon": 2.4484866617127676,
+    "simpson": 0.9002291294291033
+   },
+   "probabilistic": {
+    "richness": 47.3173799102555,
+    "shannon": 3.2804718996547018,
+    "simpson": 0.953082737525
+   }
+  },
+  {
+   "sample_id": "mock_S04",
+   "our_model": {
+    "richness": 9.0,
+    "shannon": 1.7397543598841898,
+    "simpson": 0.7815058269501975
+   },
+   "probabilistic": {
+    "richness": 49.03754306879885,
+    "shannon": 3.155984078593999,
+    "simpson": 0.9444450264752546
+   }
+  },
+  {
+   "sample_id": "mock_S05",
+   "our_model": {
+    "richness": 19.0,
+    "shannon": 2.1883566785232116,
+    "simpson": 0.8551716644497536
+   },
+   "probabilistic": {
+    "richness": 51.30631575761026,
+    "shannon": 3.093053750163976,
+    "simpson": 0.9372996704762037
+   }
+  },
+  {
+   "sample_id": "mock_S06",
+   "our_model": {
+    "richness": 9.0,
+    "shannon": 1.9231691614447788,
+    "simpson": 0.8357798113575119
+   },
+   "probabilistic": {
+    "richness": 42.620626914046746,
+    "shannon": 3.0464089977183937,
+    "simpson": 0.934296339825
+   }
+  },
+  {
+   "sample_id": "mock_S07",
+   "our_model": {
+    "richness": 14.0,
+    "shannon": 2.303951041263893,
+    "simpson": 0.8815121904285863
+   },
+   "probabilistic": {
+    "richness": 46.55052919538867,
+    "shannon": 3.2952156349271076,
+    "simpson": 0.9521794687
+   }
+  },
+  {
+   "sample_id": "mock_S08",
+   "our_model": {
+    "richness": 12.0,
+    "shannon": 2.0682015294305844,
+    "simpson": 0.8439898524879916
+   },
+   "probabilistic": {
+    "richness": 42.79480939551638,
+    "shannon": 3.168473436683465,
+    "simpson": 0.9465226331220058
+   }
+  },
+  {
+   "sample_id": "mock_S09",
+   "our_model": {
+    "richness": 9.0,
+    "shannon": 1.2336806293117444,
+    "simpson": 0.6250004886282523
+   },
+   "probabilistic": {
+    "richness": 28.00464892120775,
+    "shannon": 2.4996635608255744,
+    "simpson": 0.8926279871421443
+   }
+  },
+  {
+   "sample_id": "mock_S10",
+   "our_model": {
+    "richness": 15.0,
+    "shannon": 2.266962178922664,
+    "simpson": 0.8657135837805103
+   },
+   "probabilistic": {
+    "richness": 49.70486753830246,
+    "shannon": 3.41561863101049,
+    "simpson": 0.9590434284952409
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Nannatherina balstoni",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Balston's pygmy perch",
+  "common_names": [
+    "Balston's Perchlet",
+    "King River Perchlet"
+  ],
+  "family": "Percichthyidae",
+  "order": "Perciformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Balston's pygmy perch, also known as Balston's perchlet, or king river perchlet, is a species of temperate perch endemic to Southwest Australia, where it occurs in coastal streams, ponds, lakes, and swamps. It prefers shallow, acidic waters with patches of sedge growth. This species can reach 9 cm (3.5 in) SL, though most do not exceed 6 cm (2.4 in). It can also be found in the aquarium trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nannatherina_balstoni.jpg/330px-Nannatherina_balstoni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Balston's_pygmy_perch",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 131
+    }
+  ],
+  "occurrence_count": 139,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2380428",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Balston's_pygmy_perch",
+    "fishbase": "https://www.fishbase.se/summary/Nannatherina-balstoni.html"
+  },
+  "fetched_at": "2026-11-18T22:39:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

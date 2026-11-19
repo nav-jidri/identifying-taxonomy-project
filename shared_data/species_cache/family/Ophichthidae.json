@@ -1,0 +1,80 @@
+{
+  "name": "Ophichthidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Worm Eels",
+  "common_names": [
+    "snake eels"
+  ],
+  "family": "Ophichthidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 29442
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 6061
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3285
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2499
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2096
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1543
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1262
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1201
+    }
+  ],
+  "occurrence_count": 70896,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2955",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125434",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:42:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

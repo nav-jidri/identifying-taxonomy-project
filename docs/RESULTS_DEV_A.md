@@ -101,6 +101,51 @@ Absolute error of diversity vs truth (richness / Shannon, mean over the 10 mock 
 - CNN genus accuracy at 0 / 20 / 40 / 60% removed: 0.802 / 0.713 / 0.608 / 0.468 (v1: 0.595 / 0.558 / 0.457 / 0.322); species 0.418 / 0.392 / 0.301 / 0.212 (v1: 0.401 / 0.381 / 0.300 / 0.194). The CNN stays ahead of alignment at species level and is now on par with or ahead of it at genus level at every fraction (the 0% genus difference, 0.802 vs 0.789-0.796, is smaller than the run-to-run sd of 0.043).
 - Soft Shannon error stays flat (0.23-0.26) as in v1; hard CNN Shannon error at 60% removed is 1.08 (v1 1.16) against 1.58-1.62 for the alignment baselines.
 
+## Verified species calls (cnn_verified)
+**Why.** The CNN is closed-set: a sequence from a species it has never seen is mapped onto the nearest known relative, often with high confidence (v2 names 28.9% of novel mock ASVs as a known species). An alignment can check that claim directly: if the called species has no reference sequence similar to the ASV, the call is not supported.
+
+**Rule.** Start from the CNN v2 call. A species call S is kept only if the ASV aligns (BLASTn megablast against the train+val database used by the baselines, `max_target_seqs` 1000) to at least one reference sequence of species S with identity >= `verify_identity` and coverage (alignment length / query length) >= 0.9. If not, the call falls back exactly as in the CNN: genus probability sum against tau_genus, then family against tau_family, else unresolved. Genus, family and unresolved CNN calls are unchanged; confidence is the CNN probability at the reported rank. Implemented in `src/models/verify.py`; no retraining. The method value is `cnn_verified`.
+
+**`verify_identity` = 0.97**, chosen on the validation mock (`data/mock_val`) only by the balanced species score 0.5 x (known correct at species + novel not named at species), ties to the lowest value:
+
+| id_min | known correct at species | novel named as known species | score |
+|---|---|---|---|
+| 0.93 | 0.366 | 12.2% | 0.622 |
+| 0.94 | 0.366 | 11.0% | 0.628 |
+| 0.95 | 0.359 | 8.5% | 0.637 |
+| 0.96 | 0.354 | 8.5% | 0.635 |
+| **0.97** | 0.348 | 7.3% | **0.637** |
+| 0.975 | 0.330 | 7.3% | 0.628 |
+| 0.98 | 0.251 | 6.1% | 0.595 |
+| 0.985 | 0.135 | 2.4% | 0.556 |
+| 0.99 | 0.027 | 0.0% | 0.514 |
+
+The score is flat between 0.95 and 0.97 (0.6368 vs 0.6372), so the choice is not sensitive inside that range; above 0.975 known species are lost quickly because mock variants carry up to 3 substitutions.
+
+**Validation mock (`data/mock_val`, 443 known, 82 novel)**
+
+| method | species all / known | genus all / known / novel | family all / known / novel | novel named as known species | unresolved |
+|---|---|---|---|---|---|
+| cnn | 0.309 / 0.366 | 0.766 / 0.824 / 0.451 | 0.884 / 0.926 / 0.659 | 12.2% (10) | 44 |
+| cnn_verified | 0.293 / 0.348 | 0.766 / 0.824 / 0.451 | 0.884 / 0.926 / 0.659 | 7.3% (6) | 44 |
+| mmseqs2 | 0.310 / 0.368 | 0.676 / 0.758 / 0.232 | 0.918 / 0.944 / 0.780 | 4.9% (4) | 37 |
+| blast | 0.324 / 0.384 | 0.690 / 0.767 / 0.268 | 0.914 / 0.937 / 0.793 | 7.3% (6) | 38 |
+
+**Final test mock (`data/mock`, 617 ASVs: 527 known, 90 novel)**
+
+| method | species all / known | genus all / known / novel | family all / known / novel | novel named as known species | unresolved |
+|---|---|---|---|---|---|
+| cnn | 0.389 / 0.455 | 0.828 / 0.858 / 0.656 | 0.951 / 0.960 / 0.900 | 28.9% (26) | 21 |
+| cnn_verified | 0.355 / 0.416 | 0.828 / 0.858 / 0.656 | 0.951 / 0.960 / 0.900 | 18.9% (17) | 21 |
+| mmseqs2 | 0.331 / 0.387 | 0.789 / 0.827 / 0.567 | 0.961 / 0.962 / 0.956 | 7.8% (7) | 23 |
+| blast | 0.339 / 0.397 | 0.796 / 0.833 / 0.578 | 0.959 / 0.958 / 0.967 | 7.8% (7) | 24 |
+
+Verification removes 9 of the 26 novel-ASV species errors on the final mock (28.9% -> 18.9%) and costs 3.4 points of species accuracy; `cnn_verified` stays ahead of both baselines at species and genus level and about 1 point behind them at family. It leaves 17 novel ASVs named as known species, against 7 for the baselines. Genus and family accuracy did not change on either mock (the fallback almost always lands in the genus of the rejected species).
+
+**Real data (104 ASVs, final model):** status counts assigned / low_confidence / unresolved: cnn 68 / 31 / 5, **cnn_verified 64 / 35 / 5**, mmseqs2 65 / 32 / 7, blast 66 / 31 / 7. Verification downgrades 4 CNN species calls to genus: asv_000032 (*Gobiosoma ginsburgi*; MMseqs2 and BLAST name *G. robustum*), asv_000052 (*Bathygobius lacertus*), asv_000071 (*Myrophis punctatus*) and asv_000080 (*Gobionellus oceanicus*). Genus agreement stays 100% for every pair, and the one species disagreement of the CNN (asv_000032) disappears: `cnn_verified` and MMseqs2 agree on all 59 ASVs that both name at species level (`shared_data/runs/agreement.tsv` has all six pairs). Hard Shannon median over samples: cnn 2.315, cnn_verified 2.298, mmseqs2 and blast 1.376 (the dominant asv_000001 is still a genus call for the CNN, see "Model v2").
+
+**Caveats.** Leakage estimates vary a lot between mock draws: the CNN names 12.2% of novel ASVs as known species on `mock_val` (n = 82) but 28.9% on `mock` (n = 90); with these sample sizes the sampling uncertainty is about ±5 points, so differences of a few points between methods are not reliable. On both mocks the order of leakage is cnn > cnn_verified > alignment (on `mock_val` cnn_verified equals BLAST at 7.3%). The completeness experiment was run for the CNN only (and the baselines); `cnn_verified` was not part of it.
+
 ## Diversity (hard = confident species calls; soft = expected diversity under the CNN posterior)
 - Soft richness = expected richness Σ_j [1 − Π_i (1 − P(j|x_i))]; soft Shannon and Simpson = mean of 200 seeded Monte Carlo draws assigning each ASV to one species.
 - **Validation on the multi-ASV mock** (10 samples, 617 ASVs, 30.7 true species per sample; error = CNN − truth):
@@ -169,7 +214,7 @@ Absolute error of diversity vs truth, mean over the 10 mock samples (mean ± sd 
 - Soft Shannon error stays flat (~0.25) as species are removed, while hard-mode Shannon error grows for every method. Shannon depends on how reads are grouped, not on whether the groups are named correctly: soft mode assigns every sequence somewhere, even to a relative when its species is missing, so community structure is kept; hard mode drops more uncertain sequences as the reference shrinks. Soft richness overestimates by a roughly constant 13-16 species. The 0% CNN accuracy (0.401) is a mean over 3 training seeds; the single pipeline model scored 0.370.
 
 ## Limitations
-- **Novel species are the CNN's main weakness:** on the final mock it names 28.9% of novel sequences as a known species (26 of 90, ±5 points sampling uncertainty), against 7.8% for MMseqs2 and BLAST; rank fallback and the novelty step (recall 0.71, AUROC 0.64 on the mock) only partly compensate.
+- **Novel species are the CNN's main weakness:** on the final mock it names 28.9% of novel sequences as a known species (26 of 90, ±5 points sampling uncertainty), against 7.8% for MMseqs2 and BLAST; rank fallback and the novelty step (recall 0.71, AUROC 0.64 on the mock) only partly compensate. `cnn_verified` (alignment check of species calls) lowers it to 18.9% on the final mock (12.2% -> 7.3% on the validation mock).
 - One marker (12S MiFish-U) and one real dataset; the sequence-identity limit above removes species the model can never name.
 - With the v1 model, thresholding alone lets 17.7% of sequences from novel species through as known species (82.3% refused).
 - Soft richness overestimates and hard richness underestimates; report both as empirical bounds (observed on simulated data).

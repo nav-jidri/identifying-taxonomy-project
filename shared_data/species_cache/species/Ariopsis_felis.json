@@ -1,0 +1,82 @@
+{
+  "name": "Ariopsis felis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hardhead catfish",
+  "common_names": [
+    "Hardhead",
+    "hardhead sea catfish"
+  ],
+  "family": "Ariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The hardhead catfish is a species of sea catfish from the northwest Atlantic and Gulf of Mexico, and similar to the gafftopsail catfish. It is one of eight species in the genus Ariopsis. The common name, hardhead catfish, is derived from the presence of a hard, bony plate extending rearward toward the dorsal fin from a line between the catfish's eyes. It is an elongated marine catfish that reaches up to 28 in (70 cm) in length and 12 lb (5.5 kg) in weight. Their typical weight is less than 1 lb (450 g), but they commonly reach up to 3 lb (1.4 kg). They are often a dirty gray color on top, with white undersides.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arius_felis.jpg/330px-Arius_felis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hardhead_catfish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 91012
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 731
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 512
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 9
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 6
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 3
+    },
+    {
+      "country": "Nicaragua",
+      "code": "NI",
+      "records": 2
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 92601,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5202927",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158709",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hardhead_catfish",
+    "fishbase": "https://www.fishbase.se/summary/Ariopsis-felis.html"
+  },
+  "fetched_at": "2026-11-18T22:13:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Tripterygiidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Triplefin Blennies",
+  "common_names": [
+    "threadfin blennies",
+    "triplefins"
+  ],
+  "family": "Tripterygiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Threefin or triplefin blennies are blenniiforms, small percomorph marine fish of the family Tripterygiidae. Found in tropical and temperate waters of the Atlantic, Pacific and Indian Oceans, the family contains about 150 species in 30 genera. The family name derives from the Greek tripteros meaning \"with three wings\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Notoclinops_caerulepunctus_%28Blue_dot_triplefin%29.jpg/330px-Notoclinops_caerulepunctus_%28Blue_dot_triplefin%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Threefin_blenny",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 31037
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 12917
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 8803
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 7021
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 5389
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 2983
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1991
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 1399
+    }
+  ],
+  "occurrence_count": 90593,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8602",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125572",
+    "wikipedia": "https://en.wikipedia.org/wiki/Threefin_blenny",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:07+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

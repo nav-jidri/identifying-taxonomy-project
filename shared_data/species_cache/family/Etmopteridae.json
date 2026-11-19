@@ -1,0 +1,79 @@
+{
+  "name": "Etmopteridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lantern Sharks",
+  "common_names": [],
+  "family": "Etmopteridae",
+  "order": "Squaliformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": "The Etmopteridae are a family of sharks in the order Squaliformes, commonly known as lantern sharks. Their name comes from the presence of light-producing photophores on their bodies. The members of this family are small, under 90 cm (35 in) long, and are found in deep waters worldwide. The 45 species are placed in five genera. Three-quarters of the species are in the genus Etmopterus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Etmopterus_spinax_Sardinia.jpg/330px-Etmopterus_spinax_Sardinia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Etmopteridae",
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 21457
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 15183
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 14551
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 8982
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 6000
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 4098
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 2209
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1970
+    }
+  ],
+  "occurrence_count": 88512,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2187",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=267045",
+    "wikipedia": "https://en.wikipedia.org/wiki/Etmopteridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:59:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

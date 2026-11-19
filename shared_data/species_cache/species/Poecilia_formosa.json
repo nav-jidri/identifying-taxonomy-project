@@ -1,0 +1,59 @@
+{
+  "name": "Poecilia formosa",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Amazon molly",
+  "common_names": [],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Amazon molly is a freshwater fish native to the warm waters of northeastern Mexico and the southern parts of the U.S. state of Texas. It reproduces through gynogenesis, and essentially all individuals are females. The common name of \"Amazon molly,\" acknowledges this trait as a reference to the Amazon warriors, a female-run society in Greek mythology. The Amazon molly is a hybrid species, and its parent species are the sailfin molly and the Atlantic molly. In 1932, this species was the first vertebrate confirmed to be capable of asexual reproduction.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pofor_u0.gif/330px-Pofor_u0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Amazon_molly",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1170
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 425
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 1763,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203783",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275347",
+    "wikipedia": "https://en.wikipedia.org/wiki/Amazon_molly",
+    "fishbase": "https://www.fishbase.se/summary/Poecilia-formosa.html"
+  },
+  "fetched_at": "2026-11-18T22:46:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

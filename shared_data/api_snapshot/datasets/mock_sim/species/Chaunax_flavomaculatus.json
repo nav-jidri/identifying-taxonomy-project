@@ -1,0 +1,87 @@
+{
+ "info": {
+  "name": "Chaunax flavomaculatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Yellowspot Frogmouth",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Lophiiformes",
+  "family": "Chaunacidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 11
+   },
+   {
+    "country": "Vanuatu",
+    "code": "VU",
+    "records": 2
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 14,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/8314782",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=835038",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Chaunax-flavomaculatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:18:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1281,
+  "confidence": 0.9388154115554042,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 1281
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Chaunax flavomaculatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Chaunax",
+    "rank": "genus",
+    "identity": 0.982,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Chaunax",
+    "rank": "genus",
+    "identity": 0.99383,
+    "agrees": false
+   }
+  ]
+ }
+}

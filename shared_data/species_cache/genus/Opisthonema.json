@@ -1,0 +1,79 @@
+{
+  "name": "Opisthonema",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Thread Herrings",
+  "common_names": [],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Opisthonema is a genus of herrings, the thread herrings, found in tropical waters of the Western Hemisphere. They get their name from a filamentous nature of the last ray of the dorsal fin. Currently, five species are in this genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Opisthonema_oglinum.jpg/330px-Opisthonema_oglinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Opisthonema",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 21327
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 6770
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1794
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 500
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 383
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 368
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 362
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 302
+    }
+  ],
+  "occurrence_count": 32879,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413254",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158694",
+    "wikipedia": "https://en.wikipedia.org/wiki/Opisthonema",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:42:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

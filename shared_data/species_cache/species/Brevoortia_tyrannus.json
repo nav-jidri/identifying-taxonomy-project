@@ -1,0 +1,84 @@
+{
+  "name": "Brevoortia tyrannus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic Menhaden",
+  "common_names": [
+    "Bony Fish",
+    "Bugfish",
+    "Bunker",
+    "Fatback",
+    "Menhadem"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5554
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1430
+    },
+    {
+      "country": "Iceland",
+      "code": "IS",
+      "records": 189
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 14
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 13
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 13
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 11
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 7625,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5214544",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158691",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Brevoortia-tyrannus.html"
+  },
+  "fetched_at": "2026-11-18T22:16:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

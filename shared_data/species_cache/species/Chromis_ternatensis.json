@@ -1,0 +1,83 @@
+{
+  "name": "Chromis ternatensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Blue Puller",
+  "common_names": [
+    "Golden Chromis",
+    "Swallowtail Puller",
+    "Ternate chromis",
+    "green chromis"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2192
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 332
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 326
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 261
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 194
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 184
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 122
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 108
+    }
+  ],
+  "occurrence_count": 4997,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212275",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212810",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Chromis-ternatensis.html"
+  },
+  "fetched_at": "2026-11-18T22:19:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

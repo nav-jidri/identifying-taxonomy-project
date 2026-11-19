@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Aprion virescens",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Green jobfish",
+  "common_names": [
+   "Blue-green Snapper Fish",
+   "Gray Snapper",
+   "Grey Jobfish, Green jobfish",
+   "Job-fish",
+   "Krakap"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Lutjanidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The green jobfish, also known as the gray jobfish, gray snapper, or slender snapper, and in Hawaiian as uku, is a species of marine ray-finned fish, a snapper belonging to the family Lutjanidae. It is found in the Indo-Pacific region. This species inhabits various reef environments at depths from near the surface to 120 metres (390 ft). It is a very important species for local commercial fisheries and is popular as a game fish, though it has been reported to cause ciguatera poisoning. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Aprion_virescens_JNC2568.JPG/330px-Aprion_virescens_JNC2568.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Green_jobfish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 3185
+   },
+   {
+    "country": "Mayotte",
+    "code": "YT",
+    "records": 2948
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 982
+   },
+   {
+    "country": "United States Minor Outlying Islands",
+    "code": "UM",
+    "records": 301
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 161
+   },
+   {
+    "country": "American Samoa",
+    "code": "AS",
+    "records": 143
+   },
+   {
+    "country": "Northern Mariana Islands",
+    "code": "MP",
+    "records": 120
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 96
+   }
+  ],
+  "occurrence_count": 8737,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2385226",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212546",
+   "wikipedia": "https://en.wikipedia.org/wiki/Green_jobfish",
+   "fishbase": "https://www.fishbase.se/summary/Aprion-virescens.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:12+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1537,
+  "confidence": 0.9502317583553188,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 1537
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Aprion virescens",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Aprion virescens",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Aprion virescens",
+    "rank": "species",
+    "identity": 0.98225,
+    "agrees": true
+   }
+  ]
+ }
+}

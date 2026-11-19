@@ -1,0 +1,83 @@
+{
+  "name": "Micrognathus andersonii",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Anderson's Pipefish",
+  "common_names": [
+    "Anderson's Pipefish, Shortnose pipefish",
+    "Anderson's Short-nosed Pipefish",
+    "Shortnose Pipefish",
+    "Thorn-tailed Pipefish"
+  ],
+  "family": "Syngnathidae",
+  "order": "Syngnathiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 147
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 66
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 21
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 20
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 12
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 12
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 12
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 11
+    }
+  ],
+  "occurrence_count": 396,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2333169",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218018",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Micrognathus-andersonii.html"
+  },
+  "fetched_at": "2026-11-18T22:37:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

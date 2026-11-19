@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Chromis ternatensis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Blue Puller",
+  "common_names": [
+   "Golden Chromis",
+   "Swallowtail Puller",
+   "Ternate chromis",
+   "green chromis"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Pomacentridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 2192
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 332
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 326
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 261
+   },
+   {
+    "country": "Tonga",
+    "code": "TO",
+    "records": 194
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 184
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 122
+   },
+   {
+    "country": "Palau",
+    "code": "PW",
+    "records": 108
+   }
+  ],
+  "occurrence_count": 4997,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5212275",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212810",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Chromis-ternatensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:19:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 227,
+  "confidence": 0.8153186440467834,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S09",
+    "lat": 22.196,
+    "lon": -77.854,
+    "reads": 227
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Chromis ternatensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Chromis",
+    "rank": "genus",
+    "identity": 0.971,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Chromis",
+    "rank": "genus",
+    "identity": 0.97126,
+    "agrees": false
+   }
+  ]
+ }
+}

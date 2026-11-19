@@ -1,0 +1,43 @@
+{
+  "name": "Rhinogobio ventralis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Long-fin Rhino Gudgeon",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Rhinogobio ventralis is a species of freshwater ray-finned fish belonging to the family Gobionidae, the gudgeons. It is endemic to the middle and upper reaches of the Yangtze in China.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinogobio_ventralis",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 35
+    }
+  ],
+  "occurrence_count": 39,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359778",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Rhinogobio_ventralis",
+    "fishbase": "https://www.fishbase.se/summary/Rhinogobio-ventralis.html"
+  },
+  "fetched_at": "2026-11-18T22:50:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

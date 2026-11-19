@@ -1,0 +1,81 @@
+{
+  "name": "Triglidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gurnard",
+  "common_names": [
+    "Sea Robin"
+  ],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Triglidae, commonly known as gurnards or sea robins, are a family of bottom-feeding scorpaenoid ray-finned fish. The gurnards are distributed in temperate and tropical seas worldwide.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Helidonichthys_spinosus.jpg/330px-Helidonichthys_spinosus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Triglidae",
+  "top_countries": [
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 275912
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 83914
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 77449
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 54638
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 47859
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 45014
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 43668
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 37520
+    }
+  ],
+  "occurrence_count": 814164,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8635",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125598",
+    "wikipedia": "https://en.wikipedia.org/wiki/Triglidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

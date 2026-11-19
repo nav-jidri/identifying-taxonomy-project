@@ -1,0 +1,120 @@
+{
+ "info": {
+  "name": "Paralichthys lethostigma",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Fluke",
+  "common_names": [
+   "Southern Flounder"
+  ],
+  "class": "Teleostei",
+  "order": "Pleuronectiformes",
+  "family": "Paralichthyidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Paralichthys lethostigma, the southern flounder, is a species of large-tooth flounder native to the East Coast of the United States and the northern Gulf of Mexico. It is a popular sport fish and is the largest and most commercially valuable flounder in the western North Atlantic Ocean and Gulf of Mexico. It is a \"left-eyed flounder\", meaning the left side is pigmented and is the \"up side\".",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paralichthys_lethostigma.jpg/330px-Paralichthys_lethostigma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paralichthys_lethostigma",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 58178
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 228
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 34
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 9
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 3
+   },
+   {
+    "country": "Israel",
+    "code": "IL",
+    "records": 2
+   },
+   {
+    "country": "Saint Lucia",
+    "code": "LC",
+    "records": 1
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 58705,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2408881",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158829",
+   "wikipedia": "https://en.wikipedia.org/wiki/Paralichthys_lethostigma",
+   "fishbase": "https://www.fishbase.se/summary/Paralichthys-lethostigma.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:44:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 180,
+  "confidence": 0.9420718550682068,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 87
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 93
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Paralichthys lethostigma",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Paralichthys lethostigma",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Paralichthys lethostigma",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

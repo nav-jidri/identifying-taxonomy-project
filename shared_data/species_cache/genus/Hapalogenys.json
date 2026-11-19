@@ -1,0 +1,79 @@
+{
+  "name": "Hapalogenys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Hapalogenyidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Hapalogenys, the barbeled grunters or velveltchins, is a genus of marine ray-finned fish. The species of this genus are found in depths between 30–230 m (98–755 ft) in coastal areas and river mouths from the shores of southern Japan to the Bay of Bengal and Northwestern Australia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Belted_beard_grunt_Hapalogenys_mucronatus.jpg/330px-Belted_beard_grunt_Hapalogenys_mucronatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hapalogenys",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 394
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 240
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 196
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 189
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 152
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 13
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 11
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 8
+    }
+  ],
+  "occurrence_count": 1335,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2382589",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269313",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hapalogenys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:29:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

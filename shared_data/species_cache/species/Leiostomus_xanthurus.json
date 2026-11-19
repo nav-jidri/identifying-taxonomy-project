@@ -1,0 +1,82 @@
+{
+  "name": "Leiostomus xanthurus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spot",
+  "common_names": [
+    "Spot Croaker",
+    "lafayette"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The spot ,Norfolk spot and the Virginia spot, is a species of small short-lived saltwater fish in the family Sciaenidae. The species inhabits estuary and coastal waters from Massachusetts to Texas, and derives its name from the prominent dark spot behind each gill. It is the only species in the genus Leiostomus. Spot are frequently caught by recreational anglers and are good to eat.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Spot_%28_Leiostomus_xanthurus_%29.jpg/330px-Spot_%28_Leiostomus_xanthurus_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spot_(fish)",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 167077
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 194
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5
+    },
+    {
+      "country": "Martinique",
+      "code": "MQ",
+      "records": 5
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 2
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 1
+    },
+    {
+      "country": "Georgia",
+      "code": "GE",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 168428,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212294",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159322",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spot_(fish)",
+    "fishbase": "https://www.fishbase.se/summary/Leiostomus-xanthurus.html"
+  },
+  "fetched_at": "2026-11-19T01:51:19+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

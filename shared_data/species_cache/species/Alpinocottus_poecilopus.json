@@ -1,0 +1,37 @@
+{
+  "name": "Alpinocottus poecilopus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cottidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The alpine bullhead or Siberian bullhead is a species of freshwater fish in the family Cottidae of sculpins. It is found in China, the Czech Republic, Denmark, Finland, Germany, North Korea, Moldova, Norway, Poland, Romania, Russia, Slovakia, Sweden, and Ukraine. This fish is listed as being of \"Least Concern\" by the IUCN.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cottus_poecilopus_Slovakia.jpg/330px-Cottus_poecilopus_Slovakia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Alpine_bullhead",
+  "top_countries": [],
+  "occurrence_count": null,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": null,
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1912698",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alpine_bullhead",
+    "fishbase": "https://www.fishbase.se/summary/Alpinocottus-poecilopus.html"
+  },
+  "fetched_at": "2026-11-18T23:16:31+00:00",
+  "sources_ok": [
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

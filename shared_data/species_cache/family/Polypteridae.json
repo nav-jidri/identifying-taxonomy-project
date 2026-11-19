@@ -1,0 +1,82 @@
+{
+  "name": "Polypteridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bichir",
+  "common_names": [
+    "birchers",
+    "lobed-finned pike",
+    "reed fishes"
+  ],
+  "family": "Polypteridae",
+  "order": "Polypteriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Bichirs and the reedfish comprise Polypteridae, a family of archaic ray-finned fishes and the only family in the order Polypteriformes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Delhezi.JPG/330px-Delhezi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bichir",
+  "top_countries": [
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 913
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 361
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 283
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 254
+    },
+    {
+      "country": "Gambia",
+      "code": "GM",
+      "records": 228
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 126
+    },
+    {
+      "country": "Congo",
+      "code": "CG",
+      "records": 125
+    },
+    {
+      "country": "Sudan",
+      "code": "SD",
+      "records": 125
+    }
+  ],
+  "occurrence_count": 4616,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5087",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bichir",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

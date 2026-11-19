@@ -1,0 +1,49 @@
+{
+  "name": "Rhinogobio",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Rhinogobio is a genus of freshwater ray-finned fish belonging to the family Gobionidae, the gudgeons. The fishes in this genus are endemic to China.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rhinogobio_typus_Bleeker_1871.jpg/330px-Rhinogobio_typus_Bleeker_1871.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinogobio",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 180
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 292,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359771",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270735",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rhinogobio",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:50:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

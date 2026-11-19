@@ -1,0 +1,79 @@
+{
+  "name": "Erotelis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Erotelis is a genus of fishes in the family Eleotridae native to the fresh, marine, and brackish coastal waters of the Americas.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FMIB_47958_Alexurus_armiger.jpeg/330px-FMIB_47958_Alexurus_armiger.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Erotelis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 124
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 85
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 84
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 44
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 23
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 22
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 18
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 16
+    }
+  ],
+  "occurrence_count": 530,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386436",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269106",
+    "wikipedia": "https://en.wikipedia.org/wiki/Erotelis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:24:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

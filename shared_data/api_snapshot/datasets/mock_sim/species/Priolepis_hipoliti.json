@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Priolepis hipoliti",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Rusty Goby",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 15518
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 705
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 162
+   },
+   {
+    "country": "Virgin Islands, U.S.",
+    "code": "VI",
+    "records": 91
+   },
+   {
+    "country": "Curaçao",
+    "code": "CW",
+    "records": 67
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 62
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 41
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 38
+   }
+  ],
+  "occurrence_count": 17052,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2378467",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276769",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Priolepis-hipoliti.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:48:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 199,
+  "confidence": 0.9769106315608,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 199
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Priolepis hipoliti",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Priolepis",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Priolepis",
+    "rank": "genus",
+    "identity": 0.9763299999999999,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Notropis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "eastern shiners",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 220058
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 9592
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2751
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 351
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 33
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "records": 13
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 10
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 9
+    }
+  ],
+  "occurrence_count": 248677,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362128",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270054",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:41:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

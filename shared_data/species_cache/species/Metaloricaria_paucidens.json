@@ -1,0 +1,58 @@
+{
+  "name": "Metaloricaria paucidens",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Metaloricaria paucidens is a species of freshwater ray-finned fish belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish is found in Amapá, Brazil, French Guiana and Suriname, where it is found in the Oyapock and Marowijne River basins. This species grows to a standard length of 27 centimetres (11 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Metaloricaria_paucidens",
+  "top_countries": [
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 147
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 23
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 7
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 178,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340048",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Metaloricaria_paucidens",
+    "fishbase": "https://www.fishbase.se/summary/Metaloricaria-paucidens.html"
+  },
+  "fetched_at": "2026-11-18T22:36:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

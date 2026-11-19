@@ -1,0 +1,79 @@
+{
+  "name": "Megalops",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Tarpons",
+  "common_names": [],
+  "family": "Megalopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tarpon are fish of the genus Megalops. They are the only extant members of the family Megalopidae. Of the two species, one is native to the Atlantic, and the other to the Indo-Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Atlantic_tarpon.jpg/330px-Atlantic_tarpon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tarpon",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 57749
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 26867
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 972
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 687
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 389
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 319
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 276
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 237
+    }
+  ],
+  "occurrence_count": 90346,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346650",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125726",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tarpon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:35:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

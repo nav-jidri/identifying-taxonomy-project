@@ -1,0 +1,79 @@
+{
+  "name": "Plagiogeneion",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Emmelichthyidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Plagiogeneion i is a genus of marine ray-finned fishes belonging to the family Emmelichthyidae, the rovers, bonnetmouths or rubyfishes. The fishes in this genus are found in the southeastern Atlantic, Indian, and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/PlageogenRubingin1AMS.jpg/330px-PlageogenRubingin1AMS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Plagiogeneion",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2513
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 369
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 38
+    },
+    {
+      "country": "French Southern Territories",
+      "code": "TF",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 14
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 3018,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390471",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206915",
+    "wikipedia": "https://en.wikipedia.org/wiki/Plagiogeneion",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

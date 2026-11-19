@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Metavelifer multiradiatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Common Veilfin",
+  "common_names": [
+   "Spinyfin velifer",
+   "Veil-fin"
+  ],
+  "class": "Teleostei",
+  "order": "Lampriformes",
+  "family": "Veliferidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Metavelifer is a genus of fishes in the family Veliferidae. It is monotypic, being represented by the single species Metavelifer multiradiatus, commonly known as the spinyfin velifer. It grows to a length of 28 centimetres (11 in) TL and is found in the Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Metavelifer_multiradiatus2.jpg/330px-Metavelifer_multiradiatus2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Metavelifer",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 283
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 34
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 18
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 16
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 6
+   },
+   {
+    "country": "United States Minor Outlying Islands",
+    "code": "UM",
+    "records": 4
+   },
+   {
+    "country": "Madagascar",
+    "code": "MG",
+    "records": 2
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 443,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400595",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217885",
+   "wikipedia": "https://en.wikipedia.org/wiki/Metavelifer",
+   "fishbase": "https://www.fishbase.se/summary/Metavelifer-multiradiatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:36:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 616,
+  "confidence": 0.8343979656309276,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 616
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Metavelifer multiradiatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Metavelifer",
+    "rank": "genus",
+    "identity": 0.97,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Metavelifer",
+    "rank": "genus",
+    "identity": 0.97024,
+    "agrees": false
+   }
+  ]
+ }
+}

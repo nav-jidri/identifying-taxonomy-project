@@ -1,0 +1,80 @@
+{
+  "name": "Redigobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Dualspot Gobies",
+  "common_names": [
+    "Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1620
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1338
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 222
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 157
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 123
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 96
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 68
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 67
+    }
+  ],
+  "occurrence_count": 4137,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377399",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206460",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:50:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

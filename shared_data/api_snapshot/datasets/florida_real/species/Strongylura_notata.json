@@ -1,0 +1,132 @@
+{
+ "info": {
+  "name": "Strongylura notata",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Longjaw",
+  "common_names": [
+   "redfin needlefish"
+  ],
+  "class": "Teleostei",
+  "order": "Beloniformes",
+  "family": "Belonidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Strongylura notata, the redfin needlefish or agujon, is a species of fish in the family Belonidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Redfin_Needlefish_JG.jpg/330px-Redfin_Needlefish_JG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Strongylura_notata",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 26923
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 443
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 137
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 114
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 64
+   },
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 35
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 14
+   },
+   {
+    "country": "Jamaica",
+    "code": "JM",
+    "records": 11
+   }
+  ],
+  "occurrence_count": 27846,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5712291",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293747",
+   "wikipedia": "https://en.wikipedia.org/wiki/Strongylura_notata",
+   "fishbase": "https://www.fishbase.se/summary/Strongylura-notata.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:54:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1346,
+  "confidence": 0.9908693566984798,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 49
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 356
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 236
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 705
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Strongylura notata",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Strongylura notata",
+    "rank": "species",
+    "identity": 0.9940000000000001,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Strongylura notata",
+    "rank": "species",
+    "identity": 0.99408,
+    "agrees": true
+   }
+  ]
+ }
+}

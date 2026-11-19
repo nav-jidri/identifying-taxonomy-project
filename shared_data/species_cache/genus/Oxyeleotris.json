@@ -1,0 +1,79 @@
+{
+  "name": "Oxyeleotris",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Indonesian Guavinas",
+  "common_names": [],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Oxyeleotris is a genus of sleeper gobies mostly restricted to Australia and New Guinea, though some are found in Southeast Asia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Oxyel_marmor_080425_7661_tdp.jpg/330px-Oxyel_marmor_080425_7661_tdp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Oxyeleotris",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1571
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 303
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 302
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 247
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 86
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 72
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 62
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 60
+    }
+  ],
+  "occurrence_count": 3028,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386225",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270149",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oxyeleotris",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:43:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

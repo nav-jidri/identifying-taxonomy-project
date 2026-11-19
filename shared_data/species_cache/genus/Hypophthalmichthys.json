@@ -1,0 +1,81 @@
+{
+  "name": "Hypophthalmichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bighead Carps",
+  "common_names": [
+    "silver carp"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Hypophthalmichthys is a genus of large freshwater ray-finned fishes belonging to the family Xenocyprididae, the East Asian minnows or sharpbellies. This genus contains three species. The name comes from Greek ὑπό, ὀφθαλμός, and ἰχθῦς, thus 'fish with eyes below', referring to the fact that the fish has its eyes below the mouth line.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aristichthys_nobilis.jpg/330px-Aristichthys_nobilis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hypophthalmichthys",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 14680
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 505
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 469
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 460
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 393
+    },
+    {
+      "country": "Ukraine",
+      "code": "UA",
+      "records": 370
+    },
+    {
+      "country": "Romania",
+      "code": "RO",
+      "records": 321
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 111
+    }
+  ],
+  "occurrence_count": 19062,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362472",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154318",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hypophthalmichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

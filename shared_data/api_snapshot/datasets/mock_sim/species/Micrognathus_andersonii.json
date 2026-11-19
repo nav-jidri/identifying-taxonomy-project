@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Micrognathus andersonii",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Anderson's Pipefish",
+  "common_names": [
+   "Anderson's Pipefish, Shortnose pipefish",
+   "Anderson's Short-nosed Pipefish",
+   "Shortnose Pipefish",
+   "Thorn-tailed Pipefish"
+  ],
+  "class": "Teleostei",
+  "order": "Syngnathiformes",
+  "family": "Syngnathidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 147
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 66
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 21
+   },
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 20
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 12
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 12
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 12
+   },
+   {
+    "country": "Palau",
+    "code": "PW",
+    "records": 11
+   }
+  ],
+  "occurrence_count": 396,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2333169",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218018",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Micrognathus-andersonii.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:37:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1313,
+  "confidence": 0.9567073539569009,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S06",
+    "lat": 13.103,
+    "lon": -64.981,
+    "reads": 1313
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Micrognathus andersonii",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Micrognathus",
+    "rank": "genus",
+    "identity": 0.97,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Micrognathus",
+    "rank": "genus",
+    "identity": 0.97006,
+    "agrees": false
+   }
+  ]
+ }
+}

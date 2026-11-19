@@ -1,0 +1,136 @@
+{
+ "info": {
+  "name": "Menticirrhus americanus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Carolina Whiting",
+  "common_names": [
+   "Kingfish",
+   "Sand Whiting",
+   "Sea Mullet",
+   "Sea Smelt",
+   "Southamerican Kingcroaker"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sciaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Menticirrhus americanus, the southern kingfish, southern kingcroaker, king whiting, Carolina whiting, sea mullet, roundhead, or whiting, is a species of marine fish in the family Sciaenidae. It lives in shallow coastal waters on the western fringes of the Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Menticirrhus_americanus.jpg/330px-Menticirrhus_americanus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Menticirrhus_americanus",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 35205
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1461
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 237
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 217
+   },
+   {
+    "country": "Argentina",
+    "code": "AR",
+    "records": 27
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 16
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 15
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 15
+   }
+  ],
+  "occurrence_count": 37529,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400093",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159326",
+   "wikipedia": "https://en.wikipedia.org/wiki/Menticirrhus_americanus",
+   "fishbase": "https://www.fishbase.se/summary/Menticirrhus-americanus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:36:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 279,
+  "confidence": 0.9693325757980347,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 52
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 37
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 189
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Menticirrhus americanus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Menticirrhus americanus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Menticirrhus americanus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

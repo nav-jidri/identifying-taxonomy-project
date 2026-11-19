@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Neoglyphidodon melas",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Black Damsel",
+  "common_names": [
+   "Black Damsel-fish",
+   "Blue And Gold Damsel-fish",
+   "Bowtie Damsel",
+   "Zulu Damsel",
+   "bluefin damselfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Pomacentridae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 3381
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 355
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 279
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 208
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 189
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 153
+   },
+   {
+    "country": "Egypt",
+    "code": "EG",
+    "records": 88
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 37
+   }
+  ],
+  "occurrence_count": 4988,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2398600",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218833",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Neoglyphidodon-melas.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:40:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 21,
+  "confidence": 0.7771386504173279,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 21
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Neoglyphidodon melas",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Neoglyphidodon melas",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Neoglyphidodon melas",
+    "rank": "species",
+    "identity": 0.98214,
+    "agrees": true
+   }
+  ]
+ }
+}

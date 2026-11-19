@@ -1,0 +1,81 @@
+{
+  "name": "Stomias affinis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gunther's boafish",
+  "common_names": [
+    "scaly dragonfish"
+  ],
+  "family": "Stomiidae",
+  "order": "Stomiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Stomias affinis, also known as Gunther's boafish, is a deep-sea mesopelagic fish species in the family Stomiidae. They inhabit the open seas in the equatorial zones of the Atlantic, Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Stomias_affinis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 137
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 132
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 122
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 119
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 112
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 101
+    },
+    {
+      "country": "Gabon",
+      "code": "GA",
+      "records": 92
+    },
+    {
+      "country": "Ghana",
+      "code": "GH",
+      "records": 82
+    }
+  ],
+  "occurrence_count": 2193,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346861",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158736",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stomias_affinis",
+    "fishbase": "https://www.fishbase.se/summary/Stomias-affinis.html"
+  },
+  "fetched_at": "2026-11-18T22:54:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

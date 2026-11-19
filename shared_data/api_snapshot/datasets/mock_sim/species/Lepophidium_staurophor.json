@@ -1,0 +1,107 @@
+{
+ "info": {
+  "name": "Lepophidium staurophor",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "barred cusk-eel",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Ophidiiformes",
+  "family": "Ophidiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 23
+   },
+   {
+    "country": "Nicaragua",
+    "code": "NI",
+    "records": 11
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 4
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 2
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 1
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 1
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 43,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2345596",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275627",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Lepophidium-staurophor.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:33:04+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 162,
+  "confidence": 0.8814463608058882,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 162
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Lepophidium staurophor",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Lepophidium",
+    "rank": "genus",
+    "identity": 0.978,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Lepophidium",
+    "rank": "genus",
+    "identity": 0.9781399999999999,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Harttiella",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Harttiella is a genus of freshwater ray-finned fishes belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. The fishes in this genus are found in South America.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Harttiella",
+  "top_countries": [
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 128
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 31
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 10
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 3
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 178,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340363",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Harttiella",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:29:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

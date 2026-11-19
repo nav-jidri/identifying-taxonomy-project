@@ -1,0 +1,78 @@
+{
+  "name": "Liopropoma",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 47834
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 5094
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 338
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 228
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 158
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 152
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 140
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 105
+    }
+  ],
+  "occurrence_count": 55712,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387849",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159229",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:33:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

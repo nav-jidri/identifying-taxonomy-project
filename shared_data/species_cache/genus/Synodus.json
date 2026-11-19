@@ -1,0 +1,81 @@
+{
+  "name": "Synodus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Lizard Fishes",
+  "common_names": [
+    "Sharpnose Lizardfishes"
+  ],
+  "family": "Synodontidae",
+  "order": "Aulopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Synodus is a genus of fish in the family Synodontidae found in Atlantic, Indian, and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HitosujiES.jpg/330px-HitosujiES.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Synodus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 179085
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 9163
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 8253
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 5737
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3793
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2441
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1348
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1241
+    }
+  ],
+  "occurrence_count": 229994,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2352256",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125686",
+    "wikipedia": "https://en.wikipedia.org/wiki/Synodus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

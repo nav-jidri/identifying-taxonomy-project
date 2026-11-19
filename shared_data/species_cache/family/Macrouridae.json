@@ -1,0 +1,82 @@
+{
+  "name": "Macrouridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Grenadiers or rattails",
+  "common_names": [
+    "grenadiers",
+    "rattails"
+  ],
+  "family": "Macrouridae",
+  "order": "Gadiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Grenadiers or rattails are generally large, brown to black gadiform marine fish of the family Macrouridae, the largest family of the suborder Macrouroidei. Found at great depths from the Arctic to Antarctic, members of this family are amongst the most abundant of the deep-sea fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/CoryphaenoidesLeptolepis.jpg/330px-CoryphaenoidesLeptolepis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Grenadiers_(fish)",
+  "top_countries": [
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 94420
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 90315
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 44217
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 40944
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 34490
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 18413
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 15898
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 7605
+    }
+  ],
+  "occurrence_count": 392607,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/6978",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125471",
+    "wikipedia": "https://en.wikipedia.org/wiki/Grenadiers_(fish)",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:22+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

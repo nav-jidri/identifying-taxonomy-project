@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Balistes capriscus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Grey triggerfish",
+  "common_names": [
+   "Common Triggerfish",
+   "Cucuyo",
+   "Filefish",
+   "Leatherjacket",
+   "Old Wife"
+  ],
+  "class": "Teleostei",
+  "order": "Tetraodontiformes",
+  "family": "Balistidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The grey triggerfish, or gray triggerfish, is a species of ray-finned fish in the triggerfish family Balistidae. The species is native to shallow parts of the western Atlantic from Nova Scotia to Argentina and also the eastern Atlantic, the Mediterranean Sea, and waters off Angola on the west coast of Africa.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pez_ballesta_%28Balistes_capriscus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_24.jpg/330px-Pez_ballesta_%28Balistes_capriscus%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-23%2C_DD_24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Grey_triggerfish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 20841
+   },
+   {
+    "country": "Portugal",
+    "code": "PT",
+    "records": 882
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 692
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 463
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 375
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 369
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 286
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 207
+   }
+  ],
+  "occurrence_count": 27304,
+  "iucn": "Vulnerable",
+  "iucn_code": "VU",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2407107",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154721",
+   "wikipedia": "https://en.wikipedia.org/wiki/Grey_triggerfish",
+   "fishbase": "https://www.fishbase.se/summary/Balistes-capriscus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:14:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 98,
+  "confidence": 0.9146059155464172,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S04",
+    "lat": 19.03,
+    "lon": -75.467,
+    "reads": 98
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Balistes capriscus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Balistes capriscus",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Balistes capriscus",
+    "rank": "species",
+    "identity": 0.9883,
+    "agrees": true
+   }
+  ]
+ }
+}

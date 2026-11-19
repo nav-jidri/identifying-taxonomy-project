@@ -1,0 +1,81 @@
+{
+  "name": "Megalopidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Oxeye",
+  "common_names": [
+    "Tarpon"
+  ],
+  "family": "Megalopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Megalopidae is an ancient family of ray-finned fish, one of two living members of the order Elopiformes. It contains a single living genus with two species, and several extinct genera dating back to the Early Cretaceous. They likely diverged from their closest relatives, the Elopidae, during the Late Jurassic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Megalops_atlanticus.jpg/330px-Megalops_atlanticus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Megalopidae",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 57749
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 26873
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 972
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 693
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 391
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 346
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 276
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 237
+    }
+  ],
+  "occurrence_count": 90494,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7661",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125467",
+    "wikipedia": "https://en.wikipedia.org/wiki/Megalopidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:00:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

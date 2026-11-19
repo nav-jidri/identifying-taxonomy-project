@@ -1,0 +1,81 @@
+{
+  "name": "Eleotridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sleeper Gobies",
+  "common_names": [
+    "Sleepers"
+  ],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Eleotridae is a family of fish commonly known as sleeper gobies, with about 34 genera and 180 species. Most species are found in the tropical Indo-Pacific region, but there are also species in subtropical and temperate regions, warmer parts of the Americas and near the Atlantic coast in Africa. Many eleotrids pass through a planktonic stage in the sea; the majority live as adults in freshwater streams and brackish water, although some spend their entire lives in the sea. One of its genera, Caecieleotris, is troglobitic. They are especially important as predators in the freshwater stream ecosystems on oceanic islands such as New Zealand and Hawaii that otherwise lack the predatory fish families typical of nearby continents, such as catfish. Anatomically, they are similar to the gobies (Gobiidae), though unlike the majority of gobies, they do not have a pelvic sucker.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mogurnda_mogurnda.png/330px-Mogurnda_mogurnda.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Eleotridae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 92307
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 70820
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4112
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3927
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 2498
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2312
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2120
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2031
+    }
+  ],
+  "occurrence_count": 205894,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4268",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151420",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eleotridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:59:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

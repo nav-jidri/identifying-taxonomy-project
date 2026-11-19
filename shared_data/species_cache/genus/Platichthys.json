@@ -1,0 +1,79 @@
+{
+  "name": "Platichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Starry Flounders",
+  "common_names": [],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Platichthys is a genus of flatfish native to the North Pacific and North Atlantic oceans. Despite being in the family Pleuronectidae, all four species in the genus Platichthys are often \"lefteyed\", i.e. they lie on the sea bottom on their right side, with both eyes on the left side.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Platichthys_flesus_1.jpg/330px-Platichthys_flesus_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Platichthys",
+  "top_countries": [
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 80930
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 70023
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 64914
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "records": 52360
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 47656
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 45848
+    },
+    {
+      "country": "Latvia",
+      "code": "LV",
+      "records": 21082
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 16533
+    }
+  ],
+  "occurrence_count": 447095,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2409326",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126119",
+    "wikipedia": "https://en.wikipedia.org/wiki/Platichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

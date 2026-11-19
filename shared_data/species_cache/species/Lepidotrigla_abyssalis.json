@@ -1,0 +1,75 @@
+{
+  "name": "Lepidotrigla abyssalis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Belalang",
+  "common_names": [
+    "Longwing searobin"
+  ],
+  "family": "Triglidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 218
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 7
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 7
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 4
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 4
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 3
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 253,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2336671",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274879",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Lepidotrigla-abyssalis.html"
+  },
+  "fetched_at": "2026-11-18T22:33:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

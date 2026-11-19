@@ -1,0 +1,79 @@
+{
+  "name": "Carangichthys",
+  "rank": "genus",
+  "accepted_name": "Carangoides",
+  "also_known_as": "Carangichthys",
+  "common_name": "Island Jacks",
+  "common_names": [],
+  "family": "Carangidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Carangoides is a genus of tropical to subtropical marine fishes in the jack family, Carangidae. They are small- to large-sized, deep-bodied fish characterised by a certain gill raker and jaw morphology, often appearing very similar to jacks in the genus Caranx. They inhabit the subtropical and tropical regions of the Indian, Pacific, and Atlantic Oceans, often occupying coastal areas, including reefs, bays, and estuaries, rarely venturing far offshore. They are all predatory fishes, taking a variety of smaller fishes, crustaceans and cephalopods as prey. The genus was first erected in 1851 by Pieter Bleeker for an unknown taxon and currently contains 20 species. Many make up significant proportions of various fisheries, although a number of ciguatera cases have been attributed to them.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Carangoides_orthogrammus.jpg/330px-Carangoides_orthogrammus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Carangoides",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 32030
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 22829
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2434
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2095
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1893
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 952
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 533
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 515
+    }
+  ],
+  "occurrence_count": 70369,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2390889",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=296252",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carangoides",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

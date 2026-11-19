@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Cephalopholis aurantia",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Golden Grouper, Golden hind",
+  "common_names": [
+   "Golden Rockcod",
+   "Orange Cod",
+   "golden hind",
+   "orange rockcod"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Serranidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Cephalopholis aurantia, the golden hind, is a species of marine ray-finned fish, a grouper from the subfamily Epinephelinae. This rarely encountered species lives on steep seaward reefs of the Indo-Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vieille_dor%C3%A9e_%28Cephalopholis_aurantia%29_%28Ifremer_00755-86731%29.jpg/330px-Vieille_dor%C3%A9e_%28Cephalopholis_aurantia%29_%28Ifremer_00755-86731%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cephalopholis_aurantia",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 62
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 27
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 19
+   },
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 13
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 13
+   },
+   {
+    "country": "Mauritius",
+    "code": "MU",
+    "records": 9
+   },
+   {
+    "country": "Réunion",
+    "code": "RE",
+    "records": 9
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 8
+   }
+  ],
+  "occurrence_count": 258,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2388858",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218177",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cephalopholis_aurantia",
+   "fishbase": "https://www.fishbase.se/summary/Cephalopholis-aurantia.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:17:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1317,
+  "confidence": 0.7968838214874268,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 1317
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Cephalopholis aurantia",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Cephalopholis",
+    "rank": "genus",
+    "identity": 0.97,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Cephalopholis",
+    "rank": "genus",
+    "identity": 0.97041,
+    "agrees": false
+   }
+  ]
+ }
+}

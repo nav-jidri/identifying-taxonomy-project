@@ -1,0 +1,83 @@
+{
+  "name": "Selar",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bigeyed Scads",
+  "common_names": [
+    "Goggle-eyes",
+    "Gogglers"
+  ],
+  "family": "Carangidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2601
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 2126
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 886
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 617
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 553
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 455
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 442
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 332
+    }
+  ],
+  "occurrence_count": 11726,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2391002",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125942",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:53:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Selar"
+  ]
+}

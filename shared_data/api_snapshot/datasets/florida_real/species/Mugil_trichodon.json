@@ -1,0 +1,159 @@
+{
+ "info": {
+  "name": "Mugil trichodon",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Fantail Mullet",
+  "common_names": [
+   "Mullet",
+   "Silver Mullet",
+   "Whirligig Mullet",
+   "White Mullet"
+  ],
+  "class": "Teleostei",
+  "order": "Mugiliformes",
+  "family": "Mugilidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 91
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 83
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 32
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 25
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 19
+   },
+   {
+    "country": "Puerto Rico",
+    "code": "PR",
+    "records": 12
+   },
+   {
+    "country": "Jamaica",
+    "code": "JM",
+    "records": 10
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 10
+   }
+  ],
+  "occurrence_count": 388,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400602",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273660",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Mugil-trichodon.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:39:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1385,
+  "confidence": 0.9868095498653096,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 466
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 304
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 98
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 70
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 444
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Mugil trichodon",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Mugil trichodon",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Mugil trichodon",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Scorpaenidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Coral Crouchers",
+  "common_names": [
+    "Firefishes",
+    "Goblinfishes",
+    "Orbicular Velvetfishes",
+    "Rockcods",
+    "Rockfishes"
+  ],
+  "family": "Scorpaenidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Scorpaenidae are a family of mostly marine fishes that includes many of the world's most venomous species. As their name suggests, scorpionfish have a type of \"sting\" in the form of sharp spines coated with venomous mucus. They are widespread in tropical and temperate seas, especially in the Indo-Pacific region. They should not be confused with the cabezones, of the genus Scorpaenichthys, which belong to a separate, though related, family, Cottidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Scorpionfish_Nick_Hobgood.jpg/330px-Scorpionfish_Nick_Hobgood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Scorpaenidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 247262
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 18233
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 13602
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 11365
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 11356
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 8967
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 5385
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5226
+    }
+  ],
+  "occurrence_count": 403710,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4508",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125595",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

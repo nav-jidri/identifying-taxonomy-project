@@ -1,0 +1,82 @@
+{
+  "name": "Synodontidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bombay Ducks",
+  "common_names": [
+    "Lizardfishes",
+    "Sauries"
+  ],
+  "family": "Synodontidae",
+  "order": "Aulopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Synodontidae or lizardfishes are benthic (bottom-dwelling) marine and estuarine bony fishes that belong to the aulopiform fish order, a diverse group of marine ray-finned fish consisting of some 15 extant and several prehistoric families. This family alone constitutes the suborder Synodontoidei. They are found in tropical and subtropical marine waters throughout the world. It formerly included Harpadontidae as a subfamily, but it has been separated into the different suborder, Aulopoidei.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Synodus_intermedius.jpg/330px-Synodus_intermedius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Synodontidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 181080
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 62518
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 9245
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 5757
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4898
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4020
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1802
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1712
+    }
+  ],
+  "occurrence_count": 302322,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2967",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125449",
+    "wikipedia": "https://en.wikipedia.org/wiki/Synodontidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

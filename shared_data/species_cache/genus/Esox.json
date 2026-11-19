@@ -1,0 +1,79 @@
+{
+  "name": "Esox",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pike",
+  "common_names": [],
+  "family": "Esocidae",
+  "order": "Esociformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Esox is a genus of freshwater fish commonly known as pike or pickerel. It is the type genus of the family Esocidae. The type species of the genus is Esox lucius, the northern pike.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Esox_lucius_ZOO_1.jpg/330px-Esox_lucius_ZOO_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Esox",
+  "top_countries": [
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 115009
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 78551
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 73386
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 49897
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 17002
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 14956
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 8273
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 6991
+    }
+  ],
+  "occurrence_count": 401141,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346628",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154208",
+    "wikipedia": "https://en.wikipedia.org/wiki/Esox",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:24:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

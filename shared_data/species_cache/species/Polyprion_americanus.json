@@ -1,0 +1,85 @@
+{
+  "name": "Polyprion americanus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic wreckfish",
+  "common_names": [
+    "Bass",
+    "Bass Groper",
+    "Cherna",
+    "Groper",
+    "Hapuka"
+  ],
+  "family": "Polyprionidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The Atlantic wreckfish, also known as the stone bass or bass groper, is a marine, bathydemersal, and oceanodromous ray-finned fish in the family Polyprionidae. It has a worldwide, if disjunct, distribution in the Atlantic, Pacific and Indian Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Polyprion_americanus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_wreckfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 366
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 226
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 184
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 152
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 126
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 124
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 53
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 50
+    }
+  ],
+  "occurrence_count": 1555,
+  "iucn": "Data Deficient",
+  "iucn_code": "DD",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5211265",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126998",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_wreckfish",
+    "fishbase": "https://www.fishbase.se/summary/Polyprion-americanus.html"
+  },
+  "fetched_at": "2026-11-18T22:46:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,80 @@
+{
+ "info": {
+  "name": "Acheilognathus longipinnis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Deepbody bitterling",
+  "common_names": [
+   "Deepbodied Bitterling",
+   "Itasenpara Bitterling"
+  ],
+  "class": null,
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The Deepbody bitterling or Itasenpara bitterling is a species of freshwater ray-finned fish belonging the family of Acheilognathidae. It is endemic to central and southern Japan. It grows to a maximum length of 8.0 cm.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Acheilognathus_longipinnis2.jpg/330px-Acheilognathus_longipinnis2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Deepbody_bitterling",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 370
+   }
+  ],
+  "occurrence_count": 379,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2359437",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Deepbody_bitterling",
+   "fishbase": "https://www.fishbase.se/summary/Acheilognathus-longipinnis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:12:08+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 73,
+  "confidence": 0.9033832550048828,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 73
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Acheilognathus longipinnis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Acheilognathus longipinnis",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Acheilognathus longipinnis",
+    "rank": "species",
+    "identity": 0.9886400000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

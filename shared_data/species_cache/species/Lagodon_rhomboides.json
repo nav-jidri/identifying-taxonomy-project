@@ -1,0 +1,85 @@
+{
+  "name": "Lagodon rhomboides",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bream",
+  "common_names": [
+    "Pinfish",
+    "Porgy",
+    "Red Porgy",
+    "Sailor's Choice",
+    "Salt-water Bream"
+  ],
+  "family": "Sparidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Lagodon is a monospecific genus of marine ray-finned fish belonging to the family Sparidae, which includes the seabreams and porgies. The only species in the genus is Lagodon rhomboides, the pinfish, red porgy, bream, pin perch, sand perch, butterfish or sailor's choice. This fish is found in the Western Atlantic Ocean and Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lagodon_rhomboides_220344931_%28cropped%29.jpg/330px-Lagodon_rhomboides_220344931_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lagodon",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 121908
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 868
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 609
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 443
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 37
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 10
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 6
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 124206,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2392516",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159249",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lagodon",
+    "fishbase": "https://www.fishbase.se/summary/Lagodon-rhomboides.html"
+  },
+  "fetched_at": "2026-11-18T22:32:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

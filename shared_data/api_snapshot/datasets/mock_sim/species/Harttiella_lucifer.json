@@ -1,0 +1,82 @@
+{
+ "info": {
+  "name": "Harttiella lucifer",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Loricariidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Harttiella lucifer is a species of freshwater ray-finned fish belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish occurs in the vicinity of Lucifer Massif and Galbao Massif in central French Guiana. This species reaches a standard length of 4.3 cm (1.7 in). It is known to occur alongside the species Anablepsoides igneus and members of the genus Ituglanis. The species was described in 2012 as part of a taxonomic review of members of the loricariid tribe Harttiini native to the Guianas.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Harttiella_lucifer",
+  "top_countries": [
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 39
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 42,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/7192946",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Harttiella_lucifer",
+   "fishbase": "https://www.fishbase.se/summary/Harttiella-lucifer.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:29:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 939,
+  "confidence": 0.9157124561623643,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 939
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Harttiella lucifer",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Harttiella lucifer",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Harttiella lucifer",
+    "rank": "species",
+    "identity": 0.9826600000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

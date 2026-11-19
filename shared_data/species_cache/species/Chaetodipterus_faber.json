@@ -1,0 +1,81 @@
+{
+  "name": "Chaetodipterus faber",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Atlantic spadefish",
+  "common_names": [
+    "Ocena Cobbler"
+  ],
+  "family": "Ephippidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The Atlantic spadefish is a species of marine ray-finned fish belonging to the family Ephippidae, the spadefishes. It is the symbol of the North Carolina Aquariums.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Atlantic_Spadefish_PLW_edit.jpg/330px-Atlantic_Spadefish_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 59654
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2376
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1617
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 356
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 289
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 274
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 189
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 67
+    }
+  ],
+  "occurrence_count": 65596,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394320",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159703",
+    "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_spadefish",
+    "fishbase": "https://www.fishbase.se/summary/Chaetodipterus-faber.html"
+  },
+  "fetched_at": "2026-11-18T22:18:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

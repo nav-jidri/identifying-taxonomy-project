@@ -1,0 +1,85 @@
+{
+  "name": "Sprattus sprattus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "European sprat",
+  "common_names": [
+    "Brisling",
+    "European sprat, Sprat",
+    "Garvie",
+    "Garvock",
+    "Russian Sardine"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The European sprat, also known as the Baltic herring, brisling, brisling sardine, bristling, garvie, garvock, Russian sardine, russlet, skipper or whitebait, is a species of small marine fish in the herring family Clupeidae. It is found in European, West Asian and North African waters. The fish is the subject of fisheries, particularly in Scandinavia, and is made into fish meal, as well as being used for human consumption. When used for food, it can be prepared in various ways, including canning, smoking and frying.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sprattus_sprattus.jpg/330px-Sprattus_sprattus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/European_sprat",
+  "top_countries": [
+    {
+      "country": "Estonia",
+      "code": "EE",
+      "records": 363676
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 91291
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 78720
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 61640
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 51255
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 50549
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "records": 44495
+    },
+    {
+      "country": "Latvia",
+      "code": "LV",
+      "records": 15251
+    }
+  ],
+  "occurrence_count": 800900,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413452",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126425",
+    "wikipedia": "https://en.wikipedia.org/wiki/European_sprat",
+    "fishbase": "https://www.fishbase.se/summary/Sprattus-sprattus.html"
+  },
+  "fetched_at": "2026-11-18T22:54:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

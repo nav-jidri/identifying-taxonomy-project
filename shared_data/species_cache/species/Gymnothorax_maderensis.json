@@ -1,0 +1,79 @@
+{
+  "name": "Gymnothorax maderensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sharktooth moray",
+  "common_names": [],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The sharktooth moray eel is a moray eel found in the eastern and western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gymnothorax_maderensis_-_pone.0010676.g007.png/330px-Gymnothorax_maderensis_-_pone.0010676.g007.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sharktooth_moray_eel",
+  "top_countries": [
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 74
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 10
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 9
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 9
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "CV",
+      "records": 2
+    },
+    {
+      "country": "Malta",
+      "code": "MT",
+      "records": 2
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 2
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 116,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2403887",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126299",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sharktooth_moray_eel",
+    "fishbase": "https://www.fishbase.se/summary/Gymnothorax-maderensis.html"
+  },
+  "fetched_at": "2026-11-18T22:29:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

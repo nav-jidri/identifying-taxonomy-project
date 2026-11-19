@@ -1,0 +1,79 @@
+{
+  "name": "Notacanthus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Notacanthidae",
+  "order": "Notacanthiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Notacanthus is a genus of spiny eels in the family Notacanthidae.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Notacanthus",
+  "top_countries": [
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 5638
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 2642
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1042
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 585
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 582
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 573
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 470
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 227
+    }
+  ],
+  "occurrence_count": 13320,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405526",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125840",
+    "wikipedia": "https://en.wikipedia.org/wiki/Notacanthus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:40:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

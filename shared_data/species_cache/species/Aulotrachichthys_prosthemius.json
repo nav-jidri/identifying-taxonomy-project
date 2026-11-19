@@ -1,0 +1,74 @@
+{
+  "name": "Aulotrachichthys prosthemius",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "West Pacific Luminous Roughy",
+  "common_names": [],
+  "family": "Trachichthyidae",
+  "order": "Beryciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Aulotrachichthys prosthemius, also known as the West Pacific luminous roughy, is a species of slimehead native to the Northern Pacific from Hawaii to Japan. It can be found at depths ranging from 90 to 198 metres, either in open water or near crevices and caves. It has a maximum length of 6.1 centimetres (2.4 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HaridashiESside.jpg/330px-HaridashiESside.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Aulotrachichthys_prosthemius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 293
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 86
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 27
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 3
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 471,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2357112",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279841",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aulotrachichthys_prosthemius",
+    "fishbase": "https://www.fishbase.se/summary/Aulotrachichthys-prosthemius.html"
+  },
+  "fetched_at": "2026-11-18T22:13:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

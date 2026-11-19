@@ -1,0 +1,79 @@
+{
+  "name": "Lates",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Latidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Lates is a genus of freshwater and euryhaline lates perches belonging to the family Latidae. The generic name is also used as a common name, lates, for many of the species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Latidae_Lates_calcarifer_3.jpg/330px-Latidae_Lates_calcarifer_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lates",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 44032
+    },
+    {
+      "country": "Uganda",
+      "code": "UG",
+      "records": 2634
+    },
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 369
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 367
+    },
+    {
+      "country": "Kenya",
+      "code": "KE",
+      "records": 364
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 295
+    },
+    {
+      "country": "Zambia",
+      "code": "ZM",
+      "records": 291
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 212
+    }
+  ],
+  "occurrence_count": 51087,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2380430",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206513",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lates",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:32:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

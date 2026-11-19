@@ -1,0 +1,79 @@
+{
+  "name": "Histiobranchus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Synaphobranchidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Histiobranchus is a genus of eels in the family Synaphobranchidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Histiobranchus_bathybius1.jpg/330px-Histiobranchus_bathybius1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Histiobranchus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 109
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 38
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 30
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 23
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 17
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 15
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 14
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 442,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402832",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125653",
+    "wikipedia": "https://en.wikipedia.org/wiki/Histiobranchus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

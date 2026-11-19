@@ -1,0 +1,78 @@
+{
+  "name": "Kathetostoma albigutta",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "lancer stargazer",
+  "common_names": [],
+  "family": "Uranoscopidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 575
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 109
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 66
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 4
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 2
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 1
+    },
+    {
+      "country": "Dominican Republic",
+      "code": "DO",
+      "records": 1
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 809,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394390",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159255",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Kathetostoma-albigutta.html"
+  },
+  "fetched_at": "2026-11-18T22:32:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

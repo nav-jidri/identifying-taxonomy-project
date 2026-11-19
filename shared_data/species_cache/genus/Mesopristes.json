@@ -1,0 +1,79 @@
+{
+  "name": "Mesopristes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Terapontidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Mesopristes is a genus of ray-finned fish in the family Terapontidae, the grunters. They are found in fresh, brackish and marine waters near the coast in the Indo-Pacific region.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mesopristes_argenteus_syn_datnia_argentea.jpg/330px-Mesopristes_argenteus_syn_datnia_argentea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mesopristes",
+  "top_countries": [
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 100
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 98
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 67
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 43
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 35
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 34
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 17
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 471,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374464",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206677",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mesopristes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:36:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

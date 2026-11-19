@@ -1,0 +1,84 @@
+{
+  "name": "Loricariidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Armored Catfish",
+  "common_names": [
+    "Armoured Catfishes",
+    "Pleco",
+    "Suckermouth Armored Catfishes",
+    "suckermouth catfishes"
+  ],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Loricariidae is the largest family of catfish, with over 90 genera and just over 680 species. Loricariids originate from freshwater habitats of Costa Rica, Panama, and tropical and subtropical South America. These fish are noted for the bony plates covering their bodies and their suckermouths. Several genera are sold as \"plecos\", notably the suckermouth catfish, Hypostomus plecostomus, and are popular as aquarium fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Loricaria_simillima.jpg/330px-Loricaria_simillima.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Loricariidae",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 86593
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 36590
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 10040
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 6383
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 4133
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3779
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 2401
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 2396
+    }
+  ],
+  "occurrence_count": 172376,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5158",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154623",
+    "wikipedia": "https://en.wikipedia.org/wiki/Loricariidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:34:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

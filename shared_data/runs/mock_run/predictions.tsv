@@ -1,0 +1,2469 @@
+asv_id	method	predicted_taxon	rank	confidence	status	cluster_id
+asv_000001	cnn	Abudefduf	genus	0.8266580731433351	low_confidence	1
+asv_000002	cnn	Abudefduf	genus	0.7344037257716991	low_confidence	1
+asv_000003	cnn	Acheilognathus	genus	0.8780700127554155	low_confidence	30
+asv_000004	cnn	Acheilognathus longipinnis	species	0.9033832550048828	assigned	
+asv_000005	cnn	Amblygobius nocturnus	species	0.9147743582725525	assigned	
+asv_000006	cnn	Amblygobius nocturnus	species	0.7566666603088379	assigned	
+asv_000007	cnn	Amblygobius nocturnus	species	0.9041699171066284	assigned	
+asv_000008	cnn	Anchoa	genus	0.7329191616736352	low_confidence	-1
+asv_000009	cnn	Anchoa mitchilli	species	0.7869660258293152	assigned	
+asv_000010	cnn	Aulotrachichthys prosthemius	species	0.9525763392448425	assigned	
+asv_000011	cnn	Aulotrachichthys prosthemius	species	0.9701593518257141	assigned	
+asv_000012	cnn	Aulotrachichthys prosthemius	species	0.9753417372703552	assigned	
+asv_000013	cnn	Callionymus valenciennei	species	0.8460903763771057	assigned	
+asv_000014	cnn	Callionymus valenciennei	species	0.9063329100608826	assigned	
+asv_000015	cnn	Callionymus valenciennei	species	0.8934995532035828	assigned	
+asv_000016	cnn	Botiidae	family	0.4083292679680095	low_confidence	53
+asv_000017	cnn	Chromobotia	genus	0.5921980738639832	low_confidence	53
+asv_000018	cnn	Chrysiptera	genus	0.6752838801349412	low_confidence	1
+asv_000019	cnn	Chrysiptera	genus	0.7682885437021696	low_confidence	1
+asv_000020	cnn	Elacatinus horsti	species	0.7868993282318115	assigned	
+asv_000021	cnn	Enoplosus armatus	species	0.980291485786438	assigned	
+asv_000022	cnn	Etmopterus	genus	0.922478461549872	low_confidence	12
+asv_000023	cnn	Etmopterus	genus	0.9131237801832981	low_confidence	12
+asv_000024	cnn	Halieutichthys aculeatus	species	0.8591219782829285	assigned	
+asv_000025	cnn	Loricariidae	family	0.8642774760134628	low_confidence	39
+asv_000026	cnn	Liopropoma carmabi	species	0.9252423644065857	assigned	
+asv_000027	cnn	Liopropoma carmabi	species	0.8994396924972534	assigned	
+asv_000028	cnn	Liopropoma carmabi	species	0.9783235788345337	assigned	
+asv_000029	cnn	Lophiodes insidiator	species	0.8359697461128235	assigned	
+asv_000030	cnn	Lophiodes insidiator	species	0.8968832492828369	assigned	
+asv_000031	cnn	Lophiodes	genus	0.39976203101181795	low_confidence	2
+asv_000032	cnn	Melanostigma	genus	0.4078389285132289	low_confidence	-1
+asv_000033	cnn	Melanostigma atlanticum	species	0.7654836773872375	assigned	
+asv_000034	cnn	Microphysogobio	genus	0.6109602888373047	low_confidence	-1
+asv_000035	cnn	Microphysogobio	genus	0.6615927836108426	low_confidence	-1
+asv_000036	cnn	Micropterus dolomieu	species	0.9157463312149048	assigned	
+asv_000037	cnn	Micropterus dolomieu	species	0.8995457887649536	assigned	
+asv_000038	cnn	Micropterus dolomieu	species	0.9606438279151917	assigned	
+asv_000039	cnn	Carcharhinus	genus	0.5300798777025193	low_confidence	28
+asv_000040	cnn	Carcharhinus	genus	0.5491952215088531	low_confidence	28
+asv_000041	cnn	Triaenodon	genus	0.41764676570892334	low_confidence	28
+asv_000042	cnn	Notacanthus chemnitzii	species	0.9749258160591125	assigned	
+asv_000043	cnn	Notacanthus chemnitzii	species	0.966156542301178	assigned	
+asv_000044	cnn	Oncorhynchus	genus	0.7692244774661958	low_confidence	29
+asv_000045	cnn	Oncorhynchus tshawytscha	species	0.8767344951629639	assigned	
+asv_000046	cnn	Ophichthus	genus	0.9563470302408632	low_confidence	-1
+asv_000047	cnn	Ophichthus	genus	0.9526987000664349	low_confidence	35
+asv_000048	cnn	Oreochromis	genus	0.5707434689393267	low_confidence	1
+asv_000049	cnn	Hollardia	genus	0.5223936438560486	low_confidence	48
+asv_000050	cnn	Parahollardia	genus	0.43971166014671326	low_confidence	48
+asv_000051	cnn	Peristedion	genus	0.6341117320116609	low_confidence	43
+asv_000052	cnn	Satyrichthys	genus	0.4862547372467816	low_confidence	43
+asv_000053	cnn	Peristedion	genus	0.5807028263807297	low_confidence	43
+asv_000054	cnn	Poeciliopsis monacha	species	0.8273992538452148	assigned	
+asv_000055	cnn	Poeciliopsis	genus	0.4846890866756439	low_confidence	-1
+asv_000056	cnn	Polydactylus	genus	0.42907976299329675	low_confidence	22
+asv_000057	cnn	Polypterus ornatipinnis	species	0.9683221578598022	assigned	
+asv_000058	cnn	Polypterus ornatipinnis	species	0.992010235786438	assigned	
+asv_000059	cnn	Polypterus ornatipinnis	species	0.9776076674461365	assigned	
+asv_000060	cnn	Pseudocoris yamashiroi	species	0.7875286340713501	assigned	
+asv_000061	cnn	Retropinna semoni	species	0.8592344522476196	assigned	
+asv_000062	cnn	Retropinna semoni	species	0.7518633008003235	assigned	
+asv_000063	cnn	Rhinogobius	genus	0.9896529193789831	low_confidence	6
+asv_000064	cnn	Scarus	genus	0.9437482690420893	low_confidence	5
+asv_000065	cnn	Siganus luridus	species	0.8036260008811951	assigned	
+asv_000066	cnn	Siganus	genus	0.8723195195198059	low_confidence	56
+asv_000067	cnn	Clupea	genus	0.6623676419258118	low_confidence	-1
+asv_000068	cnn	Clupea	genus	0.5318836569786072	low_confidence	-1
+asv_000069	cnn	Synodus	genus	0.35108659996587477	low_confidence	5
+asv_000070	cnn	Synodus	genus	0.5071049177200818	low_confidence	5
+asv_000071	cnn		unresolved	0.24280468570077574	unresolved	16
+asv_000072	cnn	Trichiurus	genus	0.755576012759775	low_confidence	16
+asv_000073	cnn	Trichiurus lepturus	species	0.7518138885498047	assigned	
+asv_000074	cnn	Acanthurus	genus	0.8581786271533929	low_confidence	8
+asv_000075	cnn	Acanthurus	genus	0.8233425951329991	low_confidence	8
+asv_000076	cnn	Balistes vetula	species	0.9573374390602112	assigned	
+asv_000077	cnn	Leptobotia	genus	0.48457854100524855	low_confidence	44
+asv_000078	cnn	Chaunax flavomaculatus	species	0.9228680729866028	assigned	
+asv_000079	cnn	Chaunax flavomaculatus	species	0.924740731716156	assigned	
+asv_000080	cnn	Chaunax flavomaculatus	species	0.939017117023468	assigned	
+asv_000081	cnn		unresolved	0.15198301993532726	unresolved	16
+asv_000082	cnn	Characidae	family	0.3081032844674424	low_confidence	16
+asv_000083	cnn	Clariger cosmurus	species	0.9682608246803284	assigned	
+asv_000084	cnn	Clariger cosmurus	species	0.9762352705001831	assigned	
+asv_000085	cnn	Clariger	genus	0.6147295944392681	low_confidence	4
+asv_000086	cnn	Cottus	genus	0.8684883491951041	low_confidence	0
+asv_000087	cnn	Dascyllus aruanus	species	0.9461537003517151	assigned	
+asv_000088	cnn		unresolved	0.19080993546797576	unresolved	53
+asv_000089	cnn		unresolved	0.13866079214298024	unresolved	53
+asv_000090	cnn		unresolved	0.15237455307988057	unresolved	53
+asv_000091	cnn	Halichoeres prosopeion	species	0.8508127331733704	assigned	
+asv_000092	cnn	Hybognathus	genus	0.6517243711277843	low_confidence	47
+asv_000093	cnn	Hybognathus	genus	0.7266445490531623	low_confidence	47
+asv_000094	cnn	Iriatherina werneri	species	0.7874678373336792	assigned	
+asv_000095	cnn	Iriatherina werneri	species	0.7769891619682312	assigned	
+asv_000096	cnn	Iriatherina werneri	species	0.884716808795929	assigned	
+asv_000097	cnn	Lepophidium staurophor	species	0.9020242094993591	assigned	
+asv_000098	cnn	Lepophidium staurophor	species	0.8603540658950806	assigned	
+asv_000099	cnn	Lobianchia dofleini	species	0.8416422605514526	assigned	
+asv_000100	cnn	Lobianchia dofleini	species	0.825506329536438	assigned	
+asv_000101	cnn	Lobianchia	genus	0.49404433369636536	low_confidence	34
+asv_000102	cnn	Metavelifer multiradiatus	species	0.8698888421058655	assigned	
+asv_000103	cnn	Metavelifer multiradiatus	species	0.8059637546539307	assigned	
+asv_000104	cnn	Metavelifer	genus	0.7135682702064514	low_confidence	55
+asv_000105	cnn	Microcottus	genus	0.3514341115951538	low_confidence	0
+asv_000106	cnn	Cottidae	family	0.8191526016951777	low_confidence	0
+asv_000107	cnn	Cottidae	family	0.9028797873262624	low_confidence	0
+asv_000108	cnn	Microphysogobio alticorpus	species	0.9444245100021362	assigned	
+asv_000109	cnn	Microphysogobio alticorpus	species	0.9026402831077576	assigned	
+asv_000110	cnn		unresolved	0.19100810042067073	unresolved	40
+asv_000111	cnn		unresolved	0.20244959206263502	unresolved	40
+asv_000112	cnn	Minytrema	genus	0.5435227751731873	low_confidence	40
+asv_000113	cnn	Neoglyphidodon	genus	0.5635833377018571	low_confidence	1
+asv_000114	cnn	Neoglyphidodon	genus	0.7111967463279143	low_confidence	1
+asv_000115	cnn	Neoglyphidodon melas	species	0.7771386504173279	assigned	
+asv_000116	cnn	Oxyeleotris	genus	0.39341327478177845	low_confidence	6
+asv_000117	cnn	Salmo labrax	species	0.7529123425483704	assigned	
+asv_000118	cnn	Salmo	genus	0.8451461354270577	low_confidence	29
+asv_000119	cnn	Salmo	genus	0.9290282924193889	low_confidence	29
+asv_000120	cnn	Scorpaenodes tredecimspinosus	species	0.9761446118354797	assigned	
+asv_000121	cnn	Synodus oculeus	species	0.790293276309967	assigned	
+asv_000122	cnn	Takifugu	genus	0.8988129198551178	low_confidence	56
+asv_000123	cnn	Takifugu	genus	0.9105435460805893	low_confidence	57
+asv_000124	cnn	Typhlichthys	genus	0.5864905118942261	low_confidence	3
+asv_000125	cnn	Typhlichthys	genus	0.7387158870697021	low_confidence	3
+asv_000126	cnn	Abudefduf	genus	0.8604409688050509	low_confidence	1
+asv_000127	cnn	Acanthurus	genus	0.9002136013441486	low_confidence	8
+asv_000128	cnn	Acanthurus gahhm	species	0.883664071559906	assigned	
+asv_000129	cnn	Acanthurus gahhm	species	0.8669041991233826	assigned	
+asv_000130	cnn	Acanthurus gahhm	species	0.8489217162132263	assigned	
+asv_000131	cnn	Ambassis	genus	0.8591790294862562	low_confidence	16
+asv_000132	cnn	Aphyocypris	genus	0.6686248901714862	low_confidence	51
+asv_000133	cnn	Aprion virescens	species	0.958085298538208	assigned	
+asv_000134	cnn	Aprion virescens	species	0.9435731768608093	assigned	
+asv_000135	cnn	Aprion virescens	species	0.9459312558174133	assigned	
+asv_000136	cnn	Chelon richardsonii	species	0.8744088411331177	assigned	
+asv_000137	cnn	Chelon richardsonii	species	0.7735133767127991	assigned	
+asv_000138	cnn	Chelon richardsonii	species	0.8716838955879211	assigned	
+asv_000139	cnn	Cirrhinus molitorella	species	0.8502438068389893	assigned	
+asv_000140	cnn	Cirrhinus molitorella	species	0.8563210368156433	assigned	
+asv_000141	cnn	Kichulchoia	genus	0.4556227922439575	low_confidence	31
+asv_000142	cnn	Kichulchoia	genus	0.4481554180383682	low_confidence	31
+asv_000143	cnn	Cobitis	genus	0.5541616155705924	low_confidence	31
+asv_000144	cnn	Coris	genus	0.4989587354599896	low_confidence	26
+asv_000145	cnn	Coris	genus	0.6920951100660406	low_confidence	26
+asv_000146	cnn	Ctenolabrus rupestris	species	0.8459784984588623	assigned	
+asv_000147	cnn	Ctenolabrus rupestris	species	0.860090434551239	assigned	
+asv_000148	cnn	Ctenopharyngodon	genus	0.6917763948440552	low_confidence	42
+asv_000149	cnn	Ctenopharyngodon	genus	0.42179498076438904	low_confidence	42
+asv_000150	cnn		unresolved	0.20836206371034924	unresolved	5
+asv_000151	cnn	Gobiidae	family	0.37850085409029177	low_confidence	5
+asv_000152	cnn	Escualosa thoracata	species	0.9962449669837952	assigned	
+asv_000153	cnn	Escualosa thoracata	species	0.9988364577293396	assigned	
+asv_000154	cnn	Escualosa thoracata	species	0.9974790215492249	assigned	
+asv_000155	cnn	Eumecichthys fiski	species	0.9076939821243286	assigned	
+asv_000156	cnn	Gymnogobius	genus	0.9398431534646079	low_confidence	4
+asv_000157	cnn	Gymnogobius	genus	0.9256243685667869	low_confidence	4
+asv_000158	cnn	Gymnogobius	genus	0.9522843633312732	low_confidence	4
+asv_000159	cnn	Harttiella lucifer	species	0.9074531197547913	assigned	
+asv_000160	cnn	Harttiella lucifer	species	0.9520250558853149	assigned	
+asv_000161	cnn	Inegocia japonica	species	0.8683633804321289	assigned	
+asv_000162	cnn	Labiobarbus	genus	0.5949783809483051	low_confidence	51
+asv_000163	cnn	Labiobarbus	genus	0.3777634808793664	low_confidence	51
+asv_000164	cnn	Lactophrys bicaudalis	species	0.9132784008979797	assigned	
+asv_000165	cnn	Lepidotrigla	genus	0.5920526059344411	low_confidence	43
+asv_000166	cnn	Lepidotrigla	genus	0.7018604725599289	low_confidence	43
+asv_000167	cnn	Lepidotrigla	genus	0.6584785673767328	low_confidence	43
+asv_000168	cnn		unresolved	0.17555224157149973	unresolved	22
+asv_000169	cnn	Liopropoma	genus	0.4414906003003125	low_confidence	22
+asv_000170	cnn	Lutjanus	genus	0.7267232292675625	low_confidence	20
+asv_000171	cnn	Lutjanus	genus	0.416025387661648	low_confidence	20
+asv_000172	cnn	Metaloricaria paucidens	species	0.9598041772842407	assigned	
+asv_000173	cnn	Milyeringa justitia	species	0.9789157509803772	assigned	
+asv_000174	cnn	Notropis stramineus	species	0.8344619274139404	assigned	
+asv_000175	cnn	Notropis	genus	0.6262273984893718	low_confidence	46
+asv_000176	cnn	Notropis stramineus	species	0.8189635276794434	assigned	
+asv_000177	cnn	Ophthalmolepis	genus	0.6401045918464661	low_confidence	-1
+asv_000178	cnn	Paracirrhites arcatus	species	0.9960605502128601	assigned	
+asv_000179	cnn	Paracirrhites arcatus	species	0.9972584247589111	assigned	
+asv_000180	cnn	Paracirrhites arcatus	species	0.9943780303001404	assigned	
+asv_000181	cnn	Pseudaspius sachalinensis	species	0.7761602997779846	assigned	
+asv_000182	cnn	Pseudaspius sachalinensis	species	0.8669540882110596	assigned	
+asv_000183	cnn	Pseudecheneis	genus	0.8403827920556068	low_confidence	38
+asv_000184	cnn	Pseudecheneis	genus	0.7670016959309578	low_confidence	38
+asv_000185	cnn	Pseudoblennius percoides	species	0.7688570022583008	assigned	
+asv_000186	cnn	Rhinobatos hynnicephalus	species	0.9438266158103943	assigned	
+asv_000187	cnn	Rhinobatos hynnicephalus	species	0.9170894622802734	assigned	
+asv_000188	cnn	Rhinobatos hynnicephalus	species	0.9283016324043274	assigned	
+asv_000189	cnn	Sinocyclocheilus	genus	0.5939088100540175	low_confidence	-1
+asv_000190	cnn	Sinocyclocheilus	genus	0.674437316044532	low_confidence	19
+asv_000191	cnn	Tetraodon lineatus	species	0.7982156872749329	assigned	
+asv_000192	cnn	Tetraodon lineatus	species	0.8340080380439758	assigned	
+asv_000193	cnn	Abudefduf	genus	0.773961091414094	low_confidence	1
+asv_000194	cnn	Abudefduf	genus	0.5313558513298631	low_confidence	1
+asv_000195	cnn	Phoxinus	genus	0.8833695897737925	low_confidence	17
+asv_000196	cnn	Cottus	genus	0.3976177367148921	low_confidence	0
+asv_000197	cnn	Balistes capriscus	species	0.9146059155464172	assigned	
+asv_000198	cnn	Barbatula	genus	0.6676101312041283	low_confidence	30
+asv_000199	cnn	Barbatula	genus	0.5605760179460049	low_confidence	30
+asv_000200	cnn	Barbatula	genus	0.3399244248867035	low_confidence	30
+asv_000201	cnn	Bodianus	genus	0.8855798222939484	low_confidence	-1
+asv_000202	cnn	Bodianus bimaculatus	species	0.7598828077316284	assigned	
+asv_000203	cnn	Bodianus	genus	0.8582528150009239	low_confidence	-1
+asv_000204	cnn	Coris dorsomacula	species	0.8749870657920837	assigned	
+asv_000205	cnn	Dasyloricaria tuyrensis	species	0.8790246844291687	assigned	
+asv_000206	cnn	Dasyloricaria tuyrensis	species	0.9608960151672363	assigned	
+asv_000207	cnn	Dasyloricaria tuyrensis	species	0.9620774388313293	assigned	
+asv_000208	cnn	Pleuronectidae	family	0.7430331851225418	low_confidence	14
+asv_000209	cnn	Pleuronectidae	family	0.8786903381254803	low_confidence	14
+asv_000210	cnn	Pleuronectidae	family	0.5975854278646437	low_confidence	14
+asv_000211	cnn		unresolved	0.1394347615074023	unresolved	48
+asv_000212	cnn	Folifer	genus	0.47244176268577576	low_confidence	41
+asv_000213	cnn	Folifer	genus	0.49178510904312134	low_confidence	41
+asv_000214	cnn	Folifer	genus	0.4061923623085022	low_confidence	41
+asv_000215	cnn	Idiolychnus	genus	0.4880825877189636	low_confidence	34
+asv_000216	cnn	Lampanyctus	genus	0.5417848649857433	low_confidence	34
+asv_000217	cnn	Leiognathus equula	species	0.9315600395202637	assigned	
+asv_000218	cnn	Loricariichthys	genus	0.45122217189054936	low_confidence	32
+asv_000219	cnn	Lycodes	genus	0.6571462564170361	low_confidence	49
+asv_000220	cnn	Lycodes	genus	0.5979942549020052	low_confidence	49
+asv_000221	cnn	Monopterus	genus	0.7379282116889954	low_confidence	-1
+asv_000222	cnn	Monopterus	genus	0.7790283560752869	low_confidence	-1
+asv_000223	cnn	Nannatherina balstoni	species	0.8906275629997253	assigned	
+asv_000224	cnn	Nannatherina balstoni	species	0.8880499005317688	assigned	
+asv_000225	cnn	Nannatherina balstoni	species	0.8785977363586426	assigned	
+asv_000226	cnn	Ostracoberyx	genus	0.4910852313041687	low_confidence	-1
+asv_000227	cnn	Phoxinus	genus	0.8531512625977484	low_confidence	17
+asv_000228	cnn	Phoxinus	genus	0.8742550762465271	low_confidence	17
+asv_000229	cnn	Pinirampus pirinampu	species	0.9953902959823608	assigned	
+asv_000230	cnn	Promethichthys prometheus	species	0.8359832763671875	assigned	
+asv_000231	cnn	Promethichthys prometheus	species	0.9464220404624939	assigned	
+asv_000232	cnn	Pseudancistrus pectegenitor	species	0.9782504439353943	assigned	
+asv_000233	cnn	Pseudancistrus pectegenitor	species	0.9321423172950745	assigned	
+asv_000234	cnn	Pseudancistrus pectegenitor	species	0.978005588054657	assigned	
+asv_000235	cnn	Rasbora	genus	0.71211897247176	low_confidence	13
+asv_000236	cnn	Rasbora	genus	0.5192113214565136	low_confidence	13
+asv_000237	cnn	Rasbora	genus	0.7424264422390806	low_confidence	13
+asv_000238	cnn	Rhinogobio	genus	0.4689165777526796	low_confidence	51
+asv_000239	cnn	Rhinogobio	genus	0.7190567671786994	low_confidence	51
+asv_000240	cnn	Rhinogobio	genus	0.7475422261049971	low_confidence	51
+asv_000241	cnn		unresolved	0.23505983422387544	unresolved	-1
+asv_000242	cnn		unresolved	0.2439002645318224	unresolved	-1
+asv_000243	cnn	Serrivomer lanceolatoides	species	0.841200590133667	assigned	
+asv_000244	cnn	Stomias	genus	0.5661881677806377	low_confidence	59
+asv_000245	cnn	Stomias	genus	0.7060881750658154	low_confidence	59
+asv_000246	cnn	Taenioides gracilis	species	0.9770355224609375	assigned	
+asv_000247	cnn	Taenioides gracilis	species	0.9680381417274475	assigned	
+asv_000248	cnn	Gobiidae	family	0.5028062991165668	low_confidence	26
+asv_000249	cnn	Gobiidae	family	0.44109971830683375	low_confidence	26
+asv_000250	cnn	Gobiidae	family	0.44566995126457565	low_confidence	26
+asv_000251	cnn	Triplophysa	genus	0.941849508403152	low_confidence	30
+asv_000252	cnn	Typhlichthys	genus	0.7323290705680847	low_confidence	3
+asv_000253	cnn	Typhlichthys	genus	0.6765787601470947	low_confidence	3
+asv_000254	cnn	Typhlichthys	genus	0.7466295957565308	low_confidence	3
+asv_000255	cnn	Xenurobrycon pteropus	species	0.8014810085296631	assigned	
+asv_000256	cnn	Xenurobrycon pteropus	species	0.8965866565704346	assigned	
+asv_000257	cnn	Xenurobrycon pteropus	species	0.836678683757782	assigned	
+asv_000258	cnn	Cottus	genus	0.4201770378276706	low_confidence	0
+asv_000259	cnn	Cottus	genus	0.3823803847772069	low_confidence	0
+asv_000260	cnn	Cottus	genus	0.4256440582103096	low_confidence	0
+asv_000261	cnn	Pseudopimelodidae	family	0.4470405052749129	low_confidence	7
+asv_000262	cnn	Pseudopimelodidae	family	0.509532838928294	low_confidence	7
+asv_000263	cnn		unresolved	0.11921829657089292	unresolved	-1
+asv_000264	cnn		unresolved	0.14473104136945353	unresolved	-1
+asv_000265	cnn	Brachyplatystoma juruense	species	0.9716663956642151	assigned	
+asv_000266	cnn	Catostomus	genus	0.39144573628436774	low_confidence	23
+asv_000267	cnn	Channa	genus	0.8852006184095504	low_confidence	26
+asv_000268	cnn	Gobiidae	family	0.4333250830526045	low_confidence	5
+asv_000269	cnn		unresolved	0.28995867226824174	unresolved	22
+asv_000270	cnn	Liopropoma	genus	0.42188480277036433	low_confidence	22
+asv_000271	cnn	Echidna leucotaenia	species	0.7560782432556152	assigned	
+asv_000272	cnn	Eviota abax	species	0.9740322232246399	assigned	
+asv_000273	cnn	Eviota abax	species	0.9776893854141235	assigned	
+asv_000274	cnn	Eviota abax	species	0.9863157868385315	assigned	
+asv_000275	cnn	Heptranchias perlo	species	0.8775266408920288	assigned	
+asv_000276	cnn	Hybopsis	genus	0.4016838092938997	low_confidence	46
+asv_000277	cnn	Hybopsis	genus	0.4891179029364139	low_confidence	46
+asv_000278	cnn	Hybopsis	genus	0.3396921339444816	low_confidence	46
+asv_000279	cnn	Inu saikaiensis	species	0.9345747232437134	assigned	
+asv_000280	cnn	Inu saikaiensis	species	0.9830567240715027	assigned	
+asv_000281	cnn	Inu saikaiensis	species	0.9514594674110413	assigned	
+asv_000282	cnn	Leptobotia	genus	0.9257390449919853	low_confidence	44
+asv_000283	cnn	Leptobotia	genus	0.9080080715426675	low_confidence	44
+asv_000284	cnn	Malacoctenus erdmani	species	0.8699285387992859	assigned	
+asv_000285	cnn	Menticirrhus littoralis	species	0.9718154668807983	assigned	
+asv_000286	cnn	Menticirrhus littoralis	species	0.9859877228736877	assigned	
+asv_000287	cnn	Menticirrhus littoralis	species	0.9799455404281616	assigned	
+asv_000288	cnn	Leuciscidae	family	0.949602570965137	low_confidence	-1
+asv_000289	cnn	Muraenesox cinereus	species	0.8878914713859558	assigned	
+asv_000290	cnn	Muraenesox cinereus	species	0.7946286797523499	assigned	
+asv_000291	cnn	Nessorhamphus danae	species	0.9761048555374146	assigned	
+asv_000292	cnn	Oligolepis	genus	0.6154221768956631	low_confidence	10
+asv_000293	cnn	Oligolepis	genus	0.5171823985874653	low_confidence	10
+asv_000294	cnn	Oligolepis acutipennis	species	0.7967632412910461	assigned	
+asv_000295	cnn	Omosudis lowii	species	0.9343588948249817	assigned	
+asv_000296	cnn	Omosudis lowii	species	0.8895962238311768	assigned	
+asv_000297	cnn	Oreochromis niloticus	species	0.8625465035438538	assigned	
+asv_000298	cnn	Oreochromis niloticus	species	0.8698680400848389	assigned	
+asv_000299	cnn	Oreochromis	genus	0.6453646873123944	low_confidence	1
+asv_000300	cnn	Papyrocranus congoensis	species	0.7709835767745972	assigned	
+asv_000301	cnn	Papyrocranus congoensis	species	0.9518187642097473	assigned	
+asv_000302	cnn	Papyrocranus congoensis	species	0.9545936584472656	assigned	
+asv_000303	cnn	Perca flavescens	species	0.7636299133300781	assigned	
+asv_000304	cnn	Phoxinus csikii	species	0.8066391348838806	assigned	
+asv_000305	cnn	Pomatomus saltator	species	0.9826804995536804	assigned	
+asv_000306	cnn	Pomatomus saltator	species	0.9793821573257446	assigned	
+asv_000307	cnn	Pomatomus saltator	species	0.9943062663078308	assigned	
+asv_000308	cnn	Pseudaspius	genus	0.9452511370182037	low_confidence	45
+asv_000309	cnn	Pseudaspius sachalinensis	species	0.8261162042617798	assigned	
+asv_000310	cnn	Pseudaspius sachalinensis	species	0.7913626432418823	assigned	
+asv_000311	cnn	Notropis	genus	0.3483156445909117	low_confidence	33
+asv_000312	cnn	Notropis	genus	0.4435269603782217	low_confidence	33
+asv_000313	cnn	Notropis	genus	0.3288212802253838	low_confidence	33
+asv_000314	cnn	Rypticus	genus	0.9198147552087903	low_confidence	56
+asv_000315	cnn	Rypticus	genus	0.8764173439703882	low_confidence	-1
+asv_000316	cnn	Saurogobio	genus	0.6474821285810322	low_confidence	52
+asv_000317	cnn	Saurogobio	genus	0.7606795503525063	low_confidence	52
+asv_000318	cnn	Saurogobio dabryi	species	0.763897180557251	assigned	
+asv_000319	cnn	Selar boops	species	0.8482256531715393	assigned	
+asv_000320	cnn	Sphyrna	genus	0.6996133914217353	low_confidence	28
+asv_000321	cnn	Sphyrna	genus	0.6803084991406649	low_confidence	28
+asv_000322	cnn	Sphyrna zygaena	species	0.8392890691757202	assigned	
+asv_000323	cnn	Symphurus orientalis	species	0.9748509526252747	assigned	
+asv_000324	cnn	Symphurus orientalis	species	0.9692822694778442	assigned	
+asv_000325	cnn	Taractes	genus	0.8905479609966278	low_confidence	59
+asv_000326	cnn	Taractes	genus	0.5593136250972748	low_confidence	59
+asv_000327	cnn	Taractes	genus	0.8578328490257263	low_confidence	59
+asv_000328	cnn	Trachyrhamphus	genus	0.8748953193426132	low_confidence	26
+asv_000329	cnn	Uropterygius macularius	species	0.9857581853866577	assigned	
+asv_000330	cnn	Uropterygius macularius	species	0.9634218811988831	assigned	
+asv_000331	cnn	Acantholabrus	genus	0.6164242625236511	low_confidence	-1
+asv_000332	cnn	Acantholabrus palloni	species	0.9016939997673035	assigned	
+asv_000333	cnn	Atractosteus	genus	0.895925760269165	low_confidence	36
+asv_000334	cnn	Atractosteus	genus	0.7987034320831299	low_confidence	36
+asv_000335	cnn	Atractosteus	genus	0.8162064701318741	low_confidence	36
+asv_000336	cnn	Opsarius	genus	0.5106973573565483	low_confidence	45
+asv_000337	cnn	Opsarius	genus	0.5166449025273323	low_confidence	45
+asv_000338	cnn	Chromis	genus	0.7081888505757012	low_confidence	1
+asv_000339	cnn	Chromis	genus	0.4648185431287935	low_confidence	1
+asv_000340	cnn	Dactylopus	genus	0.6288318037986755	low_confidence	37
+asv_000341	cnn	Erimystax	genus	0.747827127808705	low_confidence	-1
+asv_000342	cnn	Etmopterus	genus	0.9951125213761998	low_confidence	12
+asv_000343	cnn	Etmopterus	genus	0.9880276985290948	low_confidence	12
+asv_000344	cnn	Eumecichthys fiski	species	0.8753753304481506	assigned	
+asv_000345	cnn	Eumecichthys	genus	0.677081286907196	low_confidence	-1
+asv_000346	cnn	Eumegistus illustris	species	0.7536713480949402	assigned	
+asv_000347	cnn	Eumegistus illustris	species	0.7524258494377136	assigned	
+asv_000348	cnn	Eumegistus illustris	species	0.8279380798339844	assigned	
+asv_000349	cnn	Gymnothorax	genus	0.8798715282006242	low_confidence	35
+asv_000350	cnn	Gymnothorax	genus	0.7323702479448002	low_confidence	35
+asv_000351	cnn	Gymnothorax	genus	0.8073144233616603	low_confidence	35
+asv_000352	cnn	Xenocyprididae	family	0.8963792476521917	low_confidence	42
+asv_000353	cnn	Xenocyprididae	family	0.671915253156385	low_confidence	42
+asv_000354	cnn	Xenocyprididae	family	0.7821035624158608	low_confidence	42
+asv_000355	cnn	Histiobranchus	genus	0.5189290046691895	low_confidence	36
+asv_000356	cnn	Iriatherina werneri	species	0.8350890278816223	assigned	
+asv_000357	cnn	Iriatherina	genus	0.3946959972381592	low_confidence	-1
+asv_000358	cnn	Leptobotia	genus	0.8297405939611053	low_confidence	-1
+asv_000359	cnn	Leptobotia	genus	0.8989760315816966	low_confidence	44
+asv_000360	cnn	Leptobotia	genus	0.8677892498781148	low_confidence	44
+asv_000361	cnn	Lutjanus	genus	0.9682490029149684	low_confidence	20
+asv_000362	cnn	Lutjanus	genus	0.9271986070443606	low_confidence	20
+asv_000363	cnn	Lutjanus	genus	0.7311127278307981	low_confidence	20
+asv_000364	cnn	Lutjanus	genus	0.8635523153907023	low_confidence	20
+asv_000365	cnn	Megalechis picta	species	0.9729934930801392	assigned	
+asv_000366	cnn	Micrognathus andersonii	species	0.9534395337104797	assigned	
+asv_000367	cnn	Micrognathus andersonii	species	0.9671040177345276	assigned	
+asv_000368	cnn	Moxostoma	genus	0.9535076036918326	low_confidence	23
+asv_000369	cnn	Oplegnathus	genus	0.7062554283620557	low_confidence	20
+asv_000370	cnn	Ostorhinchus taeniophorus	species	0.9618484973907471	assigned	
+asv_000371	cnn	Periophthalmus	genus	0.7429829371412779	low_confidence	9
+asv_000372	cnn	Periophthalmus	genus	0.8307666050463922	low_confidence	9
+asv_000373	cnn	Periophthalmus	genus	0.7856093742584562	low_confidence	9
+asv_000374	cnn	Pisodonophis cancrivorus	species	0.9791725277900696	assigned	
+asv_000375	cnn	Pisodonophis cancrivorus	species	0.9746323227882385	assigned	
+asv_000376	cnn	Pisodonophis cancrivorus	species	0.9883638620376587	assigned	
+asv_000377	cnn	Carangichthys	genus	0.44596266746520996	low_confidence	1
+asv_000378	cnn	Carangichthys	genus	0.3347192108631134	low_confidence	1
+asv_000379	cnn	Redigobius bikolanus	species	0.988105058670044	assigned	
+asv_000380	cnn	Scomberomorus commerson	species	0.9627504348754883	assigned	
+asv_000381	cnn	Myctophidae	family	0.6259894559843815	low_confidence	34
+asv_000382	cnn	Myctophidae	family	0.593734208983733	low_confidence	34
+asv_000383	cnn	Thalassoma	genus	0.9318641838617623	low_confidence	24
+asv_000384	cnn	Tridentiger trigonocephalus	species	0.9579446315765381	assigned	
+asv_000385	cnn	Tridentiger trigonocephalus	species	0.8873955011367798	assigned	
+asv_000386	cnn	Tridentiger trigonocephalus	species	0.8892636299133301	assigned	
+asv_000387	cnn	Acanthurus	genus	0.8630887184117455	low_confidence	8
+asv_000388	cnn	Acanthurus	genus	0.840677079570014	low_confidence	8
+asv_000389	cnn	Acanthurus gahhm	species	0.8655537962913513	assigned	
+asv_000390	cnn	Centropyge	genus	0.6499726473571172	low_confidence	57
+asv_000391	cnn	Centropyge	genus	0.3380381811678035	low_confidence	57
+asv_000392	cnn	Centropyge	genus	0.44516309481718963	low_confidence	57
+asv_000393	cnn	Auxis	genus	0.5558975636959076	low_confidence	59
+asv_000394	cnn	Bathygobius cocosensis	species	0.9755503535270691	assigned	
+asv_000395	cnn	Bathygobius cocosensis	species	0.9550935626029968	assigned	
+asv_000396	cnn	Brotula	genus	0.5421300746284032	low_confidence	27
+asv_000397	cnn		unresolved	0.16133606630119193	unresolved	27
+asv_000398	cnn		unresolved	0.22269077358742256	unresolved	27
+asv_000399	cnn	Chromis analis	species	0.8601039052009583	assigned	
+asv_000400	cnn	Chromis analis	species	0.9038738012313843	assigned	
+asv_000401	cnn	Chromis analis	species	0.7858838438987732	assigned	
+asv_000402	cnn	Cobitis	genus	0.8235644207052246	low_confidence	18
+asv_000403	cnn	Misgurnus	genus	0.38992338813841343	low_confidence	18
+asv_000404	cnn	Ctenopharyngodon	genus	0.7323747277259827	low_confidence	42
+asv_000405	cnn	Ctenopharyngodon	genus	0.3430797755718231	low_confidence	42
+asv_000406	cnn	Ctenopharyngodon idella	species	0.7606545686721802	assigned	
+asv_000407	cnn	Plagiogeneion	genus	0.5760872238315642	low_confidence	-1
+asv_000408	cnn	Etheostoma	genus	0.6084003361652321	low_confidence	50
+asv_000409	cnn	Etheostoma	genus	0.5644126030853869	low_confidence	50
+asv_000410	cnn	Fistularia petimba	species	0.810174286365509	assigned	
+asv_000411	cnn	Fistularia	genus	0.6192783713340759	low_confidence	-1
+asv_000412	cnn	Gazza minuta	species	0.9400454163551331	assigned	
+asv_000413	cnn	Gazza minuta	species	0.7558443546295166	assigned	
+asv_000414	cnn	Gazza minuta	species	0.9475165009498596	assigned	
+asv_000415	cnn	Hephaestus	genus	0.6226380504667759	low_confidence	22
+asv_000416	cnn	Hephaestus	genus	0.36436886340379715	low_confidence	22
+asv_000417	cnn	Histrio histrio	species	0.9291655421257019	assigned	
+asv_000418	cnn	Histrio histrio	species	0.877103865146637	assigned	
+asv_000419	cnn	Histrio histrio	species	0.8925694823265076	assigned	
+asv_000420	cnn	Hypselobarbus	genus	0.3780247997492552	low_confidence	-1
+asv_000421	cnn	Hypselobarbus	genus	0.7151102018542588	low_confidence	-1
+asv_000422	cnn	Kathetostoma albigutta	species	0.8746575713157654	assigned	
+asv_000423	cnn	Lophius	genus	0.6106997802853584	low_confidence	25
+asv_000424	cnn	Lophius	genus	0.5635294739622623	low_confidence	25
+asv_000425	cnn	Grammistes	genus	0.4558727741241455	low_confidence	25
+asv_000426	cnn	Loricariichthys	genus	0.37449416978051886	low_confidence	32
+asv_000427	cnn	Loricariichthys	genus	0.3813083063578233	low_confidence	32
+asv_000428	cnn	Loricariichthys	genus	0.5001711766817607	low_confidence	32
+asv_000429	cnn	Melanostigma atlanticum	species	0.7781668901443481	assigned	
+asv_000430	cnn	Melanostigma atlanticum	species	0.7983760833740234	assigned	
+asv_000431	cnn	Metaloricaria paucidens	species	0.9576807022094727	assigned	
+asv_000432	cnn	Metaloricaria paucidens	species	0.8920727372169495	assigned	
+asv_000433	cnn	Metaloricaria paucidens	species	0.9488332271575928	assigned	
+asv_000434	cnn	Bagridae	family	0.5745383893829157	low_confidence	38
+asv_000435	cnn		unresolved	0.1647914003440569	unresolved	59
+asv_000436	cnn	Nothobranchius	genus	0.5536197751061991	low_confidence	26
+asv_000437	cnn	Parahollardia	genus	0.49979278445243835	low_confidence	48
+asv_000438	cnn	Hollardia	genus	0.43239274621009827	low_confidence	48
+asv_000439	cnn	Percina	genus	0.9155228516610805	low_confidence	21
+asv_000440	cnn	Percina	genus	0.9222038890002295	low_confidence	21
+asv_000441	cnn	Percina	genus	0.9018419256899506	low_confidence	21
+asv_000442	cnn	Prionotus scitulus	species	0.9323804378509521	assigned	
+asv_000443	cnn	Prionotus scitulus	species	0.9315767288208008	assigned	
+asv_000444	cnn	Prionotus scitulus	species	0.9777037501335144	assigned	
+asv_000445	cnn	Pseudamiops gracilicauda	species	0.9628779292106628	assigned	
+asv_000446	cnn	Pseudamiops gracilicauda	species	0.9722355604171753	assigned	
+asv_000447	cnn	Pseudamiops gracilicauda	species	0.9768649339675903	assigned	
+asv_000448	cnn	Sander canadensis	species	0.8431798219680786	assigned	
+asv_000449	cnn	Belonidae	family	0.34003452705275494	low_confidence	54
+asv_000450	cnn	Synodus oculeus	species	0.8604071736335754	assigned	
+asv_000451	cnn	Synodus oculeus	species	0.7801673412322998	assigned	
+asv_000452	cnn	Uropterygius macularius	species	0.9786550998687744	assigned	
+asv_000453	cnn	Acipenser	genus	0.5746520856628194	low_confidence	3
+asv_000454	cnn	Acipenser	genus	0.5021840857807547	low_confidence	3
+asv_000455	cnn	Bryconops caudomaculatus	species	0.9220608472824097	assigned	
+asv_000456	cnn	Bryconops caudomaculatus	species	0.9274316430091858	assigned	
+asv_000457	cnn	Caraibops trispinosus	species	0.9375589489936829	assigned	
+asv_000458	cnn	Cephalopholis aurantia	species	0.7968838214874268	assigned	
+asv_000459	cnn	Coelorinchus kamoharai	species	0.8275888562202454	assigned	
+asv_000460	cnn	Coelorinchus kamoharai	species	0.7820645570755005	assigned	
+asv_000461	cnn	Cottus	genus	0.7802138838887913	low_confidence	0
+asv_000462	cnn	Cottus	genus	0.695975649781758	low_confidence	0
+asv_000463	cnn	Diaphus	genus	0.9301312850839167	low_confidence	34
+asv_000464	cnn	Epigonus	genus	0.6136681088169098	low_confidence	49
+asv_000465	cnn	Epigonus	genus	0.45624058902223097	low_confidence	-1
+asv_000466	cnn	Epigonus pectinifer	species	0.9269647002220154	assigned	
+asv_000467	cnn	Stichaeopsis	genus	0.4376179678365588	low_confidence	49
+asv_000468	cnn	Esox lucius	species	0.923693060874939	assigned	
+asv_000469	cnn	Etheostoma	genus	0.717861733929908	low_confidence	50
+asv_000470	cnn	Etheostoma	genus	0.7412694723917639	low_confidence	50
+asv_000471	cnn	Fistularia petimba	species	0.765946090221405	assigned	
+asv_000472	cnn	Fistularia	genus	0.4935392737388611	low_confidence	-1
+asv_000473	cnn	Gymnocypris	genus	0.5831712745130062	low_confidence	19
+asv_000474	cnn	Gymnocypris	genus	0.7405012845993042	low_confidence	19
+asv_000475	cnn	Hyporhamphus acutus	species	0.8350209593772888	assigned	
+asv_000476	cnn	Hyporhamphus	genus	0.4400095618011619	low_confidence	55
+asv_000477	cnn	Hyporhamphus	genus	0.30047928556086845	low_confidence	55
+asv_000478	cnn	Neoplecostomus corumba	species	0.810760498046875	assigned	
+asv_000479	cnn	Neoplecostomus corumba	species	0.8135958313941956	assigned	
+asv_000480	cnn	Neoplecostomus corumba	species	0.8450731635093689	assigned	
+asv_000481	cnn	Lates	genus	0.3322601914405823	low_confidence	2
+asv_000482	cnn		unresolved	0.21398006492288785	unresolved	2
+asv_000483	cnn	Cottidae	family	0.913434184023705	low_confidence	0
+asv_000484	cnn	Myzopsetta	genus	0.3698039650917053	low_confidence	14
+asv_000485	cnn	Notropis stramineus	species	0.7886471748352051	assigned	
+asv_000486	cnn	Notropis stramineus	species	0.8327644467353821	assigned	
+asv_000487	cnn	Gobionidae	family	0.36978581634329677	low_confidence	52
+asv_000488	cnn	Ostorhinchus nigrofasciatus	species	0.9663878679275513	assigned	
+asv_000489	cnn	Ostorhinchus nigrofasciatus	species	0.9554961323738098	assigned	
+asv_000490	cnn	Parupeneus biaculeatus	species	0.8141078352928162	assigned	
+asv_000491	cnn	Parupeneus biaculeatus	species	0.8492224812507629	assigned	
+asv_000492	cnn	Pomatomus saltator	species	0.9941908717155457	assigned	
+asv_000493	cnn	Pomatomus saltator	species	0.9883779883384705	assigned	
+asv_000494	cnn	Pomatomus saltator	species	0.9946048855781555	assigned	
+asv_000495	cnn	Prionotus stearnsi	species	0.8594142198562622	assigned	
+asv_000496	cnn	Prionotus stearnsi	species	0.9139108061790466	assigned	
+asv_000497	cnn	Pseudopimelodus	genus	0.8380876667797565	low_confidence	7
+asv_000498	cnn	Salmo	genus	0.6109078153967857	low_confidence	29
+asv_000499	cnn	Salmo	genus	0.6389855071902275	low_confidence	29
+asv_000500	cnn	Salmo	genus	0.6732773259282112	low_confidence	29
+asv_000501	cnn	Sebastes	genus	0.9316845051944256	low_confidence	48
+asv_000502	cnn	Sicyopterus	genus	0.7934414665214717	low_confidence	11
+asv_000503	cnn	Sicyopterus	genus	0.8655243915272877	low_confidence	11
+asv_000504	cnn	Trimmatom pharus	species	0.9749985933303833	assigned	
+asv_000505	cnn	Trimmatom pharus	species	0.9773879647254944	assigned	
+asv_000506	cnn	Tylosurus	genus	0.5047176964581013	low_confidence	54
+asv_000507	cnn	Tylosurus	genus	0.5557380728423595	low_confidence	54
+asv_000508	cnn	Tylosurus	genus	0.5780041944235563	low_confidence	54
+asv_000509	cnn	Anguilla rostrata	species	0.8052842617034912	assigned	
+asv_000510	cnn	Anguilla	genus	0.9469060917908791	low_confidence	7
+asv_000511	cnn	Aspidophoroides	genus	0.6180083751678467	low_confidence	24
+asv_000512	cnn	Aspidophoroides	genus	0.576107919216156	low_confidence	24
+asv_000513	cnn	Ulcina	genus	0.42672258615493774	low_confidence	24
+asv_000514	cnn	Chromis	genus	0.5229529184986141	low_confidence	1
+asv_000515	cnn	Chromis	genus	0.7176308118996246	low_confidence	1
+asv_000516	cnn	Chromis ternatensis	species	0.8153186440467834	assigned	
+asv_000517	cnn	Cteniloricaria	genus	0.8043700866401196	low_confidence	39
+asv_000518	cnn	Cteniloricaria	genus	0.3011803566478193	low_confidence	39
+asv_000519	cnn	Cteniloricaria	genus	0.8183475695550442	low_confidence	39
+asv_000520	cnn	Etelis radiosus	species	0.8799620866775513	assigned	
+asv_000521	cnn	Etelis radiosus	species	0.9495188593864441	assigned	
+asv_000522	cnn	Etelis	genus	0.44242003560066223	low_confidence	-1
+asv_000523	cnn	Cyprinidae	family	0.5184007002894576	low_confidence	18
+asv_000524	cnn	Rhinochimaera	genus	0.747651245445013	low_confidence	7
+asv_000525	cnn	Rhinochimaera	genus	0.7746707797050476	low_confidence	7
+asv_000526	cnn	Hoplunnis tenuis	species	0.9486538171768188	assigned	
+asv_000527	cnn	Lyopsetta	genus	0.712877631187439	low_confidence	14
+asv_000528	cnn	Platichthys	genus	0.44081151485443115	low_confidence	14
+asv_000529	cnn	Menidia menidia	species	0.9761610627174377	assigned	
+asv_000530	cnn	Menidia menidia	species	0.9856126308441162	assigned	
+asv_000531	cnn	Menidia menidia	species	0.992901086807251	assigned	
+asv_000532	cnn	Mesopristes cancellatus	species	0.8352676630020142	assigned	
+asv_000533	cnn	Mesopristes cancellatus	species	0.9249610900878906	assigned	
+asv_000534	cnn	Odontobutis obscura	species	0.8414816856384277	assigned	
+asv_000535	cnn	Pantosteus	genus	0.7422975925728679	low_confidence	23
+asv_000536	cnn	Pantosteus	genus	0.8508312813937664	low_confidence	23
+asv_000537	cnn	Pantosteus	genus	0.8753808580804616	low_confidence	23
+asv_000538	cnn	Pseudanthias	genus	0.6803406448307214	low_confidence	24
+asv_000539	cnn	Richardsonius	genus	0.6411341354250908	low_confidence	15
+asv_000540	cnn	Richardsonius egregius	species	0.7705681324005127	assigned	
+asv_000541	cnn	Richardsonius egregius	species	0.7728353142738342	assigned	
+asv_000542	cnn	Sicyopterus	genus	0.7918879170319997	low_confidence	11
+asv_000543	cnn	Sicyopterus	genus	0.7123114375863224	low_confidence	11
+asv_000544	cnn	Sicyopterus	genus	0.6980558091308922	low_confidence	11
+asv_000545	cnn	Syncrossus berdmorei	species	0.9507412910461426	assigned	
+asv_000546	cnn	Tachysurus tokiensis	species	0.8966013193130493	assigned	
+asv_000547	cnn	Aphyocypris	genus	0.5884826080146013	low_confidence	51
+asv_000548	cnn	Barbatula	genus	0.9621350523084402	low_confidence	30
+asv_000549	cnn	Benthocometes robustus	species	0.9961530566215515	assigned	
+asv_000550	cnn		unresolved	0.25982883686538116	unresolved	37
+asv_000551	cnn		unresolved	0.24420546225644557	unresolved	37
+asv_000552	cnn	Catostomus	genus	0.6344894972971815	low_confidence	44
+asv_000553	cnn	Catostomus	genus	0.7987250889536881	low_confidence	44
+asv_000554	cnn	Hypophthalmichthys	genus	0.8650476336479187	low_confidence	51
+asv_000555	cnn	Chromis	genus	0.7921479404495513	low_confidence	1
+asv_000556	cnn	Chromis	genus	0.7937035359115545	low_confidence	1
+asv_000557	cnn	Chromis	genus	0.8153655293054038	low_confidence	1
+asv_000558	cnn	Cynoglossus	genus	0.347375275608897	low_confidence	7
+asv_000559	cnn	Cynoglossus	genus	0.3544160020213951	low_confidence	7
+asv_000560	cnn	Pleuronectidae	family	0.8951892216601749	low_confidence	14
+asv_000561	cnn	Fundulus	genus	0.9654220835727756	low_confidence	12
+asv_000562	cnn	Fundulus	genus	0.9679422878252808	low_confidence	12
+asv_000563	cnn	Leuciscidae	family	0.8842566050037135	low_confidence	15
+asv_000564	cnn	Leuciscidae	family	0.8649203085753783	low_confidence	15
+asv_000565	cnn	Leuciscidae	family	0.8975904721402088	low_confidence	15
+asv_000566	cnn	Gorgasia galzini	species	0.9900694489479065	assigned	
+asv_000567	cnn	Gorgasia galzini	species	0.9969583749771118	assigned	
+asv_000568	cnn	Gymnogobius scrobiculatus	species	0.9951649904251099	assigned	
+asv_000569	cnn	Hapalogenys	genus	0.7331456530373544	low_confidence	50
+asv_000570	cnn	Histiobranchus	genus	0.625272274017334	low_confidence	35
+asv_000571	cnn	Hybognathus	genus	0.4462554920464754	low_confidence	47
+asv_000572	cnn	Hybognathus	genus	0.4780639819800854	low_confidence	-1
+asv_000573	cnn	Hybognathus	genus	0.4754929170012474	low_confidence	-1
+asv_000574	cnn	Xenocyprididae	family	0.5725957592743498	low_confidence	42
+asv_000575	cnn	Kaupichthys nuchalis	species	0.9467876553535461	assigned	
+asv_000576	cnn	Kaupichthys nuchalis	species	0.910797119140625	assigned	
+asv_000577	cnn	Kaupichthys nuchalis	species	0.9520295858383179	assigned	
+asv_000578	cnn	Lampanyctus	genus	0.7403211501350597	low_confidence	34
+asv_000579	cnn	Macquaria australasica	species	0.9451176524162292	assigned	
+asv_000580	cnn	Macquaria australasica	species	0.9828323721885681	assigned	
+asv_000581	cnn	Macquaria australasica	species	0.9753511548042297	assigned	
+asv_000582	cnn	Myzopsetta	genus	0.33016130328178406	low_confidence	14
+asv_000583	cnn	Mugilogobius chulae	species	0.994387149810791	assigned	
+asv_000584	cnn	Mugilogobius chulae	species	0.9933931231498718	assigned	
+asv_000585	cnn	Mugilogobius chulae	species	0.9662816524505615	assigned	
+asv_000586	cnn	Nezumia condylura	species	0.855465829372406	assigned	
+asv_000587	cnn	Nezumia condylura	species	0.9383508563041687	assigned	
+asv_000588	cnn	Noturus miurus	species	0.9071390628814697	assigned	
+asv_000589	cnn	Noturus	genus	0.8399750347598456	low_confidence	-1
+asv_000590	cnn	Ostorhinchus fasciatus	species	0.8729808926582336	assigned	
+asv_000591	cnn	Ostorhinchus	genus	0.6171773811120997	low_confidence	10
+asv_000592	cnn	Philypnodon grandiceps	species	0.9610216617584229	assigned	
+asv_000593	cnn	Philypnodon grandiceps	species	0.9622445106506348	assigned	
+asv_000594	cnn	Philypnodon grandiceps	species	0.9619195461273193	assigned	
+asv_000595	cnn	Poeciliopsis monacha	species	0.9319312572479248	assigned	
+asv_000596	cnn	Poeciliopsis	genus	0.6841795444488525	low_confidence	-1
+asv_000597	cnn	Poeciliopsis monacha	species	0.9116924405097961	assigned	
+asv_000598	cnn	Polyprion americanus	species	0.9187002778053284	assigned	
+asv_000599	cnn	Polyprion americanus	species	0.9767314195632935	assigned	
+asv_000600	cnn	Polyprion americanus	species	0.9609790444374084	assigned	
+asv_000601	cnn	Priolepis hipoliti	species	0.9835336804389954	assigned	
+asv_000602	cnn	Priolepis hipoliti	species	0.9733167290687561	assigned	
+asv_000603	cnn	Prionotus carolinus	species	0.7961124181747437	assigned	
+asv_000604	cnn	Prionotus carolinus	species	0.8179783225059509	assigned	
+asv_000605	cnn	Prionotus carolinus	species	0.8293899297714233	assigned	
+asv_000606	cnn	Pseudoloricaria	genus	0.3227173984050751	low_confidence	38
+asv_000607	cnn	Loricariidae	family	0.6401230265987821	low_confidence	37
+asv_000608	cnn	Rhinogobius	genus	0.9784058206096233	low_confidence	6
+asv_000609	cnn	Risor	genus	0.339476615190506	low_confidence	58
+asv_000610	cnn	Risor	genus	0.5284780859947205	low_confidence	58
+asv_000611	cnn	Risor	genus	0.47248417139053345	low_confidence	58
+asv_000612	cnn	Sarotherodon melanotheron	species	0.7717189788818359	assigned	
+asv_000613	cnn	Sarotherodon melanotheron	species	0.8294787406921387	assigned	
+asv_000614	cnn	Sarotherodon melanotheron	species	0.838552713394165	assigned	
+asv_000615	cnn	Schistura	genus	0.8859761731482649	low_confidence	30
+asv_000616	cnn	Schultzea	genus	0.7093587517738342	low_confidence	1
+asv_000617	cnn	Schultzea	genus	0.7023671269416809	low_confidence	1
+asv_000001	cnn_verified	Abudefduf	genus	0.8266580731433351	low_confidence	
+asv_000002	cnn_verified	Abudefduf	genus	0.7344037257716991	low_confidence	
+asv_000003	cnn_verified	Acheilognathus	genus	0.8780700127554155	low_confidence	
+asv_000004	cnn_verified	Acheilognathus longipinnis	species	0.9033832550048828	assigned	
+asv_000005	cnn_verified	Amblygobius nocturnus	species	0.9147743582725525	assigned	
+asv_000006	cnn_verified	Amblygobius nocturnus	species	0.7566666603088379	assigned	
+asv_000007	cnn_verified	Amblygobius nocturnus	species	0.9041699171066284	assigned	
+asv_000008	cnn_verified	Anchoa	genus	0.7329191616736352	low_confidence	
+asv_000009	cnn_verified	Anchoa mitchilli	species	0.7869660258293152	assigned	
+asv_000010	cnn_verified	Aulotrachichthys prosthemius	species	0.9525763392448425	assigned	
+asv_000011	cnn_verified	Aulotrachichthys prosthemius	species	0.9701593518257141	assigned	
+asv_000012	cnn_verified	Aulotrachichthys prosthemius	species	0.9753417372703552	assigned	
+asv_000013	cnn_verified	Callionymus valenciennei	species	0.8460903763771057	assigned	
+asv_000014	cnn_verified	Callionymus valenciennei	species	0.9063329100608826	assigned	
+asv_000015	cnn_verified	Callionymus	genus	0.9214571654438259	low_confidence	
+asv_000016	cnn_verified	Botiidae	family	0.4083292679680095	low_confidence	
+asv_000017	cnn_verified	Chromobotia	genus	0.5921980738639832	low_confidence	
+asv_000018	cnn_verified	Chrysiptera	genus	0.6752838801349412	low_confidence	
+asv_000019	cnn_verified	Chrysiptera	genus	0.7682885437021696	low_confidence	
+asv_000020	cnn_verified	Elacatinus horsti	species	0.7868993282318115	assigned	
+asv_000021	cnn_verified	Enoplosus armatus	species	0.980291485786438	assigned	
+asv_000022	cnn_verified	Etmopterus	genus	0.922478461549872	low_confidence	
+asv_000023	cnn_verified	Etmopterus	genus	0.9131237801832981	low_confidence	
+asv_000024	cnn_verified	Halieutichthys aculeatus	species	0.8591219782829285	assigned	
+asv_000025	cnn_verified	Loricariidae	family	0.8642774760134628	low_confidence	
+asv_000026	cnn_verified	Liopropoma carmabi	species	0.9252423644065857	assigned	
+asv_000027	cnn_verified	Liopropoma carmabi	species	0.8994396924972534	assigned	
+asv_000028	cnn_verified	Liopropoma carmabi	species	0.9783235788345337	assigned	
+asv_000029	cnn_verified	Lophiodes insidiator	species	0.8359697461128235	assigned	
+asv_000030	cnn_verified	Lophiodes insidiator	species	0.8968832492828369	assigned	
+asv_000031	cnn_verified	Lophiodes	genus	0.39976203101181795	low_confidence	
+asv_000032	cnn_verified	Melanostigma	genus	0.4078389285132289	low_confidence	
+asv_000033	cnn_verified	Melanostigma atlanticum	species	0.7654836773872375	assigned	
+asv_000034	cnn_verified	Microphysogobio	genus	0.6109602888373047	low_confidence	
+asv_000035	cnn_verified	Microphysogobio	genus	0.6615927836108426	low_confidence	
+asv_000036	cnn_verified	Micropterus dolomieu	species	0.9157463312149048	assigned	
+asv_000037	cnn_verified	Micropterus dolomieu	species	0.8995457887649536	assigned	
+asv_000038	cnn_verified	Micropterus dolomieu	species	0.9606438279151917	assigned	
+asv_000039	cnn_verified	Carcharhinus	genus	0.5300798777025193	low_confidence	
+asv_000040	cnn_verified	Carcharhinus	genus	0.5491952215088531	low_confidence	
+asv_000041	cnn_verified	Triaenodon	genus	0.41764676570892334	low_confidence	
+asv_000042	cnn_verified	Notacanthus chemnitzii	species	0.9749258160591125	assigned	
+asv_000043	cnn_verified	Notacanthus chemnitzii	species	0.966156542301178	assigned	
+asv_000044	cnn_verified	Oncorhynchus	genus	0.7692244774661958	low_confidence	
+asv_000045	cnn_verified	Oncorhynchus tshawytscha	species	0.8767344951629639	assigned	
+asv_000046	cnn_verified	Ophichthus	genus	0.9563470302408632	low_confidence	
+asv_000047	cnn_verified	Ophichthus	genus	0.9526987000664349	low_confidence	
+asv_000048	cnn_verified	Oreochromis	genus	0.5707434689393267	low_confidence	
+asv_000049	cnn_verified	Hollardia	genus	0.5223936438560486	low_confidence	
+asv_000050	cnn_verified	Parahollardia	genus	0.43971166014671326	low_confidence	
+asv_000051	cnn_verified	Peristedion	genus	0.6341117320116609	low_confidence	
+asv_000052	cnn_verified	Satyrichthys	genus	0.4862547372467816	low_confidence	
+asv_000053	cnn_verified	Peristedion	genus	0.5807028263807297	low_confidence	
+asv_000054	cnn_verified	Poeciliopsis monacha	species	0.8273992538452148	assigned	
+asv_000055	cnn_verified	Poeciliopsis	genus	0.4846890866756439	low_confidence	
+asv_000056	cnn_verified	Polydactylus	genus	0.42907976299329675	low_confidence	
+asv_000057	cnn_verified	Polypterus ornatipinnis	species	0.9683221578598022	assigned	
+asv_000058	cnn_verified	Polypterus ornatipinnis	species	0.992010235786438	assigned	
+asv_000059	cnn_verified	Polypterus ornatipinnis	species	0.9776076674461365	assigned	
+asv_000060	cnn_verified	Pseudocoris yamashiroi	species	0.7875286340713501	assigned	
+asv_000061	cnn_verified	Retropinna semoni	species	0.8592344522476196	assigned	
+asv_000062	cnn_verified	Retropinna semoni	species	0.7518633008003235	assigned	
+asv_000063	cnn_verified	Rhinogobius	genus	0.9896529193789831	low_confidence	
+asv_000064	cnn_verified	Scarus	genus	0.9437482690420893	low_confidence	
+asv_000065	cnn_verified	Siganus luridus	species	0.8036260008811951	assigned	
+asv_000066	cnn_verified	Siganus	genus	0.8723195195198059	low_confidence	
+asv_000067	cnn_verified	Clupea	genus	0.6623676419258118	low_confidence	
+asv_000068	cnn_verified	Clupea	genus	0.5318836569786072	low_confidence	
+asv_000069	cnn_verified	Synodus	genus	0.35108659996587477	low_confidence	
+asv_000070	cnn_verified	Synodus	genus	0.5071049177200818	low_confidence	
+asv_000071	cnn_verified		unresolved	0.24280468570077574	unresolved	
+asv_000072	cnn_verified	Trichiurus	genus	0.755576012759775	low_confidence	
+asv_000073	cnn_verified	Trichiurus lepturus	species	0.7518138885498047	assigned	
+asv_000074	cnn_verified	Acanthurus	genus	0.8581786271533929	low_confidence	
+asv_000075	cnn_verified	Acanthurus	genus	0.8233425951329991	low_confidence	
+asv_000076	cnn_verified	Balistes vetula	species	0.9573374390602112	assigned	
+asv_000077	cnn_verified	Leptobotia	genus	0.48457854100524855	low_confidence	
+asv_000078	cnn_verified	Chaunax flavomaculatus	species	0.9228680729866028	assigned	
+asv_000079	cnn_verified	Chaunax	genus	0.954304676502943	low_confidence	
+asv_000080	cnn_verified	Chaunax flavomaculatus	species	0.939017117023468	assigned	
+asv_000081	cnn_verified		unresolved	0.15198301993532726	unresolved	
+asv_000082	cnn_verified	Characidae	family	0.3081032844674424	low_confidence	
+asv_000083	cnn_verified	Clariger cosmurus	species	0.9682608246803284	assigned	
+asv_000084	cnn_verified	Clariger cosmurus	species	0.9762352705001831	assigned	
+asv_000085	cnn_verified	Clariger	genus	0.6147295944392681	low_confidence	
+asv_000086	cnn_verified	Cottus	genus	0.8684883491951041	low_confidence	
+asv_000087	cnn_verified	Dascyllus aruanus	species	0.9461537003517151	assigned	
+asv_000088	cnn_verified		unresolved	0.19080993546797576	unresolved	
+asv_000089	cnn_verified		unresolved	0.13866079214298024	unresolved	
+asv_000090	cnn_verified		unresolved	0.15237455307988057	unresolved	
+asv_000091	cnn_verified	Halichoeres	genus	0.8931605947414027	low_confidence	
+asv_000092	cnn_verified	Hybognathus	genus	0.6517243711277843	low_confidence	
+asv_000093	cnn_verified	Hybognathus	genus	0.7266445490531623	low_confidence	
+asv_000094	cnn_verified	Iriatherina	genus	0.7874678373336792	low_confidence	
+asv_000095	cnn_verified	Iriatherina	genus	0.7769891619682312	low_confidence	
+asv_000096	cnn_verified	Iriatherina	genus	0.884716808795929	low_confidence	
+asv_000097	cnn_verified	Lepophidium staurophor	species	0.9020242094993591	assigned	
+asv_000098	cnn_verified	Lepophidium staurophor	species	0.8603540658950806	assigned	
+asv_000099	cnn_verified	Lobianchia dofleini	species	0.8416422605514526	assigned	
+asv_000100	cnn_verified	Lobianchia dofleini	species	0.825506329536438	assigned	
+asv_000101	cnn_verified	Lobianchia	genus	0.49404433369636536	low_confidence	
+asv_000102	cnn_verified	Metavelifer multiradiatus	species	0.8698888421058655	assigned	
+asv_000103	cnn_verified	Metavelifer multiradiatus	species	0.8059637546539307	assigned	
+asv_000104	cnn_verified	Metavelifer	genus	0.7135682702064514	low_confidence	
+asv_000105	cnn_verified	Microcottus	genus	0.3514341115951538	low_confidence	
+asv_000106	cnn_verified	Cottidae	family	0.8191526016951777	low_confidence	
+asv_000107	cnn_verified	Cottidae	family	0.9028797873262624	low_confidence	
+asv_000108	cnn_verified	Microphysogobio alticorpus	species	0.9444245100021362	assigned	
+asv_000109	cnn_verified	Microphysogobio alticorpus	species	0.9026402831077576	assigned	
+asv_000110	cnn_verified		unresolved	0.19100810042067073	unresolved	
+asv_000111	cnn_verified		unresolved	0.20244959206263502	unresolved	
+asv_000112	cnn_verified	Minytrema	genus	0.5435227751731873	low_confidence	
+asv_000113	cnn_verified	Neoglyphidodon	genus	0.5635833377018571	low_confidence	
+asv_000114	cnn_verified	Neoglyphidodon	genus	0.7111967463279143	low_confidence	
+asv_000115	cnn_verified	Neoglyphidodon melas	species	0.7771386504173279	assigned	
+asv_000116	cnn_verified	Oxyeleotris	genus	0.39341327478177845	low_confidence	
+asv_000117	cnn_verified	Salmo labrax	species	0.7529123425483704	assigned	
+asv_000118	cnn_verified	Salmo	genus	0.8451461354270577	low_confidence	
+asv_000119	cnn_verified	Salmo	genus	0.9290282924193889	low_confidence	
+asv_000120	cnn_verified	Scorpaenodes tredecimspinosus	species	0.9761446118354797	assigned	
+asv_000121	cnn_verified	Synodus oculeus	species	0.790293276309967	assigned	
+asv_000122	cnn_verified	Takifugu	genus	0.8988129198551178	low_confidence	
+asv_000123	cnn_verified	Takifugu	genus	0.9105435460805893	low_confidence	
+asv_000124	cnn_verified	Typhlichthys	genus	0.5864905118942261	low_confidence	
+asv_000125	cnn_verified	Typhlichthys	genus	0.7387158870697021	low_confidence	
+asv_000126	cnn_verified	Abudefduf	genus	0.8604409688050509	low_confidence	
+asv_000127	cnn_verified	Acanthurus	genus	0.9002136013441486	low_confidence	
+asv_000128	cnn_verified	Acanthurus gahhm	species	0.883664071559906	assigned	
+asv_000129	cnn_verified	Acanthurus gahhm	species	0.8669041991233826	assigned	
+asv_000130	cnn_verified	Acanthurus gahhm	species	0.8489217162132263	assigned	
+asv_000131	cnn_verified	Ambassis	genus	0.8591790294862562	low_confidence	
+asv_000132	cnn_verified	Aphyocypris	genus	0.6686248901714862	low_confidence	
+asv_000133	cnn_verified	Aprion virescens	species	0.958085298538208	assigned	
+asv_000134	cnn_verified	Aprion virescens	species	0.9435731768608093	assigned	
+asv_000135	cnn_verified	Aprion virescens	species	0.9459312558174133	assigned	
+asv_000136	cnn_verified	Chelon	genus	0.8890038879389977	low_confidence	
+asv_000137	cnn_verified	Chelon	genus	0.8059590807447421	low_confidence	
+asv_000138	cnn_verified	Chelon richardsonii	species	0.8716838955879211	assigned	
+asv_000139	cnn_verified	Cirrhinus molitorella	species	0.8502438068389893	assigned	
+asv_000140	cnn_verified	Cirrhinus molitorella	species	0.8563210368156433	assigned	
+asv_000141	cnn_verified	Kichulchoia	genus	0.4556227922439575	low_confidence	
+asv_000142	cnn_verified	Kichulchoia	genus	0.4481554180383682	low_confidence	
+asv_000143	cnn_verified	Cobitis	genus	0.5541616155705924	low_confidence	
+asv_000144	cnn_verified	Coris	genus	0.4989587354599896	low_confidence	
+asv_000145	cnn_verified	Coris	genus	0.6920951100660406	low_confidence	
+asv_000146	cnn_verified	Ctenolabrus rupestris	species	0.8459784984588623	assigned	
+asv_000147	cnn_verified	Ctenolabrus rupestris	species	0.860090434551239	assigned	
+asv_000148	cnn_verified	Ctenopharyngodon	genus	0.6917763948440552	low_confidence	
+asv_000149	cnn_verified	Ctenopharyngodon	genus	0.42179498076438904	low_confidence	
+asv_000150	cnn_verified		unresolved	0.20836206371034924	unresolved	
+asv_000151	cnn_verified	Gobiidae	family	0.37850085409029177	low_confidence	
+asv_000152	cnn_verified	Escualosa thoracata	species	0.9962449669837952	assigned	
+asv_000153	cnn_verified	Escualosa thoracata	species	0.9988364577293396	assigned	
+asv_000154	cnn_verified	Escualosa thoracata	species	0.9974790215492249	assigned	
+asv_000155	cnn_verified	Eumecichthys fiski	species	0.9076939821243286	assigned	
+asv_000156	cnn_verified	Gymnogobius	genus	0.9398431534646079	low_confidence	
+asv_000157	cnn_verified	Gymnogobius	genus	0.9256243685667869	low_confidence	
+asv_000158	cnn_verified	Gymnogobius	genus	0.9522843633312732	low_confidence	
+asv_000159	cnn_verified	Harttiella lucifer	species	0.9074531197547913	assigned	
+asv_000160	cnn_verified	Harttiella lucifer	species	0.9520250558853149	assigned	
+asv_000161	cnn_verified	Inegocia	genus	0.8699720335425809	low_confidence	
+asv_000162	cnn_verified	Labiobarbus	genus	0.5949783809483051	low_confidence	
+asv_000163	cnn_verified	Labiobarbus	genus	0.3777634808793664	low_confidence	
+asv_000164	cnn_verified	Lactophrys bicaudalis	species	0.9132784008979797	assigned	
+asv_000165	cnn_verified	Lepidotrigla	genus	0.5920526059344411	low_confidence	
+asv_000166	cnn_verified	Lepidotrigla	genus	0.7018604725599289	low_confidence	
+asv_000167	cnn_verified	Lepidotrigla	genus	0.6584785673767328	low_confidence	
+asv_000168	cnn_verified		unresolved	0.17555224157149973	unresolved	
+asv_000169	cnn_verified	Liopropoma	genus	0.4414906003003125	low_confidence	
+asv_000170	cnn_verified	Lutjanus	genus	0.7267232292675625	low_confidence	
+asv_000171	cnn_verified	Lutjanus	genus	0.416025387661648	low_confidence	
+asv_000172	cnn_verified	Metaloricaria paucidens	species	0.9598041772842407	assigned	
+asv_000173	cnn_verified	Milyeringa justitia	species	0.9789157509803772	assigned	
+asv_000174	cnn_verified	Notropis stramineus	species	0.8344619274139404	assigned	
+asv_000175	cnn_verified	Notropis	genus	0.6262273984893718	low_confidence	
+asv_000176	cnn_verified	Notropis stramineus	species	0.8189635276794434	assigned	
+asv_000177	cnn_verified	Ophthalmolepis	genus	0.6401045918464661	low_confidence	
+asv_000178	cnn_verified	Paracirrhites arcatus	species	0.9960605502128601	assigned	
+asv_000179	cnn_verified	Paracirrhites arcatus	species	0.9972584247589111	assigned	
+asv_000180	cnn_verified	Paracirrhites arcatus	species	0.9943780303001404	assigned	
+asv_000181	cnn_verified	Pseudaspius sachalinensis	species	0.7761602997779846	assigned	
+asv_000182	cnn_verified	Pseudaspius sachalinensis	species	0.8669540882110596	assigned	
+asv_000183	cnn_verified	Pseudecheneis	genus	0.8403827920556068	low_confidence	
+asv_000184	cnn_verified	Pseudecheneis	genus	0.7670016959309578	low_confidence	
+asv_000185	cnn_verified	Pseudoblennius percoides	species	0.7688570022583008	assigned	
+asv_000186	cnn_verified	Rhinobatos hynnicephalus	species	0.9438266158103943	assigned	
+asv_000187	cnn_verified	Rhinobatos hynnicephalus	species	0.9170894622802734	assigned	
+asv_000188	cnn_verified	Rhinobatos hynnicephalus	species	0.9283016324043274	assigned	
+asv_000189	cnn_verified	Sinocyclocheilus	genus	0.5939088100540175	low_confidence	
+asv_000190	cnn_verified	Sinocyclocheilus	genus	0.674437316044532	low_confidence	
+asv_000191	cnn_verified	Tetraodon lineatus	species	0.7982156872749329	assigned	
+asv_000192	cnn_verified	Tetraodon lineatus	species	0.8340080380439758	assigned	
+asv_000193	cnn_verified	Abudefduf	genus	0.773961091414094	low_confidence	
+asv_000194	cnn_verified	Abudefduf	genus	0.5313558513298631	low_confidence	
+asv_000195	cnn_verified	Phoxinus	genus	0.8833695897737925	low_confidence	
+asv_000196	cnn_verified	Cottus	genus	0.3976177367148921	low_confidence	
+asv_000197	cnn_verified	Balistes capriscus	species	0.9146059155464172	assigned	
+asv_000198	cnn_verified	Barbatula	genus	0.6676101312041283	low_confidence	
+asv_000199	cnn_verified	Barbatula	genus	0.5605760179460049	low_confidence	
+asv_000200	cnn_verified	Barbatula	genus	0.3399244248867035	low_confidence	
+asv_000201	cnn_verified	Bodianus	genus	0.8855798222939484	low_confidence	
+asv_000202	cnn_verified	Bodianus bimaculatus	species	0.7598828077316284	assigned	
+asv_000203	cnn_verified	Bodianus	genus	0.8582528150009239	low_confidence	
+asv_000204	cnn_verified	Coris dorsomacula	species	0.8749870657920837	assigned	
+asv_000205	cnn_verified	Dasyloricaria tuyrensis	species	0.8790246844291687	assigned	
+asv_000206	cnn_verified	Dasyloricaria tuyrensis	species	0.9608960151672363	assigned	
+asv_000207	cnn_verified	Dasyloricaria tuyrensis	species	0.9620774388313293	assigned	
+asv_000208	cnn_verified	Pleuronectidae	family	0.7430331851225418	low_confidence	
+asv_000209	cnn_verified	Pleuronectidae	family	0.8786903381254803	low_confidence	
+asv_000210	cnn_verified	Pleuronectidae	family	0.5975854278646437	low_confidence	
+asv_000211	cnn_verified		unresolved	0.1394347615074023	unresolved	
+asv_000212	cnn_verified	Folifer	genus	0.47244176268577576	low_confidence	
+asv_000213	cnn_verified	Folifer	genus	0.49178510904312134	low_confidence	
+asv_000214	cnn_verified	Folifer	genus	0.4061923623085022	low_confidence	
+asv_000215	cnn_verified	Idiolychnus	genus	0.4880825877189636	low_confidence	
+asv_000216	cnn_verified	Lampanyctus	genus	0.5417848649857433	low_confidence	
+asv_000217	cnn_verified	Leiognathus equula	species	0.9315600395202637	assigned	
+asv_000218	cnn_verified	Loricariichthys	genus	0.45122217189054936	low_confidence	
+asv_000219	cnn_verified	Lycodes	genus	0.6571462564170361	low_confidence	
+asv_000220	cnn_verified	Lycodes	genus	0.5979942549020052	low_confidence	
+asv_000221	cnn_verified	Monopterus	genus	0.7379282116889954	low_confidence	
+asv_000222	cnn_verified	Monopterus	genus	0.7790283560752869	low_confidence	
+asv_000223	cnn_verified	Nannatherina balstoni	species	0.8906275629997253	assigned	
+asv_000224	cnn_verified	Nannatherina balstoni	species	0.8880499005317688	assigned	
+asv_000225	cnn_verified	Nannatherina balstoni	species	0.8785977363586426	assigned	
+asv_000226	cnn_verified	Ostracoberyx	genus	0.4910852313041687	low_confidence	
+asv_000227	cnn_verified	Phoxinus	genus	0.8531512625977484	low_confidence	
+asv_000228	cnn_verified	Phoxinus	genus	0.8742550762465271	low_confidence	
+asv_000229	cnn_verified	Pinirampus pirinampu	species	0.9953902959823608	assigned	
+asv_000230	cnn_verified	Promethichthys	genus	0.8359832763671875	low_confidence	
+asv_000231	cnn_verified	Promethichthys	genus	0.9464220404624939	low_confidence	
+asv_000232	cnn_verified	Pseudancistrus pectegenitor	species	0.9782504439353943	assigned	
+asv_000233	cnn_verified	Pseudancistrus pectegenitor	species	0.9321423172950745	assigned	
+asv_000234	cnn_verified	Pseudancistrus pectegenitor	species	0.978005588054657	assigned	
+asv_000235	cnn_verified	Rasbora	genus	0.71211897247176	low_confidence	
+asv_000236	cnn_verified	Rasbora	genus	0.5192113214565136	low_confidence	
+asv_000237	cnn_verified	Rasbora	genus	0.7424264422390806	low_confidence	
+asv_000238	cnn_verified	Rhinogobio	genus	0.4689165777526796	low_confidence	
+asv_000239	cnn_verified	Rhinogobio	genus	0.7190567671786994	low_confidence	
+asv_000240	cnn_verified	Rhinogobio	genus	0.7475422261049971	low_confidence	
+asv_000241	cnn_verified		unresolved	0.23505983422387544	unresolved	
+asv_000242	cnn_verified		unresolved	0.2439002645318224	unresolved	
+asv_000243	cnn_verified	Serrivomer	genus	0.8818406090140343	low_confidence	
+asv_000244	cnn_verified	Stomias	genus	0.5661881677806377	low_confidence	
+asv_000245	cnn_verified	Stomias	genus	0.7060881750658154	low_confidence	
+asv_000246	cnn_verified	Taenioides gracilis	species	0.9770355224609375	assigned	
+asv_000247	cnn_verified	Taenioides gracilis	species	0.9680381417274475	assigned	
+asv_000248	cnn_verified	Gobiidae	family	0.5028062991165668	low_confidence	
+asv_000249	cnn_verified	Gobiidae	family	0.44109971830683375	low_confidence	
+asv_000250	cnn_verified	Gobiidae	family	0.44566995126457565	low_confidence	
+asv_000251	cnn_verified	Triplophysa	genus	0.941849508403152	low_confidence	
+asv_000252	cnn_verified	Typhlichthys	genus	0.7323290705680847	low_confidence	
+asv_000253	cnn_verified	Typhlichthys	genus	0.6765787601470947	low_confidence	
+asv_000254	cnn_verified	Typhlichthys	genus	0.7466295957565308	low_confidence	
+asv_000255	cnn_verified	Xenurobrycon	genus	0.8014810085296631	low_confidence	
+asv_000256	cnn_verified	Xenurobrycon	genus	0.8965866565704346	low_confidence	
+asv_000257	cnn_verified	Xenurobrycon	genus	0.836678683757782	low_confidence	
+asv_000258	cnn_verified	Cottus	genus	0.4201770378276706	low_confidence	
+asv_000259	cnn_verified	Cottus	genus	0.3823803847772069	low_confidence	
+asv_000260	cnn_verified	Cottus	genus	0.4256440582103096	low_confidence	
+asv_000261	cnn_verified	Pseudopimelodidae	family	0.4470405052749129	low_confidence	
+asv_000262	cnn_verified	Pseudopimelodidae	family	0.509532838928294	low_confidence	
+asv_000263	cnn_verified		unresolved	0.11921829657089292	unresolved	
+asv_000264	cnn_verified		unresolved	0.14473104136945353	unresolved	
+asv_000265	cnn_verified	Brachyplatystoma juruense	species	0.9716663956642151	assigned	
+asv_000266	cnn_verified	Catostomus	genus	0.39144573628436774	low_confidence	
+asv_000267	cnn_verified	Channa	genus	0.8852006184095504	low_confidence	
+asv_000268	cnn_verified	Gobiidae	family	0.4333250830526045	low_confidence	
+asv_000269	cnn_verified		unresolved	0.28995867226824174	unresolved	
+asv_000270	cnn_verified	Liopropoma	genus	0.42188480277036433	low_confidence	
+asv_000271	cnn_verified	Echidna leucotaenia	species	0.7560782432556152	assigned	
+asv_000272	cnn_verified	Eviota	genus	0.9744443383764292	low_confidence	
+asv_000273	cnn_verified	Eviota	genus	0.9782366901813475	low_confidence	
+asv_000274	cnn_verified	Eviota	genus	0.9866065339074339	low_confidence	
+asv_000275	cnn_verified	Heptranchias perlo	species	0.8775266408920288	assigned	
+asv_000276	cnn_verified	Hybopsis	genus	0.4016838092938997	low_confidence	
+asv_000277	cnn_verified	Hybopsis	genus	0.4891179029364139	low_confidence	
+asv_000278	cnn_verified	Hybopsis	genus	0.3396921339444816	low_confidence	
+asv_000279	cnn_verified	Inu saikaiensis	species	0.9345747232437134	assigned	
+asv_000280	cnn_verified	Inu saikaiensis	species	0.9830567240715027	assigned	
+asv_000281	cnn_verified	Inu saikaiensis	species	0.9514594674110413	assigned	
+asv_000282	cnn_verified	Leptobotia	genus	0.9257390449919853	low_confidence	
+asv_000283	cnn_verified	Leptobotia	genus	0.9080080715426675	low_confidence	
+asv_000284	cnn_verified	Malacoctenus	genus	0.9810883682512213	low_confidence	
+asv_000285	cnn_verified	Menticirrhus littoralis	species	0.9718154668807983	assigned	
+asv_000286	cnn_verified	Menticirrhus littoralis	species	0.9859877228736877	assigned	
+asv_000287	cnn_verified	Menticirrhus littoralis	species	0.9799455404281616	assigned	
+asv_000288	cnn_verified	Leuciscidae	family	0.949602570965137	low_confidence	
+asv_000289	cnn_verified	Muraenesox	genus	0.9330363608896732	low_confidence	
+asv_000290	cnn_verified	Muraenesox	genus	0.9365194439888	low_confidence	
+asv_000291	cnn_verified	Nessorhamphus danae	species	0.9761048555374146	assigned	
+asv_000292	cnn_verified	Oligolepis	genus	0.6154221768956631	low_confidence	
+asv_000293	cnn_verified	Oligolepis	genus	0.5171823985874653	low_confidence	
+asv_000294	cnn_verified	Oligolepis acutipennis	species	0.7967632412910461	assigned	
+asv_000295	cnn_verified	Omosudis lowii	species	0.9343588948249817	assigned	
+asv_000296	cnn_verified	Omosudis lowii	species	0.8895962238311768	assigned	
+asv_000297	cnn_verified	Oreochromis niloticus	species	0.8625465035438538	assigned	
+asv_000298	cnn_verified	Oreochromis niloticus	species	0.8698680400848389	assigned	
+asv_000299	cnn_verified	Oreochromis	genus	0.6453646873123944	low_confidence	
+asv_000300	cnn_verified	Papyrocranus congoensis	species	0.7709835767745972	assigned	
+asv_000301	cnn_verified	Papyrocranus congoensis	species	0.9518187642097473	assigned	
+asv_000302	cnn_verified	Papyrocranus congoensis	species	0.9545936584472656	assigned	
+asv_000303	cnn_verified	Perca flavescens	species	0.7636299133300781	assigned	
+asv_000304	cnn_verified	Phoxinus csikii	species	0.8066391348838806	assigned	
+asv_000305	cnn_verified	Pomatomus saltator	species	0.9826804995536804	assigned	
+asv_000306	cnn_verified	Pomatomus saltator	species	0.9793821573257446	assigned	
+asv_000307	cnn_verified	Pomatomus saltator	species	0.9943062663078308	assigned	
+asv_000308	cnn_verified	Pseudaspius	genus	0.9452511370182037	low_confidence	
+asv_000309	cnn_verified	Pseudaspius sachalinensis	species	0.8261162042617798	assigned	
+asv_000310	cnn_verified	Pseudaspius sachalinensis	species	0.7913626432418823	assigned	
+asv_000311	cnn_verified	Notropis	genus	0.3483156445909117	low_confidence	
+asv_000312	cnn_verified	Notropis	genus	0.4435269603782217	low_confidence	
+asv_000313	cnn_verified	Notropis	genus	0.3288212802253838	low_confidence	
+asv_000314	cnn_verified	Rypticus	genus	0.9198147552087903	low_confidence	
+asv_000315	cnn_verified	Rypticus	genus	0.8764173439703882	low_confidence	
+asv_000316	cnn_verified	Saurogobio	genus	0.6474821285810322	low_confidence	
+asv_000317	cnn_verified	Saurogobio	genus	0.7606795503525063	low_confidence	
+asv_000318	cnn_verified	Saurogobio dabryi	species	0.763897180557251	assigned	
+asv_000319	cnn_verified	Selar boops	species	0.8482256531715393	assigned	
+asv_000320	cnn_verified	Sphyrna	genus	0.6996133914217353	low_confidence	
+asv_000321	cnn_verified	Sphyrna	genus	0.6803084991406649	low_confidence	
+asv_000322	cnn_verified	Sphyrna zygaena	species	0.8392890691757202	assigned	
+asv_000323	cnn_verified	Symphurus orientalis	species	0.9748509526252747	assigned	
+asv_000324	cnn_verified	Symphurus orientalis	species	0.9692822694778442	assigned	
+asv_000325	cnn_verified	Taractes	genus	0.8905479609966278	low_confidence	
+asv_000326	cnn_verified	Taractes	genus	0.5593136250972748	low_confidence	
+asv_000327	cnn_verified	Taractes	genus	0.8578328490257263	low_confidence	
+asv_000328	cnn_verified	Trachyrhamphus	genus	0.8748953193426132	low_confidence	
+asv_000329	cnn_verified	Uropterygius macularius	species	0.9857581853866577	assigned	
+asv_000330	cnn_verified	Uropterygius macularius	species	0.9634218811988831	assigned	
+asv_000331	cnn_verified	Acantholabrus	genus	0.6164242625236511	low_confidence	
+asv_000332	cnn_verified	Acantholabrus palloni	species	0.9016939997673035	assigned	
+asv_000333	cnn_verified	Atractosteus	genus	0.895925760269165	low_confidence	
+asv_000334	cnn_verified	Atractosteus	genus	0.7987034320831299	low_confidence	
+asv_000335	cnn_verified	Atractosteus	genus	0.8162064701318741	low_confidence	
+asv_000336	cnn_verified	Opsarius	genus	0.5106973573565483	low_confidence	
+asv_000337	cnn_verified	Opsarius	genus	0.5166449025273323	low_confidence	
+asv_000338	cnn_verified	Chromis	genus	0.7081888505757012	low_confidence	
+asv_000339	cnn_verified	Chromis	genus	0.4648185431287935	low_confidence	
+asv_000340	cnn_verified	Dactylopus	genus	0.6288318037986755	low_confidence	
+asv_000341	cnn_verified	Erimystax	genus	0.747827127808705	low_confidence	
+asv_000342	cnn_verified	Etmopterus	genus	0.9951125213761998	low_confidence	
+asv_000343	cnn_verified	Etmopterus	genus	0.9880276985290948	low_confidence	
+asv_000344	cnn_verified	Eumecichthys fiski	species	0.8753753304481506	assigned	
+asv_000345	cnn_verified	Eumecichthys	genus	0.677081286907196	low_confidence	
+asv_000346	cnn_verified	Eumegistus illustris	species	0.7536713480949402	assigned	
+asv_000347	cnn_verified	Eumegistus illustris	species	0.7524258494377136	assigned	
+asv_000348	cnn_verified	Eumegistus illustris	species	0.8279380798339844	assigned	
+asv_000349	cnn_verified	Gymnothorax	genus	0.8798715282006242	low_confidence	
+asv_000350	cnn_verified	Gymnothorax	genus	0.7323702479448002	low_confidence	
+asv_000351	cnn_verified	Gymnothorax	genus	0.8073144233616603	low_confidence	
+asv_000352	cnn_verified	Xenocyprididae	family	0.8963792476521917	low_confidence	
+asv_000353	cnn_verified	Xenocyprididae	family	0.671915253156385	low_confidence	
+asv_000354	cnn_verified	Xenocyprididae	family	0.7821035624158608	low_confidence	
+asv_000355	cnn_verified	Histiobranchus	genus	0.5189290046691895	low_confidence	
+asv_000356	cnn_verified	Iriatherina	genus	0.8350890278816223	low_confidence	
+asv_000357	cnn_verified	Iriatherina	genus	0.3946959972381592	low_confidence	
+asv_000358	cnn_verified	Leptobotia	genus	0.8297405939611053	low_confidence	
+asv_000359	cnn_verified	Leptobotia	genus	0.8989760315816966	low_confidence	
+asv_000360	cnn_verified	Leptobotia	genus	0.8677892498781148	low_confidence	
+asv_000361	cnn_verified	Lutjanus	genus	0.9682490029149684	low_confidence	
+asv_000362	cnn_verified	Lutjanus	genus	0.9271986070443606	low_confidence	
+asv_000363	cnn_verified	Lutjanus	genus	0.7311127278307981	low_confidence	
+asv_000364	cnn_verified	Lutjanus	genus	0.8635523153907023	low_confidence	
+asv_000365	cnn_verified	Megalechis picta	species	0.9729934930801392	assigned	
+asv_000366	cnn_verified	Micrognathus andersonii	species	0.9534395337104797	assigned	
+asv_000367	cnn_verified	Micrognathus andersonii	species	0.9671040177345276	assigned	
+asv_000368	cnn_verified	Moxostoma	genus	0.9535076036918326	low_confidence	
+asv_000369	cnn_verified	Oplegnathus	genus	0.7062554283620557	low_confidence	
+asv_000370	cnn_verified	Ostorhinchus taeniophorus	species	0.9618484973907471	assigned	
+asv_000371	cnn_verified	Periophthalmus	genus	0.7429829371412779	low_confidence	
+asv_000372	cnn_verified	Periophthalmus	genus	0.8307666050463922	low_confidence	
+asv_000373	cnn_verified	Periophthalmus	genus	0.7856093742584562	low_confidence	
+asv_000374	cnn_verified	Pisodonophis cancrivorus	species	0.9791725277900696	assigned	
+asv_000375	cnn_verified	Pisodonophis cancrivorus	species	0.9746323227882385	assigned	
+asv_000376	cnn_verified	Pisodonophis cancrivorus	species	0.9883638620376587	assigned	
+asv_000377	cnn_verified	Carangichthys	genus	0.44596266746520996	low_confidence	
+asv_000378	cnn_verified	Carangichthys	genus	0.3347192108631134	low_confidence	
+asv_000379	cnn_verified	Redigobius	genus	0.988105058670044	low_confidence	
+asv_000380	cnn_verified	Scomberomorus commerson	species	0.9627504348754883	assigned	
+asv_000381	cnn_verified	Myctophidae	family	0.6259894559843815	low_confidence	
+asv_000382	cnn_verified	Myctophidae	family	0.593734208983733	low_confidence	
+asv_000383	cnn_verified	Thalassoma	genus	0.9318641838617623	low_confidence	
+asv_000384	cnn_verified	Tridentiger trigonocephalus	species	0.9579446315765381	assigned	
+asv_000385	cnn_verified	Tridentiger trigonocephalus	species	0.8873955011367798	assigned	
+asv_000386	cnn_verified	Tridentiger trigonocephalus	species	0.8892636299133301	assigned	
+asv_000387	cnn_verified	Acanthurus	genus	0.8630887184117455	low_confidence	
+asv_000388	cnn_verified	Acanthurus	genus	0.840677079570014	low_confidence	
+asv_000389	cnn_verified	Acanthurus gahhm	species	0.8655537962913513	assigned	
+asv_000390	cnn_verified	Centropyge	genus	0.6499726473571172	low_confidence	
+asv_000391	cnn_verified	Centropyge	genus	0.3380381811678035	low_confidence	
+asv_000392	cnn_verified	Centropyge	genus	0.44516309481718963	low_confidence	
+asv_000393	cnn_verified	Auxis	genus	0.5558975636959076	low_confidence	
+asv_000394	cnn_verified	Bathygobius cocosensis	species	0.9755503535270691	assigned	
+asv_000395	cnn_verified	Bathygobius cocosensis	species	0.9550935626029968	assigned	
+asv_000396	cnn_verified	Brotula	genus	0.5421300746284032	low_confidence	
+asv_000397	cnn_verified		unresolved	0.16133606630119193	unresolved	
+asv_000398	cnn_verified		unresolved	0.22269077358742256	unresolved	
+asv_000399	cnn_verified	Chromis analis	species	0.8601039052009583	assigned	
+asv_000400	cnn_verified	Chromis analis	species	0.9038738012313843	assigned	
+asv_000401	cnn_verified	Chromis analis	species	0.7858838438987732	assigned	
+asv_000402	cnn_verified	Cobitis	genus	0.8235644207052246	low_confidence	
+asv_000403	cnn_verified	Misgurnus	genus	0.38992338813841343	low_confidence	
+asv_000404	cnn_verified	Ctenopharyngodon	genus	0.7323747277259827	low_confidence	
+asv_000405	cnn_verified	Ctenopharyngodon	genus	0.3430797755718231	low_confidence	
+asv_000406	cnn_verified	Ctenopharyngodon idella	species	0.7606545686721802	assigned	
+asv_000407	cnn_verified	Plagiogeneion	genus	0.5760872238315642	low_confidence	
+asv_000408	cnn_verified	Etheostoma	genus	0.6084003361652321	low_confidence	
+asv_000409	cnn_verified	Etheostoma	genus	0.5644126030853869	low_confidence	
+asv_000410	cnn_verified	Fistularia	genus	0.810174286365509	low_confidence	
+asv_000411	cnn_verified	Fistularia	genus	0.6192783713340759	low_confidence	
+asv_000412	cnn_verified	Gazza minuta	species	0.9400454163551331	assigned	
+asv_000413	cnn_verified	Gazza minuta	species	0.7558443546295166	assigned	
+asv_000414	cnn_verified	Gazza minuta	species	0.9475165009498596	assigned	
+asv_000415	cnn_verified	Hephaestus	genus	0.6226380504667759	low_confidence	
+asv_000416	cnn_verified	Hephaestus	genus	0.36436886340379715	low_confidence	
+asv_000417	cnn_verified	Histrio histrio	species	0.9291655421257019	assigned	
+asv_000418	cnn_verified	Histrio histrio	species	0.877103865146637	assigned	
+asv_000419	cnn_verified	Histrio histrio	species	0.8925694823265076	assigned	
+asv_000420	cnn_verified	Hypselobarbus	genus	0.3780247997492552	low_confidence	
+asv_000421	cnn_verified	Hypselobarbus	genus	0.7151102018542588	low_confidence	
+asv_000422	cnn_verified	Kathetostoma albigutta	species	0.8746575713157654	assigned	
+asv_000423	cnn_verified	Lophius	genus	0.6106997802853584	low_confidence	
+asv_000424	cnn_verified	Lophius	genus	0.5635294739622623	low_confidence	
+asv_000425	cnn_verified	Grammistes	genus	0.4558727741241455	low_confidence	
+asv_000426	cnn_verified	Loricariichthys	genus	0.37449416978051886	low_confidence	
+asv_000427	cnn_verified	Loricariichthys	genus	0.3813083063578233	low_confidence	
+asv_000428	cnn_verified	Loricariichthys	genus	0.5001711766817607	low_confidence	
+asv_000429	cnn_verified	Melanostigma atlanticum	species	0.7781668901443481	assigned	
+asv_000430	cnn_verified	Melanostigma atlanticum	species	0.7983760833740234	assigned	
+asv_000431	cnn_verified	Metaloricaria paucidens	species	0.9576807022094727	assigned	
+asv_000432	cnn_verified	Metaloricaria paucidens	species	0.8920727372169495	assigned	
+asv_000433	cnn_verified	Metaloricaria paucidens	species	0.9488332271575928	assigned	
+asv_000434	cnn_verified	Bagridae	family	0.5745383893829157	low_confidence	
+asv_000435	cnn_verified		unresolved	0.1647914003440569	unresolved	
+asv_000436	cnn_verified	Nothobranchius	genus	0.5536197751061991	low_confidence	
+asv_000437	cnn_verified	Parahollardia	genus	0.49979278445243835	low_confidence	
+asv_000438	cnn_verified	Hollardia	genus	0.43239274621009827	low_confidence	
+asv_000439	cnn_verified	Percina	genus	0.9155228516610805	low_confidence	
+asv_000440	cnn_verified	Percina	genus	0.9222038890002295	low_confidence	
+asv_000441	cnn_verified	Percina	genus	0.9018419256899506	low_confidence	
+asv_000442	cnn_verified	Prionotus scitulus	species	0.9323804378509521	assigned	
+asv_000443	cnn_verified	Prionotus scitulus	species	0.9315767288208008	assigned	
+asv_000444	cnn_verified	Prionotus scitulus	species	0.9777037501335144	assigned	
+asv_000445	cnn_verified	Pseudamiops gracilicauda	species	0.9628779292106628	assigned	
+asv_000446	cnn_verified	Pseudamiops gracilicauda	species	0.9722355604171753	assigned	
+asv_000447	cnn_verified	Pseudamiops gracilicauda	species	0.9768649339675903	assigned	
+asv_000448	cnn_verified	Sander canadensis	species	0.8431798219680786	assigned	
+asv_000449	cnn_verified	Belonidae	family	0.34003452705275494	low_confidence	
+asv_000450	cnn_verified	Synodus oculeus	species	0.8604071736335754	assigned	
+asv_000451	cnn_verified	Synodus oculeus	species	0.7801673412322998	assigned	
+asv_000452	cnn_verified	Uropterygius macularius	species	0.9786550998687744	assigned	
+asv_000453	cnn_verified	Acipenser	genus	0.5746520856628194	low_confidence	
+asv_000454	cnn_verified	Acipenser	genus	0.5021840857807547	low_confidence	
+asv_000455	cnn_verified	Bryconops caudomaculatus	species	0.9220608472824097	assigned	
+asv_000456	cnn_verified	Bryconops caudomaculatus	species	0.9274316430091858	assigned	
+asv_000457	cnn_verified	Caraibops trispinosus	species	0.9375589489936829	assigned	
+asv_000458	cnn_verified	Cephalopholis aurantia	species	0.7968838214874268	assigned	
+asv_000459	cnn_verified	Coelorinchus kamoharai	species	0.8275888562202454	assigned	
+asv_000460	cnn_verified	Coelorinchus kamoharai	species	0.7820645570755005	assigned	
+asv_000461	cnn_verified	Cottus	genus	0.7802138838887913	low_confidence	
+asv_000462	cnn_verified	Cottus	genus	0.695975649781758	low_confidence	
+asv_000463	cnn_verified	Diaphus	genus	0.9301312850839167	low_confidence	
+asv_000464	cnn_verified	Epigonus	genus	0.6136681088169098	low_confidence	
+asv_000465	cnn_verified	Epigonus	genus	0.45624058902223097	low_confidence	
+asv_000466	cnn_verified	Epigonus pectinifer	species	0.9269647002220154	assigned	
+asv_000467	cnn_verified	Stichaeopsis	genus	0.4376179678365588	low_confidence	
+asv_000468	cnn_verified	Esox lucius	species	0.923693060874939	assigned	
+asv_000469	cnn_verified	Etheostoma	genus	0.717861733929908	low_confidence	
+asv_000470	cnn_verified	Etheostoma	genus	0.7412694723917639	low_confidence	
+asv_000471	cnn_verified	Fistularia	genus	0.765946090221405	low_confidence	
+asv_000472	cnn_verified	Fistularia	genus	0.4935392737388611	low_confidence	
+asv_000473	cnn_verified	Gymnocypris	genus	0.5831712745130062	low_confidence	
+asv_000474	cnn_verified	Gymnocypris	genus	0.7405012845993042	low_confidence	
+asv_000475	cnn_verified	Hyporhamphus	genus	0.8378767990645883	low_confidence	
+asv_000476	cnn_verified	Hyporhamphus	genus	0.4400095618011619	low_confidence	
+asv_000477	cnn_verified	Hyporhamphus	genus	0.30047928556086845	low_confidence	
+asv_000478	cnn_verified	Neoplecostomus	genus	0.8891756553784944	low_confidence	
+asv_000479	cnn_verified	Neoplecostomus	genus	0.8835131418891251	low_confidence	
+asv_000480	cnn_verified	Neoplecostomus	genus	0.9071359251101967	low_confidence	
+asv_000481	cnn_verified	Lates	genus	0.3322601914405823	low_confidence	
+asv_000482	cnn_verified		unresolved	0.21398006492288785	unresolved	
+asv_000483	cnn_verified	Cottidae	family	0.913434184023705	low_confidence	
+asv_000484	cnn_verified	Myzopsetta	genus	0.3698039650917053	low_confidence	
+asv_000485	cnn_verified	Notropis stramineus	species	0.7886471748352051	assigned	
+asv_000486	cnn_verified	Notropis stramineus	species	0.8327644467353821	assigned	
+asv_000487	cnn_verified	Gobionidae	family	0.36978581634329677	low_confidence	
+asv_000488	cnn_verified	Ostorhinchus nigrofasciatus	species	0.9663878679275513	assigned	
+asv_000489	cnn_verified	Ostorhinchus nigrofasciatus	species	0.9554961323738098	assigned	
+asv_000490	cnn_verified	Parupeneus biaculeatus	species	0.8141078352928162	assigned	
+asv_000491	cnn_verified	Parupeneus biaculeatus	species	0.8492224812507629	assigned	
+asv_000492	cnn_verified	Pomatomus saltator	species	0.9941908717155457	assigned	
+asv_000493	cnn_verified	Pomatomus saltator	species	0.9883779883384705	assigned	
+asv_000494	cnn_verified	Pomatomus saltator	species	0.9946048855781555	assigned	
+asv_000495	cnn_verified	Prionotus stearnsi	species	0.8594142198562622	assigned	
+asv_000496	cnn_verified	Prionotus stearnsi	species	0.9139108061790466	assigned	
+asv_000497	cnn_verified	Pseudopimelodus	genus	0.8380876667797565	low_confidence	
+asv_000498	cnn_verified	Salmo	genus	0.6109078153967857	low_confidence	
+asv_000499	cnn_verified	Salmo	genus	0.6389855071902275	low_confidence	
+asv_000500	cnn_verified	Salmo	genus	0.6732773259282112	low_confidence	
+asv_000501	cnn_verified	Sebastes	genus	0.9316845051944256	low_confidence	
+asv_000502	cnn_verified	Sicyopterus	genus	0.7934414665214717	low_confidence	
+asv_000503	cnn_verified	Sicyopterus	genus	0.8655243915272877	low_confidence	
+asv_000504	cnn_verified	Trimmatom pharus	species	0.9749985933303833	assigned	
+asv_000505	cnn_verified	Trimmatom pharus	species	0.9773879647254944	assigned	
+asv_000506	cnn_verified	Tylosurus	genus	0.5047176964581013	low_confidence	
+asv_000507	cnn_verified	Tylosurus	genus	0.5557380728423595	low_confidence	
+asv_000508	cnn_verified	Tylosurus	genus	0.5780041944235563	low_confidence	
+asv_000509	cnn_verified	Anguilla rostrata	species	0.8052842617034912	assigned	
+asv_000510	cnn_verified	Anguilla	genus	0.9469060917908791	low_confidence	
+asv_000511	cnn_verified	Aspidophoroides	genus	0.6180083751678467	low_confidence	
+asv_000512	cnn_verified	Aspidophoroides	genus	0.576107919216156	low_confidence	
+asv_000513	cnn_verified	Ulcina	genus	0.42672258615493774	low_confidence	
+asv_000514	cnn_verified	Chromis	genus	0.5229529184986141	low_confidence	
+asv_000515	cnn_verified	Chromis	genus	0.7176308118996246	low_confidence	
+asv_000516	cnn_verified	Chromis ternatensis	species	0.8153186440467834	assigned	
+asv_000517	cnn_verified	Cteniloricaria	genus	0.8043700866401196	low_confidence	
+asv_000518	cnn_verified	Cteniloricaria	genus	0.3011803566478193	low_confidence	
+asv_000519	cnn_verified	Cteniloricaria	genus	0.8183475695550442	low_confidence	
+asv_000520	cnn_verified	Etelis	genus	0.8799620866775513	low_confidence	
+asv_000521	cnn_verified	Etelis radiosus	species	0.9495188593864441	assigned	
+asv_000522	cnn_verified	Etelis	genus	0.44242003560066223	low_confidence	
+asv_000523	cnn_verified	Cyprinidae	family	0.5184007002894576	low_confidence	
+asv_000524	cnn_verified	Rhinochimaera	genus	0.747651245445013	low_confidence	
+asv_000525	cnn_verified	Rhinochimaera	genus	0.7746707797050476	low_confidence	
+asv_000526	cnn_verified	Hoplunnis tenuis	species	0.9486538171768188	assigned	
+asv_000527	cnn_verified	Lyopsetta	genus	0.712877631187439	low_confidence	
+asv_000528	cnn_verified	Platichthys	genus	0.44081151485443115	low_confidence	
+asv_000529	cnn_verified	Menidia menidia	species	0.9761610627174377	assigned	
+asv_000530	cnn_verified	Menidia menidia	species	0.9856126308441162	assigned	
+asv_000531	cnn_verified	Menidia menidia	species	0.992901086807251	assigned	
+asv_000532	cnn_verified	Mesopristes cancellatus	species	0.8352676630020142	assigned	
+asv_000533	cnn_verified	Mesopristes cancellatus	species	0.9249610900878906	assigned	
+asv_000534	cnn_verified	Odontobutis obscura	species	0.8414816856384277	assigned	
+asv_000535	cnn_verified	Pantosteus	genus	0.7422975925728679	low_confidence	
+asv_000536	cnn_verified	Pantosteus	genus	0.8508312813937664	low_confidence	
+asv_000537	cnn_verified	Pantosteus	genus	0.8753808580804616	low_confidence	
+asv_000538	cnn_verified	Pseudanthias	genus	0.6803406448307214	low_confidence	
+asv_000539	cnn_verified	Richardsonius	genus	0.6411341354250908	low_confidence	
+asv_000540	cnn_verified	Richardsonius egregius	species	0.7705681324005127	assigned	
+asv_000541	cnn_verified	Richardsonius egregius	species	0.7728353142738342	assigned	
+asv_000542	cnn_verified	Sicyopterus	genus	0.7918879170319997	low_confidence	
+asv_000543	cnn_verified	Sicyopterus	genus	0.7123114375863224	low_confidence	
+asv_000544	cnn_verified	Sicyopterus	genus	0.6980558091308922	low_confidence	
+asv_000545	cnn_verified	Syncrossus	genus	0.9582320018689643	low_confidence	
+asv_000546	cnn_verified	Tachysurus tokiensis	species	0.8966013193130493	assigned	
+asv_000547	cnn_verified	Aphyocypris	genus	0.5884826080146013	low_confidence	
+asv_000548	cnn_verified	Barbatula	genus	0.9621350523084402	low_confidence	
+asv_000549	cnn_verified	Benthocometes robustus	species	0.9961530566215515	assigned	
+asv_000550	cnn_verified		unresolved	0.25982883686538116	unresolved	
+asv_000551	cnn_verified		unresolved	0.24420546225644557	unresolved	
+asv_000552	cnn_verified	Catostomus	genus	0.6344894972971815	low_confidence	
+asv_000553	cnn_verified	Catostomus	genus	0.7987250889536881	low_confidence	
+asv_000554	cnn_verified	Hypophthalmichthys	genus	0.8650476336479187	low_confidence	
+asv_000555	cnn_verified	Chromis	genus	0.7921479404495513	low_confidence	
+asv_000556	cnn_verified	Chromis	genus	0.7937035359115545	low_confidence	
+asv_000557	cnn_verified	Chromis	genus	0.8153655293054038	low_confidence	
+asv_000558	cnn_verified	Cynoglossus	genus	0.347375275608897	low_confidence	
+asv_000559	cnn_verified	Cynoglossus	genus	0.3544160020213951	low_confidence	
+asv_000560	cnn_verified	Pleuronectidae	family	0.8951892216601749	low_confidence	
+asv_000561	cnn_verified	Fundulus	genus	0.9654220835727756	low_confidence	
+asv_000562	cnn_verified	Fundulus	genus	0.9679422878252808	low_confidence	
+asv_000563	cnn_verified	Leuciscidae	family	0.8842566050037135	low_confidence	
+asv_000564	cnn_verified	Leuciscidae	family	0.8649203085753783	low_confidence	
+asv_000565	cnn_verified	Leuciscidae	family	0.8975904721402088	low_confidence	
+asv_000566	cnn_verified	Gorgasia galzini	species	0.9900694489479065	assigned	
+asv_000567	cnn_verified	Gorgasia galzini	species	0.9969583749771118	assigned	
+asv_000568	cnn_verified	Gymnogobius scrobiculatus	species	0.9951649904251099	assigned	
+asv_000569	cnn_verified	Hapalogenys	genus	0.7331456530373544	low_confidence	
+asv_000570	cnn_verified	Histiobranchus	genus	0.625272274017334	low_confidence	
+asv_000571	cnn_verified	Hybognathus	genus	0.4462554920464754	low_confidence	
+asv_000572	cnn_verified	Hybognathus	genus	0.4780639819800854	low_confidence	
+asv_000573	cnn_verified	Hybognathus	genus	0.4754929170012474	low_confidence	
+asv_000574	cnn_verified	Xenocyprididae	family	0.5725957592743498	low_confidence	
+asv_000575	cnn_verified	Kaupichthys nuchalis	species	0.9467876553535461	assigned	
+asv_000576	cnn_verified	Kaupichthys nuchalis	species	0.910797119140625	assigned	
+asv_000577	cnn_verified	Kaupichthys nuchalis	species	0.9520295858383179	assigned	
+asv_000578	cnn_verified	Lampanyctus	genus	0.7403211501350597	low_confidence	
+asv_000579	cnn_verified	Macquaria australasica	species	0.9451176524162292	assigned	
+asv_000580	cnn_verified	Macquaria australasica	species	0.9828323721885681	assigned	
+asv_000581	cnn_verified	Macquaria australasica	species	0.9753511548042297	assigned	
+asv_000582	cnn_verified	Myzopsetta	genus	0.33016130328178406	low_confidence	
+asv_000583	cnn_verified	Mugilogobius chulae	species	0.994387149810791	assigned	
+asv_000584	cnn_verified	Mugilogobius chulae	species	0.9933931231498718	assigned	
+asv_000585	cnn_verified	Mugilogobius chulae	species	0.9662816524505615	assigned	
+asv_000586	cnn_verified	Nezumia condylura	species	0.855465829372406	assigned	
+asv_000587	cnn_verified	Nezumia condylura	species	0.9383508563041687	assigned	
+asv_000588	cnn_verified	Noturus miurus	species	0.9071390628814697	assigned	
+asv_000589	cnn_verified	Noturus	genus	0.8399750347598456	low_confidence	
+asv_000590	cnn_verified	Ostorhinchus fasciatus	species	0.8729808926582336	assigned	
+asv_000591	cnn_verified	Ostorhinchus	genus	0.6171773811120997	low_confidence	
+asv_000592	cnn_verified	Philypnodon	genus	0.9645050573162735	low_confidence	
+asv_000593	cnn_verified	Philypnodon grandiceps	species	0.9622445106506348	assigned	
+asv_000594	cnn_verified	Philypnodon grandiceps	species	0.9619195461273193	assigned	
+asv_000595	cnn_verified	Poeciliopsis monacha	species	0.9319312572479248	assigned	
+asv_000596	cnn_verified	Poeciliopsis	genus	0.6841795444488525	low_confidence	
+asv_000597	cnn_verified	Poeciliopsis monacha	species	0.9116924405097961	assigned	
+asv_000598	cnn_verified	Polyprion americanus	species	0.9187002778053284	assigned	
+asv_000599	cnn_verified	Polyprion americanus	species	0.9767314195632935	assigned	
+asv_000600	cnn_verified	Polyprion americanus	species	0.9609790444374084	assigned	
+asv_000601	cnn_verified	Priolepis hipoliti	species	0.9835336804389954	assigned	
+asv_000602	cnn_verified	Priolepis hipoliti	species	0.9733167290687561	assigned	
+asv_000603	cnn_verified	Prionotus carolinus	species	0.7961124181747437	assigned	
+asv_000604	cnn_verified	Prionotus carolinus	species	0.8179783225059509	assigned	
+asv_000605	cnn_verified	Prionotus carolinus	species	0.8293899297714233	assigned	
+asv_000606	cnn_verified	Pseudoloricaria	genus	0.3227173984050751	low_confidence	
+asv_000607	cnn_verified	Loricariidae	family	0.6401230265987821	low_confidence	
+asv_000608	cnn_verified	Rhinogobius	genus	0.9784058206096233	low_confidence	
+asv_000609	cnn_verified	Risor	genus	0.339476615190506	low_confidence	
+asv_000610	cnn_verified	Risor	genus	0.5284780859947205	low_confidence	
+asv_000611	cnn_verified	Risor	genus	0.47248417139053345	low_confidence	
+asv_000612	cnn_verified	Sarotherodon melanotheron	species	0.7717189788818359	assigned	
+asv_000613	cnn_verified	Sarotherodon melanotheron	species	0.8294787406921387	assigned	
+asv_000614	cnn_verified	Sarotherodon melanotheron	species	0.838552713394165	assigned	
+asv_000615	cnn_verified	Schistura	genus	0.8859761731482649	low_confidence	
+asv_000616	cnn_verified	Schultzea	genus	0.7093587517738342	low_confidence	
+asv_000617	cnn_verified	Schultzea	genus	0.7023671269416809	low_confidence	
+asv_000001	mmseqs2	Abudefduf	genus	0.9640000000000001	low_confidence	
+asv_000002	mmseqs2	Abudefduf	genus	0.9640000000000001	low_confidence	
+asv_000003	mmseqs2	Acheilognathus	genus	0.977	low_confidence	
+asv_000004	mmseqs2	Acheilognathus longipinnis	species	0.988	assigned	
+asv_000005	mmseqs2	Amblygobius	genus	0.976	low_confidence	
+asv_000006	mmseqs2	Amblygobius nocturnus	species	0.988	assigned	
+asv_000007	mmseqs2	Amblygobius nocturnus	species	0.988	assigned	
+asv_000008	mmseqs2	Anchoa mitchilli	species	0.982	assigned	
+asv_000009	mmseqs2	Anchoa mitchilli	species	0.988	assigned	
+asv_000010	mmseqs2	Aulotrachichthys prosthemius	species	0.982	assigned	
+asv_000011	mmseqs2	Aulotrachichthys prosthemius	species	0.982	assigned	
+asv_000012	mmseqs2	Aulotrachichthys prosthemius	species	0.988	assigned	
+asv_000013	mmseqs2	Callionymus	genus	0.975	low_confidence	
+asv_000014	mmseqs2	Callionymus	genus	0.975	low_confidence	
+asv_000015	mmseqs2	Callionymus	genus	0.963	low_confidence	
+asv_000016	mmseqs2		unresolved	0.861	unresolved	
+asv_000017	mmseqs2		unresolved	0.867	unresolved	
+asv_000018	mmseqs2	Pomacentridae	family	0.94	low_confidence	
+asv_000019	mmseqs2	Pomacentridae	family	0.94	low_confidence	
+asv_000020	mmseqs2	Elacatinus	genus	0.982	low_confidence	
+asv_000021	mmseqs2	Enoplosus armatus	species	0.982	assigned	
+asv_000022	mmseqs2	Etmopterus	genus	0.978	low_confidence	
+asv_000023	mmseqs2	Etmopterus	genus	0.972	low_confidence	
+asv_000024	mmseqs2	Halieutichthys aculeatus	species	0.988	assigned	
+asv_000025	mmseqs2	Loricariidae	family	0.9420000000000001	low_confidence	
+asv_000026	mmseqs2	Liopropoma carmabi	species	0.988	assigned	
+asv_000027	mmseqs2	Liopropoma carmabi	species	0.982	assigned	
+asv_000028	mmseqs2	Liopropoma carmabi	species	0.982	assigned	
+asv_000029	mmseqs2	Lophiodes	genus	0.976	low_confidence	
+asv_000030	mmseqs2	Lophiodes	genus	0.976	low_confidence	
+asv_000031	mmseqs2	Lophiodes insidiator	species	0.982	assigned	
+asv_000032	mmseqs2	Melanostigma	genus	0.976	low_confidence	
+asv_000033	mmseqs2	Melanostigma	genus	0.976	low_confidence	
+asv_000034	mmseqs2	Gobionidae	family	0.9490000000000001	low_confidence	
+asv_000035	mmseqs2	Pseudogobio	genus	0.9540000000000001	low_confidence	
+asv_000036	mmseqs2	Micropterus dolomieu	species	0.982	assigned	
+asv_000037	mmseqs2	Micropterus	genus	0.976	low_confidence	
+asv_000038	mmseqs2	Micropterus	genus	0.976	low_confidence	
+asv_000039	mmseqs2	Carcharhinidae	family	0.9229999999999999	low_confidence	
+asv_000040	mmseqs2	Carcharhinidae	family	0.934	low_confidence	
+asv_000041	mmseqs2	Carcharhinidae	family	0.934	low_confidence	
+asv_000042	mmseqs2	Notacanthus chemnitzii	species	0.982	assigned	
+asv_000043	mmseqs2	Notacanthus	genus	0.976	low_confidence	
+asv_000044	mmseqs2	Oncorhynchus	genus	0.976	low_confidence	
+asv_000045	mmseqs2	Oncorhynchus tshawytscha	species	0.988	assigned	
+asv_000046	mmseqs2	Ophichthus	genus	0.976	low_confidence	
+asv_000047	mmseqs2	Ophichthus	genus	0.976	low_confidence	
+asv_000048	mmseqs2	Oreochromis	genus	0.988	low_confidence	
+asv_000049	mmseqs2	Parahollardia	genus	0.976	low_confidence	
+asv_000050	mmseqs2	Parahollardia lineata	species	0.982	assigned	
+asv_000051	mmseqs2	Peristedion	genus	0.988	low_confidence	
+asv_000052	mmseqs2	Peristedion	genus	0.982	low_confidence	
+asv_000053	mmseqs2	Peristedion	genus	0.988	low_confidence	
+asv_000054	mmseqs2	Poeciliopsis monacha	species	0.982	assigned	
+asv_000055	mmseqs2	Poeciliopsis	genus	0.976	low_confidence	
+asv_000056	mmseqs2	Polynemidae	family	0.9	low_confidence	
+asv_000057	mmseqs2	Polypterus	genus	0.976	low_confidence	
+asv_000058	mmseqs2	Polypterus ornatipinnis	species	0.988	assigned	
+asv_000059	mmseqs2	Polypterus ornatipinnis	species	0.982	assigned	
+asv_000060	mmseqs2	Pseudocoris yamashiroi	species	0.981	assigned	
+asv_000061	mmseqs2	Retropinna semoni	species	0.988	assigned	
+asv_000062	mmseqs2	Retropinna semoni	species	0.982	assigned	
+asv_000063	mmseqs2	Rhinogobius biwaensis	species	0.982	assigned	
+asv_000064	mmseqs2	Scarus	genus	0.982	low_confidence	
+asv_000065	mmseqs2	Siganus	genus	0.976	low_confidence	
+asv_000066	mmseqs2	Siganus	genus	0.976	low_confidence	
+asv_000067	mmseqs2	Sprattus	genus	0.976	low_confidence	
+asv_000068	mmseqs2	Sprattus sprattus	species	0.988	assigned	
+asv_000069	mmseqs2	Synodontidae	family	0.905	low_confidence	
+asv_000070	mmseqs2	Synodontidae	family	0.905	low_confidence	
+asv_000071	mmseqs2	Trichiurus	genus	0.976	low_confidence	
+asv_000072	mmseqs2	Trichiurus lepturus	species	0.982	assigned	
+asv_000073	mmseqs2	Trichiurus lepturus	species	0.982	assigned	
+asv_000074	mmseqs2	Acanthurus	genus	0.976	low_confidence	
+asv_000075	mmseqs2	Acanthurus	genus	0.976	low_confidence	
+asv_000076	mmseqs2	Balistes vetula	species	0.982	assigned	
+asv_000077	mmseqs2	Beaufortia	genus	0.97	low_confidence	
+asv_000078	mmseqs2	Chaunax	genus	0.976	low_confidence	
+asv_000079	mmseqs2	Chaunax	genus	0.97	low_confidence	
+asv_000080	mmseqs2	Chaunax	genus	0.982	low_confidence	
+asv_000081	mmseqs2	Cirrhitidae	family	0.932	low_confidence	
+asv_000082	mmseqs2	Cirrhitidae	family	0.938	low_confidence	
+asv_000083	mmseqs2	Clariger cosmurus	species	0.982	assigned	
+asv_000084	mmseqs2	Clariger	genus	0.976	low_confidence	
+asv_000085	mmseqs2	Clariger	genus	0.976	low_confidence	
+asv_000086	mmseqs2	Cottus	genus	0.988	low_confidence	
+asv_000087	mmseqs2	Dascyllus aruanus	species	0.988	assigned	
+asv_000088	mmseqs2	Dussumieria	genus	0.976	low_confidence	
+asv_000089	mmseqs2	Dussumieria elopsoides	species	0.988	assigned	
+asv_000090	mmseqs2	Dussumieria	genus	0.976	low_confidence	
+asv_000091	mmseqs2	Halichoeres	genus	0.9640000000000001	low_confidence	
+asv_000092	mmseqs2	Hybognathus regius	species	0.988	assigned	
+asv_000093	mmseqs2	Hybognathus regius	species	0.982	assigned	
+asv_000094	mmseqs2	Melanotaeniidae	family	0.946	low_confidence	
+asv_000095	mmseqs2	Melanotaeniidae	family	0.94	low_confidence	
+asv_000096	mmseqs2	Melanotaeniidae	family	0.94	low_confidence	
+asv_000097	mmseqs2	Lepophidium	genus	0.978	low_confidence	
+asv_000098	mmseqs2	Lepophidium staurophor	species	0.9890000000000001	assigned	
+asv_000099	mmseqs2	Lobianchia dofleini	species	0.988	assigned	
+asv_000100	mmseqs2	Lobianchia dofleini	species	0.982	assigned	
+asv_000101	mmseqs2	Lobianchia	genus	0.976	low_confidence	
+asv_000102	mmseqs2	Metavelifer	genus	0.976	low_confidence	
+asv_000103	mmseqs2	Metavelifer	genus	0.97	low_confidence	
+asv_000104	mmseqs2	Metavelifer	genus	0.97	low_confidence	
+asv_000105	mmseqs2	Cottidae	family	0.97	low_confidence	
+asv_000106	mmseqs2	Cottidae	family	0.958	low_confidence	
+asv_000107	mmseqs2	Cottidae	family	0.9640000000000001	low_confidence	
+asv_000108	mmseqs2	Microphysogobio alticorpus	species	0.983	assigned	
+asv_000109	mmseqs2	Microphysogobio alticorpus	species	0.983	assigned	
+asv_000110	mmseqs2	Minytrema	genus	0.9590000000000001	low_confidence	
+asv_000111	mmseqs2	Minytrema	genus	0.97	low_confidence	
+asv_000112	mmseqs2	Minytrema	genus	0.976	low_confidence	
+asv_000113	mmseqs2	Neoglyphidodon	genus	0.97	low_confidence	
+asv_000114	mmseqs2	Neoglyphidodon	genus	0.97	low_confidence	
+asv_000115	mmseqs2	Neoglyphidodon melas	species	0.982	assigned	
+asv_000116	mmseqs2	Oxyeleotris	genus	0.951	low_confidence	
+asv_000117	mmseqs2	Salmo	genus	0.982	low_confidence	
+asv_000118	mmseqs2	Salmo	genus	0.976	low_confidence	
+asv_000119	mmseqs2	Salmo	genus	0.988	low_confidence	
+asv_000120	mmseqs2	Scorpaenodes tredecimspinosus	species	0.988	assigned	
+asv_000121	mmseqs2	Synodus	genus	0.976	low_confidence	
+asv_000122	mmseqs2	Takifugu	genus	0.982	low_confidence	
+asv_000123	mmseqs2	Takifugu	genus	0.987	low_confidence	
+asv_000124	mmseqs2	Typhlichthys	genus	0.963	low_confidence	
+asv_000125	mmseqs2	Typhlichthys	genus	0.963	low_confidence	
+asv_000126	mmseqs2	Abudefduf	genus	0.976	low_confidence	
+asv_000127	mmseqs2	Acanthurus nigrofuscus	species	0.9940000000000001	assigned	
+asv_000128	mmseqs2	Acanthurus	genus	0.976	low_confidence	
+asv_000129	mmseqs2	Acanthurus	genus	0.988	low_confidence	
+asv_000130	mmseqs2	Acanthurus	genus	0.976	low_confidence	
+asv_000131	mmseqs2	Ambassidae	family	0.94	low_confidence	
+asv_000132	mmseqs2	Aphyocypris	genus	0.983	low_confidence	
+asv_000133	mmseqs2	Aprion virescens	species	0.982	assigned	
+asv_000134	mmseqs2	Aprion virescens	species	0.982	assigned	
+asv_000135	mmseqs2	Aprion virescens	species	0.988	assigned	
+asv_000136	mmseqs2	Chelon	genus	0.9590000000000001	low_confidence	
+asv_000137	mmseqs2	Chelon	genus	0.965	low_confidence	
+asv_000138	mmseqs2	Chelon	genus	0.976	low_confidence	
+asv_000139	mmseqs2	Cirrhinus molitorella	species	0.982	assigned	
+asv_000140	mmseqs2	Cirrhinus molitorella	species	0.982	assigned	
+asv_000141	mmseqs2	Cobitis	genus	0.965	low_confidence	
+asv_000142	mmseqs2	Cobitis	genus	0.953	low_confidence	
+asv_000143	mmseqs2	Cobitis	genus	0.953	low_confidence	
+asv_000144	mmseqs2	Coris	genus	0.953	low_confidence	
+asv_000145	mmseqs2	Coris	genus	0.9590000000000001	low_confidence	
+asv_000146	mmseqs2	Ctenolabrus	genus	0.976	low_confidence	
+asv_000147	mmseqs2	Ctenolabrus rupestris	species	0.988	assigned	
+asv_000148	mmseqs2	Ctenopharyngodon idella	species	0.983	assigned	
+asv_000149	mmseqs2	Ctenopharyngodon idella	species	0.983	assigned	
+asv_000150	mmseqs2	Tripterygiidae	family	0.917	low_confidence	
+asv_000151	mmseqs2	Tripterygiidae	family	0.9229999999999999	low_confidence	
+asv_000152	mmseqs2	Escualosa thoracata	species	0.983	assigned	
+asv_000153	mmseqs2	Escualosa thoracata	species	0.988	assigned	
+asv_000154	mmseqs2	Escualosa thoracata	species	0.988	assigned	
+asv_000155	mmseqs2	Eumecichthys fiski	species	0.982	assigned	
+asv_000156	mmseqs2	Gymnogobius	genus	0.97	low_confidence	
+asv_000157	mmseqs2	Gymnogobius	genus	0.97	low_confidence	
+asv_000158	mmseqs2	Gymnogobius castaneus	species	0.982	assigned	
+asv_000159	mmseqs2	Harttiella lucifer	species	0.982	assigned	
+asv_000160	mmseqs2	Harttiella	genus	0.976	low_confidence	
+asv_000161	mmseqs2	Platycephalidae	family	0.934	low_confidence	
+asv_000162	mmseqs2	Labiobarbus	genus	0.976	low_confidence	
+asv_000163	mmseqs2	Labiobarbus	genus	0.965	low_confidence	
+asv_000164	mmseqs2	Lactophrys bicaudalis	species	0.9940000000000001	assigned	
+asv_000165	mmseqs2	Lepidotrigla	genus	0.97	low_confidence	
+asv_000166	mmseqs2	Lepidotrigla	genus	0.97	low_confidence	
+asv_000167	mmseqs2	Lepidotrigla	genus	0.976	low_confidence	
+asv_000168	mmseqs2		unresolved	0.893	unresolved	
+asv_000169	mmseqs2		unresolved	0.899	unresolved	
+asv_000170	mmseqs2	Lutjanidae	family	0.971	low_confidence	
+asv_000171	mmseqs2	Lutjanidae	family	0.922	low_confidence	
+asv_000172	mmseqs2	Metaloricaria paucidens	species	0.988	assigned	
+asv_000173	mmseqs2	Milyeringa justitia	species	0.9940000000000001	assigned	
+asv_000174	mmseqs2	Leuciscidae	family	0.982	low_confidence	
+asv_000175	mmseqs2	Leuciscidae	family	0.971	low_confidence	
+asv_000176	mmseqs2	Leuciscidae	family	0.977	low_confidence	
+asv_000177	mmseqs2	Ophthalmolepis lineolata	species	0.982	assigned	
+asv_000178	mmseqs2	Paracirrhites arcatus	species	0.988	assigned	
+asv_000179	mmseqs2	Paracirrhites arcatus	species	0.983	assigned	
+asv_000180	mmseqs2	Paracirrhites	genus	0.977	low_confidence	
+asv_000181	mmseqs2	Pseudaspius sachalinensis	species	0.988	assigned	
+asv_000182	mmseqs2	Pseudaspius sachalinensis	species	0.988	assigned	
+asv_000183	mmseqs2	Pseudecheneis	genus	0.965	low_confidence	
+asv_000184	mmseqs2	Pseudecheneis	genus	0.971	low_confidence	
+asv_000185	mmseqs2	Pseudoblennius percoides	species	0.9940000000000001	assigned	
+asv_000186	mmseqs2	Rhinobatos hynnicephalus	species	0.9940000000000001	assigned	
+asv_000187	mmseqs2	Rhinobatos hynnicephalus	species	0.983	assigned	
+asv_000188	mmseqs2	Rhinobatos hynnicephalus	species	0.988	assigned	
+asv_000189	mmseqs2	Cyprinidae	family	0.9470000000000001	low_confidence	
+asv_000190	mmseqs2	Sinocyclocheilus	genus	0.9590000000000001	low_confidence	
+asv_000191	mmseqs2	Tetraodon lineatus	species	0.988	assigned	
+asv_000192	mmseqs2	Tetraodon lineatus	species	0.988	assigned	
+asv_000193	mmseqs2	Abudefduf	genus	0.976	low_confidence	
+asv_000194	mmseqs2	Abudefduf	genus	0.9640000000000001	low_confidence	
+asv_000195	mmseqs2	Phoxinus	genus	0.977	low_confidence	
+asv_000196	mmseqs2	Alpinocottus poecilopus	species	0.9940000000000001	assigned	
+asv_000197	mmseqs2	Balistes capriscus	species	0.988	assigned	
+asv_000198	mmseqs2	Barbatula oreas	species	0.982	assigned	
+asv_000199	mmseqs2	Barbatula oreas	species	0.982	assigned	
+asv_000200	mmseqs2	Barbatula	genus	0.97	low_confidence	
+asv_000201	mmseqs2	Bodianus bimaculatus	species	0.988	assigned	
+asv_000202	mmseqs2	Bodianus	genus	0.976	low_confidence	
+asv_000203	mmseqs2	Bodianus bimaculatus	species	0.988	assigned	
+asv_000204	mmseqs2	Coris dorsomacula	species	0.988	assigned	
+asv_000205	mmseqs2	Dasyloricaria tuyrensis	species	0.988	assigned	
+asv_000206	mmseqs2	Dasyloricaria tuyrensis	species	0.988	assigned	
+asv_000207	mmseqs2	Dasyloricaria tuyrensis	species	0.988	assigned	
+asv_000208	mmseqs2	Eopsetta	genus	0.976	low_confidence	
+asv_000209	mmseqs2	Eopsetta	genus	0.976	low_confidence	
+asv_000210	mmseqs2	Eopsetta	genus	0.9640000000000001	low_confidence	
+asv_000211	mmseqs2	Percidae	family	0.9279999999999999	low_confidence	
+asv_000212	mmseqs2	Cyprinidae	family	0.937	low_confidence	
+asv_000213	mmseqs2	Cyprinidae	family	0.948	low_confidence	
+asv_000214	mmseqs2	Cyprinidae	family	0.948	low_confidence	
+asv_000215	mmseqs2	Myctophidae	family	0.982	low_confidence	
+asv_000216	mmseqs2	Myctophidae	family	0.982	low_confidence	
+asv_000217	mmseqs2	Leiognathus equula	species	0.982	assigned	
+asv_000218	mmseqs2	Loricariichthys	genus	0.971	low_confidence	
+asv_000219	mmseqs2	Zoarcidae	family	0.958	low_confidence	
+asv_000220	mmseqs2	Zoarcidae	family	0.9640000000000001	low_confidence	
+asv_000221	mmseqs2	Monopterus	genus	0.958	low_confidence	
+asv_000222	mmseqs2	Monopterus	genus	0.9640000000000001	low_confidence	
+asv_000223	mmseqs2	Nannatherina balstoni	species	0.982	assigned	
+asv_000224	mmseqs2	Nannatherina	genus	0.97	low_confidence	
+asv_000225	mmseqs2	Nannatherina balstoni	species	0.982	assigned	
+asv_000226	mmseqs2	Ostracoberyx	genus	0.9640000000000001	low_confidence	
+asv_000227	mmseqs2	Phoxinus	genus	0.977	low_confidence	
+asv_000228	mmseqs2	Phoxinus csikii	species	0.988	assigned	
+asv_000229	mmseqs2	Pinirampus pirinampu	species	0.982	assigned	
+asv_000230	mmseqs2	Promethichthys	genus	0.96	low_confidence	
+asv_000231	mmseqs2	Promethichthys	genus	0.9590000000000001	low_confidence	
+asv_000232	mmseqs2	Pseudancistrus pectegenitor	species	0.988	assigned	
+asv_000233	mmseqs2	Pseudancistrus pectegenitor	species	0.982	assigned	
+asv_000234	mmseqs2	Pseudancistrus pectegenitor	species	0.988	assigned	
+asv_000235	mmseqs2	Rasbora	genus	0.953	low_confidence	
+asv_000236	mmseqs2	Rasbora	genus	0.953	low_confidence	
+asv_000237	mmseqs2	Danionidae	family	0.9470000000000001	low_confidence	
+asv_000238	mmseqs2	Rhinogobio ventralis	species	0.982	assigned	
+asv_000239	mmseqs2	Rhinogobio ventralis	species	0.982	assigned	
+asv_000240	mmseqs2	Rhinogobio ventralis	species	0.988	assigned	
+asv_000241	mmseqs2		unresolved	0.882	unresolved	
+asv_000242	mmseqs2		unresolved	0.882	unresolved	
+asv_000243	mmseqs2	Serrivomer	genus	0.958	low_confidence	
+asv_000244	mmseqs2	Stomias affinis	species	0.988	assigned	
+asv_000245	mmseqs2	Stomias affinis	species	0.988	assigned	
+asv_000246	mmseqs2	Taenioides	genus	0.988	low_confidence	
+asv_000247	mmseqs2	Taenioides	genus	0.982	low_confidence	
+asv_000248	mmseqs2		unresolved	0.892	unresolved	
+asv_000249	mmseqs2		unresolved	0.898	unresolved	
+asv_000250	mmseqs2		unresolved	0.8859999999999999	unresolved	
+asv_000251	mmseqs2	Nemacheilidae	family	0.9470000000000001	low_confidence	
+asv_000252	mmseqs2	Typhlichthys	genus	0.9570000000000001	low_confidence	
+asv_000253	mmseqs2	Typhlichthys	genus	0.963	low_confidence	
+asv_000254	mmseqs2	Typhlichthys	genus	0.963	low_confidence	
+asv_000255	mmseqs2	Xenurobrycon	genus	0.965	low_confidence	
+asv_000256	mmseqs2	Xenurobrycon	genus	0.97	low_confidence	
+asv_000257	mmseqs2	Xenurobrycon	genus	0.965	low_confidence	
+asv_000258	mmseqs2	Alpinocottus poecilopus	species	0.988	assigned	
+asv_000259	mmseqs2	Alpinocottus poecilopus	species	0.982	assigned	
+asv_000260	mmseqs2	Alpinocottus	genus	0.976	low_confidence	
+asv_000261	mmseqs2	Pseudopimelodidae	family	0.925	low_confidence	
+asv_000262	mmseqs2	Pseudopimelodidae	family	0.92	low_confidence	
+asv_000263	mmseqs2	Labridae	family	0.9359999999999999	low_confidence	
+asv_000264	mmseqs2	Labridae	family	0.9420000000000001	low_confidence	
+asv_000265	mmseqs2	Brachyplatystoma juruense	species	0.9940000000000001	assigned	
+asv_000266	mmseqs2	Catostomus catostomus	species	0.9940000000000001	assigned	
+asv_000267	mmseqs2	Channa	genus	0.9640000000000001	low_confidence	
+asv_000268	mmseqs2	Gobiidae	family	0.904	low_confidence	
+asv_000269	mmseqs2	Drepane	genus	0.958	low_confidence	
+asv_000270	mmseqs2	Drepaneidae	family	0.946	low_confidence	
+asv_000271	mmseqs2	Echidna	genus	0.988	low_confidence	
+asv_000272	mmseqs2	Eviota	genus	0.9570000000000001	low_confidence	
+asv_000273	mmseqs2	Eviota	genus	0.9640000000000001	low_confidence	
+asv_000274	mmseqs2	Eviota	genus	0.9520000000000001	low_confidence	
+asv_000275	mmseqs2	Heptranchias perlo	species	0.988	assigned	
+asv_000276	mmseqs2	Hybopsis dorsalis	species	0.982	assigned	
+asv_000277	mmseqs2	Hybopsis dorsalis	species	0.982	assigned	
+asv_000278	mmseqs2	Hybopsis	genus	0.977	low_confidence	
+asv_000279	mmseqs2	Inu	genus	0.975	low_confidence	
+asv_000280	mmseqs2	Inu	genus	0.975	low_confidence	
+asv_000281	mmseqs2	Inu saikaiensis	species	0.981	assigned	
+asv_000282	mmseqs2	Leptobotia taeniops	species	0.988	assigned	
+asv_000283	mmseqs2	Leptobotia	genus	0.976	low_confidence	
+asv_000284	mmseqs2	Malacoctenus	genus	0.958	low_confidence	
+asv_000285	mmseqs2	Menticirrhus littoralis	species	0.982	assigned	
+asv_000286	mmseqs2	Menticirrhus littoralis	species	0.988	assigned	
+asv_000287	mmseqs2	Menticirrhus littoralis	species	0.988	assigned	
+asv_000288	mmseqs2	Leuciscidae	family	0.948	low_confidence	
+asv_000289	mmseqs2	Muraenesocidae	family	0.941	low_confidence	
+asv_000290	mmseqs2	Muraenesocidae	family	0.9359999999999999	low_confidence	
+asv_000291	mmseqs2	Nessorhamphus danae	species	0.9940000000000001	assigned	
+asv_000292	mmseqs2	Oligolepis	genus	0.976	low_confidence	
+asv_000293	mmseqs2	Oligolepis acutipennis	species	0.982	assigned	
+asv_000294	mmseqs2	Oligolepis acutipennis	species	0.982	assigned	
+asv_000295	mmseqs2	Omosudis lowii	species	0.988	assigned	
+asv_000296	mmseqs2	Omosudis	genus	0.976	low_confidence	
+asv_000297	mmseqs2	Oreochromis niloticus	species	0.988	assigned	
+asv_000298	mmseqs2	Oreochromis niloticus	species	0.993	assigned	
+asv_000299	mmseqs2	Oreochromis niloticus	species	0.982	assigned	
+asv_000300	mmseqs2	Papyrocranus	genus	0.971	low_confidence	
+asv_000301	mmseqs2	Papyrocranus congoensis	species	0.983	assigned	
+asv_000302	mmseqs2	Papyrocranus congoensis	species	0.983	assigned	
+asv_000303	mmseqs2	Perca flavescens	species	0.988	assigned	
+asv_000304	mmseqs2	Phoxinus csikii	species	0.982	assigned	
+asv_000305	mmseqs2	Pomatomus	genus	0.976	low_confidence	
+asv_000306	mmseqs2	Pomatomus saltator	species	0.982	assigned	
+asv_000307	mmseqs2	Pomatomus saltator	species	0.988	assigned	
+asv_000308	mmseqs2	Pseudaspius	genus	0.977	low_confidence	
+asv_000309	mmseqs2	Pseudaspius sachalinensis	species	0.988	assigned	
+asv_000310	mmseqs2	Pseudaspius sachalinensis	species	0.982	assigned	
+asv_000311	mmseqs2	Leuciscidae	family	0.965	low_confidence	
+asv_000312	mmseqs2	Leuciscidae	family	0.971	low_confidence	
+asv_000313	mmseqs2	Leuciscidae	family	0.965	low_confidence	
+asv_000314	mmseqs2	Rypticus	genus	0.965	low_confidence	
+asv_000315	mmseqs2	Rypticus	genus	0.9590000000000001	low_confidence	
+asv_000316	mmseqs2	Saurogobio dabryi	species	0.983	assigned	
+asv_000317	mmseqs2	Saurogobio dabryi	species	0.988	assigned	
+asv_000318	mmseqs2	Saurogobio dabryi	species	0.983	assigned	
+asv_000319	mmseqs2	Selar boops	species	0.988	assigned	
+asv_000320	mmseqs2	Sphyrna	genus	0.978	low_confidence	
+asv_000321	mmseqs2	Sphyrna	genus	0.978	low_confidence	
+asv_000322	mmseqs2	Sphyrna	genus	0.978	low_confidence	
+asv_000323	mmseqs2	Symphurus	genus	0.976	low_confidence	
+asv_000324	mmseqs2	Symphurus orientalis	species	0.982	assigned	
+asv_000325	mmseqs2	Taractes	genus	0.97	low_confidence	
+asv_000326	mmseqs2	Taractes	genus	0.958	low_confidence	
+asv_000327	mmseqs2	Taractes	genus	0.9640000000000001	low_confidence	
+asv_000328	mmseqs2	Trachyrhamphus	genus	0.9520000000000001	low_confidence	
+asv_000329	mmseqs2	Uropterygius	genus	0.976	low_confidence	
+asv_000330	mmseqs2	Uropterygius	genus	0.976	low_confidence	
+asv_000331	mmseqs2	Acantholabrus	genus	0.976	low_confidence	
+asv_000332	mmseqs2	Acantholabrus palloni	species	0.982	assigned	
+asv_000333	mmseqs2	Atractosteus spatula	species	0.988	assigned	
+asv_000334	mmseqs2	Atractosteus spatula	species	0.982	assigned	
+asv_000335	mmseqs2	Atractosteus	genus	0.977	low_confidence	
+asv_000336	mmseqs2	Opsarius	genus	0.953	low_confidence	
+asv_000337	mmseqs2	Opsarius	genus	0.953	low_confidence	
+asv_000338	mmseqs2	Chromis alpha	species	0.982	assigned	
+asv_000339	mmseqs2	Chromis alpha	species	0.988	assigned	
+asv_000340	mmseqs2	Dactylopus dactylopus	species	0.987	assigned	
+asv_000341	mmseqs2	Erimystax x-punctatus	species	0.988	assigned	
+asv_000342	mmseqs2	Etmopterus pusillus	species	0.983	assigned	
+asv_000343	mmseqs2	Etmopterus	genus	0.978	low_confidence	
+asv_000344	mmseqs2	Eumecichthys fiski	species	0.988	assigned	
+asv_000345	mmseqs2	Eumecichthys	genus	0.976	low_confidence	
+asv_000346	mmseqs2	Eumegistus	genus	0.97	low_confidence	
+asv_000347	mmseqs2	Eumegistus	genus	0.976	low_confidence	
+asv_000348	mmseqs2	Eumegistus illustris	species	0.982	assigned	
+asv_000349	mmseqs2	Gymnothorax maderensis	species	0.982	assigned	
+asv_000350	mmseqs2	Gymnothorax	genus	0.976	low_confidence	
+asv_000351	mmseqs2	Gymnothorax maderensis	species	0.982	assigned	
+asv_000352	mmseqs2		unresolved	0.972	unresolved	
+asv_000353	mmseqs2		unresolved	0.966	unresolved	
+asv_000354	mmseqs2		unresolved	0.961	unresolved	
+asv_000355	mmseqs2	Synaphobranchidae	family	0.971	low_confidence	
+asv_000356	mmseqs2	Melanotaeniidae	family	0.94	low_confidence	
+asv_000357	mmseqs2	Melanotaeniidae	family	0.934	low_confidence	
+asv_000358	mmseqs2	Leptobotia	genus	0.965	low_confidence	
+asv_000359	mmseqs2	Leptobotia	genus	0.965	low_confidence	
+asv_000360	mmseqs2	Leptobotia	genus	0.9590000000000001	low_confidence	
+asv_000361	mmseqs2	Lutjanus	genus	0.976	low_confidence	
+asv_000362	mmseqs2	Lutjanus argentimaculatus	species	0.988	assigned	
+asv_000363	mmseqs2	Lutjanus	genus	0.976	low_confidence	
+asv_000364	mmseqs2	Lutjanus bengalensis	species	0.988	assigned	
+asv_000365	mmseqs2	Megalechis picta	species	0.9940000000000001	assigned	
+asv_000366	mmseqs2	Micrognathus	genus	0.97	low_confidence	
+asv_000367	mmseqs2	Micrognathus	genus	0.97	low_confidence	
+asv_000368	mmseqs2	Moxostoma	genus	0.9590000000000001	low_confidence	
+asv_000369	mmseqs2	Oplegnathus woodwardi	species	0.988	assigned	
+asv_000370	mmseqs2	Ostorhinchus taeniophorus	species	0.982	assigned	
+asv_000371	mmseqs2	Gobiidae	family	0.91	low_confidence	
+asv_000372	mmseqs2	Gobiidae	family	0.922	low_confidence	
+asv_000373	mmseqs2	Gobiidae	family	0.91	low_confidence	
+asv_000374	mmseqs2	Pisodonophis cancrivorus	species	0.988	assigned	
+asv_000375	mmseqs2	Pisodonophis	genus	0.976	low_confidence	
+asv_000376	mmseqs2	Pisodonophis cancrivorus	species	0.988	assigned	
+asv_000377	mmseqs2	Carangidae	family	0.97	low_confidence	
+asv_000378	mmseqs2	Carangidae	family	0.97	low_confidence	
+asv_000379	mmseqs2	Gobiidae	family	0.929	low_confidence	
+asv_000380	mmseqs2	Scomberomorus commerson	species	0.988	assigned	
+asv_000381	mmseqs2		unresolved	0.887	unresolved	
+asv_000382	mmseqs2		unresolved	0.887	unresolved	
+asv_000383	mmseqs2	Thalassoma	genus	0.976	low_confidence	
+asv_000384	mmseqs2	Tridentiger trigonocephalus	species	0.982	assigned	
+asv_000385	mmseqs2	Tridentiger	genus	0.976	low_confidence	
+asv_000386	mmseqs2	Tridentiger	genus	0.976	low_confidence	
+asv_000387	mmseqs2	Acanthurus	genus	0.976	low_confidence	
+asv_000388	mmseqs2	Acanthurus	genus	0.982	low_confidence	
+asv_000389	mmseqs2	Acanthurus	genus	0.988	low_confidence	
+asv_000390	mmseqs2		unresolved	0.8959999999999999	unresolved	
+asv_000391	mmseqs2		unresolved	0.8809999999999999	unresolved	
+asv_000392	mmseqs2		unresolved	0.893	unresolved	
+asv_000393	mmseqs2	Scombridae	family	0.988	low_confidence	
+asv_000394	mmseqs2	Bathygobius	genus	0.97	low_confidence	
+asv_000395	mmseqs2	Bathygobius	genus	0.976	low_confidence	
+asv_000396	mmseqs2	Brotula	genus	0.9640000000000001	low_confidence	
+asv_000397	mmseqs2	Brotula	genus	0.958	low_confidence	
+asv_000398	mmseqs2	Ophidiidae	family	0.946	low_confidence	
+asv_000399	mmseqs2	Chromis analis	species	0.982	assigned	
+asv_000400	mmseqs2	Chromis	genus	0.977	low_confidence	
+asv_000401	mmseqs2	Chromis	genus	0.977	low_confidence	
+asv_000402	mmseqs2	Cobitidae	family	0.93	low_confidence	
+asv_000403	mmseqs2	Cobitidae	family	0.919	low_confidence	
+asv_000404	mmseqs2	Ctenopharyngodon	genus	0.971	low_confidence	
+asv_000405	mmseqs2	Ctenopharyngodon	genus	0.971	low_confidence	
+asv_000406	mmseqs2	Ctenopharyngodon idella	species	0.983	assigned	
+asv_000407	mmseqs2	Emmelichthyidae	family	0.97	low_confidence	
+asv_000408	mmseqs2	Percidae	family	0.94	low_confidence	
+asv_000409	mmseqs2	Percidae	family	0.94	low_confidence	
+asv_000410	mmseqs2	Fistulariidae	family	0.946	low_confidence	
+asv_000411	mmseqs2	Fistulariidae	family	0.94	low_confidence	
+asv_000412	mmseqs2	Gazza minuta	species	0.982	assigned	
+asv_000413	mmseqs2	Gazza	genus	0.976	low_confidence	
+asv_000414	mmseqs2	Gazza minuta	species	0.988	assigned	
+asv_000415	mmseqs2	Terapontidae	family	0.941	low_confidence	
+asv_000416	mmseqs2	Terapontidae	family	0.941	low_confidence	
+asv_000417	mmseqs2	Histrio histrio	species	0.982	assigned	
+asv_000418	mmseqs2	Histrio	genus	0.976	low_confidence	
+asv_000419	mmseqs2	Histrio histrio	species	0.982	assigned	
+asv_000420	mmseqs2	Hypselobarbus	genus	0.971	low_confidence	
+asv_000421	mmseqs2	Hypselobarbus	genus	0.977	low_confidence	
+asv_000422	mmseqs2	Kathetostoma albigutta	species	0.9940000000000001	assigned	
+asv_000423	mmseqs2		unresolved	0.982	unresolved	
+asv_000424	mmseqs2		unresolved	0.988	unresolved	
+asv_000425	mmseqs2		unresolved	0.982	unresolved	
+asv_000426	mmseqs2	Loricariichthys	genus	0.965	low_confidence	
+asv_000427	mmseqs2	Loricariichthys	genus	0.9590000000000001	low_confidence	
+asv_000428	mmseqs2	Loricariichthys	genus	0.9590000000000001	low_confidence	
+asv_000429	mmseqs2	Melanostigma atlanticum	species	0.988	assigned	
+asv_000430	mmseqs2	Melanostigma atlanticum	species	0.988	assigned	
+asv_000431	mmseqs2	Metaloricaria	genus	0.976	low_confidence	
+asv_000432	mmseqs2	Metaloricaria paucidens	species	0.982	assigned	
+asv_000433	mmseqs2	Metaloricaria paucidens	species	0.982	assigned	
+asv_000434	mmseqs2	Bagridae	family	0.937	low_confidence	
+asv_000435	mmseqs2	Neoepinnula	genus	0.97	low_confidence	
+asv_000436	mmseqs2		unresolved	0.888	unresolved	
+asv_000437	mmseqs2	Parahollardia lineata	species	0.982	assigned	
+asv_000438	mmseqs2	Parahollardia lineata	species	0.982	assigned	
+asv_000439	mmseqs2	Percina	genus	0.97	low_confidence	
+asv_000440	mmseqs2	Percina	genus	0.982	low_confidence	
+asv_000441	mmseqs2	Percina	genus	0.982	low_confidence	
+asv_000442	mmseqs2	Prionotus scitulus	species	0.982	assigned	
+asv_000443	mmseqs2	Prionotus	genus	0.976	low_confidence	
+asv_000444	mmseqs2	Prionotus scitulus	species	0.988	assigned	
+asv_000445	mmseqs2	Pseudamiops gracilicauda	species	0.988	assigned	
+asv_000446	mmseqs2	Pseudamiops gracilicauda	species	0.988	assigned	
+asv_000447	mmseqs2	Pseudamiops gracilicauda	species	0.988	assigned	
+asv_000448	mmseqs2	Sander	genus	0.976	low_confidence	
+asv_000449	mmseqs2	Belonidae	family	0.9229999999999999	low_confidence	
+asv_000450	mmseqs2	Synodus	genus	0.97	low_confidence	
+asv_000451	mmseqs2	Synodus	genus	0.97	low_confidence	
+asv_000452	mmseqs2	Uropterygius macularius	species	0.988	assigned	
+asv_000453	mmseqs2	Acipenseridae	family	0.9159999999999999	low_confidence	
+asv_000454	mmseqs2	Acipenseridae	family	0.9109999999999999	low_confidence	
+asv_000455	mmseqs2	Bryconops	genus	0.971	low_confidence	
+asv_000456	mmseqs2	Bryconops	genus	0.971	low_confidence	
+asv_000457	mmseqs2	Caraibops trispinosus	species	0.988	assigned	
+asv_000458	mmseqs2	Cephalopholis	genus	0.97	low_confidence	
+asv_000459	mmseqs2	Coelorinchus	genus	0.976	low_confidence	
+asv_000460	mmseqs2	Coelorinchus kamoharai	species	0.982	assigned	
+asv_000461	mmseqs2	Cottidae	family	0.982	low_confidence	
+asv_000462	mmseqs2	Cottidae	family	0.982	low_confidence	
+asv_000463	mmseqs2	Diaphus chrysorhynchus	species	0.9940000000000001	assigned	
+asv_000464	mmseqs2	Epigonus	genus	0.976	low_confidence	
+asv_000465	mmseqs2	Epigonus	genus	0.976	low_confidence	
+asv_000466	mmseqs2	Epigonus pectinifer	species	0.982	assigned	
+asv_000467	mmseqs2	Stichaeidae	family	0.982	low_confidence	
+asv_000468	mmseqs2	Esox	genus	0.982	low_confidence	
+asv_000469	mmseqs2	Etheostoma	genus	0.9640000000000001	low_confidence	
+asv_000470	mmseqs2	Etheostoma	genus	0.9640000000000001	low_confidence	
+asv_000471	mmseqs2	Fistularia	genus	0.9520000000000001	low_confidence	
+asv_000472	mmseqs2	Fistulariidae	family	0.946	low_confidence	
+asv_000473	mmseqs2	Cyprinidae	family	0.966	low_confidence	
+asv_000474	mmseqs2	Cyprinidae	family	0.971	low_confidence	
+asv_000475	mmseqs2	Hyporhamphus	genus	0.9640000000000001	low_confidence	
+asv_000476	mmseqs2	Hyporhamphus	genus	0.9520000000000001	low_confidence	
+asv_000477	mmseqs2	Hyporhamphus	genus	0.958	low_confidence	
+asv_000478	mmseqs2	Loricariidae	family	0.9359999999999999	low_confidence	
+asv_000479	mmseqs2	Loricariidae	family	0.941	low_confidence	
+asv_000480	mmseqs2	Loricariidae	family	0.9470000000000001	low_confidence	
+asv_000481	mmseqs2	Lates	genus	0.9520000000000001	low_confidence	
+asv_000482	mmseqs2	Centropomidae	family	0.941	low_confidence	
+asv_000483	mmseqs2	Cottidae	family	0.976	low_confidence	
+asv_000484	mmseqs2	Pleuronectidae	family	0.9940000000000001	low_confidence	
+asv_000485	mmseqs2	Leuciscidae	family	0.977	low_confidence	
+asv_000486	mmseqs2	Leuciscidae	family	0.971	low_confidence	
+asv_000487	mmseqs2	Opsariichthys	genus	0.96	low_confidence	
+asv_000488	mmseqs2	Ostorhinchus	genus	0.97	low_confidence	
+asv_000489	mmseqs2	Ostorhinchus	genus	0.97	low_confidence	
+asv_000490	mmseqs2	Parupeneus	genus	0.976	low_confidence	
+asv_000491	mmseqs2	Parupeneus biaculeatus	species	0.988	assigned	
+asv_000492	mmseqs2	Pomatomus saltator	species	0.988	assigned	
+asv_000493	mmseqs2	Pomatomus	genus	0.976	low_confidence	
+asv_000494	mmseqs2	Pomatomus saltator	species	0.988	assigned	
+asv_000495	mmseqs2	Prionotus	genus	0.976	low_confidence	
+asv_000496	mmseqs2	Prionotus stearnsi	species	0.982	assigned	
+asv_000497	mmseqs2	Pseudopimelodus	genus	0.982	low_confidence	
+asv_000498	mmseqs2	Salmo	genus	0.97	low_confidence	
+asv_000499	mmseqs2	Salmo	genus	0.976	low_confidence	
+asv_000500	mmseqs2	Salmo	genus	0.97	low_confidence	
+asv_000501	mmseqs2	Sebastes	genus	0.976	low_confidence	
+asv_000502	mmseqs2	Sicydium salvini	species	0.982	assigned	
+asv_000503	mmseqs2	Sicydium	genus	0.976	low_confidence	
+asv_000504	mmseqs2	Trimmatom pharus	species	0.988	assigned	
+asv_000505	mmseqs2	Trimmatom pharus	species	0.988	assigned	
+asv_000506	mmseqs2	Tylosurus crocodilus	species	0.982	assigned	
+asv_000507	mmseqs2	Tylosurus crocodilus	species	0.988	assigned	
+asv_000508	mmseqs2	Tylosurus crocodilus	species	0.988	assigned	
+asv_000509	mmseqs2	Anguilla	genus	0.976	low_confidence	
+asv_000510	mmseqs2	Anguilla	genus	0.976	low_confidence	
+asv_000511	mmseqs2	Aspidophoroides	genus	0.976	low_confidence	
+asv_000512	mmseqs2	Aspidophoroides monopterygius	species	0.988	assigned	
+asv_000513	mmseqs2	Aspidophoroides	genus	0.976	low_confidence	
+asv_000514	mmseqs2	Chromis	genus	0.971	low_confidence	
+asv_000515	mmseqs2	Chromis	genus	0.965	low_confidence	
+asv_000516	mmseqs2	Chromis	genus	0.971	low_confidence	
+asv_000517	mmseqs2	Cteniloricaria platystoma	species	0.988	assigned	
+asv_000518	mmseqs2	Cteniloricaria	genus	0.976	low_confidence	
+asv_000519	mmseqs2	Cteniloricaria platystoma	species	0.982	assigned	
+asv_000520	mmseqs2	Etelis	genus	0.958	low_confidence	
+asv_000521	mmseqs2	Etelis	genus	0.97	low_confidence	
+asv_000522	mmseqs2	Etelis	genus	0.9640000000000001	low_confidence	
+asv_000523	mmseqs2	Gobiobotia	genus	0.977	low_confidence	
+asv_000524	mmseqs2	Rhinochimaeridae	family	0.945	low_confidence	
+asv_000525	mmseqs2	Rhinochimaeridae	family	0.9390000000000001	low_confidence	
+asv_000526	mmseqs2	Hoplunnis tenuis	species	0.988	assigned	
+asv_000527	mmseqs2	Lyopsetta exilis	species	0.988	assigned	
+asv_000528	mmseqs2	Pleuronectidae	family	0.976	low_confidence	
+asv_000529	mmseqs2	Menidia	genus	0.97	low_confidence	
+asv_000530	mmseqs2	Menidia menidia	species	0.982	assigned	
+asv_000531	mmseqs2	Menidia menidia	species	0.982	assigned	
+asv_000532	mmseqs2	Mesopristes	genus	0.97	low_confidence	
+asv_000533	mmseqs2	Mesopristes cancellatus	species	0.982	assigned	
+asv_000534	mmseqs2	Odontobutis obscura	species	0.982	assigned	
+asv_000535	mmseqs2	Pantosteus	genus	0.982	low_confidence	
+asv_000536	mmseqs2	Pantosteus	genus	0.982	low_confidence	
+asv_000537	mmseqs2	Pantosteus	genus	0.982	low_confidence	
+asv_000538	mmseqs2	Anthiadidae	family	0.9279999999999999	low_confidence	
+asv_000539	mmseqs2	Richardsonius	genus	0.977	low_confidence	
+asv_000540	mmseqs2	Richardsonius	genus	0.9940000000000001	low_confidence	
+asv_000541	mmseqs2	Richardsonius	genus	0.982	low_confidence	
+asv_000542	mmseqs2	Sicydium salvini	species	0.982	assigned	
+asv_000543	mmseqs2	Sicydium	genus	0.976	low_confidence	
+asv_000544	mmseqs2	Sicydium	genus	0.97	low_confidence	
+asv_000545	mmseqs2	Syncrossus	genus	0.976	low_confidence	
+asv_000546	mmseqs2	Tachysurus tokiensis	species	0.982	assigned	
+asv_000547	mmseqs2	Aphyocypris	genus	0.983	low_confidence	
+asv_000548	mmseqs2	Barbatula	genus	0.97	low_confidence	
+asv_000549	mmseqs2	Benthocometes robustus	species	0.988	assigned	
+asv_000550	mmseqs2		unresolved	0.8440000000000001	unresolved	
+asv_000551	mmseqs2		unresolved	0.838	unresolved	
+asv_000552	mmseqs2	Catostomus	genus	0.976	low_confidence	
+asv_000553	mmseqs2	Catostomus	genus	0.965	low_confidence	
+asv_000554	mmseqs2	Hypophthalmichthys	genus	0.983	low_confidence	
+asv_000555	mmseqs2	Chromis	genus	0.976	low_confidence	
+asv_000556	mmseqs2	Chromis	genus	0.976	low_confidence	
+asv_000557	mmseqs2	Chromis	genus	0.9640000000000001	low_confidence	
+asv_000558	mmseqs2	Cynoglossus	genus	0.958	low_confidence	
+asv_000559	mmseqs2	Cynoglossus	genus	0.9520000000000001	low_confidence	
+asv_000560	mmseqs2	Eopsetta	genus	0.976	low_confidence	
+asv_000561	mmseqs2	Fundulus diaphanus	species	0.982	assigned	
+asv_000562	mmseqs2	Fundulus	genus	0.976	low_confidence	
+asv_000563	mmseqs2	Leuciscidae	family	0.977	low_confidence	
+asv_000564	mmseqs2	Leuciscidae	family	0.971	low_confidence	
+asv_000565	mmseqs2	Leuciscidae	family	0.971	low_confidence	
+asv_000566	mmseqs2	Gorgasia	genus	0.976	low_confidence	
+asv_000567	mmseqs2	Gorgasia galzini	species	0.988	assigned	
+asv_000568	mmseqs2	Gymnogobius	genus	0.975	low_confidence	
+asv_000569	mmseqs2	Hapalogenys nigripinnis	species	0.982	assigned	
+asv_000570	mmseqs2	Synaphobranchidae	family	0.971	low_confidence	
+asv_000571	mmseqs2	Hybognathus	genus	0.977	low_confidence	
+asv_000572	mmseqs2	Hybognathus amarus	species	0.988	assigned	
+asv_000573	mmseqs2	Hybognathus	genus	0.977	low_confidence	
+asv_000574	mmseqs2	Xenocyprididae	family	0.9490000000000001	low_confidence	
+asv_000575	mmseqs2	Kaupichthys nuchalis	species	0.988	assigned	
+asv_000576	mmseqs2	Kaupichthys nuchalis	species	0.982	assigned	
+asv_000577	mmseqs2	Kaupichthys nuchalis	species	0.982	assigned	
+asv_000578	mmseqs2	Lampanyctus crocodilus	species	0.982	assigned	
+asv_000579	mmseqs2	Macquaria australasica	species	0.988	assigned	
+asv_000580	mmseqs2	Macquaria	genus	0.976	low_confidence	
+asv_000581	mmseqs2	Macquaria australasica	species	0.982	assigned	
+asv_000582	mmseqs2	Pleuronectidae	family	0.982	low_confidence	
+asv_000583	mmseqs2	Mugilogobius chulae	species	0.982	assigned	
+asv_000584	mmseqs2	Mugilogobius chulae	species	0.982	assigned	
+asv_000585	mmseqs2	Mugilogobius chulae	species	0.982	assigned	
+asv_000586	mmseqs2	Nezumia	genus	0.976	low_confidence	
+asv_000587	mmseqs2	Nezumia	genus	0.976	low_confidence	
+asv_000588	mmseqs2	Noturus miurus	species	0.982	assigned	
+asv_000589	mmseqs2	Noturus miurus	species	0.988	assigned	
+asv_000590	mmseqs2	Ostorhinchus fasciatus	species	0.982	assigned	
+asv_000591	mmseqs2	Ostorhinchus	genus	0.976	low_confidence	
+asv_000592	mmseqs2	Philypnodon	genus	0.9640000000000001	low_confidence	
+asv_000593	mmseqs2	Philypnodon	genus	0.976	low_confidence	
+asv_000594	mmseqs2	Philypnodon	genus	0.97	low_confidence	
+asv_000595	mmseqs2	Poeciliopsis monacha	species	0.982	assigned	
+asv_000596	mmseqs2	Poeciliopsis	genus	0.976	low_confidence	
+asv_000597	mmseqs2	Poeciliopsis monacha	species	0.988	assigned	
+asv_000598	mmseqs2	Polyprion	genus	0.976	low_confidence	
+asv_000599	mmseqs2	Polyprion americanus	species	0.988	assigned	
+asv_000600	mmseqs2	Polyprion americanus	species	0.988	assigned	
+asv_000601	mmseqs2	Priolepis hipoliti	species	0.988	assigned	
+asv_000602	mmseqs2	Priolepis	genus	0.976	low_confidence	
+asv_000603	mmseqs2	Prionotus carolinus	species	0.982	assigned	
+asv_000604	mmseqs2	Prionotus carolinus	species	0.988	assigned	
+asv_000605	mmseqs2	Prionotus carolinus	species	0.988	assigned	
+asv_000606	mmseqs2	Loricariidae	family	0.929	low_confidence	
+asv_000607	mmseqs2	Loricariidae	family	0.9229999999999999	low_confidence	
+asv_000608	mmseqs2	Rhinogobius	genus	0.988	low_confidence	
+asv_000609	mmseqs2	Risor	genus	0.9520000000000001	low_confidence	
+asv_000610	mmseqs2	Risor	genus	0.9520000000000001	low_confidence	
+asv_000611	mmseqs2	Risor	genus	0.9520000000000001	low_confidence	
+asv_000612	mmseqs2	Sarotherodon melanotheron	species	0.982	assigned	
+asv_000613	mmseqs2	Sarotherodon melanotheron	species	0.982	assigned	
+asv_000614	mmseqs2	Sarotherodon	genus	0.976	low_confidence	
+asv_000615	mmseqs2	Schistura	genus	0.982	low_confidence	
+asv_000616	mmseqs2	Serranidae	family	0.9470000000000001	low_confidence	
+asv_000617	mmseqs2	Serranidae	family	0.935	low_confidence	
+asv_000001	blast	Abudefduf	genus	0.96988	low_confidence	
+asv_000002	blast	Abudefduf	genus	0.96988	low_confidence	
+asv_000003	blast	Acheilognathus	genus	0.9772700000000001	low_confidence	
+asv_000004	blast	Acheilognathus longipinnis	species	0.9886400000000001	assigned	
+asv_000005	blast	Amblygobius	genus	0.97619	low_confidence	
+asv_000006	blast	Amblygobius nocturnus	species	0.9881	assigned	
+asv_000007	blast	Amblygobius nocturnus	species	0.9881	assigned	
+asv_000008	blast	Anchoa mitchilli	species	0.98256	assigned	
+asv_000009	blast	Anchoa mitchilli	species	0.9883700000000001	assigned	
+asv_000010	blast	Aulotrachichthys prosthemius	species	0.98225	assigned	
+asv_000011	blast	Aulotrachichthys prosthemius	species	0.98225	assigned	
+asv_000012	blast	Aulotrachichthys prosthemius	species	0.9881699999999999	assigned	
+asv_000013	blast	Callionymus	genus	0.97576	low_confidence	
+asv_000014	blast	Callionymus	genus	0.97576	low_confidence	
+asv_000015	blast	Callionymus	genus	0.96364	low_confidence	
+asv_000016	blast		unresolved	0.0	unresolved	
+asv_000017	blast		unresolved	0.9137900000000001	unresolved	
+asv_000018	blast	Pomacentridae	family	0.94545	low_confidence	
+asv_000019	blast	Pomacentridae	family	0.94545	low_confidence	
+asv_000020	blast	Elacatinus	genus	0.98225	low_confidence	
+asv_000021	blast	Enoplosus armatus	species	0.98225	assigned	
+asv_000022	blast	Etmopterus	genus	0.9781399999999999	low_confidence	
+asv_000023	blast	Etmopterus	genus	0.97268	low_confidence	
+asv_000024	blast	Halieutichthys aculeatus	species	0.9880200000000001	assigned	
+asv_000025	blast	Loricariidae	family	0.9422	low_confidence	
+asv_000026	blast	Liopropoma carmabi	species	0.9881699999999999	assigned	
+asv_000027	blast	Liopropoma carmabi	species	0.98225	assigned	
+asv_000028	blast	Liopropoma carmabi	species	0.98225	assigned	
+asv_000029	blast	Lophiodes	genus	0.9764700000000001	low_confidence	
+asv_000030	blast	Lophiodes	genus	0.9764700000000001	low_confidence	
+asv_000031	blast	Lophiodes insidiator	species	0.98235	assigned	
+asv_000032	blast	Melanostigma	genus	0.9760500000000001	low_confidence	
+asv_000033	blast	Melanostigma	genus	0.9760500000000001	low_confidence	
+asv_000034	blast	Microphysogobio	genus	0.9606699999999999	low_confidence	
+asv_000035	blast	Microphysogobio	genus	0.9662900000000001	low_confidence	
+asv_000036	blast	Micropterus dolomieu	species	0.98225	assigned	
+asv_000037	blast	Micropterus	genus	0.9763299999999999	low_confidence	
+asv_000038	blast	Micropterus	genus	0.9760500000000001	low_confidence	
+asv_000039	blast	Carcharhinidae	family	0.9235	low_confidence	
+asv_000040	blast	Carcharhinidae	family	0.93443	low_confidence	
+asv_000041	blast	Carcharhinidae	family	0.93443	low_confidence	
+asv_000042	blast	Notacanthus chemnitzii	species	0.9826600000000001	assigned	
+asv_000043	blast	Notacanthus	genus	0.97688	low_confidence	
+asv_000044	blast	Oncorhynchus	genus	0.9764700000000001	low_confidence	
+asv_000045	blast	Oncorhynchus tshawytscha	species	0.98824	assigned	
+asv_000046	blast	Ophichthus	genus	0.97674	low_confidence	
+asv_000047	blast	Ophichthus	genus	0.97674	low_confidence	
+asv_000048	blast	Oreochromis	genus	0.9881	low_confidence	
+asv_000049	blast	Parahollardia	genus	0.9764700000000001	low_confidence	
+asv_000050	blast	Parahollardia lineata	species	0.98235	assigned	
+asv_000051	blast	Peristedion	genus	0.9881699999999999	low_confidence	
+asv_000052	blast	Peristedion	genus	0.98225	low_confidence	
+asv_000053	blast	Peristedion	genus	0.9881699999999999	low_confidence	
+asv_000054	blast	Poeciliopsis monacha	species	0.98225	assigned	
+asv_000055	blast	Poeciliopsis	genus	0.9763299999999999	low_confidence	
+asv_000056	blast	Polynemidae	family	0.90751	low_confidence	
+asv_000057	blast	Polypterus	genus	0.97674	low_confidence	
+asv_000058	blast	Polypterus ornatipinnis	species	0.9883700000000001	assigned	
+asv_000059	blast	Polypterus ornatipinnis	species	0.98256	assigned	
+asv_000060	blast	Pseudocoris yamashiroi	species	0.98182	assigned	
+asv_000061	blast	Retropinna semoni	species	0.9883	assigned	
+asv_000062	blast	Retropinna semoni	species	0.98246	assigned	
+asv_000063	blast	Rhinogobius biwaensis	species	0.98225	assigned	
+asv_000064	blast	Scarus	genus	0.98824	low_confidence	
+asv_000065	blast	Siganus	genus	0.9764700000000001	low_confidence	
+asv_000066	blast	Siganus	genus	0.9764700000000001	low_confidence	
+asv_000067	blast	Sprattus	genus	0.97674	low_confidence	
+asv_000068	blast	Sprattus sprattus	species	0.9883700000000001	assigned	
+asv_000069	blast	Synodontidae	family	0.90533	low_confidence	
+asv_000070	blast	Synodontidae	family	0.90533	low_confidence	
+asv_000071	blast	Trichiurus	genus	0.9763299999999999	low_confidence	
+asv_000072	blast	Trichiurus lepturus	species	0.9820399999999999	assigned	
+asv_000073	blast	Trichiurus lepturus	species	0.98225	assigned	
+asv_000074	blast	Acanthurus	genus	0.9764700000000001	low_confidence	
+asv_000075	blast	Acanthurus	genus	0.9764700000000001	low_confidence	
+asv_000076	blast	Balistes vetula	species	0.98235	assigned	
+asv_000077	blast	Beaufortia	genus	0.9709300000000001	low_confidence	
+asv_000078	blast	Chaunax	genus	0.97619	low_confidence	
+asv_000079	blast	Chaunax	genus	0.97024	low_confidence	
+asv_000080	blast	Chaunax	genus	0.99383	low_confidence	
+asv_000081	blast	Cirrhitidae	family	0.93258	low_confidence	
+asv_000082	blast	Cirrhitidae	family	0.9381999999999999	low_confidence	
+asv_000083	blast	Clariger cosmurus	species	0.9820399999999999	assigned	
+asv_000084	blast	Clariger	genus	0.9760500000000001	low_confidence	
+asv_000085	blast	Clariger	genus	0.9760500000000001	low_confidence	
+asv_000086	blast	Cottus	genus	0.9881699999999999	low_confidence	
+asv_000087	blast	Dascyllus aruanus	species	0.98824	assigned	
+asv_000088	blast	Dussumieria	genus	0.97688	low_confidence	
+asv_000089	blast	Dussumieria elopsoides	species	0.98844	assigned	
+asv_000090	blast	Dussumieria	genus	0.97688	low_confidence	
+asv_000091	blast	Halichoeres	genus	0.9645	low_confidence	
+asv_000092	blast	Hybognathus regius	species	0.9886400000000001	assigned	
+asv_000093	blast	Hybognathus regius	species	0.98857	assigned	
+asv_000094	blast	Iriatherina	genus	0.9521	low_confidence	
+asv_000095	blast	Melanotaeniidae	family	0.94611	low_confidence	
+asv_000096	blast	Melanotaeniidae	family	0.94611	low_confidence	
+asv_000097	blast	Lepophidium	genus	0.9781399999999999	low_confidence	
+asv_000098	blast	Lepophidium staurophor	species	0.98907	assigned	
+asv_000099	blast	Lobianchia dofleini	species	0.99408	assigned	
+asv_000100	blast	Lobianchia dofleini	species	0.98256	assigned	
+asv_000101	blast	Lobianchia	genus	0.97674	low_confidence	
+asv_000102	blast	Metavelifer	genus	0.97619	low_confidence	
+asv_000103	blast	Metavelifer	genus	0.97024	low_confidence	
+asv_000104	blast	Metavelifer	genus	0.97024	low_confidence	
+asv_000105	blast	Cottidae	family	0.97041	low_confidence	
+asv_000106	blast	Cottidae	family	0.95858	low_confidence	
+asv_000107	blast	Cottidae	family	0.9645	low_confidence	
+asv_000108	blast	Microphysogobio alticorpus	species	0.9830500000000001	assigned	
+asv_000109	blast	Microphysogobio alticorpus	species	0.9830500000000001	assigned	
+asv_000110	blast	Minytrema	genus	0.9593	low_confidence	
+asv_000111	blast	Minytrema	genus	0.9709300000000001	low_confidence	
+asv_000112	blast	Minytrema	genus	0.9764700000000001	low_confidence	
+asv_000113	blast	Neoglyphidodon	genus	0.97024	low_confidence	
+asv_000114	blast	Neoglyphidodon	genus	0.97024	low_confidence	
+asv_000115	blast	Neoglyphidodon melas	species	0.98214	assigned	
+asv_000116	blast	Oxyeleotris	genus	0.9518099999999999	low_confidence	
+asv_000117	blast	Salmo	genus	0.98235	low_confidence	
+asv_000118	blast	Salmo	genus	0.9764700000000001	low_confidence	
+asv_000119	blast	Salmo	genus	0.98824	low_confidence	
+asv_000120	blast	Scorpaenodes tredecimspinosus	species	0.9881699999999999	assigned	
+asv_000121	blast	Synodus	genus	0.9763299999999999	low_confidence	
+asv_000122	blast	Takifugu oblongus	species	0.9939	assigned	
+asv_000123	blast	Takifugu oblongus	species	0.9939	assigned	
+asv_000124	blast	Typhlichthys	genus	0.9638599999999999	low_confidence	
+asv_000125	blast	Typhlichthys	genus	0.9638599999999999	low_confidence	
+asv_000126	blast	Abudefduf	genus	0.9763299999999999	low_confidence	
+asv_000127	blast	Acanthurus nigrofuscus	species	0.99408	assigned	
+asv_000128	blast	Acanthurus	genus	0.9764700000000001	low_confidence	
+asv_000129	blast	Acanthurus	genus	0.98824	low_confidence	
+asv_000130	blast	Acanthurus	genus	0.9764700000000001	low_confidence	
+asv_000131	blast	Ambassis	genus	0.95062	low_confidence	
+asv_000132	blast	Aphyocypris	genus	0.9830500000000001	low_confidence	
+asv_000133	blast	Aprion virescens	species	0.98225	assigned	
+asv_000134	blast	Aprion virescens	species	0.98225	assigned	
+asv_000135	blast	Aprion virescens	species	0.9881699999999999	assigned	
+asv_000136	blast	Chelon	genus	0.9593	low_confidence	
+asv_000137	blast	Chelon	genus	0.96512	low_confidence	
+asv_000138	blast	Chelon	genus	0.97674	low_confidence	
+asv_000139	blast	Cirrhinus molitorella	species	0.98246	assigned	
+asv_000140	blast	Cirrhinus molitorella	species	0.98246	assigned	
+asv_000141	blast	Cobitis	genus	0.96532	low_confidence	
+asv_000142	blast	Cobitis	genus	0.95376	low_confidence	
+asv_000143	blast	Cobitis	genus	0.95376	low_confidence	
+asv_000144	blast	Coris	genus	0.9534900000000001	low_confidence	
+asv_000145	blast	Coris	genus	0.9593	low_confidence	
+asv_000146	blast	Ctenolabrus	genus	0.9764700000000001	low_confidence	
+asv_000147	blast	Ctenolabrus rupestris	species	0.98824	assigned	
+asv_000148	blast	Ctenopharyngodon idella	species	0.9830500000000001	assigned	
+asv_000149	blast	Ctenopharyngodon idella	species	0.9830500000000001	assigned	
+asv_000150	blast		unresolved	0.8253	unresolved	
+asv_000151	blast	Tripterygiidae	family	0.9230800000000001	low_confidence	
+asv_000152	blast	Escualosa thoracata	species	0.9830500000000001	assigned	
+asv_000153	blast	Escualosa thoracata	species	0.9887	assigned	
+asv_000154	blast	Escualosa thoracata	species	0.9887	assigned	
+asv_000155	blast	Eumecichthys fiski	species	0.98225	assigned	
+asv_000156	blast	Gymnogobius	genus	0.97006	low_confidence	
+asv_000157	blast	Gymnogobius	genus	0.97006	low_confidence	
+asv_000158	blast	Gymnogobius castaneus	species	0.9820399999999999	assigned	
+asv_000159	blast	Harttiella lucifer	species	0.9826600000000001	assigned	
+asv_000160	blast	Harttiella	genus	0.97688	low_confidence	
+asv_000161	blast	Platycephalidae	family	0.93452	low_confidence	
+asv_000162	blast	Labiobarbus	genus	0.97674	low_confidence	
+asv_000163	blast	Labiobarbus	genus	0.96512	low_confidence	
+asv_000164	blast	Lactophrys bicaudalis	species	0.99401	assigned	
+asv_000165	blast	Lepidotrigla	genus	0.97041	low_confidence	
+asv_000166	blast	Lepidotrigla	genus	0.97041	low_confidence	
+asv_000167	blast	Lepidotrigla abyssalis	species	0.9820399999999999	assigned	
+asv_000168	blast		unresolved	0.89941	unresolved	
+asv_000169	blast	Serranidae	family	0.90058	low_confidence	
+asv_000170	blast	Lutjanidae	family	0.97126	low_confidence	
+asv_000171	blast	Lutjanidae	family	0.92262	low_confidence	
+asv_000172	blast	Metaloricaria paucidens	species	0.9941200000000001	assigned	
+asv_000173	blast	Milyeringa justitia	species	0.99401	assigned	
+asv_000174	blast	Leuciscidae	family	0.98295	low_confidence	
+asv_000175	blast	Leuciscidae	family	0.97714	low_confidence	
+asv_000176	blast	Leuciscidae	family	0.9772700000000001	low_confidence	
+asv_000177	blast	Ophthalmolepis lineolata	species	0.98214	assigned	
+asv_000178	blast	Paracirrhites arcatus	species	0.9887	assigned	
+asv_000179	blast	Paracirrhites arcatus	species	0.9830500000000001	assigned	
+asv_000180	blast	Paracirrhites	genus	0.9773999999999999	low_confidence	
+asv_000181	blast	Pseudaspius sachalinensis	species	0.9886400000000001	assigned	
+asv_000182	blast	Pseudaspius sachalinensis	species	0.9886400000000001	assigned	
+asv_000183	blast	Pseudecheneis	genus	0.96571	low_confidence	
+asv_000184	blast	Pseudecheneis	genus	0.97143	low_confidence	
+asv_000185	blast	Pseudoblennius percoides	species	0.9941200000000001	assigned	
+asv_000186	blast	Rhinobatos hynnicephalus	species	0.99444	assigned	
+asv_000187	blast	Rhinobatos hynnicephalus	species	0.98343	assigned	
+asv_000188	blast	Rhinobatos hynnicephalus	species	0.98895	assigned	
+asv_000189	blast	Cyprinidae	family	0.94798	low_confidence	
+asv_000190	blast	Sinocyclocheilus	genus	0.95954	low_confidence	
+asv_000191	blast	Tetraodon lineatus	species	0.9881	assigned	
+asv_000192	blast	Tetraodon lineatus	species	0.99398	assigned	
+asv_000193	blast	Abudefduf	genus	0.9763299999999999	low_confidence	
+asv_000194	blast	Abudefduf	genus	0.9645	low_confidence	
+asv_000195	blast	Phoxinus	genus	0.97714	low_confidence	
+asv_000196	blast	Alpinocottus poecilopus	species	0.99408	assigned	
+asv_000197	blast	Balistes capriscus	species	0.9883	assigned	
+asv_000198	blast	Barbatula oreas	species	0.98246	assigned	
+asv_000199	blast	Barbatula oreas	species	0.98246	assigned	
+asv_000200	blast	Barbatula	genus	0.97076	low_confidence	
+asv_000201	blast	Bodianus bimaculatus	species	0.9883	assigned	
+asv_000202	blast	Bodianus	genus	0.97661	low_confidence	
+asv_000203	blast	Bodianus bimaculatus	species	0.9883	assigned	
+asv_000204	blast	Coris dorsomacula	species	0.9880200000000001	assigned	
+asv_000205	blast	Dasyloricaria tuyrensis	species	0.9883700000000001	assigned	
+asv_000206	blast	Dasyloricaria tuyrensis	species	0.9883700000000001	assigned	
+asv_000207	blast	Dasyloricaria tuyrensis	species	0.99401	assigned	
+asv_000208	blast	Eopsetta	genus	0.97619	low_confidence	
+asv_000209	blast	Eopsetta	genus	0.97619	low_confidence	
+asv_000210	blast	Eopsetta	genus	0.96429	low_confidence	
+asv_000211	blast	Percidae	family	0.9263800000000001	low_confidence	
+asv_000212	blast	Cyprinidae	family	0.94828	low_confidence	
+asv_000213	blast	Acrossocheilus	genus	0.95376	low_confidence	
+asv_000214	blast	Acrossocheilus	genus	0.95376	low_confidence	
+asv_000215	blast	Myctophidae	family	0.98256	low_confidence	
+asv_000216	blast	Myctophidae	family	0.98256	low_confidence	
+asv_000217	blast	Leiognathus equula	species	0.9820399999999999	assigned	
+asv_000218	blast	Loricariichthys	genus	0.97126	low_confidence	
+asv_000219	blast	Zoarcidae	family	0.9638599999999999	low_confidence	
+asv_000220	blast	Zoarcidae	family	0.96429	low_confidence	
+asv_000221	blast	Monopterus	genus	0.95858	low_confidence	
+asv_000222	blast	Monopterus	genus	0.9645	low_confidence	
+asv_000223	blast	Nannatherina balstoni	species	0.98225	assigned	
+asv_000224	blast	Nannatherina	genus	0.97619	low_confidence	
+asv_000225	blast	Nannatherina balstoni	species	0.98225	assigned	
+asv_000226	blast	Ostracoberyx	genus	0.96491	low_confidence	
+asv_000227	blast	Phoxinus csikii	species	0.98276	assigned	
+asv_000228	blast	Phoxinus csikii	species	0.98857	assigned	
+asv_000229	blast	Pinirampus pirinampu	species	0.98276	assigned	
+asv_000230	blast	Promethichthys	genus	0.96	low_confidence	
+asv_000231	blast	Promethichthys	genus	0.96532	low_confidence	
+asv_000232	blast	Pseudancistrus pectegenitor	species	0.99408	assigned	
+asv_000233	blast	Pseudancistrus pectegenitor	species	0.9881699999999999	assigned	
+asv_000234	blast	Pseudancistrus pectegenitor	species	0.99408	assigned	
+asv_000235	blast	Rasbora	genus	0.9534900000000001	low_confidence	
+asv_000236	blast	Rasbora	genus	0.9534900000000001	low_confidence	
+asv_000237	blast	Rasbora	genus	0.96319	low_confidence	
+asv_000238	blast	Rhinogobio ventralis	species	0.9828600000000001	assigned	
+asv_000239	blast	Rhinogobio ventralis	species	0.9828600000000001	assigned	
+asv_000240	blast	Rhinogobio ventralis	species	0.98857	assigned	
+asv_000241	blast		unresolved	0.0	unresolved	
+asv_000242	blast		unresolved	0.0	unresolved	
+asv_000243	blast	Serrivomer	genus	0.95858	low_confidence	
+asv_000244	blast	Stomias affinis	species	0.9881	assigned	
+asv_000245	blast	Stomias affinis	species	0.9881	assigned	
+asv_000246	blast	Taenioides	genus	0.98824	low_confidence	
+asv_000247	blast	Taenioides	genus	0.98235	low_confidence	
+asv_000248	blast		unresolved	0.88235	unresolved	
+asv_000249	blast	Gobiidae	family	0.90741	low_confidence	
+asv_000250	blast		unresolved	0.89506	unresolved	
+asv_000251	blast	Triplophysa	genus	0.9526600000000001	low_confidence	
+asv_000252	blast	Typhlichthys	genus	0.95783	low_confidence	
+asv_000253	blast	Typhlichthys	genus	0.9638599999999999	low_confidence	
+asv_000254	blast	Typhlichthys	genus	0.9638599999999999	low_confidence	
+asv_000255	blast	Xenurobrycon	genus	0.96491	low_confidence	
+asv_000256	blast	Xenurobrycon	genus	0.96512	low_confidence	
+asv_000257	blast	Xenurobrycon	genus	0.9593	low_confidence	
+asv_000258	blast	Alpinocottus poecilopus	species	0.9881699999999999	assigned	
+asv_000259	blast	Alpinocottus poecilopus	species	0.9880200000000001	assigned	
+asv_000260	blast	Alpinocottus	genus	0.9763299999999999	low_confidence	
+asv_000261	blast		unresolved	0.92571	unresolved	
+asv_000262	blast		unresolved	0.92	unresolved	
+asv_000263	blast	Labridae	family	0.94152	low_confidence	
+asv_000264	blast	Labridae	family	0.9422	low_confidence	
+asv_000265	blast	Brachyplatystoma juruense	species	0.99429	assigned	
+asv_000266	blast	Catostomus catostomus	species	0.99419	assigned	
+asv_000267	blast	Channa	genus	0.96429	low_confidence	
+asv_000268	blast	Gobiidae	family	0.9090900000000001	low_confidence	
+asv_000269	blast	Drepane	genus	0.95858	low_confidence	
+asv_000270	blast	Drepaneidae	family	0.94675	low_confidence	
+asv_000271	blast	Echidna	genus	0.9881	low_confidence	
+asv_000272	blast	Eviota	genus	0.96364	low_confidence	
+asv_000273	blast	Eviota	genus	0.96407	low_confidence	
+asv_000274	blast	Eviota	genus	0.9521	low_confidence	
+asv_000275	blast	Heptranchias perlo	species	0.98895	assigned	
+asv_000276	blast	Hybopsis dorsalis	species	0.98295	assigned	
+asv_000277	blast	Hybopsis dorsalis	species	0.98295	assigned	
+asv_000278	blast	Hybopsis	genus	0.9772700000000001	low_confidence	
+asv_000279	blast	Inu	genus	0.9759	low_confidence	
+asv_000280	blast	Inu	genus	0.9759	low_confidence	
+asv_000281	blast	Inu saikaiensis	species	0.98193	assigned	
+asv_000282	blast	Leptobotia taeniops	species	0.98844	assigned	
+asv_000283	blast	Leptobotia	genus	0.97688	low_confidence	
+asv_000284	blast	Malacoctenus	genus	0.95858	low_confidence	
+asv_000285	blast	Menticirrhus littoralis	species	0.98225	assigned	
+asv_000286	blast	Menticirrhus littoralis	species	0.9881699999999999	assigned	
+asv_000287	blast	Menticirrhus littoralis	species	0.9881699999999999	assigned	
+asv_000288	blast	Leuciscidae	family	0.95376	low_confidence	
+asv_000289	blast	Muraenesocidae	family	0.94186	low_confidence	
+asv_000290	blast	Muraenesocidae	family	0.93605	low_confidence	
+asv_000291	blast	Nessorhamphus danae	species	0.99408	assigned	
+asv_000292	blast	Oligolepis acutipennis	species	0.98193	assigned	
+asv_000293	blast	Oligolepis acutipennis	species	0.9820399999999999	assigned	
+asv_000294	blast	Oligolepis acutipennis	species	0.9820399999999999	assigned	
+asv_000295	blast	Omosudis lowii	species	0.9881	assigned	
+asv_000296	blast	Omosudis	genus	0.97619	low_confidence	
+asv_000297	blast	Oreochromis niloticus	species	1.0	assigned	
+asv_000298	blast	Oreochromis niloticus	species	1.0	assigned	
+asv_000299	blast	Oreochromis niloticus	species	0.98795	assigned	
+asv_000300	blast	Papyrocranus	genus	0.97175	low_confidence	
+asv_000301	blast	Papyrocranus congoensis	species	0.9830500000000001	assigned	
+asv_000302	blast	Papyrocranus congoensis	species	0.9830500000000001	assigned	
+asv_000303	blast	Perca flavescens	species	0.98824	assigned	
+asv_000304	blast	Phoxinus csikii	species	0.9828600000000001	assigned	
+asv_000305	blast	Pomatomus	genus	0.9763299999999999	low_confidence	
+asv_000306	blast	Pomatomus saltator	species	0.98225	assigned	
+asv_000307	blast	Pomatomus saltator	species	0.9881699999999999	assigned	
+asv_000308	blast	Pseudaspius	genus	0.9772700000000001	low_confidence	
+asv_000309	blast	Pseudaspius sachalinensis	species	0.9886400000000001	assigned	
+asv_000310	blast	Pseudaspius sachalinensis	species	0.9828600000000001	assigned	
+asv_000311	blast	Leuciscidae	family	0.9659099999999999	low_confidence	
+asv_000312	blast	Leuciscidae	family	0.9715900000000001	low_confidence	
+asv_000313	blast	Leuciscidae	family	0.9659099999999999	low_confidence	
+asv_000314	blast	Rypticus	genus	0.96532	low_confidence	
+asv_000315	blast	Rypticus	genus	0.95954	low_confidence	
+asv_000316	blast	Saurogobio dabryi	species	0.9830500000000001	assigned	
+asv_000317	blast	Saurogobio dabryi	species	0.9887	assigned	
+asv_000318	blast	Saurogobio dabryi	species	0.9830500000000001	assigned	
+asv_000319	blast	Selar boops	species	0.98824	assigned	
+asv_000320	blast	Sphyrna	genus	0.9781399999999999	low_confidence	
+asv_000321	blast	Sphyrna	genus	0.9781399999999999	low_confidence	
+asv_000322	blast	Sphyrna	genus	0.9781399999999999	low_confidence	
+asv_000323	blast	Symphurus	genus	0.97619	low_confidence	
+asv_000324	blast	Symphurus orientalis	species	0.9820399999999999	assigned	
+asv_000325	blast	Taractes	genus	0.97006	low_confidence	
+asv_000326	blast	Taractes	genus	0.95808	low_confidence	
+asv_000327	blast	Taractes	genus	0.96407	low_confidence	
+asv_000328	blast	Trachyrhamphus	genus	0.95732	low_confidence	
+asv_000329	blast	Uropterygius	genus	0.97661	low_confidence	
+asv_000330	blast	Uropterygius	genus	0.97661	low_confidence	
+asv_000331	blast	Acantholabrus	genus	0.9764700000000001	low_confidence	
+asv_000332	blast	Acantholabrus palloni	species	0.98235	assigned	
+asv_000333	blast	Atractosteus spatula	species	0.9888899999999999	assigned	
+asv_000334	blast	Atractosteus spatula	species	0.98851	assigned	
+asv_000335	blast	Atractosteus	genus	0.9777800000000001	low_confidence	
+asv_000336	blast	Opsarius	genus	0.9532200000000001	low_confidence	
+asv_000337	blast	Opsarius	genus	0.9532200000000001	low_confidence	
+asv_000338	blast	Chromis alpha	species	0.98225	assigned	
+asv_000339	blast	Chromis alpha	species	0.9881699999999999	assigned	
+asv_000340	blast	Dactylopus dactylopus	species	0.98795	assigned	
+asv_000341	blast	Erimystax x-punctatus	species	0.9887600000000001	assigned	
+asv_000342	blast	Etmopterus pusillus	species	0.98387	assigned	
+asv_000343	blast	Etmopterus	genus	0.9784900000000001	low_confidence	
+asv_000344	blast	Eumecichthys fiski	species	0.9881699999999999	assigned	
+asv_000345	blast	Eumecichthys	genus	0.9763299999999999	low_confidence	
+asv_000346	blast	Eumegistus	genus	0.97006	low_confidence	
+asv_000347	blast	Eumegistus	genus	0.9760500000000001	low_confidence	
+asv_000348	blast	Eumegistus illustris	species	0.9820399999999999	assigned	
+asv_000349	blast	Gymnothorax maderensis	species	0.98225	assigned	
+asv_000350	blast	Gymnothorax	genus	0.9763299999999999	low_confidence	
+asv_000351	blast	Gymnothorax maderensis	species	0.98225	assigned	
+asv_000352	blast		unresolved	0.97238	unresolved	
+asv_000353	blast		unresolved	0.96648	unresolved	
+asv_000354	blast		unresolved	0.9613299999999999	unresolved	
+asv_000355	blast	Synaphobranchidae	family	0.9711	low_confidence	
+asv_000356	blast	Melanotaeniidae	family	0.94611	low_confidence	
+asv_000357	blast	Melanotaeniidae	family	0.94012	low_confidence	
+asv_000358	blast	Leptobotia	genus	0.96532	low_confidence	
+asv_000359	blast	Leptobotia	genus	0.96532	low_confidence	
+asv_000360	blast	Leptobotia	genus	0.95954	low_confidence	
+asv_000361	blast	Lutjanus	genus	0.9763299999999999	low_confidence	
+asv_000362	blast	Lutjanus argentimaculatus	species	0.9881699999999999	assigned	
+asv_000363	blast	Lutjanus	genus	0.9763299999999999	low_confidence	
+asv_000364	blast	Lutjanus bengalensis	species	0.9881699999999999	assigned	
+asv_000365	blast	Megalechis picta	species	0.99432	assigned	
+asv_000366	blast	Micrognathus	genus	0.97006	low_confidence	
+asv_000367	blast	Micrognathus	genus	0.97006	low_confidence	
+asv_000368	blast	Moxostoma	genus	0.9645	low_confidence	
+asv_000369	blast	Oplegnathus woodwardi	species	0.9881699999999999	assigned	
+asv_000370	blast	Ostorhinchus taeniophorus	species	0.98214	assigned	
+asv_000371	blast	Gobiidae	family	0.91071	low_confidence	
+asv_000372	blast	Gobiidae	family	0.92262	low_confidence	
+asv_000373	blast	Gobiidae	family	0.91071	low_confidence	
+asv_000374	blast	Pisodonophis cancrivorus	species	0.98844	assigned	
+asv_000375	blast	Pisodonophis	genus	0.97688	low_confidence	
+asv_000376	blast	Pisodonophis cancrivorus	species	0.98844	assigned	
+asv_000377	blast	Carangidae	family	0.97041	low_confidence	
+asv_000378	blast	Carangidae	family	0.97041	low_confidence	
+asv_000379	blast	Gobiidae	family	0.92982	low_confidence	
+asv_000380	blast	Scomberomorus commerson	species	0.98235	assigned	
+asv_000381	blast		unresolved	0.8875700000000001	unresolved	
+asv_000382	blast		unresolved	0.8875700000000001	unresolved	
+asv_000383	blast	Thalassoma	genus	0.9760500000000001	low_confidence	
+asv_000384	blast	Tridentiger trigonocephalus	species	0.98214	assigned	
+asv_000385	blast	Tridentiger	genus	0.9760500000000001	low_confidence	
+asv_000386	blast	Tridentiger	genus	0.97619	low_confidence	
+asv_000387	blast	Acanthurus	genus	0.9764700000000001	low_confidence	
+asv_000388	blast	Acanthurus	genus	0.98235	low_confidence	
+asv_000389	blast	Acanthurus	genus	0.98824	low_confidence	
+asv_000390	blast		unresolved	0.88235	unresolved	
+asv_000391	blast		unresolved	0.87117	unresolved	
+asv_000392	blast		unresolved	0.89412	unresolved	
+asv_000393	blast	Scombridae	family	0.9881699999999999	low_confidence	
+asv_000394	blast	Bathygobius	genus	0.97059	low_confidence	
+asv_000395	blast	Bathygobius	genus	0.9764700000000001	low_confidence	
+asv_000396	blast	Brotula	genus	0.96429	low_confidence	
+asv_000397	blast	Brotula	genus	0.95833	low_confidence	
+asv_000398	blast	Ophidiidae	family	0.94643	low_confidence	
+asv_000399	blast	Chromis analis	species	0.98276	assigned	
+asv_000400	blast	Chromis	genus	0.9770099999999999	low_confidence	
+asv_000401	blast	Chromis analis	species	0.9826600000000001	assigned	
+asv_000402	blast	Cobitidae	family	0.9306399999999999	low_confidence	
+asv_000403	blast	Cobitidae	family	0.9132899999999999	low_confidence	
+asv_000404	blast	Ctenopharyngodon	genus	0.97175	low_confidence	
+asv_000405	blast	Ctenopharyngodon	genus	0.97175	low_confidence	
+asv_000406	blast	Ctenopharyngodon idella	species	0.9830500000000001	assigned	
+asv_000407	blast	Emmelichthyidae	family	0.97041	low_confidence	
+asv_000408	blast	Percidae	family	0.94611	low_confidence	
+asv_000409	blast	Percidae	family	0.94048	low_confidence	
+asv_000410	blast	Fistulariidae	family	0.94675	low_confidence	
+asv_000411	blast	Fistulariidae	family	0.94012	low_confidence	
+asv_000412	blast	Gazza minuta	species	0.9820399999999999	assigned	
+asv_000413	blast	Gazza	genus	0.9760500000000001	low_confidence	
+asv_000414	blast	Gazza minuta	species	0.9880200000000001	assigned	
+asv_000415	blast	Terapontidae	family	0.9411799999999999	low_confidence	
+asv_000416	blast	Terapontidae	family	0.9411799999999999	low_confidence	
+asv_000417	blast	Histrio histrio	species	0.98235	assigned	
+asv_000418	blast	Histrio	genus	0.9764700000000001	low_confidence	
+asv_000419	blast	Histrio histrio	species	0.98235	assigned	
+asv_000420	blast	Hypselobarbus	genus	0.97126	low_confidence	
+asv_000421	blast	Hypselobarbus	genus	0.9770099999999999	low_confidence	
+asv_000422	blast	Kathetostoma albigutta	species	0.99419	assigned	
+asv_000423	blast		unresolved	0.98225	unresolved	
+asv_000424	blast		unresolved	0.9881699999999999	unresolved	
+asv_000425	blast		unresolved	0.98225	unresolved	
+asv_000426	blast	Loricariichthys	genus	0.96552	low_confidence	
+asv_000427	blast	Loricariichthys	genus	0.95977	low_confidence	
+asv_000428	blast	Loricariichthys	genus	0.95977	low_confidence	
+asv_000429	blast	Melanostigma atlanticum	species	0.9880200000000001	assigned	
+asv_000430	blast	Melanostigma atlanticum	species	0.9880200000000001	assigned	
+asv_000431	blast	Metaloricaria paucidens	species	0.98235	assigned	
+asv_000432	blast	Metaloricaria paucidens	species	0.98824	assigned	
+asv_000433	blast	Metaloricaria paucidens	species	0.98824	assigned	
+asv_000434	blast	Bagridae	family	0.93714	low_confidence	
+asv_000435	blast	Neoepinnula	genus	0.97041	low_confidence	
+asv_000436	blast		unresolved	0.8947400000000001	unresolved	
+asv_000437	blast	Parahollardia lineata	species	0.98235	assigned	
+asv_000438	blast	Parahollardia lineata	species	0.98235	assigned	
+asv_000439	blast	Percina	genus	0.97024	low_confidence	
+asv_000440	blast	Percina	genus	0.98214	low_confidence	
+asv_000441	blast	Percina	genus	0.98214	low_confidence	
+asv_000442	blast	Prionotus scitulus	species	0.98235	assigned	
+asv_000443	blast	Prionotus	genus	0.9764700000000001	low_confidence	
+asv_000444	blast	Prionotus scitulus	species	0.98824	assigned	
+asv_000445	blast	Pseudamiops gracilicauda	species	0.9881699999999999	assigned	
+asv_000446	blast	Pseudamiops gracilicauda	species	0.9881699999999999	assigned	
+asv_000447	blast	Pseudamiops gracilicauda	species	0.9881699999999999	assigned	
+asv_000448	blast	Sander	genus	0.9764700000000001	low_confidence	
+asv_000449	blast	Belonidae	family	0.93413	low_confidence	
+asv_000450	blast	Synodus	genus	0.97041	low_confidence	
+asv_000451	blast	Synodus	genus	0.97041	low_confidence	
+asv_000452	blast	Uropterygius macularius	species	0.9883	assigned	
+asv_000453	blast	Acipenseridae	family	0.91667	low_confidence	
+asv_000454	blast	Acipenseridae	family	0.9111100000000001	low_confidence	
+asv_000455	blast	Bryconops	genus	0.97661	low_confidence	
+asv_000456	blast	Bryconops	genus	0.97661	low_confidence	
+asv_000457	blast	Caraibops trispinosus	species	0.9881699999999999	assigned	
+asv_000458	blast	Cephalopholis	genus	0.97041	low_confidence	
+asv_000459	blast	Coelorinchus	genus	0.97619	low_confidence	
+asv_000460	blast	Coelorinchus kamoharai	species	0.98214	assigned	
+asv_000461	blast	Cottidae	family	0.98225	low_confidence	
+asv_000462	blast	Cottidae	family	0.98225	low_confidence	
+asv_000463	blast	Diaphus chrysorhynchus	species	0.99419	assigned	
+asv_000464	blast	Epigonus	genus	0.9763299999999999	low_confidence	
+asv_000465	blast	Epigonus	genus	0.9763299999999999	low_confidence	
+asv_000466	blast	Epigonus pectinifer	species	0.98225	assigned	
+asv_000467	blast	Stichaeidae	family	0.98225	low_confidence	
+asv_000468	blast	Esox	genus	0.98214	low_confidence	
+asv_000469	blast	Etheostoma	genus	0.96429	low_confidence	
+asv_000470	blast	Etheostoma	genus	0.96429	low_confidence	
+asv_000471	blast	Fistularia	genus	0.9521	low_confidence	
+asv_000472	blast	Fistulariidae	family	0.94675	low_confidence	
+asv_000473	blast	Cyprinidae	family	0.97143	low_confidence	
+asv_000474	blast	Cyprinidae	family	0.97714	low_confidence	
+asv_000475	blast	Hyporhamphus	genus	0.95808	low_confidence	
+asv_000476	blast	Hemiramphidae	family	0.94611	low_confidence	
+asv_000477	blast	Hyporhamphus	genus	0.9521	low_confidence	
+asv_000478	blast	Loricariidae	family	0.93605	low_confidence	
+asv_000479	blast	Loricariidae	family	0.94186	low_confidence	
+asv_000480	blast	Loricariidae	family	0.94767	low_confidence	
+asv_000481	blast	Lates	genus	0.95294	low_confidence	
+asv_000482	blast	Centropomidae	family	0.9411799999999999	low_confidence	
+asv_000483	blast	Cottidae	family	0.9763299999999999	low_confidence	
+asv_000484	blast	Pleuronectidae	family	0.99408	low_confidence	
+asv_000485	blast	Leuciscidae	family	0.9772700000000001	low_confidence	
+asv_000486	blast	Leuciscidae	family	0.9715900000000001	low_confidence	
+asv_000487	blast	Opsariichthys	genus	0.96045	low_confidence	
+asv_000488	blast	Ostorhinchus	genus	0.97041	low_confidence	
+asv_000489	blast	Ostorhinchus	genus	0.97041	low_confidence	
+asv_000490	blast	Parupeneus	genus	0.9764700000000001	low_confidence	
+asv_000491	blast	Parupeneus biaculeatus	species	0.98824	assigned	
+asv_000492	blast	Pomatomus saltator	species	0.9881699999999999	assigned	
+asv_000493	blast	Pomatomus	genus	0.9763299999999999	low_confidence	
+asv_000494	blast	Pomatomus saltator	species	0.9881699999999999	assigned	
+asv_000495	blast	Prionotus	genus	0.9764700000000001	low_confidence	
+asv_000496	blast	Prionotus stearnsi	species	0.98235	assigned	
+asv_000497	blast	Pseudopimelodus	genus	0.9828600000000001	low_confidence	
+asv_000498	blast	Salmo	genus	0.97059	low_confidence	
+asv_000499	blast	Salmo	genus	0.9764700000000001	low_confidence	
+asv_000500	blast	Salmo	genus	0.97619	low_confidence	
+asv_000501	blast	Sebastes	genus	0.9763299999999999	low_confidence	
+asv_000502	blast	Sicydium salvini	species	0.9878	assigned	
+asv_000503	blast	Gobiidae	family	0.9817100000000001	low_confidence	
+asv_000504	blast	Trimmatom pharus	species	0.98844	assigned	
+asv_000505	blast	Trimmatom pharus	species	0.98844	assigned	
+asv_000506	blast	Tylosurus crocodilus	species	0.98225	assigned	
+asv_000507	blast	Tylosurus crocodilus	species	0.9881699999999999	assigned	
+asv_000508	blast	Tylosurus crocodilus	species	0.99398	assigned	
+asv_000509	blast	Anguilla	genus	0.97661	low_confidence	
+asv_000510	blast	Anguilla	genus	0.97661	low_confidence	
+asv_000511	blast	Aspidophoroides	genus	0.97619	low_confidence	
+asv_000512	blast	Aspidophoroides monopterygius	species	0.9881	assigned	
+asv_000513	blast	Aspidophoroides	genus	0.97619	low_confidence	
+asv_000514	blast	Chromis	genus	0.97126	low_confidence	
+asv_000515	blast	Chromis	genus	0.9709300000000001	low_confidence	
+asv_000516	blast	Chromis	genus	0.97126	low_confidence	
+asv_000517	blast	Cteniloricaria platystoma	species	0.9883700000000001	assigned	
+asv_000518	blast	Cteniloricaria	genus	0.97674	low_confidence	
+asv_000519	blast	Cteniloricaria platystoma	species	0.98256	assigned	
+asv_000520	blast	Etelis	genus	0.95858	low_confidence	
+asv_000521	blast	Etelis	genus	0.97041	low_confidence	
+asv_000522	blast	Etelis	genus	0.9645	low_confidence	
+asv_000523	blast	Gobiobotia	genus	0.9777800000000001	low_confidence	
+asv_000524	blast	Rhinochimaeridae	family	0.94505	low_confidence	
+asv_000525	blast	Rhinochimaeridae	family	0.9395600000000001	low_confidence	
+asv_000526	blast	Hoplunnis tenuis	species	0.98824	assigned	
+asv_000527	blast	Lyopsetta exilis	species	0.9881699999999999	assigned	
+asv_000528	blast	Pleuronectidae	family	0.9763299999999999	low_confidence	
+asv_000529	blast	Menidia	genus	0.97619	low_confidence	
+asv_000530	blast	Menidia menidia	species	0.9881	assigned	
+asv_000531	blast	Menidia menidia	species	0.9881	assigned	
+asv_000532	blast	Mesopristes	genus	0.97059	low_confidence	
+asv_000533	blast	Mesopristes cancellatus	species	0.98235	assigned	
+asv_000534	blast	Odontobutis obscura	species	0.99387	assigned	
+asv_000535	blast	Pantosteus	genus	0.98256	low_confidence	
+asv_000536	blast	Pantosteus	genus	0.98256	low_confidence	
+asv_000537	blast	Pantosteus	genus	0.98256	low_confidence	
+asv_000538	blast	Anthiadidae	family	0.93293	low_confidence	
+asv_000539	blast	Richardsonius	genus	0.9772700000000001	low_confidence	
+asv_000540	blast	Richardsonius	genus	0.99429	low_confidence	
+asv_000541	blast	Richardsonius	genus	0.98295	low_confidence	
+asv_000542	blast	Sicydium salvini	species	0.9878	assigned	
+asv_000543	blast	Sicydium salvini	species	0.9817100000000001	assigned	
+asv_000544	blast	Sicydium	genus	0.9756100000000001	low_confidence	
+asv_000545	blast	Syncrossus	genus	0.9764700000000001	low_confidence	
+asv_000546	blast	Tachysurus tokiensis	species	0.9826600000000001	assigned	
+asv_000547	blast	Aphyocypris	genus	0.9830500000000001	low_confidence	
+asv_000548	blast	Barbatula	genus	0.97076	low_confidence	
+asv_000549	blast	Benthocometes robustus	species	0.9883	assigned	
+asv_000550	blast		unresolved	0.85119	unresolved	
+asv_000551	blast		unresolved	0.84524	unresolved	
+asv_000552	blast	Catostomus	genus	0.9764700000000001	low_confidence	
+asv_000553	blast	Catostomus	genus	0.96512	low_confidence	
+asv_000554	blast	Hypophthalmichthys	genus	0.9887	low_confidence	
+asv_000555	blast	Chromis	genus	0.9763299999999999	low_confidence	
+asv_000556	blast	Chromis	genus	0.9763299999999999	low_confidence	
+asv_000557	blast	Chromis	genus	0.97006	low_confidence	
+asv_000558	blast	Cynoglossus	genus	0.95833	low_confidence	
+asv_000559	blast	Cynoglossus	genus	0.95238	low_confidence	
+asv_000560	blast	Eopsetta	genus	0.97619	low_confidence	
+asv_000561	blast	Fundulus diaphanus	species	0.98214	assigned	
+asv_000562	blast	Fundulus	genus	0.97619	low_confidence	
+asv_000563	blast	Leuciscidae	family	0.97714	low_confidence	
+asv_000564	blast	Leuciscidae	family	0.97143	low_confidence	
+asv_000565	blast	Leuciscidae	family	0.97143	low_confidence	
+asv_000566	blast	Gorgasia	genus	0.9763299999999999	low_confidence	
+asv_000567	blast	Gorgasia galzini	species	0.9881699999999999	assigned	
+asv_000568	blast	Gymnogobius	genus	0.9759	low_confidence	
+asv_000569	blast	Hapalogenys nigripinnis	species	0.98256	assigned	
+asv_000570	blast	Synaphobranchidae	family	0.9711	low_confidence	
+asv_000571	blast	Hybognathus	genus	0.9772700000000001	low_confidence	
+asv_000572	blast	Hybognathus amarus	species	0.9886400000000001	assigned	
+asv_000573	blast	Hybognathus	genus	0.9772700000000001	low_confidence	
+asv_000574	blast	Xenocyprididae	family	0.9497199999999999	low_confidence	
+asv_000575	blast	Kaupichthys nuchalis	species	0.9883	assigned	
+asv_000576	blast	Kaupichthys nuchalis	species	0.98246	assigned	
+asv_000577	blast	Kaupichthys nuchalis	species	0.98246	assigned	
+asv_000578	blast	Lampanyctus crocodilus	species	0.98225	assigned	
+asv_000579	blast	Macquaria australasica	species	0.98824	assigned	
+asv_000580	blast	Macquaria	genus	0.9764700000000001	low_confidence	
+asv_000581	blast	Macquaria australasica	species	0.98214	assigned	
+asv_000582	blast	Pleuronectidae	family	0.98225	low_confidence	
+asv_000583	blast	Mugilogobius chulae	species	0.98214	assigned	
+asv_000584	blast	Mugilogobius chulae	species	0.98214	assigned	
+asv_000585	blast	Mugilogobius chulae	species	0.98214	assigned	
+asv_000586	blast	Nezumia	genus	0.97619	low_confidence	
+asv_000587	blast	Nezumia	genus	0.97619	low_confidence	
+asv_000588	blast	Noturus miurus	species	0.98235	assigned	
+asv_000589	blast	Noturus miurus	species	0.98824	assigned	
+asv_000590	blast	Ostorhinchus fasciatus	species	0.98214	assigned	
+asv_000591	blast	Ostorhinchus	genus	0.97619	low_confidence	
+asv_000592	blast	Philypnodon	genus	0.9647100000000001	low_confidence	
+asv_000593	blast	Philypnodon	genus	0.9764700000000001	low_confidence	
+asv_000594	blast	Philypnodon	genus	0.97059	low_confidence	
+asv_000595	blast	Poeciliopsis monacha	species	0.98225	assigned	
+asv_000596	blast	Poeciliopsis	genus	0.9763299999999999	low_confidence	
+asv_000597	blast	Poeciliopsis monacha	species	0.9881699999999999	assigned	
+asv_000598	blast	Polyprion	genus	0.9763299999999999	low_confidence	
+asv_000599	blast	Polyprion americanus	species	0.9881699999999999	assigned	
+asv_000600	blast	Polyprion americanus	species	0.9881699999999999	assigned	
+asv_000601	blast	Priolepis hipoliti	species	0.9881699999999999	assigned	
+asv_000602	blast	Priolepis	genus	0.9763299999999999	low_confidence	
+asv_000603	blast	Prionotus carolinus	species	0.98235	assigned	
+asv_000604	blast	Prionotus carolinus	species	0.98824	assigned	
+asv_000605	blast	Prionotus carolinus	species	0.98824	assigned	
+asv_000606	blast	Loricariidae	family	0.92982	low_confidence	
+asv_000607	blast	Loricariidae	family	0.9239799999999999	low_confidence	
+asv_000608	blast	Rhinogobius	genus	0.9881699999999999	low_confidence	
+asv_000609	blast	Risor	genus	0.95833	low_confidence	
+asv_000610	blast	Risor	genus	0.9526600000000001	low_confidence	
+asv_000611	blast	Risor	genus	0.9526600000000001	low_confidence	
+asv_000612	blast	Sarotherodon melanotheron	species	0.98214	assigned	
+asv_000613	blast	Sarotherodon melanotheron	species	0.98214	assigned	
+asv_000614	blast	Sarotherodon	genus	0.97619	low_confidence	
+asv_000615	blast	Schistura	genus	0.9826600000000001	low_confidence	
+asv_000616	blast	Serranidae	family	0.9473699999999999	low_confidence	
+asv_000617	blast	Serranidae	family	0.9356699999999999	low_confidence	

@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Selar boops",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Ox-eye Scad",
+  "common_names": [
+   "Yellowband Scad"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Carangidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Selar boops, the oxeye scad, is a species of ray-finned fish in the family Carangidae, the scads, jacks and trevallies. It is found in the Indo-Pacific. It is an important species for fisheries in some parts of its range.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Selar_boops_Cape_York.jpg/330px-Selar_boops_Cape_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Selar_boops",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 1315
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 151
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 101
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 73
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 52
+   },
+   {
+    "country": "Papua New Guinea",
+    "code": "PG",
+    "records": 26
+   },
+   {
+    "country": "Solomon Islands",
+    "code": "SB",
+    "records": 24
+   },
+   {
+    "country": "Myanmar",
+    "code": "MM",
+    "records": 13
+   }
+  ],
+  "occurrence_count": 1859,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2391003",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126813",
+   "wikipedia": "https://en.wikipedia.org/wiki/Selar_boops",
+   "fishbase": "https://www.fishbase.se/summary/Selar-boops.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:52:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1,
+  "confidence": 0.8482256531715393,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Selar boops",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Selar boops",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Selar boops",
+    "rank": "species",
+    "identity": 0.98824,
+    "agrees": true
+   }
+  ]
+ }
+}

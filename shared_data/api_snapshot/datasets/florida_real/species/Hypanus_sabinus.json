@@ -1,0 +1,166 @@
+{
+ "info": {
+  "name": "Hypanus sabinus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic stingray",
+  "common_names": [],
+  "class": "Elasmobranchii",
+  "order": "Myliobatiformes",
+  "family": "Dasyatidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Atlantic stingray is a species of stingray in the family Dasyatidae, common along the Atlantic coast of North America from the Chesapeake Bay to Mexico, including brackish and freshwater habitats. It may be distinguished from other stingrays in the area by its relatively elongated snout. This species is of little commercial importance, other than for sale in the aquarium industry.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dasyatis_sabina_florida.jpg/330px-Dasyatis_sabina_florida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Atlantic_stingray",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 59204
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 128
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 109
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 4
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 3
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 3
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 3
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 59549,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/9245001",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042864",
+   "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_stingray",
+   "fishbase": "https://www.fishbase.se/summary/Hypanus-sabinus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:31:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 60,
+  "confidence": 0.9426515698432922,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 5
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 29
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 6
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 5
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 2
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 7
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Hypanus sabinus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Hypanus sabinus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Hypanus sabinus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

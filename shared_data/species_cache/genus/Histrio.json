@@ -1,0 +1,79 @@
+{
+  "name": "Histrio",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sargassum Fishes",
+  "common_names": [],
+  "family": "Antennariidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The sargassum fish, anglerfish, or frog fish is a species of marine ray-finned fish belonging to the family Antennariidae, the frogfishes, the only species in the genus Histrio. It lives among Sargassum seaweed which floats in subtropical oceans. The scientific name comes from the Latin histrio meaning a stage player or actor and refers to the fish's feeding behaviour.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Histrio_histrio.jpg/330px-Histrio_histrio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sargassum_fish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 40547
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 320
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 318
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 239
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 192
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 133
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 127
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 72
+    }
+  ],
+  "occurrence_count": 43311,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/9439075",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125791",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sargassum_fish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:30:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

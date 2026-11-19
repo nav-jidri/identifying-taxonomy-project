@@ -1,0 +1,65 @@
+{
+  "name": "Catostomus catostomus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longnose sucker",
+  "common_names": [
+    "Jasper Longnose Sucker",
+    "Red Sucker",
+    "Redside Sucker",
+    "Black Sucker",
+    "Finescale Sucker"
+  ],
+  "family": "Catostomidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The longnose sucker is a species of cypriniform freshwater fish in the family Catostomidae. It is native to North America from the northern United States to the top of the continent. It is also found in Russia in rivers of eastern Siberia, and is one of only two species of sucker native to Asia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Longnose_sucker.jpg/330px-Longnose_sucker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Longnose_sucker",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 4729
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 3840
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 22
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 8913,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4286868",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158706",
+    "wikipedia": "https://en.wikipedia.org/wiki/Longnose_sucker",
+    "fishbase": "https://www.fishbase.se/summary/Catostomus-catostomus.html"
+  },
+  "fetched_at": "2026-11-18T22:17:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

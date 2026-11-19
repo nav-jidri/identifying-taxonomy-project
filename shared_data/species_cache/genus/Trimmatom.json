@@ -1,0 +1,79 @@
+{
+  "name": "Trimmatom",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Trimmatom is a genus of gobies native to the Indian Ocean and the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Trimmatom",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 272
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 163
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 111
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 56
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 52
+    },
+    {
+      "country": "British Indian Ocean Territory",
+      "code": "IO",
+      "records": 45
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 43
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 36
+    }
+  ],
+  "occurrence_count": 1062,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377151",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205437",
+    "wikipedia": "https://en.wikipedia.org/wiki/Trimmatom",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

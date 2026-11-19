@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Melanostigma atlanticum",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic soft pout",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Zoarcidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 3049
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 661
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 80
+   },
+   {
+    "country": "Ireland",
+    "code": "IE",
+    "records": 26
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 23
+   },
+   {
+    "country": "Greenland",
+    "code": "GL",
+    "records": 21
+   },
+   {
+    "country": "Western Sahara",
+    "code": "EH",
+    "records": 5
+   },
+   {
+    "country": "Iceland",
+    "code": "IS",
+    "records": 4
+   }
+  ],
+  "occurrence_count": 3926,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5209502",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127120",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Melanostigma-atlanticum.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:36:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 36,
+  "confidence": 0.7921235942178302,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 5
+   },
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 31
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Melanostigma atlanticum",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Melanostigma atlanticum",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Melanostigma atlanticum",
+    "rank": "species",
+    "identity": 0.9880200000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

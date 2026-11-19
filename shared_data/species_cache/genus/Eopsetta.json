@@ -1,0 +1,78 @@
+{
+  "name": "Eopsetta",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 27741
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 530
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 291
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 250
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 12
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 3
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 28949,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2409233",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269080",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

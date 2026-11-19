@@ -1,0 +1,52 @@
+{
+  "name": "Beaufortia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Balitoridae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 71
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 13
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 102,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2358728",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:45+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

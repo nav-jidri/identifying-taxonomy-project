@@ -1,0 +1,79 @@
+{
+  "name": "Myrophis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Worm Eels",
+  "common_names": [],
+  "family": "Ophichthidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Myrophis is a genus of eels in the snake eel family Ophichthidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Myrophis%2C_Larval_Head_%28Worm_Eel%29.jpg/330px-Myrophis%2C_Larval_Head_%28Worm_Eel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Myrophis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3770
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 323
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 318
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 311
+    },
+    {
+      "country": "Barbados",
+      "code": "BB",
+      "records": 223
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 181
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 128
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 123
+    }
+  ],
+  "occurrence_count": 6128,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2403413",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158641",
+    "wikipedia": "https://en.wikipedia.org/wiki/Myrophis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:39:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

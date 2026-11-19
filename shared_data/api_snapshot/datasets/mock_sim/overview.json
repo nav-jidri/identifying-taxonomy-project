@@ -1,0 +1,189 @@
+{
+ "dataset": {
+  "id": "mock_sim",
+  "name": "Simulated community",
+  "location": "Simulated sampling sites (no real location)",
+  "description": "Simulated eDNA communities with known composition, including species missing from the reference.",
+  "is_simulated": true,
+  "citation": null,
+  "n_samples": 10,
+  "n_asvs": 617
+ },
+ "counts": {
+  "species": 126,
+  "genus_or_family": 169,
+  "unknown_groups": 102,
+  "samples": 10
+ },
+ "samples": [
+  {
+   "sample_id": "mock_S01",
+   "site": null,
+   "lat": 19.185,
+   "lon": -69.73,
+   "date": "2023-05-22",
+   "reads": 20002
+  },
+  {
+   "sample_id": "mock_S02",
+   "site": null,
+   "lat": 23.636,
+   "lon": -74.915,
+   "date": "2023-06-08",
+   "reads": 20001
+  },
+  {
+   "sample_id": "mock_S03",
+   "site": null,
+   "lat": 21.368,
+   "lon": -71.6,
+   "date": "2023-08-14",
+   "reads": 20000
+  },
+  {
+   "sample_id": "mock_S04",
+   "site": null,
+   "lat": 19.03,
+   "lon": -75.467,
+   "date": "2023-10-08",
+   "reads": 20002
+  },
+  {
+   "sample_id": "mock_S05",
+   "site": null,
+   "lat": 16.029,
+   "lon": -62.678,
+   "date": "2023-01-19",
+   "reads": 19996
+  },
+  {
+   "sample_id": "mock_S06",
+   "site": null,
+   "lat": 13.103,
+   "lon": -64.981,
+   "date": "2023-05-24",
+   "reads": 20000
+  },
+  {
+   "sample_id": "mock_S07",
+   "site": null,
+   "lat": 20.982,
+   "lon": -71.442,
+   "date": "2023-10-16",
+   "reads": 20000
+  },
+  {
+   "sample_id": "mock_S08",
+   "site": null,
+   "lat": 10.888,
+   "lon": -72.769,
+   "date": "2023-06-07",
+   "reads": 19999
+  },
+  {
+   "sample_id": "mock_S09",
+   "site": null,
+   "lat": 22.196,
+   "lon": -77.854,
+   "date": "2023-03-26",
+   "reads": 19999
+  },
+  {
+   "sample_id": "mock_S10",
+   "site": null,
+   "lat": 22.938,
+   "lon": -71.396,
+   "date": "2023-08-26",
+   "reads": 19999
+  }
+ ],
+ "top_species": [
+  {
+   "name": "Hoplunnis tenuis",
+   "common_name": "Spotted pike-conger",
+   "reads": 3783
+  },
+  {
+   "name": "Echidna leucotaenia",
+   "common_name": "White-banded Moray Eel",
+   "reads": 2600
+  },
+  {
+   "name": "Menidia menidia",
+   "common_name": "Atlantic silverside",
+   "reads": 2530
+  },
+  {
+   "name": "Micropterus dolomieu",
+   "common_name": "Smallmouth bass",
+   "reads": 2194
+  },
+  {
+   "name": "Caraibops trispinosus",
+   "common_name": "Threespined bass",
+   "reads": 2190
+  },
+  {
+   "name": "Brachyplatystoma juruense",
+   "common_name": "Dourade zebra",
+   "reads": 2143
+  },
+  {
+   "name": "Ctenolabrus rupestris",
+   "common_name": "Goldsinny wrasse",
+   "reads": 1868
+  },
+  {
+   "name": "Eumecichthys fiski",
+   "common_name": "Unicorn crestfish",
+   "reads": 1763
+  },
+  {
+   "name": "Lophiodes insidiator",
+   "common_name": "Natal Monkfish",
+   "reads": 1756
+  },
+  {
+   "name": "Polypterus ornatipinnis",
+   "common_name": "Ornate Bichir",
+   "reads": 1573
+  }
+ ],
+ "top_dna": [
+  {
+   "taxon": "Lutjanus",
+   "rank": "genus",
+   "common_name": "Common Snappers",
+   "reads": 6131
+  },
+  {
+   "taxon": "Leptobotia",
+   "rank": "genus",
+   "common_name": null,
+   "reads": 4130
+  },
+  {
+   "taxon": "Halichoeres",
+   "rank": "genus",
+   "common_name": "Wrasses",
+   "reads": 3928
+  },
+  {
+   "taxon": "Hoplunnis tenuis",
+   "rank": "species",
+   "common_name": "Spotted pike-conger",
+   "reads": 3783
+  },
+  {
+   "taxon": "Acanthurus",
+   "rank": "genus",
+   "common_name": "Common Surgeonfishes",
+   "reads": 3332
+  }
+ ],
+ "agreement": {
+  "compared_with": "MMseqs2",
+  "shared_species_calls": 153,
+  "agree": 153
+ }
+}

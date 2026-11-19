@@ -1,0 +1,82 @@
+{
+ "info": {
+  "name": "Clariger cosmurus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 171
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 184,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2376072",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280205",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Clariger-cosmurus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:19:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 431,
+  "confidence": 0.9734969457174951,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 431
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Clariger cosmurus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Clariger",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Clariger",
+    "rank": "genus",
+    "identity": 0.9760500000000001,
+    "agrees": false
+   }
+  ]
+ }
+}

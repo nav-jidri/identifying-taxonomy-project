@@ -1,0 +1,81 @@
+{
+  "name": "Heptranchias",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "sevengill shark",
+  "common_names": [
+    "sharpnose sevengill sharks"
+  ],
+  "family": "Hexanchidae",
+  "order": "Hexanchiformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Heptranchias is a genus of sharks in the family Hexanchidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sharpnose_sevengill_shark_%28_Heptranchias_perlo_%29.jpg/330px-Sharpnose_sevengill_shark_%28_Heptranchias_perlo_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Heptranchias",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 521
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 206
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 120
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 117
+    },
+    {
+      "country": "Gabon",
+      "code": "GA",
+      "records": 81
+    },
+    {
+      "country": "Ghana",
+      "code": "GH",
+      "records": 77
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 74
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 72
+    }
+  ],
+  "occurrence_count": 2221,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2420585",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105738",
+    "wikipedia": "https://en.wikipedia.org/wiki/Heptranchias",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:29:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

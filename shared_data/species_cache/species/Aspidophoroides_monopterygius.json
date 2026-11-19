@@ -1,0 +1,82 @@
+{
+  "name": "Aspidophoroides monopterygius",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Alligatorfish",
+  "common_names": [
+    "Aleutian alligatorfish",
+    "Atlantic alligatorfish"
+  ],
+  "family": "Agonidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The alligatorfish, also known commonly as the Aleutian alligatorfish and the Atlantic alligatorfish, is a fish in the family Agonidae. It was described by Marcus Elieser Bloch in 1786. It is a marine, temperate water-dwelling fish which is known from the northwestern Atlantic Ocean, including western Greenland; Labrador, Canada; and Cape Cod, Massachusetts, USA. It dwells at a depth range of 0–695 metres, most often around 60–150 m, and inhabits sand and mud bottoms mostly on the lower continental shelf all year. It prefers a temperature range of -1.07 to 2.52 °C. Males can reach a maximum total length of 22 centimetres, but more commonly reach a TL of 14.2 cm.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Aspidophoroides_monopterygius.jpg/330px-Aspidophoroides_monopterygius.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Alligatorfish",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 16053
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 2421
+    },
+    {
+      "country": "Greenland",
+      "code": "GL",
+      "records": 234
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 34
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 20
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 6
+    },
+    {
+      "country": "Saint Pierre and Miquelon",
+      "code": "PM",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 18909,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2337193",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159459",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alligatorfish",
+    "fishbase": "https://www.fishbase.se/summary/Aspidophoroides-monopterygius.html"
+  },
+  "fetched_at": "2026-11-18T22:13:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Sphyrnidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Hammerhead shark",
+  "common_names": [
+    "Hammerhead and Winghead Sharks",
+    "bonnethead",
+    "bonnethead sharks",
+    "hammerhead",
+    "scoophead shark"
+  ],
+  "family": "Sphyrnidae",
+  "order": "Carcharhiniformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": "The hammerhead sharks are a group of sharks that form the family Sphyrnidae, named for the unusual and distinctive form of their heads, which are flattened and laterally extended into a cephalofoil. The shark's eyes are placed one on each end of this T-shaped structure, with their small mouths directly centered and underneath. Most hammerhead species are placed in the genus Sphyrna, while the winghead shark is placed in its own genus, Eusphyra. Many different—but not necessarily mutually exclusive—functions have been postulated for the cephalofoil, including sensory reception, manoeuvering, and prey manipulation. The cephalofoil gives the shark superior binocular vision and depth perception, as well as increased surface area for electroreceptors.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Scalloped_Hammerhead_Shark_Sphyrna_Lewini_%28226845659%29.jpeg/330px-Scalloped_Hammerhead_Shark_Sphyrna_Lewini_%28226845659%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Hammerhead_shark",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 55705
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 14995
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2065
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1818
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 1334
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 1025
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 946
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 603
+    }
+  ],
+  "occurrence_count": 89424,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2207",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105694",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hammerhead_shark",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

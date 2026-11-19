@@ -1,0 +1,83 @@
+{
+  "name": "Siganidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Foxfaces",
+  "common_names": [
+    "Rabbitfishes",
+    "Spinefoots",
+    "spinefishes"
+  ],
+  "family": "Siganidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Siganidae, the rabbitfishes, are a small family of ray-finned fishes in the order Perciformes. The only extant genus is Siganus, the rabbitfish and spinefoot. However, a number of genera are known from fossils.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2_Siganus_rivulatus_Creta2011_7597c.JPG/330px-2_Siganus_rivulatus_Creta2011_7597c.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Siganidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 27682
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 25995
+    },
+    {
+      "country": "Greece",
+      "code": "GR",
+      "records": 4021
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 3700
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 3684
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 2994
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 2729
+    },
+    {
+      "country": "Malta",
+      "code": "MT",
+      "records": 2448
+    }
+  ],
+  "occurrence_count": 97774,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5066",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125562",
+    "wikipedia": "https://en.wikipedia.org/wiki/Siganidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:02:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

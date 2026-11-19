@@ -1,0 +1,82 @@
+{
+  "name": "Congridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Conger Eel",
+  "common_names": [
+    "Conger and garden eels",
+    "Congers",
+    "garden eels"
+  ],
+  "family": "Congridae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 37404
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 21461
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 10931
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 9224
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5799
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 5070
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4835
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 4376
+    }
+  ],
+  "occurrence_count": 133915,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2951",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125427",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:59:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

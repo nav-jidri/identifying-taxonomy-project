@@ -1,0 +1,79 @@
+{
+  "name": "Paralichthys albigutta",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gulf flounder",
+  "common_names": [],
+  "family": "Paralichthyidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The Gulf flounder is a species of saltwater flounder.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Gulf_flounder_fish.jpg/330px-A_Gulf_flounder_fish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gulf_flounder",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 32007
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 443
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 41
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 38
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 5
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "records": 2
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 32575,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408884",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158825",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gulf_flounder",
+    "fishbase": "https://www.fishbase.se/summary/Paralichthys-albigutta.html"
+  },
+  "fetched_at": "2026-11-18T22:44:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,9 @@
+{
+ "reference_species": 7466,
+ "methods": [
+  "Our model",
+  "CNN only",
+  "MMseqs2",
+  "BLAST"
+ ]
+}

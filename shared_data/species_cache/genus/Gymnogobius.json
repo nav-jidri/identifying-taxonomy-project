@@ -1,0 +1,69 @@
+{
+  "name": "Gymnogobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Gymnogobius is a genus of gobies found in marine, brackish and fresh waters of Asia and the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gymnogobius_petschiliensis_%28Shizuoka%2C_Japan%29.jpg/330px-Gymnogobius_petschiliensis_%28Shizuoka%2C_Japan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Gymnogobius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 17720
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 8277
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 187
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 9
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 26789,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376318",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269292",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gymnogobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:28:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

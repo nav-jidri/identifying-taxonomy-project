@@ -1,0 +1,53 @@
+{
+  "name": "Retropinna",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Retropinnidae",
+  "order": "Osmeriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 29543
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 6191
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 35780,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2410421",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270714",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:49:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Hoplunnis tenuis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spotted pike-conger",
+  "common_names": [
+    "Conger Eel",
+    "Freckled Pike-Conger",
+    "Pike-conger Eel"
+  ],
+  "family": "Nettastomatidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The spotted pike-conger, also known as the conger eel in Cuba, is an eel in the family Nettastomatidae. It was described by Isaac Ginsburg in 1951. It is a marine, deep water-dwelling eel which is known from the western Atlantic Ocean, including the Gulf of Mexico and the Straits of Florida, USA. It dwells at a depth range of 130 to 420 meters, and inhabits benthic sediments of mud. Males can reach a maximum total length of 46 centimeters (18 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spotted_pike-conger",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 215
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 92
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 30
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 8
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 7
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 7
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 7
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 7
+    }
+  ],
+  "occurrence_count": 494,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2402939",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158591",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spotted_pike-conger",
+    "fishbase": "https://www.fishbase.se/summary/Hoplunnis-tenuis.html"
+  },
+  "fetched_at": "2026-11-18T22:30:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

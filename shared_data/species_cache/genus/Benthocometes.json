@@ -1,0 +1,78 @@
+{
+  "name": "Benthocometes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 43
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 27
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 24
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 12
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 11
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 9
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 9
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 8
+    }
+  ],
+  "occurrence_count": 186,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2346001",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125858",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

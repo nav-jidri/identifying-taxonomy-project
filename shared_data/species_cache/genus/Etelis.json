@@ -1,0 +1,78 @@
+{
+  "name": "Etelis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ruby Snappers",
+  "common_names": [],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Mayotte",
+      "code": "YT",
+      "records": 1133
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 433
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 289
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 278
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 238
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "SB",
+      "records": 219
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 55
+    },
+    {
+      "country": "Seychelles",
+      "code": "SC",
+      "records": 53
+    }
+  ],
+  "occurrence_count": 3463,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2385133",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159788",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:25:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

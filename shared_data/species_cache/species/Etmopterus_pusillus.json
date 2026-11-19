@@ -1,0 +1,81 @@
+{
+  "name": "Etmopterus pusillus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Smooth lanternshark",
+  "common_names": [
+    "Slender lanternshark"
+  ],
+  "family": "Etmopteridae",
+  "order": "Squaliformes",
+  "class": "Elasmobranchii",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The smooth lanternshark or slender lanternshark is a species of dogfish shark in the family Etmopteridae, found widely in the Atlantic and Pacific Oceans. It inhabits benthic environments at a depth of 274–1,000 m (899–3,281 ft), and pelagic environments at a depth of 0–708 m (0–2,323 ft). The smooth lanternshark forms a species group with the larger blurred lanternshark, both of which are distinguished from other members of their family by small, irregularly arranged dermal denticles with a truncated shape. This species has a slender, dark brown body with an indistinct black band on the sides over the pelvic fins, and reaches 50 cm (20 in) in length. This slow-growing, ovoviviparous shark feeds on smaller squid, fishes, and fish eggs. Smooth lanternsharks are often caught as bycatch in eastern Atlantic and Japanese commercial fisheries. The International Union for Conservation of Nature (IUCN) has evaluated this species as of Least Concern because of its wide distribution and limited threats.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Smooth_lanternshark_nmfs.jpg/330px-Smooth_lanternshark_nmfs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Smooth_lanternshark",
+  "top_countries": [
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 368
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 170
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 119
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 90
+    },
+    {
+      "country": "Gabon",
+      "code": "GA",
+      "records": 81
+    },
+    {
+      "country": "Ghana",
+      "code": "GH",
+      "records": 81
+    },
+    {
+      "country": "Liberia",
+      "code": "LR",
+      "records": 81
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 73
+    }
+  ],
+  "occurrence_count": 1780,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2421031",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105912",
+    "wikipedia": "https://en.wikipedia.org/wiki/Smooth_lanternshark",
+    "fishbase": "https://www.fishbase.se/summary/Etmopterus-pusillus.html"
+  },
+  "fetched_at": "2026-11-18T22:25:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

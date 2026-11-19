@@ -1,0 +1,110 @@
+{
+ "info": {
+  "name": "Lophiodes insidiator",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Natal Monkfish",
+  "common_names": [
+   "Natal angler",
+   "Natal monk"
+  ],
+  "class": "Teleostei",
+  "order": "Lophiiformes",
+  "family": "Lophiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 36
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 32
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 26
+   },
+   {
+    "country": "Madagascar",
+    "code": "MG",
+    "records": 25
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 20
+   },
+   {
+    "country": "New Caledonia",
+    "code": "NC",
+    "records": 4
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 149,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2415053",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217836",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Lophiodes-insidiator.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:34:45+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1756,
+  "confidence": 0.8949753662108831,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 1756
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Lophiodes insidiator",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Lophiodes",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Lophiodes",
+    "rank": "genus",
+    "identity": 0.9764700000000001,
+    "agrees": false
+   }
+  ]
+ }
+}

@@ -244,3 +244,33 @@
 - Completeness v2 (3 reps): CNN species 0.418 / 0.392 / 0.301 / 0.212 and genus 0.802 / 0.713 / 0.608 / 0.468 at 0 / 20 / 40 / 60% removed; soft Shannon error 0.23-0.26 (flat).
 - Real data (v2): 68 species / 29 genus / 2 family / 5 unresolved; hard CNN Shannon median 2.315 (v1 1.387; MMseqs2/BLAST 1.376) because asv_000001 (302,631 reads) is now a genus call; soft 1.595. One new species disagreement (asv_000032).
 - Figures: scripts/figures fixed (PR #27) and regenerated in data/runs/figures.
+
+## 2026-11-18 — cnn_verified (branch feat/verified-species, not merged)
+- src/models/verify.py: a CNN species call is kept only if the ASV aligns (BLASTn megablast against the train+val database, max_target_seqs 1000, coverage >= 0.9) to a reference sequence of that species with identity >= id_min; otherwise genus/family fallback with tau_genus / tau_family. `classify.py` now exposes `cnn_probabilities` (predictions unchanged, checked identical on mock_val). `cnn_verified` added to the allowed methods in AI_CONTEXT.md.
+- id_min chosen on data/mock_val from {0.97 ... 0.99} by 0.5 * (known correct at species + novel not named at species): 0.97 (score 0.637; 0.975 0.628, 0.98 0.595, 0.985 0.556, 0.99 0.514); saved as verify_identity in data/reference_v2/model/config.json (local; the copy in shared_data/models/v2 does not have it).
+- mock_val, all ASVs: cnn species 0.309, cnn_verified 0.293; novel named at species 12.2% -> 7.3% (10 -> 6 of 82); genus/family unchanged.
+- cnn_verified follow-up (same branch): id_min sweep extended to 0.93-0.99 on mock_val -> 0.97 again (0.6372; 0.95 0.6368), saved in data/reference_v2 and shared_data/models/v2 config.json. Final mock: novel named as known species cnn 28.9% (26) -> cnn_verified 18.9% (17), mmseqs2/blast 7.8% (7); species all 0.389 -> 0.355. Pipeline accepts method cnn_verified (src/pipeline/run.py; "cnn_verified" added to the allowed methods of src/diversity/metrics.py, which only warned before). Real data: 68 -> 64 species calls, 4 downgraded (asv_000032, 052, 071, 080). shared_data/runs refreshed.
+
+## 2026-11-19 — F1 species info lookup
+- Branch: feat/species-info. New: src/species_info/{sources,lookup,prefill}.py, tests/test_species_info.py, shared_data/species_cache/ (244 JSON files, ~1 MB).
+- Live smoke test (Mugil curema, Gobiosoma, Ariidae): GBIF v1 match, vernacularNames, iucnRedListCategory, occurrence facet; WoRMS AphiaRecordsByName; Wikipedia REST summary all returned 200. Adaptations: GBIF `class` is null for fishes, so class comes from WoRMS; WoRMS may return several records (accepted one is used); vernacular names filtered to English; GBIF IUCN "NOT_EVALUATED" stored as null.
+- Prefill on real_run + mock_run (cnn_verified, mmseqs2, blast): 97 species, 87 genus, 60 family. All three sources: 36/51/33; partial: 61/36/27; none failed. Most partial results lack a Wikipedia page.
+- Tests: full suite run before merge. Open issue: a monotypic genus resolves to its species' Wikipedia page, so genus descriptions can repeat the species text.
+
+## 2026-11-19 — F2 species-info fixes, service layer, API snapshot
+- Branch: feat/api-service. Changed: src/species_info/{sources,lookup,prefill,quality}.py, new src/api/{service,export}.py, docs/API_CONTRACT.md, docs/SPECIES_INFO_QUALITY.md, tests/test_species_info.py, tests/test_api_service.py, shared_data/species_cache (629+ files, 2.5 MB), shared_data/api_snapshot (187 files, 1.1 MB), pyproject/uv.lock (pycountry).
+- Species info: deduped common names, ISO country names, readable IUCN text, accepted-name/also_known_as, disambiguation skip, monotypic_of, live_first/cache_only modes (env SPECIES_INFO_MODE), parallel prefill (8 threads). Wikipedia needs a 2-slot limit (429s otherwise); full prefill 632 taxa took 51 min. 423 taxa have all three sources.
+- Link check of the first cache (before the fixes): 116 of 244 links were missing or differed from a fresh lookup (e.g. Cyprinidae pointed to "Animal" via a common-name fallback; now rejected unless the page mentions the taxon). Acropomatidae itself was correct in the file; the earlier F1 report quoted it wrongly.
+- Tests: full suite 170 passed. Open issues: monotypic genera are only detected when the page text names a species of that genus (Leiostomus still shows "spot"); 3 taxa not in GBIF backbone (Alpinocottus, Alpinocottus poecilopus, Inu saikaiensis) have no data.
+
+## 2026-11-19 — API fixes found while connecting the frontend
+- Branch: feat/api-server (not committed). Changed: src/species_info/{sources,lookup}.py, tests/test_species_info.py, tests/test_api_server.py, pyproject.toml/uv.lock (dev: httpx).
+- GBIF's "ZZ" (records with no known country) no longer appears in top_countries: dropped in sources.gbif (facetLimit 9, keeps 8) and when reading cache files saved before the fix, so the 204 cached files that contain it need no rewrite.
+- tests/test_api_server.py could not be collected (starlette TestClient needs httpx); httpx added as a dev dependency. Its expected Mugil genus reads were stale (302,631 = asv_000001 alone); with cnn_verified a second Mugil ASV is also a genus call, giving 305,133 from shared_data/runs/real_run.
+- End-to-end check with the React frontend (VITE_API_URL=http://localhost:8000, port 3000): uploading the Florida FASTA + counts + samples ran the full pipeline in ~26 s and reproduced florida_real exactly (46 species, 25 genus/family, 12 unknown groups, 21 samples, MMseqs2 agreement 59/59); species pages fetched live (spot: 168,428 GBIF records).
+- Tests: full suite 188 passed. Open issue: CORS allows only localhost:3000 and :5173.
+
+## 2026-11-19 — Repo layout: frontend in the repo
+- Branch: chore/repo-layout (after PR #35, feat/api-server, was merged into develop). New: frontend/ (React + TypeScript, Vite; redesigned UI, ocean landing and underwater pages, reads everything from the API), scripts/dev.sh (API :8000 + frontend :3000). Removed the empty placeholders app/ and notebooks/. .gitignore: *.log, .gemini/. README: run instructions and layout. AI_CONTEXT.md: web app is FastAPI + React; src/api, src/species_info and frontend/ added to the layout (Dev A).
+- Checked: frontend typecheck + build, uv run pytest 188 passed, scripts/dev.sh starts both; uploaded Florida run renders from the API (0 snapshot requests).
+- Open issues: src/ kept as is (renaming it would break every import and Dev B's open branch). frontend/public/snapshot is empty on purpose; the frontend silently falls back to it if the API is down.

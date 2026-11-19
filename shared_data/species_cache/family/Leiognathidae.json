@@ -1,0 +1,82 @@
+{
+  "name": "Leiognathidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ponyfishes",
+  "common_names": [
+    "Slimies",
+    "slipmouths"
+  ],
+  "family": "Leiognathidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Leiognathidae, the ponyfishes, slipmouths or slimys / slimies, are a small family of fishes in the order Acanthuriformes. They inhabit marine and brackish waters in the Indo-Pacific. They can be used in the preparation of bagoong.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lespl_u0.gif/330px-Lespl_u0.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Leiognathidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 49450
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 5737
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 2463
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 2235
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 2117
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1758
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1487
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 871
+    }
+  ],
+  "occurrence_count": 75191,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4283",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125542",
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:00:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

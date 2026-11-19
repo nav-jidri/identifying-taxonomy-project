@@ -1,0 +1,37 @@
+{
+  "name": "Alpinocottus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cottidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Alpinocottus is a genus of freshwater ray-finned fishes belonging to the family Cottidae, the typical sculpins. These fishes are found in Northeast Asia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cottus_poecilopus_Cifra_k%C3%B6l%C3%B6nte.jpg/330px-Cottus_poecilopus_Cifra_k%C3%B6l%C3%B6nte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Alpinocottus",
+  "top_countries": [],
+  "occurrence_count": null,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": null,
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1912696",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alpinocottus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:16:28+00:00",
+  "sources_ok": [
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

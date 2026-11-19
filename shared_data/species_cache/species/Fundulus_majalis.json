@@ -1,0 +1,66 @@
+{
+  "name": "Fundulus majalis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Striped killifish",
+  "common_names": [
+    "Killifish"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The striped killifish, also called the striped mummichog, is a North American species of fundulid killifish. It lives in salt and brackish waters in shallow coastal regions from New Hampshire to Florida, and in the northern Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Striped_killifish%2C_male.jpg/330px-Striped_killifish%2C_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Striped_killifish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3336
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 32
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 6
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 3421,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203628",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159308",
+    "wikipedia": "https://en.wikipedia.org/wiki/Striped_killifish",
+    "fishbase": "https://www.fishbase.se/summary/Fundulus-majalis.html"
+  },
+  "fetched_at": "2026-11-18T22:27:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Carangidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cavallies",
+  "common_names": [
+    "Jacks",
+    "Kingfishes",
+    "Pompanos",
+    "Scads",
+    "Trevallies"
+  ],
+  "family": "Carangidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Carangidae are a family of ray-finned fish that includes the jacks, jack mackerels, runners, trevallies, and scads. It is one of the five families in the suborder Carangoidei.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gfp-crevalle-jack.jpg/330px-Gfp-crevalle-jack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Carangidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 844416
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 835459
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 208064
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 121226
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 73955
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 71303
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 63636
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 61567
+    }
+  ],
+  "occurrence_count": 2657191,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4253",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125523",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carangidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:16:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

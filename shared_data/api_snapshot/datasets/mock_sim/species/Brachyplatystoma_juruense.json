@@ -1,0 +1,109 @@
+{
+ "info": {
+  "name": "Brachyplatystoma juruense",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Dourade zebra",
+  "common_names": [
+   "Zebra Catfish"
+  ],
+  "class": null,
+  "order": "Siluriformes",
+  "family": "Pimelodidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The zebra catfish also or known as Juruense catfish, Gold Zebra Pim or False Tigrinus is a species of catfish of the family Pimelodidae that is native to Amazon and Orinoco River basin of Peri and Rio Juruá, northwestern Brazil, as well as Peru and Venezuela.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Brachyplatystoma_juruense.jpg/330px-Brachyplatystoma_juruense.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Brachyplatystoma_juruense",
+  "top_countries": [
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 178
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 147
+   },
+   {
+    "country": "Peru",
+    "code": "PE",
+    "records": 63
+   },
+   {
+    "country": "Bolivia",
+    "code": "BO",
+    "records": 24
+   },
+   {
+    "country": "Ecuador",
+    "code": "EC",
+    "records": 21
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 7
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 460,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2338844",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Brachyplatystoma_juruense",
+   "fishbase": "https://www.fishbase.se/summary/Brachyplatystoma-juruense.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:15:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 2143,
+  "confidence": 0.9716663956642151,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 2143
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Brachyplatystoma juruense",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Brachyplatystoma juruense",
+    "rank": "species",
+    "identity": 0.9940000000000001,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Brachyplatystoma juruense",
+    "rank": "species",
+    "identity": 0.99429,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Pleuronectidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Dabs",
+  "common_names": [
+    "Halibuts",
+    "Right-eye flounders"
+  ],
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pleuronectidae, also known as righteye flounders, are a family of flounders. They are called \"righteye flounders\" because most species lie on the sea bottom on their left sides, with both eyes on their right sides. The Paralichthyidae are the opposite, with their eyes on the left side. A small number of species in Pleuronectidae can also have their eyes on the left side, notably the members of the genus Platichthys.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pleuronectes_platessa.jpg/330px-Pleuronectes_platessa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pleuronectidae",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1726569
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 815292
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 602555
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 461094
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 422442
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 308097
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 197651
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 190877
+    }
+  ],
+  "occurrence_count": 5246249,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8611",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125579",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pleuronectidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:46:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

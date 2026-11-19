@@ -1,0 +1,79 @@
+{
+  "name": "Catostomus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "common suckers",
+  "common_names": [],
+  "family": "Catostomidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Catostomus is a genus of fish belonging to the family Catostomidae, commonly known as suckers. This genus of fish usually lives in freshwater basins. Most members of the genus are native to North America, but C. catostomus is also found in Russia. A majority of species inhabit western North America, with only C. catostomus, C. commersonii, and C. utawana being found in eastern North America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/White_sucker_01.jpg/330px-White_sucker_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Catostomus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 106923
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 12620
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1179
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 27
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 22
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 8
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 124806,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2359013",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158705",
+    "wikipedia": "https://en.wikipedia.org/wiki/Catostomus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:17:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

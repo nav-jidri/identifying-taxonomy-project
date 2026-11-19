@@ -1,0 +1,84 @@
+{
+  "name": "Sciaenidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Coakers",
+  "common_names": [
+    "Drums",
+    "Drums And Croakers",
+    "Roncadores",
+    "drums or croakers"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Sciaenidae is a family of ray-finned fishes belonging to the order Acanthuriformes. They are commonly called drums or croakers in reference to the repetitive throbbing or drumming sounds they make. The family consists of about 293 to 298 species in about 66 or 67 genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg/330px-Micropogonias_undulatus_RR_072120_0655_%2850142583921%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sciaenidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1179972
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 151086
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 43283
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 32618
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 11016
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 10617
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 10381
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 10176
+    }
+  ],
+  "occurrence_count": 1529613,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5062",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125558",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sciaenidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:52:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

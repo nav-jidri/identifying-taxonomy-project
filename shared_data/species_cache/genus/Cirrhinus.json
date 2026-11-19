@@ -1,0 +1,79 @@
+{
+  "name": "Cirrhinus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cirrhinus is a genus of fish in the family Cyprinidae, the carps and minnows. Members of this genus are native to freshwater in South Asia, Indochina and southern China.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cirrhinus_reba.jpg/330px-Cirrhinus_reba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cirrhinus",
+  "top_countries": [
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 790
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 425
+    },
+    {
+      "country": "Pakistan",
+      "code": "PK",
+      "records": 250
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 155
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 113
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "records": 78
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 61
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "records": 46
+    }
+  ],
+  "occurrence_count": 2232,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8140539",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268775",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cirrhinus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

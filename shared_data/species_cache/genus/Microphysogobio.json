@@ -1,0 +1,78 @@
+{
+  "name": "Microphysogobio",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longnose Gudgeons",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 29830
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1550
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 310
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 140
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 10
+    },
+    {
+      "country": "North Korea",
+      "code": "KP",
+      "records": 1
+    },
+    {
+      "country": "Namibia",
+      "code": "NA",
+      "records": 1
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 32424,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2367312",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269873",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:37:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

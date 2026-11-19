@@ -1,0 +1,81 @@
+{
+  "name": "Chromis",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Chromis Fishes",
+  "common_names": [
+    "Pullers"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Chromis is a genus of fish in the family Pomacentridae. While the term damselfish describes a group of marine fish including more than one genus, Chromis is the largest genus of damselfishes. Certain species within the genus are common in the aquarium trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Chromis_chromis_2.jpg/330px-Chromis_chromis_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chromis",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 365502
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 34646
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 14150
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 14068
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 11349
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 9826
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 9012
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 8186
+    }
+  ],
+  "occurrence_count": 4061842,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5962165",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126045",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chromis",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:18:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

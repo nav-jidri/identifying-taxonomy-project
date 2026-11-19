@@ -1,0 +1,79 @@
+{
+  "name": "Odontobutidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "freshwater sleepers",
+  "common_names": [],
+  "family": "Odontobutidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Freshwater sleepers are a small family, the Odontobutidae, of gobiiform ray-finned fishes native to freshwater rivers flowing into the South China Sea and the northwestern Pacific Ocean. The family consists of about 22 species in six genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Odontobutis_obscura1.jpg/330px-Odontobutis_obscura1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Freshwater_sleeper",
+  "top_countries": [
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 18492
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 5037
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 1308
+    },
+    {
+      "country": "Ukraine",
+      "code": "UA",
+      "records": 822
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 765
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 264
+    },
+    {
+      "country": "Romania",
+      "code": "RO",
+      "records": 165
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "records": 153
+    }
+  ],
+  "occurrence_count": 27995,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8551",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151419",
+    "wikipedia": "https://en.wikipedia.org/wiki/Freshwater_sleeper",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

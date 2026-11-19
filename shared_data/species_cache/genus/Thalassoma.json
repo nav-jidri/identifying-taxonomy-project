@@ -1,0 +1,79 @@
+{
+  "name": "Thalassoma",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Wrasses",
+  "common_names": [],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Thalassoma is a genus of wrasses native to the Atlantic, Indian and Pacific Oceans. Many species occasionally make their way into the aquarium trade.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sunset_Wrasse%2C_Emily_Bay%2C_Kingston_2899%2C_Norfolk_Island_imported_from_iNaturalist_photo_444014203_%28cropped%29.jpg/330px-Sunset_Wrasse%2C_Emily_Bay%2C_Kingston_2899%2C_Norfolk_Island_imported_from_iNaturalist_photo_444014203_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Thalassoma",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 151311
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 24293
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 14053
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 13744
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 8306
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 8141
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 6558
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 6255
+    }
+  ],
+  "occurrence_count": 303319,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2384450",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126024",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thalassoma",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:56:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

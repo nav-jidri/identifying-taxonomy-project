@@ -1,0 +1,83 @@
+{
+  "name": "Mugil trichodon",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fantail Mullet",
+  "common_names": [
+    "Mullet",
+    "Silver Mullet",
+    "Whirligig Mullet",
+    "White Mullet"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 91
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 83
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 32
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 25
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 19
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 12
+    },
+    {
+      "country": "Jamaica",
+      "code": "JM",
+      "records": 10
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 10
+    }
+  ],
+  "occurrence_count": 388,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400602",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273660",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Mugil-trichodon.html"
+  },
+  "fetched_at": "2026-11-18T22:39:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

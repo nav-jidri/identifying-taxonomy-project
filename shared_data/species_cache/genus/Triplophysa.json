@@ -1,0 +1,79 @@
+{
+  "name": "Triplophysa",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Nemacheilidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": true
+  },
+  "description": "Triplophysa is a genus of fish in the family Nemacheilidae found mainly in and around the Qinghai-Tibet Plateau in China, as well as inland waters of the larger part of central Asia. They can be distinguished from other genera of Nemacheilidae by marked sexual dimorphism, including the development of nuptial tubercles on breeding males. Currently, the genus is a mixed assemblage of species. Some lineages have been identified and treated as subgenera, but as Wikipedia follows Fishbase for fish species all but Hedinichthys have been treated as subgenera in Wikipedia, although Kottelat in his revision of the loaches did recognise them as valid. FishBase, however, includes these in Triplophysa without specifying subgenera and treats the names given by Kottelat as synonyms.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Triplophysa_ferganaensis_Shakhimardan_stream%2C_Fergana.jpg/330px-Triplophysa_ferganaensis_Shakhimardan_stream%2C_Fergana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Triplophysa",
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 2487
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "UZ",
+      "records": 165
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 73
+    },
+    {
+      "country": "Tajikistan",
+      "code": "TJ",
+      "records": 51
+    },
+    {
+      "country": "Afghanistan",
+      "code": "AF",
+      "records": 40
+    },
+    {
+      "country": "Pakistan",
+      "code": "PK",
+      "records": 34
+    },
+    {
+      "country": "Kazakhstan",
+      "code": "KZ",
+      "records": 33
+    },
+    {
+      "country": "Kyrgyzstan",
+      "code": "KG",
+      "records": 30
+    }
+  ],
+  "occurrence_count": 3877,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2357225",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271154",
+    "wikipedia": "https://en.wikipedia.org/wiki/Triplophysa",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

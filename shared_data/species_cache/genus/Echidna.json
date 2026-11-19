@@ -1,0 +1,79 @@
+{
+  "name": "Echidna",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Echidna Morays",
+  "common_names": [],
+  "family": "Muraenidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Echidnas, sometimes known as spiny anteaters, are quill-covered monotremes belonging to the family Tachyglossidae, living in Australia and New Guinea. The four extant species of echidnas and the platypus are the only living mammals that lay eggs and the only surviving members of the order Monotremata. The diet of some species consists of ants and termites, but they are not closely related to the American true anteaters or to hedgehogs. Their young are called puggles.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Short-beaked_echidna_in_ANBG.jpg/330px-Short-beaked_echidna_in_ANBG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Echidna",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 878
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 639
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 583
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 577
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 527
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 506
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 432
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 321
+    }
+  ],
+  "occurrence_count": 9113,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2404224",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=206151",
+    "wikipedia": "https://en.wikipedia.org/wiki/Echidna",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:16:41+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

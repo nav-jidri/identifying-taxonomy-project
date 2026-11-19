@@ -1,0 +1,79 @@
+{
+  "name": "Neoepinnula",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Gempylidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Neoepinnula is a genus of snake mackerels, also known as sackfish.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Neoepinnula",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 136
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 127
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 37
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 35
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 28
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 27
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 25
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 25
+    }
+  ],
+  "occurrence_count": 740,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2397762",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159710",
+    "wikipedia": "https://en.wikipedia.org/wiki/Neoepinnula",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:39:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

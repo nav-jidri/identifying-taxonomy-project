@@ -1,0 +1,58 @@
+{
+  "name": "Minytrema",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "spotted suckers",
+  "common_names": [],
+  "family": "Catostomidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The spotted sucker is a species of sucker (fish) that is native to eastern North America. The spotted sucker inhabits deep pools of small to medium rivers over clay, sand or gravel. They are occasionally found in creeks and large rivers. Through its life stages, the spotted sucker goes from a mid-depth predator to a bottom forager. Spotted suckers have a lifespan of approximately six years and spawn in April and May. Limited knowledge of the occurrence, abundance, and natural history of this species has been an impediment to status assessment and the determination of need for conservation measures within this family.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/FMIB_51348_Spotted_Sucker_Minytrema_melanops.jpeg/330px-FMIB_51348_Spotted_Sucker_Minytrema_melanops.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spotted_sucker",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 8272
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 112
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 1
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 8901,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2358944",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Spotted_sucker",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:37:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

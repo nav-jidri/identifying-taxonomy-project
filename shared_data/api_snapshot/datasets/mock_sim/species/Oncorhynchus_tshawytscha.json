@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Oncorhynchus tshawytscha",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Chinook salmon",
+  "common_names": [
+   "Chinook",
+   "King salmon",
+   "King salmon, Spring salmon",
+   "Pickled salmon",
+   "Quinnat Salmon"
+  ],
+  "class": "Teleostei",
+  "order": "Salmoniformes",
+  "family": "Salmonidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Chinook salmon is the largest and most valuable species of Pacific salmon. Its common name is derived from the Chinookan peoples. Other vernacular names for the species include king salmon, quinnat salmon, tsumen, spring salmon, blackmouth, and tyee salmon. The scientific species name is based on the Russian common name chavycha (чавыча).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chinook_Salmon_Adult_Male.jpg/330px-Chinook_Salmon_Adult_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chinook_salmon",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 172833
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 105203
+   },
+   {
+    "country": "New Zealand",
+    "code": "NZ",
+    "records": 1029
+   },
+   {
+    "country": "Chile",
+    "code": "CL",
+    "records": 194
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 167
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 16
+   },
+   {
+    "country": "Argentina",
+    "code": "AR",
+    "records": 9
+   },
+   {
+    "country": "Russian Federation",
+    "code": "RU",
+    "records": 9
+   }
+  ],
+  "occurrence_count": 279784,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5204024",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158075",
+   "wikipedia": "https://en.wikipedia.org/wiki/Chinook_salmon",
+   "fishbase": "https://www.fishbase.se/summary/Oncorhynchus-tshawytscha.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:41:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 382,
+  "confidence": 0.8767344951629639,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 382
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Oncorhynchus tshawytscha",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Oncorhynchus tshawytscha",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Oncorhynchus tshawytscha",
+    "rank": "species",
+    "identity": 0.98824,
+    "agrees": true
+   }
+  ]
+ }
+}

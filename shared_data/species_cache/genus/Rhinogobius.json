@@ -1,0 +1,79 @@
+{
+  "name": "Rhinogobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Rhinogobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Rhinogobius is a genus of primarily freshwater gobies in the family Oxudercidae, native to tropical and temperate parts of eastern Asia. Most are small, streamlined in shape, and often sexually dimorphic. Few are of commercial importance, but R. duospilus is fairly widely traded as an aquarium fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rhinogobius_brunneus.jpg/330px-Rhinogobius_brunneus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Rhinogobius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 36398
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 25407
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 13166
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1753
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 1490
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 501
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 188
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 138
+    }
+  ],
+  "occurrence_count": 81056,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377576",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270737",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rhinogobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:50:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

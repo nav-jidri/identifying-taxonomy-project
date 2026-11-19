@@ -1,0 +1,82 @@
+{
+  "name": "Pomacentridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Damselfishes",
+  "common_names": [
+    "Damselfishes and Anemonefishes",
+    "Damselfishes and Clownfishes"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pomacentridae is a family of ray-finned fish, comprising the damselfishes and clownfishes. This family were formerly placed in the order Perciformes or as indeterminate percomorphs, but are now considered basal blenniiforms.\nThey are primarily marine, while a few species inhabit freshwater and brackish environments. They are noted for their hardy constitutions and territoriality. Many are brightly colored, so they are popular in aquaria.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pomacentrus_pavo%2C_Emily_Bay%2C_Kingston_2899%2C_Norfolk_Island_imported_from_iNaturalist_photo_463213017_%28cropped%29.jpg/330px-Pomacentrus_pavo%2C_Emily_Bay%2C_Kingston_2899%2C_Norfolk_Island_imported_from_iNaturalist_photo_463213017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pomacentridae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 905689
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 213312
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 58036
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 39993
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 38929
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 33548
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 25927
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 25746
+    }
+  ],
+  "occurrence_count": 5204676,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4499",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125553",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pomacentridae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:47:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Sciaenops ocellatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Red drum",
+  "common_names": [
+    "Drum",
+    "Redfish",
+    "Spotted Bass",
+    "channel bass"
+  ],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The red drum, also known as redfish, channel bass, puppy drum, spottail bass, or simply red, is a game fish found in the Atlantic Ocean from Massachusetts to Florida and in the Gulf of Mexico from Florida to northern Mexico. It is the only species in the genus Sciaenops.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Redfish_or_Red_drum.webp/330px-Redfish_or_Red_drum.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Red_drum",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 62901
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 380
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 37
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 31
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 11
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 11
+    },
+    {
+      "country": "Mayotte",
+      "code": "YT",
+      "records": 7
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 6
+    }
+  ],
+  "occurrence_count": 64263,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2400222",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159335",
+    "wikipedia": "https://en.wikipedia.org/wiki/Red_drum",
+    "fishbase": "https://www.fishbase.se/summary/Sciaenops-ocellatus.html"
+  },
+  "fetched_at": "2026-11-18T22:52:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Scarus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Parrotfishes",
+  "common_names": [],
+  "family": "Scaridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Scarus is a genus of parrotfishes. With 52 currently recognised extant species, it is by far the largest parrotfish genus. The vast majority are found at reefs in the Indo-Pacific, but a small number of species are found in the warmer parts of the eastern Pacific and the western Atlantic, with a single species, Scarus hoefleri in the eastern Atlantic.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Scarus_psittacus_%28cropped%29.JPG/330px-Scarus_psittacus_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Scarus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 241744
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 56265
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 42743
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 13015
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 7256
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 6900
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 6296
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 5703
+    }
+  ],
+  "occurrence_count": 461309,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2371535",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159299",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scarus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:52:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

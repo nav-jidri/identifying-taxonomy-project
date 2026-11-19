@@ -1,0 +1,82 @@
+{
+  "name": "Chromis analis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Brown Puller",
+  "common_names": [
+    "Yellow Puller",
+    "Yellow chromis"
+  ],
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The yellow chromis, also known as the yellow puller, is a species of marine fish in the family Pomacentridae. It is widespread throughout the tropical waters of the central Indo-Pacific region. A small fish, it can reach a maximum size of 17 cm in length.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ChromisAnalisRLS.jpg/330px-ChromisAnalisRLS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Chromis_analis",
+  "top_countries": [
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 153
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 143
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 97
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 47
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "records": 27
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 27
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 26
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 20
+    }
+  ],
+  "occurrence_count": 660,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212134",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212814",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chromis_analis",
+    "fishbase": "https://www.fishbase.se/summary/Chromis-analis.html"
+  },
+  "fetched_at": "2026-11-18T22:18:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

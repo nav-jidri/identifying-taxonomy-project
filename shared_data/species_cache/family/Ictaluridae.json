@@ -1,0 +1,83 @@
+{
+  "name": "Ictaluridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Blindcats",
+  "common_names": [
+    "Bullhead Catfishes",
+    "Catfish",
+    "Ictalurid Catfishes",
+    "North American Catfishes",
+    "North American Freshwater Catfishes"
+  ],
+  "family": "Ictaluridae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 386413
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 29155
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 6571
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 5660
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3570
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 1801
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 1465
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 1104
+    }
+  ],
+  "occurrence_count": 459681,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5153",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:00:02+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

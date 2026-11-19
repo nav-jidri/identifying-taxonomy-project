@@ -1,0 +1,82 @@
+{
+  "name": "Halichoeres prosopeion",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Half-grey Wrasse",
+  "common_names": [
+    "Two-tone wrasse",
+    "Zig-zag Wrasse"
+  ],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Halichoeres prosopeion, commonly called the twotone wrasse, half-grey wrasse or zig-zag wrasse, is a fish species in the wrasse family native to the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Twotone_wrasse_%28Halichoeres_prosopeion%29_%2838692765280%29.jpg/330px-Twotone_wrasse_%28Halichoeres_prosopeion%29_%2838692765280%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Halichoeres_prosopeion",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 508
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 346
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 237
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 173
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 150
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 113
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "SB",
+      "records": 105
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 99
+    }
+  ],
+  "occurrence_count": 2018,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2384086",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275791",
+    "wikipedia": "https://en.wikipedia.org/wiki/Halichoeres_prosopeion",
+    "fishbase": "https://www.fishbase.se/summary/Halichoeres-prosopeion.html"
+  },
+  "fetched_at": "2026-11-18T23:05:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

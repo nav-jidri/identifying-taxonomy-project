@@ -1,0 +1,81 @@
+{
+  "name": "Cynoglossidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Tonguefish",
+  "common_names": [
+    "tongue soles"
+  ],
+  "family": "Cynoglossidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Tonguefishes are flatfish in the family Cynoglossidae. They are distinguished by the presence of a long hook on the snout overhanging the mouth, and the absence of pectoral fins. Their eyes are both on the left side of their bodies, which also lack a pelvic fin. This family has three genera with a total of more than 140 species. The largest reaches a length of 66 cm (26 in), though most species only reach half that size or less. \nThey are found in tropical and subtropical oceans, mainly in shallow waters and estuaries, though some species are found in deep sea floors, and even a few in rivers.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_preserved_tongue_sole_at_the_lab.jpg/330px-A_preserved_tongue_sole_at_the_lab.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Tonguefish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 39297
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5149
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2914
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2187
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 1691
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1428
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1420
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1316
+    }
+  ],
+  "occurrence_count": 71712,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8610",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125578",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tonguefish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:57+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

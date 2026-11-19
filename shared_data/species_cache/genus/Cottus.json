@@ -1,0 +1,85 @@
+{
+  "name": "Cottus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bullhead",
+  "common_names": [
+    "Miller's Thumbs",
+    "Sculpin",
+    "freshwater sculpins"
+  ],
+  "family": "Cottidae",
+  "order": "Scorpaeniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 631938
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 78744
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 72309
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 51996
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 13567
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "records": 13386
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 9962
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 9266
+    }
+  ],
+  "occurrence_count": 916955,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2334066",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126148",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:20:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Cottus",
+    "Bullhead"
+  ]
+}

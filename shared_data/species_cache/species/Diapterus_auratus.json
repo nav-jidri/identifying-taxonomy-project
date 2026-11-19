@@ -1,0 +1,85 @@
+{
+  "name": "Diapterus auratus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Irish mojarra",
+  "common_names": [
+    "Broad Shad",
+    "Irish Pompano",
+    "Mojarra",
+    "Muttonfish",
+    "Silver Perch"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Diapterus auratus, the Irish mojarra or Irish pompano, is a species of ray-finned fish from the family Gerreidae, the mojarras. Other common names for this species are the broad shad, silver perch and muttonfish. It is found in the warmer waters of the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Irish_mojarra",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 4172
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 496
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 352
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 54
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 24
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 18
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 17
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 16
+    }
+  ],
+  "occurrence_count": 5279,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369330",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159726",
+    "wikipedia": "https://en.wikipedia.org/wiki/Irish_mojarra",
+    "fishbase": "https://www.fishbase.se/summary/Diapterus-auratus.html"
+  },
+  "fetched_at": "2026-11-18T22:22:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Trichiurus lepturus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Atlantic cutlass fish",
+  "common_names": [
+   "Australian hairtail",
+   "Beltfish",
+   "Blade-fish",
+   "Common Hairtail",
+   "Cox's Hairtail"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Trichiuridae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 35473
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 11910
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 3284
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 2587
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1114
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 708
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 545
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 503
+   }
+  ],
+  "occurrence_count": 60752,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2389407",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127089",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Trichiurus-lepturus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:57:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 19,
+  "confidence": 0.7518138885498047,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S01",
+    "lat": 19.185,
+    "lon": -69.73,
+    "reads": 19
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Trichiurus lepturus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Trichiurus lepturus",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Trichiurus lepturus",
+    "rank": "species",
+    "identity": 0.98225,
+    "agrees": true
+   }
+  ]
+ }
+}

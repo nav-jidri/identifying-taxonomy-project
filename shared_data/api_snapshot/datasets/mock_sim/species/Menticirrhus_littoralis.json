@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Menticirrhus littoralis",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Gulf Kingfish",
+  "common_names": [
+   "Gulf kingcroaker",
+   "Gulf whiting",
+   "Kingfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Sciaenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Menticirrhus littoralis, known as the Gulf kingfish, Gulf kingcroaker, Gulf whiting, sea mullet or simply whiting, is a species of bottom-dwelling marine fish in the family Sciaenidae. It can be found in coastal waters of the Western Atlantic, from Virginia to Brazil,, particularly from North Carolina to Florida, with most sightings occurring along the shores of the Gulf of Mexico.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Fish4325_-_Flickr_-_NOAA_Photo_Library.jpg/330px-Fish4325_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Menticirrhus_littoralis",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 4736
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1242
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 182
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 115
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 7
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 5
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 4
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "code": "TT",
+    "records": 3
+   }
+  ],
+  "occurrence_count": 6363,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2400086",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159327",
+   "wikipedia": "https://en.wikipedia.org/wiki/Menticirrhus_littoralis",
+   "fishbase": "https://www.fishbase.se/summary/Menticirrhus-littoralis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:36:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 174,
+  "confidence": 0.9840916528783995,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 174
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Menticirrhus littoralis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Menticirrhus littoralis",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Menticirrhus littoralis",
+    "rank": "species",
+    "identity": 0.9881699999999999,
+    "agrees": true
+   }
+  ]
+ }
+}

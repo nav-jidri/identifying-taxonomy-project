@@ -1,0 +1,78 @@
+{
+  "name": "Saurogobio",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 398
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 134
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 41
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 18
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 7
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 3
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 2
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 840,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2361104",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270808",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:51:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

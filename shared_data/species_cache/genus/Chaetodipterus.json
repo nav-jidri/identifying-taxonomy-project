@@ -1,0 +1,78 @@
+{
+  "name": "Chaetodipterus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Spadefishes",
+  "common_names": [],
+  "family": "Ephippidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 59952
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 2376
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1626
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 838
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 362
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 323
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 290
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 156
+    }
+  ],
+  "occurrence_count": 67647,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2394319",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159702",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:18:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

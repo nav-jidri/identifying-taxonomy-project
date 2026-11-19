@@ -1,0 +1,78 @@
+{
+  "name": "Polyprion",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Wreckfishes",
+  "common_names": [],
+  "family": "Polyprionidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 6006
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 984
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 226
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 185
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 153
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 124
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 57
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 53
+    }
+  ],
+  "occurrence_count": 8211,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3237984",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126043",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:47:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

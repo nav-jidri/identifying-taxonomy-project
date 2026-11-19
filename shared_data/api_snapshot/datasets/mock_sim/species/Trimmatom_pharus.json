@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Trimmatom pharus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Lighthouse Atom Goby",
+  "common_names": [
+   "Lighthouse Dwarfgoby"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 14
+   },
+   {
+    "country": "Seychelles",
+    "code": "SC",
+    "records": 9
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 8
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 8
+   },
+   {
+    "country": "British Indian Ocean Territory",
+    "code": "IO",
+    "records": 4
+   },
+   {
+    "country": "Mauritius",
+    "code": "MU",
+    "records": 4
+   },
+   {
+    "country": "Papua New Guinea",
+    "code": "PG",
+    "records": 3
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 2
+   }
+  ],
+  "occurrence_count": 55,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2377152",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278109",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Trimmatom-pharus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:57:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1384,
+  "confidence": 0.977270567865041,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 1384
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Trimmatom pharus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Trimmatom pharus",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Trimmatom pharus",
+    "rank": "species",
+    "identity": 0.98844,
+    "agrees": true
+   }
+  ]
+ }
+}

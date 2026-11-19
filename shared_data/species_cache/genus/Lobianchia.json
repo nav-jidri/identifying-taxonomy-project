@@ -1,0 +1,78 @@
+{
+  "name": "Lobianchia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Myctophidae",
+  "order": "Myctophiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1847
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 899
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "records": 772
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 741
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 640
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 496
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 451
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 262
+    }
+  ],
+  "occurrence_count": 9266,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2405683",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158899",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:33:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

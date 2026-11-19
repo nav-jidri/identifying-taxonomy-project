@@ -1,0 +1,79 @@
+{
+  "name": "Dactylopus dactylopus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fingered dragonet",
+  "common_names": [],
+  "family": "Callionymidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Dactylopus dactylopus, known commonly as the fingered dragonet, is a species of marine fish in the family Callionymidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dactylopus_dactylopus_by_Vincent_C_Chen.jpg/330px-Dactylopus_dactylopus_by_Vincent_C_Chen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Fingered_dragonet",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 712
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 96
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 96
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 50
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 30
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 27
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "records": 21
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 21
+    }
+  ],
+  "occurrence_count": 1114,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5209942",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278368",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fingered_dragonet",
+    "fishbase": "https://www.fishbase.se/summary/Dactylopus-dactylopus.html"
+  },
+  "fetched_at": "2026-11-18T22:21:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

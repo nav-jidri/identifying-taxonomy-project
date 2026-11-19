@@ -1,0 +1,84 @@
+{
+  "name": "Fundulidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Fundulines",
+  "common_names": [
+    "Killifishes",
+    "Topminnows",
+    "Topminnows and North American Killifishes",
+    "topminnows and killifishes"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Fundulidae is the family of topminnows and North American killifishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mummichog.jpg/330px-Mummichog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Fundulidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 286134
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 10826
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 4172
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1754
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 519
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 81
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 78
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 22
+    }
+  ],
+  "occurrence_count": 310035,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/3695",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154194",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fundulidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:59:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

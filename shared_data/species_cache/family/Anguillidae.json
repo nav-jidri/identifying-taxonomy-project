@@ -1,0 +1,79 @@
+{
+  "name": "Anguillidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Freshwater Eels",
+  "common_names": [],
+  "family": "Anguillidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The Anguillidae are a family of ray-finned fish that contains the freshwater eels. All the extant species and six subspecies in this family are in the genus Anguilla, and are elongated fish of snake-like bodies, with long dorsal, caudal and anal fins forming a continuous fringe. They are catadromous, spending their adult lives in freshwater, but migrating to the ocean to spawn.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/New_Zealand_longfin_eel_%28Anguilla_dieffenbachii%29_Piha.jpg/330px-New_Zealand_longfin_eel_%28Anguilla_dieffenbachii%29_Piha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anguillidae",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 504293
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 381620
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 79219
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 66835
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 56838
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 42708
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 40956
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 38770
+    }
+  ],
+  "occurrence_count": 1324156,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2949",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125425",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anguillidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

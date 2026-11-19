@@ -1,0 +1,85 @@
+{
+  "name": "Fistularia petimba",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Red cornetfish",
+  "common_names": [
+    "Cornet Fish",
+    "Deep-sea Flute-mouth",
+    "Flute Mouth",
+    "Flutefish",
+    "Lacepede's Cornetfish"
+  ],
+  "family": "Fistulariidae",
+  "order": "Syngnathiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The red cornetfish, also known as the rough flutemouth, is a cornetfish of the family Fistulariidae, found in subtropical and tropical oceans worldwide, at depths between 10 m (33 ft) and 200 metres (660 ft). They are up to 2 m (6.6 ft) in length but rarely exceed 1 m (3.3 ft).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Fistularia_petimba.jpg/330px-Fistularia_petimba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Red_cornetfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 4701
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 1061
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 408
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 330
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 212
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 118
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 91
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 87
+    }
+  ],
+  "occurrence_count": 8759,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5200931",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159439",
+    "wikipedia": "https://en.wikipedia.org/wiki/Red_cornetfish",
+    "fishbase": "https://www.fishbase.se/summary/Fistularia-petimba.html"
+  },
+  "fetched_at": "2026-11-18T23:05:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

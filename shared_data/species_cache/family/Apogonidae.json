@@ -1,0 +1,79 @@
+{
+  "name": "Apogonidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cardinalfish",
+  "common_names": [],
+  "family": "Apogonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cardinalfishes are a family, Apogonidae, of ray-finned fishes found in the Atlantic, Indian, and Pacific Oceans; they are chiefly marine, but some species are found in brackish water and a few are found in fresh water. A handful of species are kept in aquariums and are popular as small, peaceful, and colourful fish. The family includes about 370 species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pterapogon_kauderni.jpg/330px-Pterapogon_kauderni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Apogonidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 276027
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 65541
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 22353
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 11628
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 8616
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 6769
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 5675
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "records": 3689
+    }
+  ],
+  "occurrence_count": 466726,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4236",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125518",
+    "wikipedia": "https://en.wikipedia.org/wiki/Apogonidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:57:47+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

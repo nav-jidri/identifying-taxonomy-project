@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Prionotus scitulus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "leopard searobin",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Scorpaeniformes",
+  "family": "Triglidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Prionotus scitulus, the leopard sea robin, is a species of marine ray-finned fish belonging to the family Triglidae, the sea robins. This fish is found in the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg/330px-Leopard_Searobin%2C_Brunswick_County%2C_NC%2C_USA_imported_from_iNaturalist_photo_340604048.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Prionotus_scitulus",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 1889
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 47
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 41
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 7
+   },
+   {
+    "country": "French Guiana",
+    "code": "GF",
+    "records": 4
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 3
+   },
+   {
+    "country": "Tonga",
+    "code": "TO",
+    "records": 2
+   },
+   {
+    "country": "Venezuela",
+    "code": "VE",
+    "records": 2
+   }
+  ],
+  "occurrence_count": 2047,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/7677037",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159575",
+   "wikipedia": "https://en.wikipedia.org/wiki/Prionotus_scitulus",
+   "fishbase": "https://www.fishbase.se/summary/Prionotus-scitulus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:47:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 688,
+  "confidence": 0.9357520499548246,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 688
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Prionotus scitulus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Prionotus scitulus",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Prionotus scitulus",
+    "rank": "species",
+    "identity": 0.98235,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Ostraciidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Boxfishes",
+  "common_names": [
+    "Cofferfishes",
+    "Trunkfishes"
+  ],
+  "family": "Ostraciidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Ostraciidae or Ostraciontidae is a family of squared, bony fish belonging to the order Tetraodontiformes, closely related to the pufferfishes and filefishes. Fish in this family are also known as boxfishes, cofferfishes, cowfishes and trunkfishes. It contains about 23 extant species in 6 extant genera. Ostraciids occur in the Atlantic, Indian, and Pacific oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ostracion_cubicum_400115646.jpg/330px-Ostracion_cubicum_400115646.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostraciidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 99138
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 15990
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 8945
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 2305
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2219
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1958
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 1271
+    },
+    {
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
+      "records": 1168
+    }
+  ],
+  "occurrence_count": 152975,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2220",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125611",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostraciidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:01:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

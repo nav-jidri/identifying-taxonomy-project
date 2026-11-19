@@ -1,0 +1,113 @@
+{
+ "info": {
+  "name": "Notropis stramineus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Sand shiner",
+  "common_names": [],
+  "class": null,
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "The sand shiner is a species of freshwater ray-finned fish belonging to the family Leuciscidae, the shiners, daces and minnows. Sand shiners live in open clear water streams with sandy bottoms where they feed in schools on aquatic and terrestrial insects, bottom ooze and diatoms.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Notropis_stramineus.jpg/330px-Notropis_stramineus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sand_shiner",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 20247
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 357
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 246
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 98
+   },
+   {
+    "country": "Mongolia",
+    "code": "MN",
+    "records": 8
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 1
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 22690,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2362216",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sand_shiner",
+   "fishbase": "https://www.fishbase.se/summary/Notropis-stramineus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:41:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1360,
+  "confidence": 0.8191467474488651,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 117
+   },
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 1243
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Notropis stramineus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Leuciscidae",
+    "rank": "family",
+    "identity": 0.971,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Leuciscidae",
+    "rank": "family",
+    "identity": 0.9715900000000001,
+    "agrees": false
+   }
+  ]
+ }
+}

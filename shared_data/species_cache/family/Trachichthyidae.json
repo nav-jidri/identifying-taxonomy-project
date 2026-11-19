@@ -1,0 +1,82 @@
+{
+  "name": "Trachichthyidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "redfishes",
+  "common_names": [
+    "roughies",
+    "slime heads"
+  ],
+  "family": "Trachichthyidae",
+  "order": "Beryciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Slimeheads, also known as roughies and redfish, are mostly small, exceptionally long-lived, deep-sea beryciform fish constituting the family Trachichthyidae, coming from the Ancient Greek τραχύς (trakhús), meaning \"rough\", and ἰχθύς (ikhthús), meaning \"fish\". Found in temperate to tropical waters of the Atlantic, Indian, and Pacific Oceans, the family comprises about 50 species in eight genera. Slimeheads are named for the network of muciferous canals riddling their heads.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Orange_roughy.png/330px-Orange_roughy.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Slimehead",
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 293784
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 61416
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 15976
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 2302
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1511
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1224
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 519
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 497
+    }
+  ],
+  "occurrence_count": 382344,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2972",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125459",
+    "wikipedia": "https://en.wikipedia.org/wiki/Slimehead",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:05+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

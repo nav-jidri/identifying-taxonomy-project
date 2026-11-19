@@ -1,0 +1,82 @@
+{
+  "name": "Acipenseridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sturgeon",
+  "common_names": [
+    "American Sturgeons",
+    "Holarctic Sturgeons"
+  ],
+  "family": "Acipenseridae",
+  "order": "Acipenseriformes",
+  "class": "Chondrostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Sturgeon are the 27 species of fish belonging to the family Acipenseridae. The earliest sturgeon fossils date to the Late Cretaceous, and are descended from other, earlier acipenseriform fish, which date back to the Early Jurassic period, some 174 to 201 million years ago. They are one of two living families of the Acipenseriformes alongside paddlefish (Polyodontidae). Sturgeons are native to subtropical, temperate and sub-Arctic rivers, lakes and coastlines of Eurasia and North America. Sturgeons are long-lived, late-maturing fishes with distinctive characteristics, such as a heterocercal caudal fin similar to those of sharks, and an elongated, spindle-like body that is smooth-skinned, scaleless, and armored with five lateral rows of bony plates called scutes.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Sturgeon",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 1245776
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 65976
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 2810
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 816
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 813
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 736
+    },
+    {
+      "country": "Ukraine",
+      "code": "UA",
+      "records": 598
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 441
+    }
+  ],
+  "occurrence_count": 1322856,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2947",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125424",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sturgeon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

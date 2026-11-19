@@ -1,0 +1,79 @@
+{
+  "name": "Taenioides",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Eelgobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Taenioides is a genus of gobies native to fresh, brackish, and marine waters of the coastal areas of the Indian Ocean and the western Pacific Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Taenioides",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 547
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 245
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 211
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 186
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 65
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 45
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "records": 33
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 29
+    }
+  ],
+  "occurrence_count": 1703,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2378334",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204321",
+    "wikipedia": "https://en.wikipedia.org/wiki/Taenioides",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:55:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

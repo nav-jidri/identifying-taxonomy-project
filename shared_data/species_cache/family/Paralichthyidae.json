@@ -1,0 +1,82 @@
+{
+  "name": "Paralichthyidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Largetooth Flounders",
+  "common_names": [
+    "Lefteye Flounders",
+    "Sand Flounders"
+  ],
+  "family": "Paralichthyidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Large-tooth flounders or sand flounders are a family, Paralichthyidae, of flounders. The family contains 14 genera with a total of about 110 species. They lie on the sea bed on their right side; both eyes are always on the left side of the head, while the Pleuronectidae usually have their eyes on the right side of the head.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Paralichthys-dentatus-1024x576.webp/330px-Paralichthys-dentatus-1024x576.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Paralichthyidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 880021
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 77407
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 65328
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 17255
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 13440
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4358
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3341
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 3031
+    }
+  ],
+  "occurrence_count": 1081419,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5082",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154168",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paralichthyidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:01:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

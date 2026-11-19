@@ -1,0 +1,89 @@
+{
+ "info": {
+  "name": "Saurogobio dabryi",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Chinese Lizard Gudgeon",
+  "common_names": [
+   "Lizard Gudgeon"
+  ],
+  "class": "Teleostei",
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 284
+   },
+   {
+    "country": "South Korea",
+    "code": "KR",
+    "records": 134
+   },
+   {
+    "country": "Russian Federation",
+    "code": "RU",
+    "records": 18
+   }
+  ],
+  "occurrence_count": 610,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2361105",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=298273",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Saurogobio-dabryi.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:52:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 4,
+  "confidence": 0.763897180557251,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 4
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Saurogobio dabryi",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Saurogobio dabryi",
+    "rank": "species",
+    "identity": 0.983,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Saurogobio dabryi",
+    "rank": "species",
+    "identity": 0.9830500000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

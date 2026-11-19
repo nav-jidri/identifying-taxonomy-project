@@ -1,0 +1,84 @@
+{
+  "name": "Fundulus heteroclitus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Mummichog",
+  "common_names": [
+    "Bermuda Killifish",
+    "Killifish",
+    "Lover's Lake Killifish",
+    "Mangrove minnow"
+  ],
+  "family": "Fundulidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The mummichog is a small killifish found along the Atlantic coast of the United States and Canada. Also known as Atlantic killifish, mummies, gudgeons, and mud minnows, these fish inhabit brackish and coastal waters, including estuaries and salt marshes. The species is noted for its hardiness and ability to tolerate highly variable salinity, temperature fluctuations from 6 to 35 °C, very low oxygen levels, and heavily polluted ecosystems. As a result, the mummichog is a popular research subject in embryological, physiological, and toxicological studies. It is also the first fish ever sent to space, aboard Skylab in 1973.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mummichog.jpg/330px-Mummichog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mummichog",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 7688
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 6663
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1754
+    },
+    {
+      "country": "Bermuda",
+      "code": "BM",
+      "records": 11
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 10
+    },
+    {
+      "country": "Morocco",
+      "code": "MA",
+      "records": 6
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 5
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 16315,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5712056",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159306",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mummichog",
+    "fishbase": "https://www.fishbase.se/summary/Fundulus-heteroclitus.html"
+  },
+  "fetched_at": "2026-11-18T22:27:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

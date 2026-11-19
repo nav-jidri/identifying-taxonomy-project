@@ -1,0 +1,79 @@
+{
+  "name": "Parupeneus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Mullidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Parupeneus is a genus of goatfishes native to the Indian and Pacific oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dash-dot_goatfish_%28Parupeneus_barberinus%29_%2847615609001%29.jpg/330px-Dash-dot_goatfish_%28Parupeneus_barberinus%29_%2847615609001%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Parupeneus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 98784
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 16567
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 4527
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 4235
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4132
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 3852
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 3042
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 2681
+    }
+  ],
+  "occurrence_count": 168252,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2396603",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204915",
+    "wikipedia": "https://en.wikipedia.org/wiki/Parupeneus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:44:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Bagre",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gafftopsail Catfishes",
+  "common_names": [],
+  "family": "Ariidae",
+  "order": "Siluriformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 60497
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1331
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 613
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 383
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 354
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 278
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 188
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 64
+    }
+  ],
+  "occurrence_count": 64333,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2345342",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158712",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:14:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Bagre"
+  ]
+}

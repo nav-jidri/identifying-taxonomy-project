@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Kathetostoma albigutta",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "lancer stargazer",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Uranoscopidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 575
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 109
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 66
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 4
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 2
+   },
+   {
+    "country": "Costa Rica",
+    "code": "CR",
+    "records": 1
+   },
+   {
+    "country": "Dominican Republic",
+    "code": "DO",
+    "records": 1
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 809,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2394390",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159255",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Kathetostoma-albigutta.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:32:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 806,
+  "confidence": 0.8746575713157654,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 806
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Kathetostoma albigutta",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Kathetostoma albigutta",
+    "rank": "species",
+    "identity": 0.9940000000000001,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Kathetostoma albigutta",
+    "rank": "species",
+    "identity": 0.99419,
+    "agrees": true
+   }
+  ]
+ }
+}

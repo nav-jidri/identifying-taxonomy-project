@@ -1,0 +1,79 @@
+{
+  "name": "Pseudanthias",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Typical Indo-Pacific Anthiases and Goldies",
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Pseudanthias is a genus of colourful reef fishes of the subfamily Anthiinae, part of the family Serranidae, the groupers and sea basses. They are found in the Indo-Pacific. The species belonging to this genus have a diet consisting of zooplankton, and are haremic. Fishes currently included in this genus were earlier part of the genus Anthias. Pseudanthias is the largest anthiine genus",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pseudanthias_pleurotaenia.jpg/330px-Pseudanthias_pleurotaenia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudanthias",
+  "top_countries": [
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 4861
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2819
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2726
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "records": 1574
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 1539
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 1437
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 1360
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 895
+    }
+  ],
+  "occurrence_count": 25388,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2387545",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204513",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudanthias",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:48:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

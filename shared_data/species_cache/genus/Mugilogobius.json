@@ -1,0 +1,81 @@
+{
+  "name": "Mugilogobius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Gobies",
+  "common_names": [
+    "Mullet Gobies"
+  ],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Mugilogobius is a genus of fish in the family Oxudercidae. They are found in fresh, brackish and marine water of the Indo-Pacific region. Several of the freshwater species have highly restricted distributions.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mugilogobius_abei_%28Shizuoka%2CJapan%29.jpg/330px-Mugilogobius_abei_%28Shizuoka%2CJapan%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mugilogobius",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2180
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 984
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 394
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 293
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 216
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 132
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 116
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 95
+    }
+  ],
+  "occurrence_count": 5236,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376832",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=204411",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mugilogobius",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:38:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

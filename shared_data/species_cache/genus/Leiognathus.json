@@ -1,0 +1,79 @@
+{
+  "name": "Leiognathus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Leiognathidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Leiognathus is a genus of marine ray-finned fishes, ponyfishes from the family Leiognathidae. They are native to the Indian Ocean and the western Pacific Ocean. They are sometimes known as silverbellies.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Equula_edentula_Ford_52.jpg/330px-Equula_edentula_Ford_52.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Leiognathus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2248
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 703
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 530
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 363
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 300
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 260
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 240
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 157
+    }
+  ],
+  "occurrence_count": 6271,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2396256",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126026",
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:32:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

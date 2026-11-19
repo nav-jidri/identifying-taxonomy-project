@@ -1,0 +1,78 @@
+{
+  "name": "Drepane",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sicklefishes",
+  "common_names": [],
+  "family": "Drepaneidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 775
+    },
+    {
+      "country": "Cameroon",
+      "code": "CM",
+      "records": 323
+    },
+    {
+      "country": "Mauritania",
+      "code": "MR",
+      "records": 252
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 238
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 139
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 138
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 133
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 130
+    }
+  ],
+  "occurrence_count": 3868,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2374433",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205027",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

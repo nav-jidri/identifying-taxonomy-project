@@ -1,0 +1,81 @@
+{
+  "name": "Emmelichthyidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bonnetmouths",
+  "common_names": [
+    "Rover"
+  ],
+  "family": "Emmelichthyidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Emmelichthyidae is a small family of small to medium-sized marine ray-finned fishes known commonly as redbaits, rovers, bonnetmouths or rubyfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Plagiogeneion_rubiginosum_%28Rubyfish%29.gif/330px-Plagiogeneion_rubiginosum_%28Rubyfish%29.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Emmelichthyidae",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 4242
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 1892
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 389
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 162
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 145
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 118
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 86
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 86
+    }
+  ],
+  "occurrence_count": 8564,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8531",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125534",
+    "wikipedia": "https://en.wikipedia.org/wiki/Emmelichthyidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:23:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

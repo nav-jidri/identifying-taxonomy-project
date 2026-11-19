@@ -1,0 +1,85 @@
+{
+  "name": "Acanthurus nigrofuscus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Blackspot Surgeonfish",
+  "common_names": [
+    "Brown Surgeonfish",
+    "Brown surgeon",
+    "Dusky Surgeon",
+    "Dusky Surgeonfish",
+    "Lavender Surgeonfish"
+  ],
+  "family": "Acanthuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Acanthurus nigrofuscus, the brown surgeonfish, blackspot surgeonfish, brown tang, dusky surgeon, lavender tang or spot-cheeked surgeonfish, is a species of marine ray-finned fish belonging to the family Acanthuridae, which includes the surgeonfishes, unicornishes and tangs. This species is a common and abundant fish occurring across a wide Indo-Pacific range.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Brown_surgeonfish_%28Acanthurus_nigrofuscus%29_%2842521110265%29.jpg/330px-Brown_surgeonfish_%28Acanthurus_nigrofuscus%29_%2842521110265%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acanthurus_nigrofuscus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 13370
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 5464
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5108
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 4420
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "records": 2240
+    },
+    {
+      "country": "Guam",
+      "code": "GU",
+      "records": 2143
+    },
+    {
+      "country": "French Polynesia",
+      "code": "PF",
+      "records": 1225
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 1046
+    }
+  ],
+  "occurrence_count": 40716,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5209227",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219640",
+    "wikipedia": "https://en.wikipedia.org/wiki/Acanthurus_nigrofuscus",
+    "fishbase": "https://www.fishbase.se/summary/Acanthurus-nigrofuscus.html"
+  },
+  "fetched_at": "2026-11-18T22:12:09+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

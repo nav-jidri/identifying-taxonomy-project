@@ -1,0 +1,83 @@
+{
+  "name": "Eucinostomus gula",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common mojarra",
+  "common_names": [
+    "Jenny mojarra",
+    "Silver mojarra",
+    "shad",
+    "silver jenny"
+  ],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 55698
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 554
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 473
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 400
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 110
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 93
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 67
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 49
+    }
+  ],
+  "occurrence_count": 57792,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369471",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159733",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Eucinostomus-gula.html"
+  },
+  "fetched_at": "2026-11-18T22:26:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

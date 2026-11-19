@@ -1,0 +1,79 @@
+{
+  "name": "Ctenolabrus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The goldsinny wrasse is a species of ray-finned fish, a wrasse from the family Labridae which is native to the eastern Atlantic Ocean and associated seas. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ctenolabrus_rupestris.jpg/330px-Ctenolabrus_rupestris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+  "top_countries": [
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 13470
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 10297
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 4613
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 3649
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 1973
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "records": 1537
+    },
+    {
+      "country": "Jersey",
+      "code": "JE",
+      "records": 1076
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 831
+    }
+  ],
+  "occurrence_count": 38378,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2383162",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126020",
+    "wikipedia": "https://en.wikipedia.org/wiki/Goldsinny_wrasse",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:20:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

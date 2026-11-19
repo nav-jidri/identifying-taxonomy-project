@@ -1,0 +1,79 @@
+{
+  "name": "Promethichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Gempylidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Promethichthys prometheus, the Roudi escolar, is a species of snake mackerel native to the warm temperate and tropical waters of all the oceans where it occurs at depths of from 80 to 800 metres. This species grows to a length of 100 centimetres (39 in) SL though most do not exceed 40 centimetres (16 in) SL. It is important to local peoples as a food fish and is popular as a game fish though it has been reported to carry the ciguatera toxin. It is also utilized as bait. This species is the only known member of its genus.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/XRF-Promethichthys_prometheus.png/330px-XRF-Promethichthys_prometheus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Promethichthys",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 319
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 210
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "records": 181
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 159
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 62
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 42
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 41
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 39
+    }
+  ],
+  "occurrence_count": 1686,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2397742",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125974",
+    "wikipedia": "https://en.wikipedia.org/wiki/Promethichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:48:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

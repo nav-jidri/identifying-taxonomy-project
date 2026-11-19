@@ -1,0 +1,82 @@
+{
+  "name": "Phoxinus csikii",
+  "rank": "species",
+  "accepted_name": "Phoxinus phoxinus",
+  "also_known_as": "Phoxinus csikii",
+  "common_name": "Channel Minnow",
+  "common_names": [
+    "Common minnow",
+    "Minnow"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Phoxinus phoxinus is a species of freshwater ray-finned fish belonging to the family Leuciscidae, which includes the daces, minnows and related fishes. It is the type species of genus Phoxinus. This taxon was formerly considered to be the only species in the genus Phoxinus found in Europe and to have a wide geographic range in Eurasia, however, it is now regarded as part of a species complex with new species being described across its former range and this species being restricted to Western Europe. It occurs predominantly in cool streams and well-oxygenated lakes and ponds. It is noted for being a gregarious species, shoaling in large numbers.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Vairon_WIKI800px_%28cropped%29.JPG/330px-Vairon_WIKI800px_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Phoxinus_phoxinus",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 913244
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 66941
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 18281
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 11437
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 9143
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 6763
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "records": 4335
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 2474
+    }
+  ],
+  "occurrence_count": 1047814,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4409653",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=307930",
+    "wikipedia": "https://en.wikipedia.org/wiki/Phoxinus_phoxinus",
+    "fishbase": "https://www.fishbase.se/summary/Phoxinus-csikii.html"
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

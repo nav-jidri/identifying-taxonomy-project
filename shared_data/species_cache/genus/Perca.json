@@ -1,0 +1,82 @@
+{
+  "name": "Perca",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Perch",
+  "common_names": [
+    "Yellow Perches"
+  ],
+  "family": "Percidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 177474
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 126242
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 105964
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 84910
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 82170
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "records": 20693
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 19991
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 18825
+    }
+  ],
+  "occurrence_count": 706128,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2334781",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151313",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:07:40+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": [
+    "Perca"
+  ]
+}

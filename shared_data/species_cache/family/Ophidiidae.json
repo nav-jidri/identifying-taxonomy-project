@@ -1,0 +1,81 @@
+{
+  "name": "Ophidiidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Brotulas",
+  "common_names": [
+    "Cusk Eels"
+  ],
+  "family": "Ophidiidae",
+  "order": "Ophidiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The cusk-eel family, Ophidiidae, is a group of marine bony fishes in the Ophidiiformes order. The scientific name is from the Greek ophis meaning \"snake\", and refers to their eel-like appearance. True eels diverged from other ray-finned fish during the Jurassic, while cusk-eels are part of the Percomorpha clade, along with tuna, perch, seahorses, and others.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Spectrunculus_grandis.jpg/330px-Spectrunculus_grandis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cusk-eel",
+  "top_countries": [
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 133352
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 49548
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 30056
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "records": 18250
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 11989
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 7266
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2679
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2121
+    }
+  ],
+  "occurrence_count": 275379,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8476",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125505",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cusk-eel",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

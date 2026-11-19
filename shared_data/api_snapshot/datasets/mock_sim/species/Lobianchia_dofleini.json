@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Lobianchia dofleini",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Doflein's false headlightfish",
+  "common_names": [
+   "Doflein's lanternfish",
+   "Lanternfish"
+  ],
+  "class": "Teleostei",
+  "order": "Myctophiformes",
+  "family": "Myctophidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Lobianchia dofleini, also known as Dofleini's lantern fish, is a species of lanternfish. It is found in the Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lobianchia_dofleini",
+  "top_countries": [
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 1719
+   },
+   {
+    "country": "Italy",
+    "code": "IT",
+    "records": 758
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 436
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 345
+   },
+   {
+    "country": "Canada",
+    "code": "CA",
+    "records": 321
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 255
+   },
+   {
+    "country": "Portugal",
+    "code": "PT",
+    "records": 198
+   },
+   {
+    "country": "Algeria",
+    "code": "DZ",
+    "records": 184
+   }
+  ],
+  "occurrence_count": 5761,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2405699",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158900",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lobianchia_dofleini",
+   "fishbase": "https://www.fishbase.se/summary/Lobianchia-dofleini.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:34:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 92,
+  "confidence": 0.8295403122901917,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 92
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Lobianchia dofleini",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Lobianchia dofleini",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Lobianchia dofleini",
+    "rank": "species",
+    "identity": 0.98256,
+    "agrees": true
+   }
+  ]
+ }
+}

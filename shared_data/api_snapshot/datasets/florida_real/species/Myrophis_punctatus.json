@@ -1,0 +1,172 @@
+{
+ "info": {
+  "name": "Myrophis punctatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Speckled worm eel",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Ophichthidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "The speckled worm-eel,  Myrophis punctatus, is a member of the Ophichthidae family. It was described by Christian Frederik Lütken in 1852. M. punctatus have brown bodies that are lighter on the ventral side than the dorsal side. The upper body is speckled with pepper-like black spots. The snout is pointed. They grow to a maximum size of 35.3 centimetres.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Myrophis_punctatus_%28S0733%29_%2812460944924%29.jpg/330px-Myrophis_punctatus_%28S0733%29_%2812460944924%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Speckled_worm_eel",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 3713
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 236
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 217
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 101
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 96
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 84
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 51
+   },
+   {
+    "country": "Bermuda",
+    "code": "BM",
+    "records": 38
+   }
+  ],
+  "occurrence_count": 4759,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2404576",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158643",
+   "wikipedia": "https://en.wikipedia.org/wiki/Speckled_worm_eel",
+   "fishbase": "https://www.fishbase.se/summary/Myrophis-punctatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:39:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1507,
+  "confidence": 0.9862871766090393,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 47
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 318
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 127
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 219
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 296
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 97
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 29
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 102
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 24
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 142
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 106
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Myrophis punctatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Myrophis punctatus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Myrophis punctatus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

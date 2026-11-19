@@ -1,0 +1,48 @@
+{
+  "name": "Erimystax",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "slender chubs",
+  "common_names": [],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Erimystax is a genus of freshwater ray-finned fish elonging to the family Leuciscidae, the shiners, daces and minnows. Members are commonly known as slender chubs, though \"slender chub\" is also used for individual species local to some area, particularly Erimystax cahni.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Slender_chub_fish_erimystax_cahni.jpg/330px-Slender_chub_fish_erimystax_cahni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Erimystax",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3829
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 5
+    }
+  ],
+  "occurrence_count": 4432,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2362085",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Erimystax",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:24:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

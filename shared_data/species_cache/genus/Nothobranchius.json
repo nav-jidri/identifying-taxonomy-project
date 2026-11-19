@@ -1,0 +1,79 @@
+{
+  "name": "Nothobranchius",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Nothobranchs",
+  "common_names": [
+    "Robust Killifishes"
+  ],
+  "family": "Nothobranchiidae",
+  "order": "Cyprinodontiformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Tanzania",
+      "code": "TZ",
+      "records": 1510
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 268
+    },
+    {
+      "country": "Congo, The Democratic Republic of the",
+      "code": "CD",
+      "records": 164
+    },
+    {
+      "country": "Kenya",
+      "code": "KE",
+      "records": 140
+    },
+    {
+      "country": "Zambia",
+      "code": "ZM",
+      "records": 126
+    },
+    {
+      "country": "Uganda",
+      "code": "UG",
+      "records": 118
+    },
+    {
+      "country": "Somalia",
+      "code": "SO",
+      "records": 89
+    },
+    {
+      "country": "Malawi",
+      "code": "MW",
+      "records": 73
+    }
+  ],
+  "occurrence_count": 3598,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2348592",
+    "worms": null,
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:41:01+00:00",
+  "sources_ok": [
+    "gbif"
+  ],
+  "skipped_pages": []
+}

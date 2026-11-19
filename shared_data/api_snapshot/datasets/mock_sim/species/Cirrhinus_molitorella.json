@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Cirrhinus molitorella",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Mud Carp",
+  "common_names": [],
+  "class": null,
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": null,
+   "brackish": null,
+   "freshwater": null
+  },
+  "description": "Disymphia molitorella is a species of ray-finned fish in a monospecific genus found mainly in southern China and Vietnam.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cirrhinus_molitorella.jpg/330px-Cirrhinus_molitorella.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Disymphia",
+  "top_countries": [
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 332
+   },
+   {
+    "country": "Vietnam",
+    "code": "VN",
+    "records": 81
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 45
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 29
+   },
+   {
+    "country": "Laos",
+    "code": "LA",
+    "records": 25
+   },
+   {
+    "country": "Cambodia",
+    "code": "KH",
+    "records": 14
+   },
+   {
+    "country": "Singapore",
+    "code": "SG",
+    "records": 2
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 572,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5206449",
+   "worms": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Disymphia",
+   "fishbase": "https://www.fishbase.se/summary/Cirrhinus-molitorella.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:19:00+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 708,
+  "confidence": 0.8532309198783616,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 708
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Cirrhinus molitorella",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Cirrhinus molitorella",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Cirrhinus molitorella",
+    "rank": "species",
+    "identity": 0.98246,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Pomatomus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bluefish",
+  "common_names": [],
+  "family": "Pomatomidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The bluefish is the only extant species of the family Pomatomidae. It is a marine pelagic fish found around the world in temperate and subtropical waters, except for the northern Pacific Ocean. Bluefish are known as tailor in Australia and New Zealand, elf and shad in South Africa. It is a popular gamefish and food fish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Pomatomus_saltatrix.png/330px-Pomatomus_saltatrix.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Bluefish",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 10862
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 2111
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1142
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1015
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 774
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 294
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "records": 175
+    },
+    {
+      "country": "Türkiye",
+      "code": "TR",
+      "records": 130
+    }
+  ],
+  "occurrence_count": 18540,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369654",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126046",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bluefish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:47:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

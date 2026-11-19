@@ -1,0 +1,79 @@
+{
+  "name": "Anchoa",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Anchovies",
+  "common_names": [],
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Anchoa is a genus of ray-finned fishes in the family Engraulidae. It currently consists of 35 species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dusky_anchovy_%28_Anchoa_lyolepis_%29.jpg/330px-Dusky_anchovy_%28_Anchoa_lyolepis_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Anchoa",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 257903
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 2991
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 2429
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 1566
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 1401
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 760
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 496
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 477
+    }
+  ],
+  "occurrence_count": 270772,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2413860",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158697",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anchoa",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:11+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

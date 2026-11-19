@@ -1,0 +1,78 @@
+{
+  "name": "Risor",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Tusked goby",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 687
+    },
+    {
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "code": "BQ",
+      "records": 114
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 96
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 72
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 72
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 63
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 46
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 31
+    }
+  ],
+  "occurrence_count": 1487,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2377471",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270763",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:51:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

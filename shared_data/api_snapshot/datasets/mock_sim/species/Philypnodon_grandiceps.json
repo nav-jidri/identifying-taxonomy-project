@@ -1,0 +1,83 @@
+{
+ "info": {
+  "name": "Philypnodon grandiceps",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Big-headed Gudgeon",
+  "common_names": [
+   "Bull Head",
+   "Bull-headed Gudgeon",
+   "Collundera",
+   "Flat-headed Gudgeon",
+   "Flathead Gudgeon"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Eleotridae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The flathead gudgeon is a species of fish in the family Eleotridae endemic to eastern Australia.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/PhilypnodGrandicepsMarkNorman.jpg/330px-PhilypnodGrandicepsMarkNorman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Philypnodon_grandiceps",
+  "top_countries": [
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 21948
+   }
+  ],
+  "occurrence_count": 21963,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2386044",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021044",
+   "wikipedia": "https://en.wikipedia.org/wiki/Philypnodon_grandiceps",
+   "fishbase": "https://www.fishbase.se/summary/Philypnodon-grandiceps.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:45:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 70,
+  "confidence": 0.9622212988989693,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 70
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Philypnodon grandiceps",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Philypnodon",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Philypnodon",
+    "rank": "genus",
+    "identity": 0.9764700000000001,
+    "agrees": false
+   }
+  ]
+ }
+}

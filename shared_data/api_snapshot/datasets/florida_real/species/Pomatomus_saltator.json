@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Pomatomus saltator",
+  "accepted_name": "Pomatomus saltatrix",
+  "also_known_as": "Pomatomus saltator",
+  "rank": "species",
+  "common_name": "Ancho",
+  "common_names": [
+   "Bailey Leaf",
+   "Big Cinekop",
+   "Big Lufer",
+   "Blue Fish",
+   "Boston Bluefish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Pomatomidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 10847
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 2108
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 1140
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 798
+   },
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 771
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 294
+   },
+   {
+    "country": "Mozambique",
+    "code": "MZ",
+    "records": 175
+   },
+   {
+    "country": "Türkiye",
+    "code": "TR",
+    "records": 130
+   }
+  ],
+  "occurrence_count": 18281,
+  "iucn": "Vulnerable",
+  "iucn_code": "VU",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5208090",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127002",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Pomatomus-saltator.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:48:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 328,
+  "confidence": 0.9951484799385071,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 328
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pomatomus saltator",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pomatomus saltator",
+    "rank": "species",
+    "identity": 0.9940000000000001,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pomatomus saltator",
+    "rank": "species",
+    "identity": 0.99408,
+    "agrees": true
+   }
+  ]
+ }
+}

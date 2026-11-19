@@ -1,0 +1,78 @@
+{
+  "name": "Cynoglossus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Cynoglossidae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1767
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 1527
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 1473
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 928
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 775
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "records": 530
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 518
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 509
+    }
+  ],
+  "occurrence_count": 15572,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2409563",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126112",
+    "wikipedia": null,
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:20:45+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

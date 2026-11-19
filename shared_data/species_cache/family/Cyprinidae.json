@@ -1,0 +1,85 @@
+{
+  "name": "Cyprinidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Carps",
+  "common_names": [
+    "Carps And Minnows",
+    "Cyprinids",
+    "Minnows",
+    "minnows or carps",
+    "Minnows And Carps"
+  ],
+  "family": "Cyprinidae",
+  "order": "Cypriniformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Cyprinidae is a family of medium-to-large, mostly pelagic, freshwater ray-finned fishes commonly referred to as the carp family including the true carps, barbs, and barbels, among others. These cyprinids also share sister taxa with the danionins and minnows under the suborder Cyprinoidei. Cyprinidae is the largest and most diverse fish family, and the largest family of vertebrates overall, with roughly 1,780 species split into 166 valid genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cyprinidae_%2810.3897-zse.96.55837%29_Figure_2.jpg/330px-Cyprinidae_%2810.3897-zse.96.55837%29_Figure_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cyprinidae",
+  "top_countries": [
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 4964664
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1077122
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 692642
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 647842
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "records": 448341
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 218789
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 194709
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 159805
+    }
+  ],
+  "occurrence_count": 9711524,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7336",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154163",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cyprinidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:21:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

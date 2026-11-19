@@ -30,7 +30,7 @@ from src.utils.device import set_seed
 
 log = logging.getLogger(__name__)
 
-ALLOWED_METHODS = ("cnn", "mmseqs2", "blast")
+ALLOWED_METHODS = ("cnn", "cnn_verified", "mmseqs2", "blast")
 PREDICTION_COLUMNS = [
     "asv_id",
     "method",
@@ -90,7 +90,7 @@ def validate_inputs(
             f"Invalid method(s): {invalid_methods}. Allowed methods: {list(ALLOWED_METHODS)}"
         )
 
-    if "cnn" in methods:
+    if "cnn" in methods or "cnn_verified" in methods:
         model_dir = reference_dir / "model"
         if not model_dir.is_dir():
             raise FileNotFoundError(
@@ -220,6 +220,7 @@ def run_pipeline(
                 shutil.copy2(cnn_prob_src, cnn_prob_file)
 
             # 3. Novelty clustering
+            log.info("Clustering unresolved ASVs...")
             t_nov = time.time()
             novelty_out = out / "novelty"
             novelty_pred_file = cluster_unresolved(
@@ -234,6 +235,12 @@ def run_pipeline(
             c_ids = set(cnn_df["cluster_id"]) - {"", "-1"}
             n_clusters = len(c_ids) if (cnn_df["cluster_id"] != "").any() else None
             pred_dfs.append(cnn_df)
+
+        elif m == "cnn_verified":
+            log.info("Classifying with CNN + alignment verification of species calls (tau=%.3f)...", resolved_tau)
+            from src.models.verify import classify as verified_classify
+
+            pred_dfs.append(_read_table(verified_classify(asv_fasta, reference_dir, m_out, tau=resolved_tau)))
 
         elif m == "mmseqs2":
             log.info("Classifying with MMseqs2...")
@@ -263,6 +270,7 @@ def run_pipeline(
     timings["concatenate_predictions"] = round(time.time() - t_cat, 3)
 
     # 5. Diversity
+    log.info("Computing diversity...")
     t_div = time.time()
     out_diversity_path = out / "diversity.tsv"
     compute_diversity(

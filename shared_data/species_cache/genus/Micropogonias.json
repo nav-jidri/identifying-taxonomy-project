@@ -1,0 +1,79 @@
+{
+  "name": "Micropogonias",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Finebarbel Croakers",
+  "common_names": [],
+  "family": "Sciaenidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Micropogonias is a genus of marine ray-finned fishes belonging to the family Sciaenidae, the drums and croakers. These fishes are found in the eastern Pacific and western Atlantic Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Micropogonias_undulatus_%28line_art%29.jpg/330px-Micropogonias_undulatus_%28line_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Micropogonias",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 158746
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 73584
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2550
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1424
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1297
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 194
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 84
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "records": 62
+    }
+  ],
+  "occurrence_count": 239329,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2399854",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151157",
+    "wikipedia": "https://en.wikipedia.org/wiki/Micropogonias",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:37:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

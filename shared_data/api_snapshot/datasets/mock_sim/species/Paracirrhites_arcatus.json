@@ -1,0 +1,117 @@
+{
+ "info": {
+  "name": "Paracirrhites arcatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Arc-eye hawkfish",
+  "common_names": [
+   "Arceye Hawkfish, Arc-eye hawkfish",
+   "Horseshoe Hawkfish",
+   "Ring-eye Hawkfish",
+   "Whiteline Hawkfish"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Cirrhitidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The arc-eye hawkfish, ringeye hawkfish, horseshoe hawkfish, or whiteline hawkfish, is a species of marine fish in the family Cirrhitidae (hawkfishes). It is found in shallow waters in the tropical Indo-Pacific on reefs, resting on coral heads much of the time.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Pez_halc%C3%B3n_%28Paracirrhites_arcatus%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_65.jpg/330px-Pez_halc%C3%B3n_%28Paracirrhites_arcatus%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_65.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Arc-eye_hawkfish",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 9518
+   },
+   {
+    "country": "American Samoa",
+    "code": "AS",
+    "records": 3847
+   },
+   {
+    "country": "Northern Mariana Islands",
+    "code": "MP",
+    "records": 3703
+   },
+   {
+    "country": "United States Minor Outlying Islands",
+    "code": "UM",
+    "records": 3146
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 1309
+   },
+   {
+    "country": "Guam",
+    "code": "GU",
+    "records": 1242
+   },
+   {
+    "country": "French Polynesia",
+    "code": "PF",
+    "records": 885
+   },
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 257
+   }
+  ],
+  "occurrence_count": 26148,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5208726",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218866",
+   "wikipedia": "https://en.wikipedia.org/wiki/Arc-eye_hawkfish",
+   "fishbase": "https://www.fishbase.se/summary/Paracirrhites-arcatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:44:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 460,
+  "confidence": 0.9952582319145618,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 460
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Paracirrhites arcatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Paracirrhites",
+    "rank": "genus",
+    "identity": 0.977,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Paracirrhites",
+    "rank": "genus",
+    "identity": 0.9773999999999999,
+    "agrees": false
+   }
+  ]
+ }
+}

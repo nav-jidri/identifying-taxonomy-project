@@ -1,0 +1,84 @@
+{
+  "name": "Elops saurus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Ladyfish, Tenpounder",
+  "common_names": [
+    "Long john",
+    "Northern Ladyfish",
+    "Ten-pounder",
+    "ladyfish"
+  ],
+  "family": "Elopidae",
+  "order": "Elopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The ladyfish or tenpounder is a species of fish in the genus Elops, the only genus in the monotypic family Elopidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Elops_saurus.jpg/330px-Elops_saurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Elops_saurus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 72649
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 447
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 285
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 263
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 133
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 42
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 28
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 27
+    }
+  ],
+  "occurrence_count": 74458,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5203145",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157875",
+    "wikipedia": "https://en.wikipedia.org/wiki/Elops_saurus",
+    "fishbase": "https://www.fishbase.se/summary/Elops-saurus.html"
+  },
+  "fetched_at": "2026-11-18T22:23:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

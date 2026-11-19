@@ -1,0 +1,74 @@
+{
+  "name": "Floridichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "goldspotted killifishes",
+  "common_names": [],
+  "family": "Cyprinodontidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Floridichthys is a genus of pupfishes native to the southeastern United States, Mexico and northern Central America. The name of this genus is a compound of Florida and the Greek for \"fish\", ichthys. The ichthyologist Carl Leavitt Hubbs thought that the genus was confined to Florida at the time he coined the name.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Floridichthys_polyommus.jpg/330px-Floridichthys_polyommus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Floridichthys",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 5671
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 855
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 33
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 6
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "records": 2
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 6636,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2348012",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=269160",
+    "wikipedia": "https://en.wikipedia.org/wiki/Floridichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:26:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Botiidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Botias",
+  "common_names": [
+    "Loaches"
+  ],
+  "family": "Botiidae",
+  "order": "Cypriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Botiidae, the pointface loaches, is a family of cypriniform ray-finned fishes from South, Southeast, and East Asia. Until recently they were placed in the true loach family Cobitidae, until Maurice Kottelat revised the loaches and re-elevated this taxon to family rank in 2012. The family includes about 56 species.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Syncrossus_berdmorei.jpg/330px-Syncrossus_berdmorei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Botiidae",
+  "top_countries": [
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 42
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 4
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 3
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 1
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 59,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/4837574",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Botiidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:15:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

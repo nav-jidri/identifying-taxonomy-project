@@ -1,0 +1,63 @@
+{
+  "name": "Dasyloricaria",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Dasyloricaria is a genus of freshwater ray-finned fishes belonging to the family Loricariidae, the armored suckermouth catfishes, and the subfamily Loricariinae, the mailed catfishes. The catfishes in this genus are found in Central and South America. The distribution of these species includes the northwestern South America on the Pacific slope of Colombia and Panama. Its distribution is restricted to the Pacific slope of the Andes, which is a unique pattern of distribution within the subfamily.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Dasyloricaria_filamentosa_%2816804391742%29.jpg/330px-Dasyloricaria_filamentosa_%2816804391742%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dasyloricaria",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2008
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 33
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 30
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "records": 12
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 2118,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339940",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyloricaria",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:22:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

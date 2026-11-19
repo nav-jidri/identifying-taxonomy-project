@@ -1,0 +1,54 @@
+{
+  "name": "Clariger",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Clariger Gobies",
+  "common_names": [],
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Clariger is a genus of gobies native to the northwestern Pacific Ocean from coastal waters and tide pools around Japan and Taiwan.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clariger_taiwanensis_paratype_-_ZooKeys-199-013-g002-a.jpeg/330px-Clariger_taiwanensis_paratype_-_ZooKeys-199-013-g002-a.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Clariger",
+  "top_countries": [
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 387
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 8
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 409,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2376070",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=268786",
+    "wikipedia": "https://en.wikipedia.org/wiki/Clariger",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:19:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

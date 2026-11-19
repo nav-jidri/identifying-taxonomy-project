@@ -1,0 +1,85 @@
+{
+  "name": "Labridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Wrasse",
+  "common_names": [
+    "Cales and Weed-whitings",
+    "Cheilinine Wrasses",
+    "Corine Wrasses",
+    "Hogfishes and Tuskfishes",
+    "Maori Wrasses"
+  ],
+  "family": "Labridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The wrasses are a family, Labridae, of marine ray-finned fish, many of which are brightly colored. The family is large and diverse, with over 600 species in 81 genera, which are divided into eight subfamilies.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg/330px-Vieille_coquette_%28Labrus_mixtus%29_%28Ifremer_00563-67488_-_23544%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Wrasse",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1328427
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 310210
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 137439
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 53221
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 48632
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 46955
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 38671
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 37526
+    }
+  ],
+  "occurrence_count": 2977062,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8535",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125541",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wrasse",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:04+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

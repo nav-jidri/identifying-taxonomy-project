@@ -1,0 +1,79 @@
+{
+  "name": "Poecilia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Poeciliidae",
+  "order": "Cyprinodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": false,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Poecilia is a genus of fishes in the family Poeciliidae of the order Cyprinodontiformes. These livebearers are native to fresh, brackish and, saltwater in the Americas, and some species in the genus are euryhaline. A few have adapted to living in waters that contain high levels of toxic hydrogen sulfide, and a population of P. mexicana lives in caves.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Poecilia_latipinna.jpg/330px-Poecilia_latipinna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Poecilia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 22013
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 14068
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 7957
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 6398
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2976
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "records": 2305
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 1397
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 1338
+    }
+  ],
+  "occurrence_count": 73561,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2347767",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154394",
+    "wikipedia": "https://en.wikipedia.org/wiki/Poecilia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:16:44+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

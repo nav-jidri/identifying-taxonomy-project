@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Uropterygius macularius",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "marbled moray",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Anguilliformes",
+  "family": "Muraenidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "Uropterygius macularius is a moray eel found in coral reefs in the western Atlantic Ocean. It is commonly known as the marbled moray.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
+  "top_countries": [
+   {
+    "country": "Virgin Islands, U.S.",
+    "code": "VI",
+    "records": 33
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 30
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 30
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 30
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 29
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 22
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 16
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 15
+   }
+  ],
+  "occurrence_count": 287,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2404147",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277951",
+   "wikipedia": "https://en.wikipedia.org/wiki/Uropterygius_macularius",
+   "fishbase": "https://www.fishbase.se/summary/Uropterygius-macularius.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:57:04+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1302,
+  "confidence": 0.978395336463521,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 31
+   },
+   {
+    "sample_id": "mock_S07",
+    "lat": 20.982,
+    "lon": -71.442,
+    "reads": 1271
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Uropterygius macularius",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Uropterygius macularius",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Uropterygius macularius",
+    "rank": "species",
+    "identity": 0.9883,
+    "agrees": true
+   }
+  ]
+ }
+}

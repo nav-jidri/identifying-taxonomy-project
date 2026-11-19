@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Mugilogobius chulae",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Two-spot Mangrove Goby",
+  "common_names": [
+   "Yellowstripe Goby"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gobiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Mugilogobius chulae, commonly known as the yellowstripe goby or Chulae's goby, is a species of freshwater, brackish goby, where it feeds on small crustaceans, aquatic insects and insect larvae. It is found in coastal eastern Asia from the Ryukyu Islands south to Sumatra.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mugilogobius_chulae",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 206
+   },
+   {
+    "country": "Singapore",
+    "code": "SG",
+    "records": 124
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 41
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 30
+   },
+   {
+    "country": "Hong Kong",
+    "code": "HK",
+    "records": 27
+   },
+   {
+    "country": "Philippines",
+    "code": "PH",
+    "records": 21
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 14
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 12
+   }
+  ],
+  "occurrence_count": 512,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2376867",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277348",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mugilogobius_chulae",
+   "fishbase": "https://www.fishbase.se/summary/Mugilogobius-chulae.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:38:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 67,
+  "confidence": 0.9863171515180104,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 67
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Mugilogobius chulae",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Mugilogobius chulae",
+    "rank": "species",
+    "identity": 0.982,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Mugilogobius chulae",
+    "rank": "species",
+    "identity": 0.98214,
+    "agrees": true
+   }
+  ]
+ }
+}

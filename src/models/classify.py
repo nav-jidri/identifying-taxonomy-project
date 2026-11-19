@@ -41,17 +41,16 @@ def assign_rank(p: np.ndarray, species: list[str], genus_of: np.ndarray, genera:
     return "", "unresolved", float(f.max()), "unresolved"
 
 
-def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0.7) -> Path:
-    """Writes out_dir/predictions.tsv and out_dir/probabilities.parquet. Returns the predictions path.
+def cnn_probabilities(asv_fasta: Path, reference_dir: Path) -> tuple:
+    """Calibrated species probabilities of every ASV.
 
-    tau is the species threshold; tau_genus / tau_family are read from model/config.json (default: tau)."""
-    reference_dir, out_dir = Path(reference_dir), Path(out_dir)
+    Returns (ids, probs (n_asv, n_species), species, genus_of, genera, family_of, families, config)."""
+    reference_dir = Path(reference_dir)
     model_dir = reference_dir / "model"
     labels = json.loads((model_dir / "labels.json").read_text())
     species = [labels[str(i)] for i in range(len(labels))]
     cfg = json.loads((model_dir / "config.json").read_text())
     temp = json.loads((model_dir / "temperature.json").read_text())["T"]
-    tau_genus, tau_family = cfg.get("tau_genus", tau), cfg.get("tau_family", tau)  # old models: tau for all ranks
 
     tax = pd.read_csv(reference_dir / "reference_taxonomy.tsv", sep="\t", dtype=str).drop_duplicates("species")
     tax = tax.set_index("species").loc[species]
@@ -64,24 +63,37 @@ def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0
     model.eval()
 
     records = list(SeqIO.parse(asv_fasta, "fasta"))
-    idx = torch.from_numpy(np.stack([to_index(str(r.seq), cfg["length"]) for r in records])) if records else None
+    probs = np.zeros((len(records), len(species)), dtype=np.float32)
+    if records:
+        idx = torch.from_numpy(np.stack([to_index(str(r.seq), cfg["length"]) for r in records]))
+        with torch.no_grad():
+            for start in range(0, len(records), 512):
+                logits = model(to_onehot(idx[start:start + 512].to(device))) / temp
+                probs[start:start + 512] = torch.softmax(logits, dim=1).cpu().numpy()
+    return [r.id for r in records], probs, species, genus_of, list(genera), family_of, list(families), cfg
+
+
+def classify(asv_fasta: Path, reference_dir: Path, out_dir: Path, tau: float = 0.7) -> Path:
+    """Writes out_dir/predictions.tsv and out_dir/probabilities.parquet. Returns the predictions path.
+
+    tau is the species threshold; tau_genus / tau_family are read from model/config.json (default: tau)."""
+    out_dir = Path(out_dir)
+    ids, probs, species, genus_of, genera, family_of, families, cfg = cnn_probabilities(asv_fasta, reference_dir)
+    tau_genus, tau_family = cfg.get("tau_genus", tau), cfg.get("tau_family", tau)  # old models: tau for all ranks
     rows, prob_rows = [], []
-    with torch.no_grad():
-        for start in range(0, len(records), 512):
-            probs = torch.softmax(model(to_onehot(idx[start:start + 512].to(device))) / temp, dim=1).cpu().numpy()
-            for rec, p in zip(records[start:start + 512], probs):
-                taxon, rank, conf, status = assign_rank(p, species, genus_of, list(genera), family_of, list(families), tau,
-                                                           tau_genus, tau_family)
-                rows.append((rec.id, "cnn", taxon, rank, conf, status, ""))
-                for j in np.nonzero(p >= MIN_PROB)[0]:
-                    prob_rows.append((rec.id, species[j], float(p[j])))
+    for asv_id, p in zip(ids, probs):
+        taxon, rank, conf, status = assign_rank(p, species, genus_of, genera, family_of, families, tau,
+                                                tau_genus, tau_family)
+        rows.append((asv_id, "cnn", taxon, rank, conf, status, ""))
+        for j in np.nonzero(p >= MIN_PROB)[0]:
+            prob_rows.append((asv_id, species[j], float(p[j])))
 
     out_dir.mkdir(parents=True, exist_ok=True)
     pred = out_dir / "predictions.tsv"
     pd.DataFrame(rows, columns=["asv_id", "method", "predicted_taxon", "rank", "confidence", "status",
                                 "cluster_id"]).to_csv(pred, sep="\t", index=False)
     pd.DataFrame(prob_rows, columns=["asv_id", "taxon", "prob"]).to_parquet(out_dir / "probabilities.parquet", index=False)
-    log.info("classified %d ASVs", len(records))
+    log.info("classified %d ASVs", len(ids))
     return pred
 
 

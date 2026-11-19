@@ -1,0 +1,82 @@
+{
+  "name": "Stichaeidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Cockscombs",
+  "common_names": [
+    "Prickleback",
+    "Shannies"
+  ],
+  "family": "Stichaeidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Stichaeidae, the pricklebacks or shannies, are a family of marine ray-finned fishes in the suborder Zoarcoidei of the order Scorpaeniformes. Most species are found in the North Pacific Ocean with a few in the North Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Arctic_shanny%2C_Sticheus_punctatus%2C_in_Newfoundland_%287273715176%29.jpg/330px-Arctic_shanny%2C_Sticheus_punctatus%2C_in_Newfoundland_%287273715176%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Stichaeidae",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 372428
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 97578
+    },
+    {
+      "country": "Svalbard and Jan Mayen",
+      "code": "SJ",
+      "records": 7278
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 6377
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 5842
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 4854
+    },
+    {
+      "country": "Russian Federation",
+      "code": "RU",
+      "records": 3812
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 2650
+    }
+  ],
+  "occurrence_count": 508314,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8598",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125566",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stichaeidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:54:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

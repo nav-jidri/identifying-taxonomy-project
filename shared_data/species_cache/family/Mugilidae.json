@@ -1,0 +1,81 @@
+{
+  "name": "Mugilidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Grey Mullets",
+  "common_names": [
+    "Mullets"
+  ],
+  "family": "Mugilidae",
+  "order": "Mugiliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The mullets or grey mullets are a family (Mugilidae) of ray-finned fish found worldwide in coastal temperate and tropical waters, and some species in fresh water. Mullets have served as an important source of food in Mediterranean Europe since Roman times. In ancient Egypt, people ate pickled and dried mullet called fesikh. The family includes about 78 species in 26 genera.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mugil_cephalus_Minorca.jpg/330px-Mugil_cephalus_Minorca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Mullet_(fish)",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 282924
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 279664
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 36471
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 19202
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 14627
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 14244
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 5910
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 5640
+    }
+  ],
+  "occurrence_count": 732389,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/8473",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125546",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mullet_(fish)",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:46+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

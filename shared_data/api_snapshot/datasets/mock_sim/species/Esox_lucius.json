@@ -1,0 +1,118 @@
+{
+ "info": {
+  "name": "Esox lucius",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Northern pike",
+  "common_names": [
+   "Northern pike, Pike",
+   "Pike",
+   "American Pike",
+   "Common Pike",
+   "Great Lakes Pike"
+  ],
+  "class": "Teleostei",
+  "order": "Esociformes",
+  "family": "Esocidae",
+  "habitat": {
+   "marine": false,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The northern pike, also known as jack, northern or simply pike, is a species of carnivorous fish of the genus Esox (pikes). It is commonly found in fresh waters of the Northern Hemisphere.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Esox_lucius_ZOO_1.jpg/330px-Esox_lucius_ZOO_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Northern_pike",
+  "top_countries": [
+   {
+    "country": "Netherlands",
+    "code": "NL",
+    "records": 115006
+   },
+   {
+    "country": "Sweden",
+    "code": "SE",
+    "records": 73379
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 49250
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 37873
+   },
+   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "records": 16872
+   },
+   {
+    "country": "Germany",
+    "code": "DE",
+    "records": 14832
+   },
+   {
+    "country": "Belgium",
+    "code": "BE",
+    "records": 8272
+   },
+   {
+    "country": "Norway",
+    "code": "NO",
+    "records": 6988
+   }
+  ],
+  "occurrence_count": 356016,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2346633",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154210",
+   "wikipedia": "https://en.wikipedia.org/wiki/Northern_pike",
+   "fishbase": "https://www.fishbase.se/summary/Esox-lucius.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:24:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 389,
+  "confidence": 0.923693060874939,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 389
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Esox lucius",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Esox",
+    "rank": "genus",
+    "identity": 0.982,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Esox",
+    "rank": "genus",
+    "identity": 0.98214,
+    "agrees": false
+   }
+  ]
+ }
+}

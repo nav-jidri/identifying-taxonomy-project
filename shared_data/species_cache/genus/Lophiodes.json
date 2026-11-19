@@ -1,0 +1,79 @@
+{
+  "name": "Lophiodes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Lophiidae",
+  "order": "Lophiiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Lophiodes is a genus of marine ray-finned fishes belonging to the family Lophiidae, the goosefishes, monkfishes and anglers. It is one of four extant genera in the family Lophiidae. The fish in this genus are found in the Atlantic, Indian and Pacific Oceans.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lophiodes_miacanthus.jpg/330px-Lophiodes_miacanthus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lophiodes",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 502
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 232
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 181
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "records": 128
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 128
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 110
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 99
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 92
+    }
+  ],
+  "occurrence_count": 2920,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2415017",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=205817",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lophiodes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:34:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

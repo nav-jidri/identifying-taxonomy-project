@@ -1,0 +1,85 @@
+{
+  "name": "Ostorhinchus fasciatus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Bar-striped Cardinalfish",
+  "common_names": [
+    "Barred Striped Cardinalfish",
+    "Broad-banded Cardinalfish",
+    "Broadbanded cardinalfish, Twostripe cardinalfish",
+    "Four-banded Soldier-fish",
+    "Fourlined Cardinalfish"
+  ],
+  "family": "Apogonidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Ostorhinchus fasciatus, commonly known as the broad-banded cardinalfish, is a marine fish native to the Indian and Pacific Oceans which is a Lessepsian migrant to the eastern Mediterranean through the Suez Canal from the Red Sea, it was first recorded off Israel in 2008 and has now reached the southern coast of Turkey. It has a number of vernacular names including barred striped cardinalfish, four-banded soldier-fish, striped cardinalfish and twostripe cardinalfish.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ostorhinchus_fasciatus.jpg/330px-Ostorhinchus_fasciatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ostorhinchus_fasciatus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 5405
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 186
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 141
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 132
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "records": 115
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "records": 101
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 90
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 62
+    }
+  ],
+  "occurrence_count": 6882,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7193045",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712656",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ostorhinchus_fasciatus",
+    "fishbase": "https://www.fishbase.se/summary/Ostorhinchus-fasciatus.html"
+  },
+  "fetched_at": "2026-11-18T22:43:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

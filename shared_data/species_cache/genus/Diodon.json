@@ -1,0 +1,81 @@
+{
+  "name": "Diodon",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Porcupinefishes",
+  "common_names": [
+    "Spiny balloonfish"
+  ],
+  "family": "Diodontidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Porcupinefishes or balloonfishes are any of the various species of the genus Diodon, the type genus of Diodontidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Diodon_hystrix_431078274.jpg/330px-Diodon_hystrix_431078274.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Diodon",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 38950
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 11290
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 4774
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 3805
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 935
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 886
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 884
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 739
+    }
+  ],
+  "occurrence_count": 74715,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2406531",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126231",
+    "wikipedia": "https://en.wikipedia.org/wiki/Diodon",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:05:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

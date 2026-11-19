@@ -1,0 +1,100 @@
+{
+ "info": {
+  "name": "Chelon richardsonii",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "South African mullet",
+  "common_names": [
+   "Sea Harder",
+   "Southern Mullet"
+  ],
+  "class": "Teleostei",
+  "order": "Mugiliformes",
+  "family": "Mugilidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The South African mullet, also called a harder mullet or simply harder, is a species of mullet. It is found in South African coastal waters from Walvis Bay (Namibia) to KwaZulu-Natal, and grows to a maximum length of 40.5 cm (15.9 in). The person the specific name honours was not recorded by Andrew Smith when he described this species but it is most likely to be John Richardson (1787-1865), the Scottish naturalist, surgeon and Arctic explorer.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Liza_richardsonii.JPG/330px-Liza_richardsonii.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/South_African_mullet",
+  "top_countries": [
+   {
+    "country": "South Africa",
+    "code": "ZA",
+    "records": 732
+   },
+   {
+    "country": "Namibia",
+    "code": "NA",
+    "records": 151
+   },
+   {
+    "country": "Angola",
+    "code": "AO",
+    "records": 2
+   },
+   {
+    "country": "Israel",
+    "code": "IL",
+    "records": 1
+   },
+   {
+    "country": "Portugal",
+    "code": "PT",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 904,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/9418586",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042831",
+   "wikipedia": "https://en.wikipedia.org/wiki/South_African_mullet",
+   "fishbase": "https://www.fishbase.se/summary/Chelon-richardsonii.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:18:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1,
+  "confidence": 0.8716838955879211,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 1
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Chelon richardsonii",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Chelon",
+    "rank": "genus",
+    "identity": 0.976,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Chelon",
+    "rank": "genus",
+    "identity": 0.97674,
+    "agrees": false
+   }
+  ]
+ }
+}

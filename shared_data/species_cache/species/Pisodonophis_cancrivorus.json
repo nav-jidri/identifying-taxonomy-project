@@ -1,0 +1,82 @@
+{
+  "name": "Pisodonophis cancrivorus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Longfin snake-eel",
+  "common_names": [
+    "Burrowing Snake Eel",
+    "Longfin snake eel, Longfin snake-eel"
+  ],
+  "family": "Ophichthidae",
+  "order": "Anguilliformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The longfin snake-eel is an eel in the family Ophichthidae. It was described by John Richardson in 1848. It has a Dorsal fin beginning above its pectoral fin with a snake-like upper body which is cylindrical, but compressed only along its extreme tail tip. It also has a tubular nostril in front and a nostril along the lower edge of the lip in back. Colors range from grey to black to brown. Large longfin snake-eels have wrinkled skin.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Burrowing_snake_eel_-_Pisodonophis_cancrivoris.jpg/330px-Burrowing_snake_eel_-_Pisodonophis_cancrivoris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Longfin_snake-eel",
+  "top_countries": [
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 100
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 70
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 35
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 35
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 22
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 22
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 21
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "records": 16
+    }
+  ],
+  "occurrence_count": 435,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2404649",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217594",
+    "wikipedia": "https://en.wikipedia.org/wiki/Longfin_snake-eel",
+    "fishbase": "https://www.fishbase.se/summary/Pisodonophis-cancrivorus.html"
+  },
+  "fetched_at": "2026-11-18T22:46:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

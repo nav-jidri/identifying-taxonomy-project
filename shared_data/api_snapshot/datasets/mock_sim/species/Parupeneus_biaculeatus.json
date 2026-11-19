@@ -1,0 +1,112 @@
+{
+ "info": {
+  "name": "Parupeneus biaculeatus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Pointed Goatfish",
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Mullidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 145
+   },
+   {
+    "country": "Hong Kong",
+    "code": "HK",
+    "records": 118
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 26
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 13
+   },
+   {
+    "country": "Vietnam",
+    "code": "VN",
+    "records": 11
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 2
+   },
+   {
+    "country": "Fiji",
+    "code": "FJ",
+    "records": 1
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 324,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2396695",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277811",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Parupeneus-biaculeatus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:45:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 81,
+  "confidence": 0.847921938807876,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S08",
+    "lat": 10.888,
+    "lon": -72.769,
+    "reads": 81
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Parupeneus biaculeatus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Parupeneus biaculeatus",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Parupeneus biaculeatus",
+    "rank": "species",
+    "identity": 0.98824,
+    "agrees": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "info": {
+  "name": "Escualosa thoracata",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Deep Herring",
+  "common_names": [
+   "Northern Herring",
+   "White herring",
+   "white sardine"
+  ],
+  "class": "Teleostei",
+  "order": "Clupeiformes",
+  "family": "Clupeidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The white sardine is a species of fish in the family Clupeidae. It was described by Achille Valenciennes in 1847. It is a tropical fish of the Indo-Pacific distributed from Thailand to Indonesia and Australia. Other common names include deep herring and northern herring.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Clupea_lile_Achilles_162.jpg/330px-Clupea_lile_Achilles_162.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Escualosa_thoracata",
+  "top_countries": [
+   {
+    "country": "Bangladesh",
+    "code": "BD",
+    "records": 222
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 138
+   },
+   {
+    "country": "India",
+    "code": "IN",
+    "records": 103
+   },
+   {
+    "country": "Thailand",
+    "code": "TH",
+    "records": 83
+   },
+   {
+    "country": "Vietnam",
+    "code": "VN",
+    "records": 63
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 52
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 35
+   },
+   {
+    "country": "Malaysia",
+    "code": "MY",
+    "records": 26
+   }
+  ],
+  "occurrence_count": 858,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2412568",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280714",
+   "wikipedia": "https://en.wikipedia.org/wiki/Escualosa_thoracata",
+   "fishbase": "https://www.fishbase.se/summary/Escualosa-thoracata.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:24:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 101,
+  "confidence": 0.9972566407505828,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 101
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Escualosa thoracata",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Escualosa thoracata",
+    "rank": "species",
+    "identity": 0.983,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Escualosa thoracata",
+    "rank": "species",
+    "identity": 0.9830500000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

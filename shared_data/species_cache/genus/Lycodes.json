@@ -1,0 +1,79 @@
+{
+  "name": "Lycodes",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Zoarcidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Lycodes is a genus of zoarcid fish in the subfamily Lycodinae. It is the most species-rich genus in its taxonomic family as well as in the Arctic Ocean and adjacent waters. They occupy both shallow waters and deeper waters down to 3000 meters. A few species can occur in brackish waters.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Lycodes",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 51029
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "records": 8793
+    },
+    {
+      "country": "Svalbard and Jan Mayen",
+      "code": "SJ",
+      "records": 8118
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 4387
+    },
+    {
+      "country": "Greenland",
+      "code": "GL",
+      "records": 4089
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 3242
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 3032
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 2278
+    }
+  ],
+  "occurrence_count": 89682,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2380703",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126104",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lycodes",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:35:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

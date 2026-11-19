@@ -1,0 +1,78 @@
+{
+  "name": "Pseudoloricaria",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Pseudoloricaria is a monospecific genus of freshwater ray-finned fish belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. The only species in the genus is Pseudoloricaria laeviuscula, Valenciennes' whiptail catfish. The phylogenetic position of Pseudoloricaria is uncertain.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudoloricaria",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 515
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 22
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 13
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 8
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 1
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 1
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 568,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340043",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudoloricaria",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:49:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

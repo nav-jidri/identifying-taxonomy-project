@@ -1,0 +1,79 @@
+{
+  "name": "Schultzea",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "The school bass is a species of marine ray-finned fish, it is the only member of the monotypic genus Schultzea which is part of the subfamily Serraninae which itself is classified within the family Serranidae, along with the anthias and groupers. It is found in the western central Atlantic Ocean. This species is found in deeper waters near coral reefs where it forms small groups which feed on plankton. The school bass is a synchronous hermaphrodite. The generic name honours the American ichthyologist Leonard Peter Schultz (1901–1986) who was Curator of Fishes at the United States National Museum who examined the specimens described by Loren P. Woods (1914–1979) as Schultzea campachanus, which was later shown to be a synonym of Hildebrand's Serranus beta.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Schultzea_beta.jpg/330px-Schultzea_beta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/School_bass",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 16031
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 443
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 29
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 18
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 15
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 14
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 7
+    },
+    {
+      "country": "Virgin Islands, British",
+      "code": "VG",
+      "records": 6
+    }
+  ],
+  "occurrence_count": 16591,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2388058",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270834",
+    "wikipedia": "https://en.wikipedia.org/wiki/School_bass",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:52:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

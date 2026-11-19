@@ -1,0 +1,78 @@
+{
+  "name": "Pseudopimelodus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Pseudopimelodidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Pseudopimelodus is a genus of catfishes of the family Pseudopimelodidae.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Pseudopimelodus_mangurus.jpg/330px-Pseudopimelodus_mangurus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudopimelodus",
+  "top_countries": [
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 6469
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 537
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 105
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 81
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 33
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 32
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 17
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 12
+    }
+  ],
+  "occurrence_count": 7621,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2338734",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Pseudopimelodus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:49:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

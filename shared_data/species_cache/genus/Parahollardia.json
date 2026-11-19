@@ -1,0 +1,79 @@
+{
+  "name": "Parahollardia",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Jambeau Spikefishes",
+  "common_names": [],
+  "family": "Triacanthodidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Parahollardia is a genus of marine ray-finned fishes belonging to the family Triacanthodidae, the spikefishes. These demersal fishes are found in the Western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jambeau_%28_Parahollardia_lineata_%29.jpg/330px-Jambeau_%28_Parahollardia_lineata_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Parahollardia",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 140
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 21
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "records": 12
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 9
+    },
+    {
+      "country": "Curaçao",
+      "code": "CW",
+      "records": 6
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 6
+    },
+    {
+      "country": "Nicaragua",
+      "code": "NI",
+      "records": 5
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 4
+    }
+  ],
+  "occurrence_count": 214,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2408046",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=270213",
+    "wikipedia": "https://en.wikipedia.org/wiki/Parahollardia",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:44:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Eucinostomus jonesii",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "slender mojarra",
+  "common_names": [],
+  "family": "Gerreidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 3593
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 923
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 469
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 87
+    },
+    {
+      "country": "Barbados",
+      "code": "BB",
+      "records": 27
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 26
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 20
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 17
+    }
+  ],
+  "occurrence_count": 5337,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2369480",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276422",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Eucinostomus-jonesii.html"
+  },
+  "fetched_at": "2026-11-18T22:26:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

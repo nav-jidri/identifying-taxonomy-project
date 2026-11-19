@@ -1,0 +1,79 @@
+{
+  "name": "Trachinotus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Pompanos",
+  "common_names": [],
+  "family": "Carangidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Pompanos are marine fish in the genus Trachinotus in the subfamily Trachinotinae in the family Trachinotidae. Pompano may also refer to various other, similarly shaped members of Carangidae, or the order Perciformes. They are found worldwide in warmer seas, sometimes also entering brackish waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Pompano_common.jpg/330px-Pompano_common.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pompano",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 41235
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 3933
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3226
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1847
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 1537
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "records": 1116
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "records": 480
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 432
+    }
+  ],
+  "occurrence_count": 64262,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2391252",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125945",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pompano",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:56:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

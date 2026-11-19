@@ -1,0 +1,68 @@
+{
+  "name": "Cteniloricaria platystoma",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Cteniloricaria platystoma is a species of freshwater ray-finned fish belonging to the family Loricariidae, the armored suckermouth catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish is found in Suriname, Guyana and French Guiana in South America. This species grows to a length of 20 centimetres (7.9 in).",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cteniloricaria_platystoma_%28Mitaraka_Mountains%2C_French_Guiana%29.png/330px-Cteniloricaria_platystoma_%28Mitaraka_Mountains%2C_French_Guiana%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Cteniloricaria_platystoma",
+  "top_countries": [
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "records": 88
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 67
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 35
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 9
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "records": 5
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2
+    }
+  ],
+  "occurrence_count": 208,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2340088",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Cteniloricaria_platystoma",
+    "fishbase": "https://www.fishbase.se/summary/Cteniloricaria-platystoma.html"
+  },
+  "fetched_at": "2026-11-18T22:20:00+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

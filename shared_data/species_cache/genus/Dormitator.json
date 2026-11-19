@@ -1,0 +1,81 @@
+{
+  "name": "Dormitator",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Sleepers",
+  "common_names": [
+    "fat sleepers"
+  ],
+  "family": "Eleotridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Dormitator is a genus of fishes in the family Eleotridae found in marine, fresh and brackish waters on either side of the Atlantic Ocean, with one species occurring along the Pacific coast of the Americas.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/FMIB_38175_Dormitator_maculatus_%28Bloch%29.jpeg/330px-FMIB_38175_Dormitator_maculatus_%28Bloch%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dormitator",
+  "top_countries": [
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1537
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 1301
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1107
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 390
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 201
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "records": 154
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "records": 91
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 78
+    }
+  ],
+  "occurrence_count": 6027,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2386399",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159699",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dormitator",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:22:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

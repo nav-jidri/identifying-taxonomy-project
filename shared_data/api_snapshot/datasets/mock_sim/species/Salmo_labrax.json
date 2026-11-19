@@ -1,0 +1,115 @@
+{
+ "info": {
+  "name": "Salmo labrax",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Black Sea salmon",
+  "common_names": [
+   "Black Sea trout",
+   "Black sea salmon trout"
+  ],
+  "class": "Teleostei",
+  "order": "Salmoniformes",
+  "family": "Salmonidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "The Black Sea salmon, also known as the Black Sea trout or the Turkish sea trout, is a salmonid fish found in and around the coast of the Black Sea, Azov Sea, and in-flowing rivers in Northeastern Turkey, Ukraine, Russia, and the Caucauses. There are anadromous, lacustrine and resident river ecotypes. Black Sea salmon are often considered subspecies of Salmo trutta, the brown trout, and can interbreed with other subspecies of brown trout found throughout Europe.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Salmo_labrax_01.jpg/330px-Salmo_labrax_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Black_Sea_salmon",
+  "top_countries": [
+   {
+    "country": "Türkiye",
+    "code": "TR",
+    "records": 66
+   },
+   {
+    "country": "Ukraine",
+    "code": "UA",
+    "records": 31
+   },
+   {
+    "country": "Romania",
+    "code": "RO",
+    "records": 20
+   },
+   {
+    "country": "Georgia",
+    "code": "GE",
+    "records": 14
+   },
+   {
+    "country": "Croatia",
+    "code": "HR",
+    "records": 14
+   },
+   {
+    "country": "Bosnia and Herzegovina",
+    "code": "BA",
+    "records": 12
+   },
+   {
+    "country": "Montenegro",
+    "code": "ME",
+    "records": 11
+   },
+   {
+    "country": "Russian Federation",
+    "code": "RU",
+    "records": 11
+   }
+  ],
+  "occurrence_count": 200,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2351566",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274350",
+   "wikipedia": "https://en.wikipedia.org/wiki/Black_Sea_salmon",
+   "fishbase": "https://www.fishbase.se/summary/Salmo-labrax.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:51:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 23,
+  "confidence": 0.7529123425483704,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S02",
+    "lat": 23.636,
+    "lon": -74.915,
+    "reads": 23
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Salmo labrax",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Salmo",
+    "rank": "genus",
+    "identity": 0.982,
+    "agrees": false
+   },
+   {
+    "method": "BLAST",
+    "call": "Salmo",
+    "rank": "genus",
+    "identity": 0.98235,
+    "agrees": false
+   }
+  ]
+ }
+}

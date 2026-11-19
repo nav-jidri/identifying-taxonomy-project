@@ -1,0 +1,103 @@
+{
+ "info": {
+  "name": "Pseudaspius sachalinensis",
+  "accepted_name": "Tribolodon sachalinensis",
+  "also_known_as": "Pseudaspius sachalinensis",
+  "rank": "species",
+  "common_name": null,
+  "common_names": [],
+  "class": "Teleostei",
+  "order": "Cypriniformes",
+  "family": "Cyprinidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": true
+  },
+  "description": "Pseudaspius sachalinensis is a species of freshwater ray-finned fish belonging to the family Leuciscidae, which contains the daces, chubs, true minnows and related species.\nIt is endemic to Japan and Sakhalin.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Pseudaspius_sachalinensis",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 402
+   },
+   {
+    "country": "Russian Federation",
+    "code": "RU",
+    "records": 43
+   },
+   {
+    "country": "Greece",
+    "code": "GR",
+    "records": 1
+   },
+   {
+    "country": "Sweden",
+    "code": "SE",
+    "records": 1
+   },
+   {
+    "country": "Slovenia",
+    "code": "SI",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 642,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/5205572",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1572046",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pseudaspius_sachalinensis",
+   "fishbase": "https://www.fishbase.se/summary/Pseudaspius-sachalinensis.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:49:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 137,
+  "confidence": 0.8007783841912763,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 70
+   },
+   {
+    "sample_id": "mock_S05",
+    "lat": 16.029,
+    "lon": -62.678,
+    "reads": 67
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Pseudaspius sachalinensis",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Pseudaspius sachalinensis",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Pseudaspius sachalinensis",
+    "rank": "species",
+    "identity": 0.9886400000000001,
+    "agrees": true
+   }
+  ]
+ }
+}

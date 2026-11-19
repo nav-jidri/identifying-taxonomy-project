@@ -1,0 +1,79 @@
+{
+  "name": "Synodus oculeus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Large-eye Lizardfish",
+  "common_names": [],
+  "family": "Synodontidae",
+  "order": "Aulopiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": false,
+    "freshwater": false
+  },
+  "description": "Synodus oculeus is a species of lizardfish that lives mainly in the Western Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Synodus_oculeus",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 28
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 25
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 22
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 19
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 9
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 8
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 4
+    },
+    {
+      "country": "India",
+      "code": "IN",
+      "records": 3
+    }
+  ],
+  "occurrence_count": 143,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5212665",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272135",
+    "wikipedia": "https://en.wikipedia.org/wiki/Synodus_oculeus",
+    "fishbase": "https://www.fishbase.se/summary/Synodus-oculeus.html"
+  },
+  "fetched_at": "2026-11-18T22:55:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

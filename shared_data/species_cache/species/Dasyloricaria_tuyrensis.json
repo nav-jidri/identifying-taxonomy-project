@@ -1,0 +1,43 @@
+{
+  "name": "Dasyloricaria tuyrensis",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Dasyloricaria latiura is a species of freshwater ray-finned fish belonging to the family Loricariidae, the armored suckermouth catfishes, and the subfamily Loricariinae, the mailed catfishes. This catfish is found in Panama from the Bayano River south to the Tuira River, and in the Atrato River basin in Colombia. This species grows to a standard length of 35.5 cm (14.0 in).",
+  "description_source": "Wikipedia",
+  "image_url": null,
+  "image_credit_url": "https://en.wikipedia.org/wiki/Dasyloricaria_latiura",
+  "top_countries": [
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 14
+    }
+  ],
+  "occurrence_count": 14,
+  "iucn": "Near Threatened",
+  "iucn_code": "NT",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339947",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyloricaria_latiura",
+    "fishbase": "https://www.fishbase.se/summary/Dasyloricaria-tuyrensis.html"
+  },
+  "fetched_at": "2026-11-18T22:22:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

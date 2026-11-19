@@ -1,0 +1,81 @@
+{
+  "name": "Achiridae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "American sole",
+  "common_names": [
+    "Scrawled Soles"
+  ],
+  "family": "Achiridae",
+  "order": "Pleuronectiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "The American soles are a family (Achiridae) of flatfish occurring in both freshwater and marine environments of the Americas. The family includes about 35 species in seven genera. These are closely related to the soles (Soleidae), and have been classified as a subfamily of it, but achirids have a number of distinct characteristics.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Achirus_lineatus_SI.jpg/330px-Achirus_lineatus_SI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/American_sole",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 30170
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 2910
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 2851
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 1448
+    },
+    {
+      "country": "French Guiana",
+      "code": "GF",
+      "records": 526
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 496
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "records": 337
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 281
+    }
+  ],
+  "occurrence_count": 41209,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/5081",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154171",
+    "wikipedia": "https://en.wikipedia.org/wiki/American_sole",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:04:54+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

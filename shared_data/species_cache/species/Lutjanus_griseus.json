@@ -1,0 +1,84 @@
+{
+  "name": "Lutjanus griseus",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Black Sarge Snapper",
+  "common_names": [
+    "Black pargue",
+    "Gray Snapper",
+    "Gray silk",
+    "Lawyer",
+    "Mangrove Snapper"
+  ],
+  "family": "Lutjanidae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 68129
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 6949
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 953
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 382
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 344
+    },
+    {
+      "country": "Virgin Islands, U.S.",
+      "code": "VI",
+      "records": 236
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "records": 231
+    },
+    {
+      "country": "Guadeloupe",
+      "code": "GP",
+      "records": 229
+    }
+  ],
+  "occurrence_count": 79096,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2384986",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159797",
+    "wikipedia": null,
+    "fishbase": "https://www.fishbase.se/summary/Lutjanus-griseus.html"
+  },
+  "fetched_at": "2026-11-18T22:35:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms"
+  ],
+  "skipped_pages": []
+}

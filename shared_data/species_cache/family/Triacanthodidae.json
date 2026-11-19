@@ -1,0 +1,79 @@
+{
+  "name": "Triacanthodidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Triacanthodidae",
+  "order": "Tetraodontiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The spikefishes are ray-finned fishes related to the pufferfishes and triggerfishes. They live in deep waters; more than 50 meters, but above the continental shelves. They are found in the Atlantic, Indian Ocean, and the west-central Pacific.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jambeau_%28_Parahollardia_lineata_%29.jpg/330px-Jambeau_%28_Parahollardia_lineata_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Spikefish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 562
+    },
+    {
+      "country": "New Caledonia",
+      "code": "NC",
+      "records": 403
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "records": 393
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 359
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 166
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
+      "records": 142
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "records": 134
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "records": 51
+    }
+  ],
+  "occurrence_count": 3061,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": "The spikefishes",
+  "links": {
+    "gbif": "https://www.gbif.org/species/2218",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154172",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spikefish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T23:06:06+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

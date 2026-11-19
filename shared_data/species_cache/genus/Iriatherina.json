@@ -1,0 +1,63 @@
+{
+  "name": "Iriatherina",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Melanotaeniidae",
+  "order": "Atheriniformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "The threadfin rainbowfish or featherfin rainbowfish is a rainbowfish, the only species in the genus Iriatherina. It is characterized by long beautiful fins, and is among the most attractive of the rainbowfishes.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Iriatherina_Werneri-Male_group.jpg/330px-Iriatherina_Werneri-Male_group.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Threadfin_rainbowfish",
+  "top_countries": [
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 169
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "records": 17
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "records": 15
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "records": 5
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "records": 1
+    }
+  ],
+  "occurrence_count": 228,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2411741",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Threadfin_rainbowfish",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:31:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Loricariichthys",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": null,
+  "common_names": [],
+  "family": "Loricariidae",
+  "order": "Siluriformes",
+  "class": null,
+  "habitat": {
+    "marine": null,
+    "brackish": null,
+    "freshwater": null
+  },
+  "description": "Loricariichthys is a genus of freshwater ray-finned fishes belonging to the family Loricariidae, the suckermouth armored catfishes, and the subfamily Loricariinae, the mailed catfishes. The catfishes in this genus are found in South America.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Loricariichthys.jpg/330px-Loricariichthys.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Loricariichthys",
+  "top_countries": [
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 3398
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 1267
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 587
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "records": 248
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "records": 239
+    },
+    {
+      "country": "Paraguay",
+      "code": "PY",
+      "records": 182
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "records": 153
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "records": 103
+    }
+  ],
+  "occurrence_count": 6464,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2339155",
+    "worms": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Loricariichthys",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:34:01+00:00",
+  "sources_ok": [
+    "gbif",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

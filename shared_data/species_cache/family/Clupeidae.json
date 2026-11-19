@@ -1,0 +1,85 @@
+{
+  "name": "Clupeidae",
+  "rank": "family",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Clupeids",
+  "common_names": [
+    "Hering",
+    "Herrings and Sprats",
+    "Menhadens",
+    "Pilchards",
+    "Sardines"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": true
+  },
+  "description": "Clupeidae is a small family of clupeiform ray-finned fishes, comprising the true herrings and sprats, inhabiting temperate marine habitats in both hemispheres. Members of the family have a body protected with shiny cycloid scales, a single dorsal fin, and a fusiform body for quick, evasive swimming and pursuit of prey composed of small planktonic animals. Due to their small size and position in the lower trophic level of many marine food webs, the levels of methylmercury they bioaccumulate are very low, reducing the risk of mercury poisoning when consumed.",
+  "description_source": "Wikipedia",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Clupea_harengus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Clupeidae",
+  "top_countries": [
+    {
+      "country": "Canada",
+      "code": "CA",
+      "records": 2581437
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "records": 944205
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 733420
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "records": 408136
+    },
+    {
+      "country": "Estonia",
+      "code": "EE",
+      "records": 367645
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "records": 243596
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "records": 215465
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "records": 187409
+    }
+  ],
+  "occurrence_count": 6588173,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/7332",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125464",
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupeidae",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:58:03+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

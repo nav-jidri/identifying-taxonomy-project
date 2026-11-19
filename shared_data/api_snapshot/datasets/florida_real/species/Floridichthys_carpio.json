@@ -1,0 +1,146 @@
+{
+ "info": {
+  "name": "Floridichthys carpio",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "goldspotted killifish",
+  "common_names": [
+   "ocellated killifish"
+  ],
+  "class": "Teleostei",
+  "order": "Cyprinodontiformes",
+  "family": "Cyprinodontidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 5671
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 94
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 6
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 4
+   },
+   {
+    "country": "Belize",
+    "code": "BZ",
+    "records": 2
+   },
+   {
+    "country": "Bahamas",
+    "code": "BS",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 5817,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2348017",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280790",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Floridichthys-carpio.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:27:02+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 1463,
+  "confidence": 0.965128481388092,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 70
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 65
+   },
+   {
+    "sample_id": "SRR16118968",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 5
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 637
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 288
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 324
+   },
+   {
+    "sample_id": "SRR16118976",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 73
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Floridichthys carpio",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Floridichthys carpio",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Floridichthys carpio",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}

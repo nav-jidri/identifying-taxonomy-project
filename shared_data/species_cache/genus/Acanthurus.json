@@ -1,0 +1,84 @@
+{
+  "name": "Acanthurus",
+  "rank": "genus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Common Surgeonfishes",
+  "common_names": [
+    "Doctorfishes",
+    "Lancetfishes",
+    "Surgeonfishes",
+    "Tangs"
+  ],
+  "family": "Acanthuridae",
+  "order": "Perciformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "Acanthurus is a genus of marine ray-finned fish belonging to the family Acanthuridae, which includes the surgeonfishes, unicornfishes and tangs, found in the Atlantic, Indian and Pacific Ocean. They are found in tropical oceans, especially near coral reefs, with most species in the Indo-Pacific but a few are found in the Atlantic Ocean. As other members of the family, they have a pair of spines, one on either side of the base of the tail which are dangerously sharp. The genus name Acanthurus comes from Ancient Greek ἄκανθα (ákantha), meaning \"spine\", and οὐρά (ourá), meaning \"tail\", in reference to the scalpel-like bony plates on the caudal peduncle.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Acanthurus_leucosternon_01.JPG/330px-Acanthurus_leucosternon_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Acanthurus",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 227674
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 30365
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "records": 26016
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 25698
+    },
+    {
+      "country": "American Samoa",
+      "code": "AS",
+      "records": 19059
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "code": "UM",
+      "records": 15385
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "code": "MP",
+      "records": 14320
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "records": 13127
+    }
+  ],
+  "occurrence_count": 469693,
+  "iucn": null,
+  "iucn_code": null,
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2379647",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125908",
+    "wikipedia": "https://en.wikipedia.org/wiki/Acanthurus",
+    "fishbase": null
+  },
+  "fetched_at": "2026-11-18T22:12:09+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

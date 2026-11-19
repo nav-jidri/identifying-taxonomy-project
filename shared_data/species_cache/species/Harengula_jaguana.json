@@ -1,0 +1,85 @@
+{
+  "name": "Harengula jaguana",
+  "rank": "species",
+  "accepted_name": null,
+  "also_known_as": null,
+  "common_name": "Scaled sardine",
+  "common_names": [
+    "Guiana Harring",
+    "Hardback Herring",
+    "Herring",
+    "Pilchard",
+    "Sardine"
+  ],
+  "family": "Clupeidae",
+  "order": "Clupeiformes",
+  "class": "Teleostei",
+  "habitat": {
+    "marine": true,
+    "brackish": true,
+    "freshwater": false
+  },
+  "description": "The scaled sardine, Harengula jaguana, is a herring-like fish in the family Clupeidae. It is native to coastal waters of the western Atlantic Ocean, from the Gulf of Mexico down to Brazil where it is called mata.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Harengula_jaguana.jpg/330px-Harengula_jaguana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Scaled_sardine",
+  "top_countries": [
+    {
+      "country": "United States",
+      "code": "US",
+      "records": 50574
+    },
+    {
+      "country": "ZZ",
+      "code": "ZZ",
+      "records": 606
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "records": 537
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "records": 495
+    },
+    {
+      "country": "Puerto Rico",
+      "code": "PR",
+      "records": 463
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "records": 228
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "records": 40
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "records": 27
+    }
+  ],
+  "occurrence_count": 53300,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+    "gbif": "https://www.gbif.org/species/2412960",
+    "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277551",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scaled_sardine",
+    "fishbase": "https://www.fishbase.se/summary/Harengula-jaguana.html"
+  },
+  "fetched_at": "2026-11-18T22:29:02+00:00",
+  "sources_ok": [
+    "gbif",
+    "worms",
+    "wikipedia"
+  ],
+  "skipped_pages": []
+}

@@ -1,0 +1,104 @@
+{
+ "info": {
+  "name": "Rhinobatos hynnicephalus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Ringstreaked guitarfish",
+  "common_names": [
+   "Ringed Guitarfish"
+  ],
+  "class": "Elasmobranchii",
+  "order": "Rhinopristiformes",
+  "family": "Rhinobatidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": "The ringstreaked guitarfish is a species of fish in the Rhinobatidae family found in China, Japan, South Korea, Taiwan and Vietnam. Its natural habitats are open seas, shallow seas, coral reefs, and estuarine waters.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rhinobatos_hynnicephalus.jpg/330px-Rhinobatos_hynnicephalus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Ringstreaked_guitarfish",
+  "top_countries": [
+   {
+    "country": "Japan",
+    "code": "JP",
+    "records": 119
+   },
+   {
+    "country": "China",
+    "code": "CN",
+    "records": 12
+   },
+   {
+    "country": "Taiwan",
+    "code": "TW",
+    "records": 11
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 2
+   },
+   {
+    "country": "Australia",
+    "code": "AU",
+    "records": 1
+   },
+   {
+    "country": "Indonesia",
+    "code": "ID",
+    "records": 1
+   }
+  ],
+  "occurrence_count": 153,
+  "iucn": "Endangered",
+  "iucn_code": "EN",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2419048",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271598",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ringstreaked_guitarfish",
+   "fishbase": "https://www.fishbase.se/summary/Rhinobatos-hynnicephalus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:50:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 698,
+  "confidence": 0.9218714474606993,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S03",
+    "lat": 21.368,
+    "lon": -71.6,
+    "reads": 698
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Rhinobatos hynnicephalus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Rhinobatos hynnicephalus",
+    "rank": "species",
+    "identity": 0.983,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Rhinobatos hynnicephalus",
+    "rank": "species",
+    "identity": 0.98343,
+    "agrees": true
+   }
+  ]
+ }
+}

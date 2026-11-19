@@ -1,0 +1,114 @@
+{
+ "info": {
+  "name": "Benthocometes robustus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Robust Cusk-eel",
+  "common_names": [
+   "Yellow cusk-eel"
+  ],
+  "class": "Teleostei",
+  "order": "Ophidiiformes",
+  "family": "Ophidiidae",
+  "habitat": {
+   "marine": true,
+   "brackish": false,
+   "freshwater": false
+  },
+  "description": null,
+  "description_source": null,
+  "image_url": null,
+  "image_credit_url": null,
+  "top_countries": [
+   {
+    "country": "Cuba",
+    "code": "CU",
+    "records": 42
+   },
+   {
+    "country": "Spain",
+    "code": "ES",
+    "records": 27
+   },
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 24
+   },
+   {
+    "country": "Curaçao",
+    "code": "CW",
+    "records": 12
+   },
+   {
+    "country": "Portugal",
+    "code": "PT",
+    "records": 11
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 9
+   },
+   {
+    "country": "France",
+    "code": "FR",
+    "records": 8
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 5
+   }
+  ],
+  "occurrence_count": 163,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2346002",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126667",
+   "wikipedia": null,
+   "fishbase": "https://www.fishbase.se/summary/Benthocometes-robustus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:15:03+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 274,
+  "confidence": 0.9961530566215515,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "mock_S10",
+    "lat": 22.938,
+    "lon": -71.396,
+    "reads": 274
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Benthocometes robustus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Benthocometes robustus",
+    "rank": "species",
+    "identity": 0.988,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Benthocometes robustus",
+    "rank": "species",
+    "identity": 0.9883,
+    "agrees": true
+   }
+  ]
+ }
+}

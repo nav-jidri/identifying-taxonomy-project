@@ -1,0 +1,214 @@
+{
+ "info": {
+  "name": "Diapterus auratus",
+  "accepted_name": null,
+  "also_known_as": null,
+  "rank": "species",
+  "common_name": "Irish mojarra",
+  "common_names": [
+   "Broad Shad",
+   "Irish Pompano",
+   "Mojarra",
+   "Muttonfish",
+   "Silver Perch"
+  ],
+  "class": "Teleostei",
+  "order": "Perciformes",
+  "family": "Gerreidae",
+  "habitat": {
+   "marine": true,
+   "brackish": true,
+   "freshwater": false
+  },
+  "description": "Diapterus auratus, the Irish mojarra or Irish pompano, is a species of ray-finned fish from the family Gerreidae, the mojarras. Other common names for this species are the broad shad, silver perch and muttonfish. It is found in the warmer waters of the western Atlantic Ocean.",
+  "description_source": "Wikipedia",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Diapterus_auratus.jpg/330px-Diapterus_auratus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image_credit_url": "https://en.wikipedia.org/wiki/Irish_mojarra",
+  "top_countries": [
+   {
+    "country": "United States",
+    "code": "US",
+    "records": 4172
+   },
+   {
+    "country": "Mexico",
+    "code": "MX",
+    "records": 496
+   },
+   {
+    "country": "Brazil",
+    "code": "BR",
+    "records": 352
+   },
+   {
+    "country": "Panama",
+    "code": "PA",
+    "records": 54
+   },
+   {
+    "country": "ZZ",
+    "code": "ZZ",
+    "records": 24
+   },
+   {
+    "country": "Colombia",
+    "code": "CO",
+    "records": 18
+   },
+   {
+    "country": "Costa Rica",
+    "code": "CR",
+    "records": 17
+   },
+   {
+    "country": "Honduras",
+    "code": "HN",
+    "records": 16
+   }
+  ],
+  "occurrence_count": 5279,
+  "iucn": "Least Concern",
+  "iucn_code": "LC",
+  "monotypic_of": null,
+  "links": {
+   "gbif": "https://www.gbif.org/species/2369330",
+   "worms": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159726",
+   "wikipedia": "https://en.wikipedia.org/wiki/Irish_mojarra",
+   "fishbase": "https://www.fishbase.se/summary/Diapterus-auratus.html"
+  },
+  "data_source": "cache",
+  "cached_at": "2026-11-18T22:22:01+00:00"
+ },
+ "in_dataset": {
+  "total_reads": 6365,
+  "confidence": 0.9853657484054565,
+  "verified": true,
+  "samples": [
+   {
+    "sample_id": "SRR16118952",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118955",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 43
+   },
+   {
+    "sample_id": "SRR16118957",
+    "lat": 28.939697,
+    "lon": -80.861389,
+    "reads": 116
+   },
+   {
+    "sample_id": "SRR16118960",
+    "lat": 28.944331,
+    "lon": -80.861731,
+    "reads": 111
+   },
+   {
+    "sample_id": "SRR16118961",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 2191
+   },
+   {
+    "sample_id": "SRR16118962",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118963",
+    "lat": 28.969799,
+    "lon": -80.88188,
+    "reads": 3071
+   },
+   {
+    "sample_id": "SRR16118965",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 49
+   },
+   {
+    "sample_id": "SRR16118966",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118967",
+    "lat": 28.968022,
+    "lon": -80.879808,
+    "reads": 131
+   },
+   {
+    "sample_id": "SRR16118970",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 48
+   },
+   {
+    "sample_id": "SRR16118971",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 83
+   },
+   {
+    "sample_id": "SRR16118972",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 215
+   },
+   {
+    "sample_id": "SRR16118973",
+    "lat": 28.940124,
+    "lon": -80.867188,
+    "reads": 272
+   },
+   {
+    "sample_id": "SRR16118974",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118975",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 1
+   },
+   {
+    "sample_id": "SRR16118977",
+    "lat": 28.939454,
+    "lon": -80.866946,
+    "reads": 30
+   }
+  ],
+  "other_methods": [
+   {
+    "method": "CNN only",
+    "call": "Diapterus auratus",
+    "rank": "species",
+    "identity": null,
+    "agrees": true
+   },
+   {
+    "method": "MMseqs2",
+    "call": "Diapterus auratus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   },
+   {
+    "method": "BLAST",
+    "call": "Diapterus auratus",
+    "rank": "species",
+    "identity": 1.0,
+    "agrees": true
+   }
+  ]
+ }
+}
