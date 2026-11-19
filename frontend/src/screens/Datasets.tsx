@@ -145,7 +145,9 @@ export default function Datasets() {
     if (file) void acceptFasta(file)
   }
 
-  const canSubmit = fasta !== null && fastaCount !== null && !fastaChecking && !submitting
+  // Locations are matched to samples through the counts table, so a sheet on its own would be ignored.
+  const locationsNeedCounts = samples !== null && counts === null
+  const canSubmit = fasta !== null && fastaCount !== null && !fastaChecking && !submitting && !locationsNeedCounts
   const totalSequences = fastaCount
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>): Promise<void> {
@@ -283,7 +285,7 @@ export default function Datasets() {
                     <p className="text-caption font-medium text-deep">
                       Read counts <span className="font-normal text-muted">(optional)</span>
                     </p>
-                    <p className="mt-0.5 text-caption text-muted">.tsv or .csv, one row per sequence</p>
+                    <p className="mt-0.5 text-caption text-muted">.tsv or .csv: asv_id, sample_id, read_count</p>
                   </div>
                   {counts === null ? (
                     <button
@@ -354,6 +356,12 @@ export default function Datasets() {
                 {samplesError && (
                   <p className="mt-2 text-caption text-amber" role="alert">
                     {samplesError}
+                  </p>
+                )}
+                {locationsNeedCounts && (
+                  <p className="mt-2 text-caption text-amber" role="alert">
+                    Add the read-counts table too: it says which sequences come from which sample, so the locations
+                    can be placed.
                   </p>
                 )}
                 <input

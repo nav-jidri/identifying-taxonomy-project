@@ -72,7 +72,7 @@ export function SampleMap({
   height = 380,
   ariaLabel,
   legend,
-  emptyMessage = 'This dataset has no location data.',
+  emptyMessage = 'No sample locations were uploaded. To see where samples were taken, upload a sample-locations sheet together with a read-counts table.',
   emptyAction,
 }: SampleMapProps) {
   const valid = markers.filter((marker) => Number.isFinite(marker.lat) && Number.isFinite(marker.lon))

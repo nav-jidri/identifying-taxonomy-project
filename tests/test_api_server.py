@@ -78,6 +78,9 @@ def _fa(seq="ACGT" * 40, name="a"):
     ({**_fa(), "counts": ("c.tsv", b"asv_id\tsample_id\nb\ts\n")}, "read_count"),
     ({**_fa(), "counts": ("c.tsv", b"asv_id\tsample_id\tread_count\nzzz\ts\t5\n")}, "missing from the FASTA"),
     ({**_fa(), "samples": ("s.tsv", b"sample_id\tlatitude\nuploaded\t123\n")}, "latitude"),
+    ({**_fa(), "samples": ("s.csv", b"sample_id,latitude\nSRR1,28.9\n")}, "needs the read-counts table"),
+    ({**_fa(), "counts": ("c.tsv", b"asv_id\tsample_id\tread_count\na\tS1\t5\n"),
+      "samples": ("s.csv", b"sample_id,latitude\nOTHER,28.9\n")}, "None of the sample IDs"),
 ])
 def test_upload_rejected(files, msg):
     r = client.post("/api/datasets", files=files)
