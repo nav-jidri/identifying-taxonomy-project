@@ -12,3 +12,7 @@ __pycache__/
 .env.*
 !.env.example
 data/
+
+# Local logs and other tools' folders
+*.log
+.gemini/

@@ -269,3 +269,8 @@
 - tests/test_api_server.py could not be collected (starlette TestClient needs httpx); httpx added as a dev dependency. Its expected Mugil genus reads were stale (302,631 = asv_000001 alone); with cnn_verified a second Mugil ASV is also a genus call, giving 305,133 from shared_data/runs/real_run.
 - End-to-end check with the React frontend (VITE_API_URL=http://localhost:8000, port 3000): uploading the Florida FASTA + counts + samples ran the full pipeline in ~26 s and reproduced florida_real exactly (46 species, 25 genus/family, 12 unknown groups, 21 samples, MMseqs2 agreement 59/59); species pages fetched live (spot: 168,428 GBIF records).
 - Tests: full suite 188 passed. Open issue: CORS allows only localhost:3000 and :5173.
+
+## 2026-11-19 — Repo layout: frontend in the repo
+- Branch: chore/repo-layout (after PR #35, feat/api-server, was merged into develop). New: frontend/ (React + TypeScript, Vite; redesigned UI, ocean landing and underwater pages, reads everything from the API), scripts/dev.sh (API :8000 + frontend :3000). Removed the empty placeholders app/ and notebooks/. .gitignore: *.log, .gemini/. README: run instructions and layout. AI_CONTEXT.md: web app is FastAPI + React; src/api, src/species_info and frontend/ added to the layout (Dev A).
+- Checked: frontend typecheck + build, uv run pytest 188 passed, scripts/dev.sh starts both; uploaded Florida run renders from the API (0 snapshot requests).
+- Open issues: src/ kept as is (renaming it would break every import and Dev B's open branch). frontend/public/snapshot is empty on purpose; the frontend silently falls back to it if the API is down.
