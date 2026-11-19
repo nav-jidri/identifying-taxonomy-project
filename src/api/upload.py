@@ -100,6 +100,12 @@ def build_inputs(fasta: bytes, counts: bytes | None, samples: bytes | None, data
         sm = pd.DataFrame({"sample_id": sids})
     else:
         sm = _table(samples, "samples sheet", ["sample_id"])
+        if not sm["sample_id"].isin(sids).any():  # otherwise every location would be dropped without a word
+            if counts is None:
+                raise UploadError("The sample-locations sheet needs the read-counts table too: the counts say which "
+                                  "sequences come from which sample.")
+            raise UploadError(f"None of the sample IDs in the sample-locations sheet (e.g. '{sm['sample_id'].iat[0]}') "
+                              f"appear in the read-counts table (e.g. '{sids[0]}').")
         sm = sm[sm["sample_id"].isin(sids)].drop_duplicates("sample_id")
     for c in cols:
         if c not in sm.columns:

@@ -95,11 +95,11 @@ export default function Overview() {
                 <h2 id="map-heading" className="font-display text-subhead text-deep">
                   Sampling locations
                 </h2>
-                <p className="mt-1 text-caption text-muted">
-                  {markers.length > 0
-                    ? `${formatNumber(markers.length)} located samples, circle size shows reads`
-                    : 'Samples with coordinates will appear here.'}
-                </p>
+                {markers.length > 0 && (
+                  <p className="mt-1 text-caption text-muted">
+                    {formatNumber(markers.length)} located samples, circle size shows reads
+                  </p>
+                )}
               </div>
             </div>
             <div className="mt-4">
@@ -107,7 +107,6 @@ export default function Overview() {
                 markers={markers}
                 ariaLabel="Map of sampling locations sized by reads"
                 height={392}
-                emptyMessage="This dataset has no location data"
               />
             </div>
           </section>

@@ -45,6 +45,16 @@ function RevealChart({ children, height = 300 }: { children: ReactNode; height?:
   )
 }
 
+// Display names only; the API's method keys stay as they are.
+const METHOD_LABELS: Record<string, string> = {
+  'Our model': 'Our model (CNN + DNA check)',
+  'CNN only': 'CNN alone (no DNA check)',
+}
+
+function methodLabel(method: string): string {
+  return METHOD_LABELS[method] ?? method
+}
+
 function percentAxis(values: number[]): { domain: [number, number]; format: (value: number) => string } {
   const max = values.length > 0 ? Math.max(...values) : 1
   if (max <= 1) return { domain: [0, 1], format: (value) => `${Math.round(value * 100)}%` }
@@ -184,7 +194,7 @@ export default function Performance() {
                               className="h-2 w-2 rounded-[2px]"
                               style={{ backgroundColor: seriesColor[row.method] ?? 'rgb(var(--c-faint))' }}
                             />
-                            {row.method}
+                            {methodLabel(row.method)}
                           </span>
                         </th>
                         {COLUMNS.map((column) => {
@@ -242,7 +252,7 @@ export default function Performance() {
                           className="h-2.5 w-2.5 rounded-[2px]"
                           style={{ backgroundColor: seriesColor[method] ?? 'rgb(var(--c-faint))' }}
                         />
-                        {method}
+                        {methodLabel(method)}
                       </span>
                     ))}
                   </div>
@@ -288,7 +298,7 @@ export default function Performance() {
                               <Line
                                 type="linear"
                                 dataKey={`${method}|species`}
-                                name={`${method}, species`}
+                                name={`${methodLabel(method)}, species`}
                                 stroke={color}
                                 strokeWidth={2}
                                 dot={{ r: 2.5, fill: color, strokeWidth: 0 }}
@@ -300,7 +310,7 @@ export default function Performance() {
                               <Line
                                 type="linear"
                                 dataKey={`${method}|genus`}
-                                name={`${method}, genus`}
+                                name={`${methodLabel(method)}, genus`}
                                 stroke={color}
                                 strokeWidth={1.5}
                                 strokeDasharray="5 4"
@@ -339,7 +349,7 @@ export default function Performance() {
                             backgroundColor: seriesColor[estimate] ?? groupTones[index % groupTones.length],
                           }}
                         />
-                        {estimate}
+                        {methodLabel(estimate)}
                       </span>
                     ))}
                   </div>
@@ -382,7 +392,7 @@ export default function Performance() {
                             key={estimate}
                             type="linear"
                             dataKey={estimate}
-                            name={estimate}
+                            name={methodLabel(estimate)}
                             stroke={seriesColor[estimate] ?? groupTones[index % groupTones.length]}
                             strokeWidth={2}
                             dot={{ r: 2.5, strokeWidth: 0, fill: seriesColor[estimate] ?? groupTones[index % groupTones.length] }}
