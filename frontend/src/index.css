@@ -1,0 +1,495 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palette as RGB channels. Above water (default) and under water (html[data-depth='under']). */
+:root {
+  --c-page: 243 246 246;
+  --c-surface: 255 255 255;
+  --c-line: 217 225 227;
+  --c-ink: 27 43 54;
+  --c-muted: 86 104 115;
+  --c-deep: 19 41 58;
+  --c-sea: 31 95 128;
+  --c-sea-soft: 141 183 203;
+  --c-sea-wash: 230 240 244;
+  --c-track: 227 234 236;
+  --c-amber: 154 91 18;
+  --c-amber-wash: 251 243 228;
+  --c-mark: 168 35 95;
+  --c-mark-wash: 246 231 238;
+  --c-faint: 163 177 184;
+  --c-slate: 78 95 105;
+  color-scheme: light;
+}
+
+html[data-depth='under'] {
+  --c-page: 6 28 45;
+  --c-surface: 9 33 52;
+  --c-line: 44 78 102;
+  --c-ink: 220 233 240;
+  --c-muted: 150 178 194;
+  --c-deep: 240 247 250;
+  --c-sea: 122 190 224;
+  --c-sea-soft: 74 136 168;
+  --c-sea-wash: 18 52 76;
+  --c-track: 30 60 84;
+  --c-amber: 233 178 100;
+  --c-amber-wash: 56 42 22;
+  --c-mark: 238 116 164;
+  --c-mark-wash: 70 26 50;
+  --c-faint: 112 140 156;
+  --c-slate: 184 204 214;
+  color-scheme: dark;
+}
+
+/* Under water, panels are dark glass over the ocean: opaque enough that text never competes with the light rays. */
+html[data-depth='under'] .card {
+  background-color: rgb(var(--c-surface) / 0.8);
+  border-color: rgb(var(--c-line) / 0.7);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+html[data-depth='under'] .leaflet-tile-pane {
+  filter: grayscale(1) invert(1) brightness(0.7) contrast(0.95) sepia(0.7) saturate(1.8) hue-rotate(165deg);
+}
+
+@layer base {
+  html {
+    background-color: rgb(var(--c-page));
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply font-sans text-body text-ink antialiased;
+    background-color: transparent;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-deep;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  /* Binomials read as specimen labels: italic serif wherever they appear. */
+  .italic {
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+
+  ::selection {
+    background-color: rgb(var(--c-mark-wash));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-sea));
+    outline-offset: 2px;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  button,
+  [role='button'] {
+    cursor: pointer;
+  }
+
+  input,
+  select,
+  textarea {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .content {
+    @apply mx-auto w-full max-w-content px-5 sm:px-6 md:px-10;
+  }
+
+  .card {
+    @apply rounded-card border border-line bg-surface;
+  }
+
+  .eyebrow {
+    @apply text-caption font-medium text-sea;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-control px-4 py-2.5 text-body font-medium transition-colors;
+    min-height: 44px;
+  }
+
+  .btn-primary {
+    @apply btn bg-deep text-page;
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background-color: rgb(var(--c-sea));
+  }
+
+  .btn-primary:disabled {
+    @apply bg-track text-muted;
+    cursor: not-allowed;
+  }
+
+  .btn-secondary {
+    @apply btn border border-line bg-surface text-deep;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    @apply border-sea/40 bg-sea-wash;
+  }
+
+  .btn-secondary:disabled {
+    @apply text-muted/60;
+    cursor: not-allowed;
+  }
+
+  .btn-quiet {
+    @apply inline-flex items-center gap-1.5 rounded-control text-body font-medium text-sea transition-colors;
+    min-height: 32px;
+  }
+
+  .btn-quiet:hover {
+    color: rgb(var(--c-deep));
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+
+  .input {
+    @apply w-full rounded-control border border-line bg-surface px-3 py-2.5 text-body text-ink placeholder:text-muted/70;
+    min-height: 44px;
+    transition:
+      border-color 200ms cubic-bezier(0.4, 0, 0.2, 1),
+      box-shadow 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .input:focus {
+    @apply border-sea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(var(--c-sea) / 0.2);
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-[3px] border px-2 py-0.5 text-[12.5px] font-medium;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-control border border-line bg-page px-3 py-1.5 text-caption font-medium text-ink transition-colors;
+    min-height: 36px;
+  }
+
+  .chip:hover {
+    @apply border-sea/40 text-deep;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .skeleton {
+    background-image: linear-gradient(90deg, rgb(var(--c-track)) 0%, rgb(var(--c-surface)) 50%, rgb(var(--c-track)) 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s linear infinite;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton {
+      animation: none;
+      background-image: none;
+      background-color: rgb(var(--c-track));
+    }
+  }
+
+  .link-quiet {
+    @apply inline-flex items-center gap-1 text-sea underline decoration-sea/30 decoration-1 underline-offset-4 transition-colors;
+  }
+
+  .link-quiet:hover {
+    @apply decoration-sea;
+  }
+
+  .section-anchor {
+    scroll-margin-top: 132px;
+  }
+
+  .focus-ring:focus-visible {
+    outline: 2px solid rgb(var(--c-sea));
+    outline-offset: 2px;
+  }
+}
+
+/* Check mark that draws itself once, for completed analysis steps */
+.check-path {
+  stroke-dasharray: 22;
+  stroke-dashoffset: 22;
+  animation: draw-check 450ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes draw-check {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .check-path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Leaflet, toned to match the rest of the interface */
+/* Grey, slightly cool basemap so the data markers carry the colour. */
+.leaflet-tile-pane {
+  filter: grayscale(1) contrast(0.85) brightness(1.06);
+}
+
+.leaflet-container {
+  background: rgb(var(--c-sea-wash));
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 12px;
+  color: rgb(var(--c-ink));
+}
+
+.leaflet-control-attribution {
+  background: rgb(var(--c-surface) / 0.82) !important;
+  color: rgb(var(--c-muted)) !important;
+  font-size: 10px !important;
+  padding: 2px 6px !important;
+}
+
+.leaflet-control-attribution a {
+  color: rgb(var(--c-slate)) !important;
+}
+
+.leaflet-bar {
+  border: 1px solid rgb(var(--c-line)) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+.leaflet-bar a {
+  background-color: rgb(var(--c-surface)) !important;
+  color: rgb(var(--c-deep)) !important;
+  border-bottom-color: rgb(var(--c-line)) !important;
+}
+
+.leaflet-bar a:hover {
+  background: rgb(var(--c-page)) !important;
+}
+
+.leaflet-tooltip.edna-map-tooltip {
+  border: 1px solid rgb(var(--c-line));
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  color: rgb(var(--c-ink));
+  font-size: 12px;
+  line-height: 16px;
+  padding: 6px 8px;
+}
+
+.leaflet-tooltip.edna-map-tooltip::before {
+  display: none;
+}
+
+/* The ocean: a fixed scene 300vh tall. 0-100vh sky and sea (WebGL), 100-200vh the water column,
+   200-300vh the deep with light shafts. Fixed colours on purpose: they must not flip with the page theme mid-dive. */
+.ocean {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ocean-scene {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 300vh;
+  background: linear-gradient(180deg, #8fb6cc 0vh, #2c7299 100vh, #1d6088 115vh, #134a6c 155vh, #0c3550 200vh, #082840 245vh, #061d30 300vh);
+}
+
+.ocean-surface {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100vh;
+}
+
+.ocean-surface::after {
+  /* The near water fades into the water column, so the dive has no seam. */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(44, 114, 153, 0) 72%, #2c7299 100%);
+}
+
+.ocean-sea {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Darkens the top of the sky a little so white headings stay readable over clouds. */
+.ocean-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 28% 50%, rgba(6, 34, 54, 0.46), rgba(6, 34, 54, 0) 100%),
+    linear-gradient(180deg, rgba(6, 34, 54, 0.3) 0%, rgba(6, 34, 54, 0) 30%);
+}
+
+.ocean-deep {
+  --scroll: 0;
+  position: absolute;
+  top: 200vh;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Shafts drift up and sideways as you scroll, at their own speeds, and the water darkens with depth. */
+.ocean-rays {
+  position: absolute;
+  inset: 0;
+  transform: translateY(calc(var(--scroll) * -0.12px));
+  background: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(120, 180, 210, 0.22), rgba(120, 180, 210, 0) 70%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 7vh);
+  mask-image: linear-gradient(180deg, transparent 0, #000 7vh);
+}
+
+.ocean-ray-track {
+  position: absolute;
+  top: -15vh;
+  height: 105vh;
+  transform: translateX(calc(var(--scroll) * var(--k) * 1px)) rotate(calc(var(--scroll) * var(--k) * 0.05deg));
+  transform-origin: 50% 0;
+}
+
+.ocean-ray {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(175, 220, 240, 0.34) 0%, rgba(175, 220, 240, 0.1) 45%, rgba(175, 220, 240, 0) 100%);
+  filter: blur(14px);
+  transform-origin: 50% 0;
+  transform: rotate(var(--ray-rotate));
+  animation: ocean-sway ease-in-out infinite alternate;
+}
+
+.ocean-depth-shade {
+  position: absolute;
+  inset: 0;
+  background: #041624;
+  opacity: min(calc(var(--scroll) / 3000), 0.4);
+}
+
+@keyframes ocean-sway {
+  0% {
+    transform: rotate(var(--ray-rotate)) translateX(-2vw);
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: rotate(calc(var(--ray-rotate) - 5deg)) translateX(2vw);
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ocean-ray {
+    animation: none;
+  }
+}
+
+/* Text set straight onto the sky (landing and upload pages): white with a soft shadow. */
+.on-scene {
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(4, 30, 48, 0.45), 0 2px 22px rgba(4, 30, 48, 0.55);
+}
+
+.on-scene .text-deep,
+.on-scene .text-ink,
+.on-scene .text-sea {
+  color: #ffffff;
+}
+
+.on-scene .text-muted {
+  color: #ffffff;
+}
+
+/* Above water, panels are frosted white glass over the sea. */
+html[data-depth='surface'] .card {
+  background-color: rgb(255 255 255 / 0.9);
+  border-color: rgb(255 255 255 / 0.6);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-block {
+    break-inside: avoid;
+  }
+
+  .content {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .card {
+    border-color: #CCD6D9 !important;
+    box-shadow: none !important;
+  }
+
+  a[href]::after {
+    content: '';
+  }
+}
+
+html[data-depth='surface'] .site-footer {
+  border-color: rgb(255 255 255 / 0.25);
+}
+
+html[data-depth='surface'] .site-footer .text-muted {
+  color: rgb(240 248 252 / 0.9);
+  text-shadow: 0 1px 10px rgba(4, 30, 48, 0.5);
+}
