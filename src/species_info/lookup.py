@@ -123,6 +123,7 @@ def get_info(name: str, rank: str, mode: str | None = None, cache_dir: Path = CA
     if path.exists():
         info = copy_empty(name, rank) | json.loads(path.read_text())
         info["image_credit_url"] = info.pop("image_page_url", None) or info["image_credit_url"]  # pre-fix cache files
+        info["top_countries"] = sources.known_countries(info["top_countries"])  # cache files saved before "ZZ" was dropped
         return info | {"data_source": "cache", "cached_at": info.get("fetched_at")}
     return copy_empty(name, rank) | {"data_source": "unavailable", "cached_at": None}
 

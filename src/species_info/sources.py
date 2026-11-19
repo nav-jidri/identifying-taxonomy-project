@@ -34,6 +34,11 @@ def _get(url: str, timeout: float = TIMEOUT, **params):
             return None
 
 
+def known_countries(rows: list[dict]) -> list[dict]:
+    """Drops GBIF's "ZZ" (records with no known country), which is not a place to show."""
+    return [r for r in rows if r.get("code") != "ZZ"]
+
+
 def country_name(code: str) -> str:
     c = pycountry.countries.get(alpha_2=code)
     return getattr(c, "common_name", None) or c.name if c else code
@@ -59,7 +64,7 @@ def gbif(name: str, rank: str, timeout: float = TIMEOUT) -> dict | None:
         accepted = (a or {}).get("canonicalName") or accepted
     with ThreadPoolExecutor(3) as ex:
         v = ex.submit(_get, f"{GBIF}/species/{key}/vernacularNames", timeout, limit=200)
-        o = ex.submit(_get, f"{GBIF}/occurrence/search", timeout, taxonKey=key, limit=0, facet="country", facetLimit=8)
+        o = ex.submit(_get, f"{GBIF}/occurrence/search", timeout, taxonKey=key, limit=0, facet="country", facetLimit=9)
         i = ex.submit(_get, f"{GBIF}/species/{key}/iucnRedListCategory", timeout)
         v, o, i = v.result(), o.result(), i.result()
     eng = [x["vernacularName"].strip() for x in (v or {}).get("results", []) if x.get("language") == "eng"]
@@ -67,8 +72,8 @@ def gbif(name: str, rank: str, timeout: float = TIMEOUT) -> dict | None:
     return {"key": key, "accepted_name": accepted, "order": m.get("order"), "family": m.get("family"),
             "class": m.get("class"), "common_names": eng,
             "occurrence_count": (o or {}).get("count"),
-            "top_countries": [{"country": country_name(c["name"]), "code": c["name"], "records": c["count"]}
-                              for f in (o or {}).get("facets", []) for c in f.get("counts", [])],
+            "top_countries": known_countries([{"country": country_name(c["name"]), "code": c["name"], "records": c["count"]}
+                                              for f in (o or {}).get("facets", []) for c in f.get("counts", [])])[:8],
             "iucn": iucn, "iucn_code": (i or {}).get("code") if iucn else None}
 
 

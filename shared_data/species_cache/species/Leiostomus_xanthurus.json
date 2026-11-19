@@ -27,11 +27,6 @@
       "records": 167077
     },
     {
-      "country": "ZZ",
-      "code": "ZZ",
-      "records": 879
-    },
-    {
       "country": "Mexico",
       "code": "MX",
       "records": 194
@@ -60,6 +55,11 @@
       "country": "Benin",
       "code": "BJ",
       "records": 1
+    },
+    {
+      "country": "Georgia",
+      "code": "GE",
+      "records": 1
     }
   ],
   "occurrence_count": 168428,
@@ -72,7 +72,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Spot_(fish)",
     "fishbase": "https://www.fishbase.se/summary/Leiostomus-xanthurus.html"
   },
-  "fetched_at": "2026-11-18T22:32:03+00:00",
+  "fetched_at": "2026-11-19T01:51:19+00:00",
   "sources_ok": [
     "gbif",
     "worms",

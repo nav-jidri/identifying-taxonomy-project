@@ -102,3 +102,16 @@ def test_taxon_missing_from_gbif_uses_worms_and_wikipedia(monkeypatch, tmp_path)
     a = lookup.get_info("Alpinocottus", "genus", "live_first", tmp_path)
     assert a["data_source"] == "live" and a["sources_ok"] == ["worms", "wikipedia"] and a["class"] == "Teleostei"
     assert a["habitat"]["marine"] is True and a["description"] and (tmp_path / "genus" / "Alpinocottus.json").exists()
+
+
+def test_unknown_country_zz_dropped_live_and_from_old_cache(monkeypatch, tmp_path):
+    counts = [{"name": "US", "count": 9}, {"name": "ZZ", "count": 7}, {"name": "MX", "count": 3}]
+    monkeypatch.setattr(sources, "_get", lambda url, t, **kw: (
+        {"usageKey": 1, "kingdom": "Animalia", "rank": "SPECIES", "matchType": "EXACT"} if url.endswith("/match")
+        else {"count": 19, "facets": [{"counts": counts}]} if "occurrence" in url else {}))
+    assert [c["code"] for c in sources.gbif("Mugil curema", "species")["top_countries"]] == ["US", "MX"]
+    old = lookup.cache_path("Mugil curema", "species", tmp_path)
+    old.parent.mkdir(parents=True)
+    old.write_text(json.dumps({"top_countries": [{"country": "ZZ", "code": "ZZ", "records": 7},
+                                                 {"country": "Mexico", "code": "MX", "records": 3}]}))
+    assert [c["code"] for c in lookup.get_info("Mugil curema", "species", "cache_only", tmp_path)["top_countries"]] == ["MX"]
